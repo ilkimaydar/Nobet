@@ -1,0 +1,8 @@
+part,learner,ratio,shorter,last,last_shorter
+facts,"Our weights, learned in five parts",1.0085,9 of 17,1.0355,0 of 3
+facts,Logistic regression,1.0494,7 of 17,0.9782,2 of 3
+facts,Most similar past services,1.2071,5 of 13,0.9598,1 of 3
+facts,Boosted trees (LambdaMART),1.2558,2 of 13,1.4647,0 of 3
+facts,Mean of LambdaMART and our weights,–,–,0.8864,2 of 3
+names,Vote of the most similar incidents,1.706,2 of 13,2.1455,0 of 3
+names,Most frequent culprits first,2.2468,0 of 13,2.3981,0 of 3

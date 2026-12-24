@@ -1,0 +1,13 @@
+system,"home, kinds",rule: largest deviation first
+inesc ob,0.8242,0.9844
+inesc ss,0.7955,0.9773
+ops hs,0.9344,0.959
+ops otel-demo,0.875,0.9167
+ops ts,0.7039,0.9369
+re1 ob,0.7093,0.8953
+re1 ss,0.6957,0.971
+re1 tt,0.7471,0.931
+re2 ob,0.7797,0.9322
+re2 ss,0.6957,0.9565
+re2 tt,0.8689,0.9672
+re3 ob,0.6154,0.8846

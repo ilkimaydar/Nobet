@@ -1,0 +1,14 @@
+system,key,role,pages,new,A,A_new,B,both,both_new,lines_A,lines_B,lines_both,lines_rule,rule
+"Online Boutique, INESC",inesc_ob,development,246,24,233,19,217,233,19,2.447,1.309,2.459,8.439,244
+"Sock Shop, INESC",inesc_ss,development,76,15,76,15,75,76,15,1.224,1.026,1.224,4.934,75
+Hotel Reservation,ops_hs,development,107,6,86,4,94,96,5,3.85,3.009,4.645,7.028,102
+OpenTelemetry shop,ops_otel-demo,development,13,4,11,4,11,11,4,8.154,9.077,9.692,12.0,13
+"Train Ticket, OpenRCA 2.0",ops_ts,development,195,117,180,106,180,182,107,5.118,4.179,5.231,31.846,183
+AIOps 2025,a25,second test,190,73,170,64,167,172,64,9.416,8.426,9.974,11.595,171
+Bank,bank,second test,54,27,51,26,50,52,26,6.611,5.426,6.907,11.37,47
+Telecom,isp,second test,95,27,90,24,84,90,24,13.484,12.989,14.389,14.516,83
+Market 1,market1,second test,4,4,4,4,4,4,4,5.25,5.25,5.25,16.25,4
+Market 2,market2,second test,10,8,10,8,10,10,8,6.0,6.8,7.3,12.4,10
+AIOps 2026,net26,last test,222,101,206,93,203,209,93,32.432,24.518,33.959,48.072,214
+RCA100,rca100,last test,39,16,37,14,36,37,14,9.718,7.0,9.897,15.513,39
+"Sock Shop, 2023",sock23,last test,40,6,39,6,35,39,6,1.85,1.0,1.85,7.25,40

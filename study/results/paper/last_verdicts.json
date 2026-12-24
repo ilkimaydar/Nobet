@@ -1,0 +1,979 @@
+{
+ "systems": {
+  "net26": {
+   "incidents": 574,
+   "asked": 237,
+   "spoke": 231,
+   "kinds": 110,
+   "lines_on_a_page": 71.7012987012987,
+   "own": 20.754545454545454,
+   "part_read": 0.2895370957514268,
+   "missed_first": 0.09999999999999998,
+   "caught_all_pages": 0.8614718614718615
+  },
+  "rca100": {
+   "incidents": 67,
+   "asked": 64,
+   "spoke": 49,
+   "kinds": 25,
+   "lines_on_a_page": 18.285714285714285,
+   "own": 13.16,
+   "part_read": 0.709051724137931,
+   "missed_first": 0.07999999999999996,
+   "caught_all_pages": 0.9591836734693877
+  },
+  "sock23": {
+   "incidents": 79,
+   "asked": 68,
+   "spoke": 68,
+   "kinds": 15,
+   "lines_on_a_page": 13.823529411764707,
+   "own": 1.8,
+   "part_read": 0.13043478260869565,
+   "missed_first": 0.06666666666666665,
+   "caught_all_pages": 0.9264705882352942
+  }
+ },
+ "P": {
+  "value": 0.4792191435768262,
+  "low": 0.4323543236029653,
+  "high": 0.5248287059293918,
+  "each": [
+   0.4792
+  ],
+  "read_on": [
+   "net26"
+  ],
+  "holds": true
+ },
+ "G1": {
+  "caught": 113,
+  "of": 123,
+  "share": 0.9186991869918699,
+  "p_below": 0.796833394652954,
+  "holds": true
+ },
+ "G2": {
+  "list_B": {
+   "caught": 274,
+   "of": 301,
+   "share": 0.9102990033222591,
+   "p_below": 0.7511703994667039
+  },
+  "both": {
+   "caught": 285,
+   "of": 301,
+   "share": 0.946843853820598,
+   "p_below": 0.9988033621562598
+  },
+  "both_new": {
+   "caught": 113,
+   "of": 123,
+   "share": 0.9186991869918699,
+   "p_below": 0.796833394652954
+  },
+  "holds": true
+ },
+ "G3": {
+  "value": 0.5235281795246087,
+  "low": 0.44411464077021345,
+  "high": 0.6241048376316056,
+  "each": [
+   0.4792,
+   0.9648,
+   0.3103
+  ],
+  "holds": true
+ },
+ "G4": {
+  "value": 0.5547728740774628,
+  "low": 0.49127348691581113,
+  "high": 0.6354407488976626,
+  "each": [
+   0.5582,
+   1.2462,
+   0.2455
+  ],
+  "against": "equal points",
+  "holds": true
+ },
+ "G5": {
+  "value": 0.6265829929986979,
+  "low": 0.5570023818779667,
+  "high": 0.7042081184756804,
+  "each": [
+   0.3955,
+   1.2902,
+   0.4821
+  ],
+  "against": "points from elsewhere",
+  "holds": true
+ },
+ "G6": {
+  "value": 0.5070803557189245,
+  "low": 0.4487348812943198,
+  "high": 0.5646037008902504,
+  "each": [
+   0.3888,
+   1.093,
+   0.3068
+  ],
+  "against": "ranker: fusion, 300 s, value",
+  "holds": true
+ },
+ "G7": {
+  "value": 0.9160349478895047,
+  "low": 0.8696293428497831,
+  "high": 0.9625288748919724,
+  "each": [
+   0.7944,
+   0.9676,
+   1.0
+  ],
+  "holds": true
+ },
+ "G8": {
+  "value": 0.9032817194360988,
+  "low": 0.8553638420333732,
+  "high": 0.9517858128078144,
+  "histories": 10,
+  "a": 39.084999999999994,
+  "b": 43.269999999999996,
+  "holds": true
+ },
+ "G9": {
+  "histories": 90,
+  "mean": 0.8331748843193054,
+  "low": 0.5862822532653809,
+  "high": 1.1229320764541626,
+  "holds": false
+ },
+ "G10": {
+  "service": {
+   "ratio": 1.0077188146106135,
+   "caught": 0.9090909090909091,
+   "caught_control": 0.9090909090909091,
+   "pages": 110
+  },
+  "type": {
+   "ratio": 1.0813568670711526,
+   "caught": 0.9181818181818182,
+   "caught_control": 0.9030303030303031,
+   "pages": 110
+  },
+  "holds": true
+ },
+ "G11": {
+  "value": 0.4783155248271527,
+  "low": 0.43153745282411204,
+  "high": 0.5238407696392847,
+  "each": [
+   0.4783
+  ],
+  "holds": true
+ },
+ "G13": {
+  "value": 0.6399676761052479,
+  "each": [
+   0.5051,
+   1.0379,
+   0.5
+  ],
+  "rules": [
+   "rule: first K services by largest deviation",
+   "rule: importance x recency, half-life 120 s",
+   "rule: first K services by largest deviation"
+  ],
+  "holds": true
+ },
+ "rankers": {
+  "ranker: BARO, 60 s, value": {
+   "value": 0.4523288904836447,
+   "low": 0.3955190321709583,
+   "high": 0.5072315553307469,
+   "each": [
+    0.3807,
+    0.8103,
+    0.3
+   ]
+  },
+  "ranker: BARO, 60 s, first K": {
+   "value": 0.4309069587964684,
+   "low": 0.3805196930816435,
+   "high": 0.4795621559871996,
+   "each": [
+    0.3707,
+    0.9592,
+    0.225
+   ]
+  },
+  "ranker: N-Sigma, 60 s, value": {
+   "value": 0.42581993990218897,
+   "low": 0.3705128966132248,
+   "high": 0.48028234276742254,
+   "each": [
+    0.3562,
+    0.835,
+    0.2596
+   ]
+  },
+  "ranker: N-Sigma, 60 s, first K": {
+   "value": 0.3952238899757945,
+   "low": 0.3477725602692294,
+   "high": 0.4419050972605677,
+   "each": [
+    0.3706,
+    0.8144,
+    0.2045
+   ]
+  },
+  "ranker: CIE, 60 s, value": {
+   "value": 0.4382647974712008,
+   "low": 0.3835335496214095,
+   "high": 0.49216214522141516,
+   "each": [
+    0.3895,
+    0.8965,
+    0.2411
+   ]
+  },
+  "ranker: CIE, 60 s, first K": {
+   "value": 0.4214160989662027,
+   "low": 0.37149341118470885,
+   "high": 0.4706401792435206,
+   "each": [
+    0.3843,
+    0.9592,
+    0.203
+   ]
+  },
+  "ranker: fusion, 60 s, value": {
+   "value": 0.43189814406464855,
+   "low": 0.38082443021586765,
+   "high": 0.4822246401152034,
+   "each": [
+    0.399,
+    0.875,
+    0.2308
+   ]
+  },
+  "ranker: fusion, 60 s, first K": {
+   "value": 0.41914672500229055,
+   "low": 0.37014577026237594,
+   "high": 0.4664126128009829,
+   "each": [
+    0.3999,
+    0.8184,
+    0.225
+   ]
+  },
+  "ranker: BARO, 120 s, value": {
+   "value": 0.457825751041465,
+   "low": 0.39924708234872425,
+   "high": 0.5157433696010975,
+   "each": [
+    0.3894,
+    0.8123,
+    0.3034
+   ]
+  },
+  "ranker: BARO, 120 s, first K": {
+   "value": 0.44981584022787136,
+   "low": 0.39705309464041605,
+   "high": 0.5010882010428847,
+   "each": [
+    0.3992,
+    1.0217,
+    0.2231
+   ]
+  },
+  "ranker: N-Sigma, 120 s, value": {
+   "value": 0.42559294298696365,
+   "low": 0.36786291003670923,
+   "high": 0.4844745279868204,
+   "each": [
+    0.3709,
+    0.8084,
+    0.2571
+   ]
+  },
+  "ranker: N-Sigma, 120 s, first K": {
+   "value": 0.38446663744872955,
+   "low": 0.3377991862844361,
+   "high": 0.43078071918745187,
+   "each": [
+    0.3774,
+    0.8144,
+    0.1849
+   ]
+  },
+  "ranker: CIE, 120 s, value": {
+   "value": 0.43161740464910764,
+   "low": 0.3757172452762463,
+   "high": 0.48612622301505465,
+   "each": [
+    0.3757,
+    0.9592,
+    0.2231
+   ]
+  },
+  "ranker: CIE, 120 s, first K": {
+   "value": 0.38772451884027953,
+   "low": 0.3416111702986064,
+   "high": 0.43320000352931975,
+   "each": [
+    0.3733,
+    0.8501,
+    0.1837
+   ]
+  },
+  "ranker: fusion, 120 s, value": {
+   "value": 0.4285934957353241,
+   "low": 0.3778515805851829,
+   "high": 0.4793000488140696,
+   "each": [
+    0.4356,
+    0.8635,
+    0.2093
+   ]
+  },
+  "ranker: fusion, 120 s, first K": {
+   "value": 0.4301745026690958,
+   "low": 0.3798829300055024,
+   "high": 0.47823314758176877,
+   "each": [
+    0.4244,
+    0.8266,
+    0.2269
+   ]
+  },
+  "ranker: BARO, 300 s, value": {
+   "value": 0.49728517152038754,
+   "low": 0.43097452336960046,
+   "high": 0.5671884125378257,
+   "each": [
+    0.3943,
+    1.0858,
+    0.2872
+   ]
+  },
+  "ranker: BARO, 300 s, first K": {
+   "value": 0.43404047204888724,
+   "low": 0.38312235225855457,
+   "high": 0.48330474365277404,
+   "each": [
+    0.3779,
+    0.9536,
+    0.2269
+   ]
+  },
+  "ranker: N-Sigma, 300 s, value": {
+   "value": 0.5051623871920352,
+   "low": 0.4430401981435353,
+   "high": 0.5696193078515255,
+   "each": [
+    0.3517,
+    0.991,
+    0.3699
+   ]
+  },
+  "ranker: N-Sigma, 300 s, first K": {
+   "value": 0.45377526986919847,
+   "low": 0.4013994659983998,
+   "high": 0.5033881359561581,
+   "each": [
+    0.3465,
+    0.8989,
+    0.3
+   ]
+  },
+  "ranker: CIE, 300 s, value": {
+   "value": 0.5042727106895967,
+   "low": 0.44345307087108665,
+   "high": 0.5663361063564442,
+   "each": [
+    0.3868,
+    0.9454,
+    0.3506
+   ]
+  },
+  "ranker: CIE, 300 s, first K": {
+   "value": 0.4735377314281077,
+   "low": 0.4187298190193983,
+   "high": 0.5260708507208868,
+   "each": [
+    0.3938,
+    0.8989,
+    0.3
+   ]
+  },
+  "ranker: fusion, 300 s, value": {
+   "value": 0.5070803557189245,
+   "low": 0.4487348812943198,
+   "high": 0.5646037008902504,
+   "each": [
+    0.3888,
+    1.093,
+    0.3068
+   ]
+  },
+  "ranker: fusion, 300 s, first K": {
+   "value": 0.47459754001109283,
+   "low": 0.4169752632723152,
+   "high": 0.5293912470068269,
+   "each": [
+    0.3991,
+    1.0217,
+    0.2621
+   ]
+  }
+ },
+ "main table": {
+  "net26": {
+   "own points": [
+    20.755,
+    0.9
+   ],
+   "own points, 18 facts": [
+    26.127,
+    0.9
+   ],
+   "equal points": [
+    37.182,
+    0.9
+   ],
+   "points from elsewhere": [
+    52.482,
+    0.9
+   ],
+   "rule: look-back window": [
+    55.182,
+    0.9091
+   ],
+   "rule: window around the question": [
+    55.182,
+    0.9091
+   ],
+   "rule: most severe first": [
+    47.355,
+    0.9
+   ],
+   "rule: largest deviation first": [
+    43.309,
+    0.9
+   ],
+   "rule: largest deviation first, capped at 100": [
+    43.309,
+    0.9
+   ],
+   "rule: severity 1 or more, look-back": [
+    55.155,
+    0.9273
+   ],
+   "rule: severity 2 or more, look-back": [
+    51.455,
+    0.9182
+   ],
+   "rule: severity 3 or more, look-back": [
+    58.782,
+    0.9818
+   ],
+   "rule: importance x recency, half-life 15 s": [
+    55.436,
+    0.9091
+   ],
+   "rule: importance x recency, half-life 30 s": [
+    56.764,
+    0.9273
+   ],
+   "rule: importance x recency, half-life 60 s": [
+    59.464,
+    0.9
+   ],
+   "rule: importance x recency, half-life 120 s": [
+    50.209,
+    0.9
+   ],
+   "rule: importance x recency, half-life 300 s": [
+    47.645,
+    0.9
+   ],
+   "rule: first K services by largest deviation": [
+    41.091,
+    0.9
+   ],
+   "rule: first K services by number of alarms": [
+    46.591,
+    0.9
+   ],
+   "rule: first K services by earliest severe alarm": [
+    54.8,
+    0.9
+   ],
+   "rule: asking source first": [
+    43.391,
+    0.9
+   ],
+   "ranker: BARO, 60 s, value": [
+    54.518,
+    0.9
+   ],
+   "ranker: BARO, 60 s, first K": [
+    55.982,
+    0.9
+   ],
+   "ranker: N-Sigma, 60 s, value": [
+    58.273,
+    0.9
+   ],
+   "ranker: N-Sigma, 60 s, first K": [
+    56.0,
+    0.9091
+   ],
+   "ranker: CIE, 60 s, value": [
+    53.282,
+    0.9
+   ],
+   "ranker: CIE, 60 s, first K": [
+    54.0,
+    0.9091
+   ],
+   "ranker: fusion, 60 s, value": [
+    52.018,
+    0.9
+   ],
+   "ranker: fusion, 60 s, first K": [
+    51.9,
+    0.9
+   ],
+   "ranker: BARO, 120 s, value": [
+    53.3,
+    0.9
+   ],
+   "ranker: BARO, 120 s, first K": [
+    51.991,
+    0.9
+   ],
+   "ranker: N-Sigma, 120 s, value": [
+    55.964,
+    0.9
+   ],
+   "ranker: N-Sigma, 120 s, first K": [
+    55.0,
+    0.9091
+   ],
+   "ranker: CIE, 120 s, value": [
+    55.245,
+    0.9
+   ],
+   "ranker: CIE, 120 s, first K": [
+    55.6,
+    0.9
+   ],
+   "ranker: fusion, 120 s, value": [
+    47.645,
+    0.9
+   ],
+   "ranker: fusion, 120 s, first K": [
+    48.9,
+    0.9
+   ],
+   "ranker: BARO, 300 s, value": [
+    52.636,
+    0.9
+   ],
+   "ranker: BARO, 300 s, first K": [
+    54.918,
+    0.9
+   ],
+   "ranker: N-Sigma, 300 s, value": [
+    59.009,
+    0.9
+   ],
+   "ranker: N-Sigma, 300 s, first K": [
+    59.9,
+    0.9
+   ],
+   "ranker: CIE, 300 s, value": [
+    53.655,
+    0.9
+   ],
+   "ranker: CIE, 300 s, first K": [
+    52.709,
+    0.9
+   ],
+   "ranker: fusion, 300 s, value": [
+    53.382,
+    0.9
+   ],
+   "ranker: fusion, 300 s, first K": [
+    52.0,
+    0.9091
+   ]
+  },
+  "rca100": {
+   "own points": [
+    13.16,
+    0.92
+   ],
+   "own points, 18 facts": [
+    13.6,
+    0.92
+   ],
+   "equal points": [
+    10.56,
+    0.92
+   ],
+   "points from elsewhere": [
+    10.2,
+    0.92
+   ],
+   "rule: look-back window": [
+    12.84,
+    0.92
+   ],
+   "rule: window around the question": [
+    13.52,
+    0.92
+   ],
+   "rule: most severe first": [
+    13.4,
+    0.92
+   ],
+   "rule: largest deviation first": [
+    13.64,
+    0.92
+   ],
+   "rule: largest deviation first, capped at 100": [
+    13.64,
+    0.92
+   ],
+   "rule: severity 1 or more, look-back": [
+    13.12,
+    0.92
+   ],
+   "rule: severity 2 or more, look-back": [
+    12.76,
+    0.92
+   ],
+   "rule: severity 3 or more, look-back": [
+    13.4,
+    0.92
+   ],
+   "rule: importance x recency, half-life 15 s": [
+    13.4,
+    0.92
+   ],
+   "rule: importance x recency, half-life 30 s": [
+    12.96,
+    0.92
+   ],
+   "rule: importance x recency, half-life 60 s": [
+    12.72,
+    0.92
+   ],
+   "rule: importance x recency, half-life 120 s": [
+    12.68,
+    0.92
+   ],
+   "rule: importance x recency, half-life 300 s": [
+    12.76,
+    0.92
+   ],
+   "rule: first K services by largest deviation": [
+    14.24,
+    0.92
+   ],
+   "rule: first K services by number of alarms": [
+    14.12,
+    0.92
+   ],
+   "rule: first K services by earliest severe alarm": [
+    13.68,
+    0.92
+   ],
+   "rule: asking source first": [
+    13.68,
+    0.92
+   ],
+   "ranker: BARO, 60 s, value": [
+    16.24,
+    0.92
+   ],
+   "ranker: BARO, 60 s, first K": [
+    13.72,
+    0.92
+   ],
+   "ranker: N-Sigma, 60 s, value": [
+    15.76,
+    0.92
+   ],
+   "ranker: N-Sigma, 60 s, first K": [
+    16.16,
+    0.92
+   ],
+   "ranker: CIE, 60 s, value": [
+    14.68,
+    0.92
+   ],
+   "ranker: CIE, 60 s, first K": [
+    13.72,
+    0.92
+   ],
+   "ranker: fusion, 60 s, value": [
+    15.04,
+    0.92
+   ],
+   "ranker: fusion, 60 s, first K": [
+    16.08,
+    0.92
+   ],
+   "ranker: BARO, 120 s, value": [
+    16.2,
+    0.92
+   ],
+   "ranker: BARO, 120 s, first K": [
+    12.88,
+    0.96
+   ],
+   "ranker: N-Sigma, 120 s, value": [
+    16.28,
+    0.92
+   ],
+   "ranker: N-Sigma, 120 s, first K": [
+    16.16,
+    0.92
+   ],
+   "ranker: CIE, 120 s, value": [
+    13.72,
+    0.92
+   ],
+   "ranker: CIE, 120 s, first K": [
+    15.48,
+    0.92
+   ],
+   "ranker: fusion, 120 s, value": [
+    15.24,
+    0.92
+   ],
+   "ranker: fusion, 120 s, first K": [
+    15.92,
+    0.92
+   ],
+   "ranker: BARO, 300 s, value": [
+    12.12,
+    0.92
+   ],
+   "ranker: BARO, 300 s, first K": [
+    13.8,
+    0.96
+   ],
+   "ranker: N-Sigma, 300 s, value": [
+    13.28,
+    0.92
+   ],
+   "ranker: N-Sigma, 300 s, first K": [
+    14.64,
+    0.92
+   ],
+   "ranker: CIE, 300 s, value": [
+    13.92,
+    0.92
+   ],
+   "ranker: CIE, 300 s, first K": [
+    14.64,
+    0.92
+   ],
+   "ranker: fusion, 300 s, value": [
+    12.04,
+    0.92
+   ],
+   "ranker: fusion, 300 s, first K": [
+    12.88,
+    0.96
+   ]
+  },
+  "sock23": {
+   "own points": [
+    1.8,
+    0.9333
+   ],
+   "own points, 18 facts": [
+    1.8,
+    0.9333
+   ],
+   "equal points": [
+    7.333,
+    0.9333
+   ],
+   "points from elsewhere": [
+    3.733,
+    0.9333
+   ],
+   "rule: look-back window": [
+    12.0,
+    0.9333
+   ],
+   "rule: window around the question": [
+    11.467,
+    1.0
+   ],
+   "rule: most severe first": [
+    7.6,
+    0.9333
+   ],
+   "rule: largest deviation first": [
+    5.8,
+    0.9333
+   ],
+   "rule: largest deviation first, capped at 100": [
+    5.8,
+    0.9333
+   ],
+   "rule: severity 1 or more, look-back": [
+    10.2,
+    1.0
+   ],
+   "rule: severity 2 or more, look-back": [
+    7.8,
+    0.9333
+   ],
+   "rule: severity 3 or more, look-back": [
+    11.4,
+    0.9333
+   ],
+   "rule: importance x recency, half-life 15 s": [
+    8.0,
+    0.9333
+   ],
+   "rule: importance x recency, half-life 30 s": [
+    8.133,
+    0.9333
+   ],
+   "rule: importance x recency, half-life 60 s": [
+    7.133,
+    0.9333
+   ],
+   "rule: importance x recency, half-life 120 s": [
+    7.267,
+    0.9333
+   ],
+   "rule: importance x recency, half-life 300 s": [
+    7.467,
+    0.9333
+   ],
+   "rule: first K services by largest deviation": [
+    3.6,
+    0.9333
+   ],
+   "rule: first K services by number of alarms": [
+    8.4,
+    0.9333
+   ],
+   "rule: first K services by earliest severe alarm": [
+    7.8,
+    1.0
+   ],
+   "rule: asking source first": [
+    6.333,
+    0.9333
+   ],
+   "ranker: BARO, 60 s, value": [
+    6.0,
+    0.9333
+   ],
+   "ranker: BARO, 60 s, first K": [
+    8.0,
+    0.9333
+   ],
+   "ranker: N-Sigma, 60 s, value": [
+    6.933,
+    0.9333
+   ],
+   "ranker: N-Sigma, 60 s, first K": [
+    8.8,
+    0.9333
+   ],
+   "ranker: CIE, 60 s, value": [
+    7.467,
+    0.9333
+   ],
+   "ranker: CIE, 60 s, first K": [
+    8.867,
+    0.9333
+   ],
+   "ranker: fusion, 60 s, value": [
+    7.8,
+    0.9333
+   ],
+   "ranker: fusion, 60 s, first K": [
+    8.0,
+    0.9333
+   ],
+   "ranker: BARO, 120 s, value": [
+    5.933,
+    0.9333
+   ],
+   "ranker: BARO, 120 s, first K": [
+    8.067,
+    0.9333
+   ],
+   "ranker: N-Sigma, 120 s, value": [
+    7.0,
+    0.9333
+   ],
+   "ranker: N-Sigma, 120 s, first K": [
+    9.733,
+    0.9333
+   ],
+   "ranker: CIE, 120 s, value": [
+    8.067,
+    0.9333
+   ],
+   "ranker: CIE, 120 s, first K": [
+    9.8,
+    0.9333
+   ],
+   "ranker: fusion, 120 s, value": [
+    8.6,
+    0.9333
+   ],
+   "ranker: fusion, 120 s, first K": [
+    7.933,
+    0.9333
+   ],
+   "ranker: BARO, 300 s, value": [
+    6.267,
+    0.9333
+   ],
+   "ranker: BARO, 300 s, first K": [
+    7.933,
+    0.9333
+   ],
+   "ranker: N-Sigma, 300 s, value": [
+    4.867,
+    0.9333
+   ],
+   "ranker: N-Sigma, 300 s, first K": [
+    6.0,
+    1.0
+   ],
+   "ranker: CIE, 300 s, value": [
+    5.133,
+    0.9333
+   ],
+   "ranker: CIE, 300 s, first K": [
+    6.0,
+    1.0
+   ],
+   "ranker: fusion, 300 s, value": [
+    5.867,
+    0.9333
+   ],
+   "ranker: fusion, 300 s, first K": [
+    6.867,
+    0.9333
+   ]
+  }
+ }
+}

@@ -1,0 +1,9 @@
+system,left_out,ratio,caught,caught_control,pages
+net26,service,1.0077,0.9091,0.9091,110
+net26,type,1.0814,0.9182,0.903,110
+net26,wrong causes (a tenth),2.0666,0.9409,0.9,220
+rca100,service,1.1869,0.88,0.9067,25
+rca100,type,1.0358,0.92,0.9067,25
+rca100,wrong causes (a tenth),1.0395,0.92,0.92,50
+sock23,service,0.9231,0.8667,0.9556,15
+sock23,wrong causes (a tenth),4.3519,1.0,0.9333,30

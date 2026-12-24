@@ -1,0 +1,21 @@
+part,system,incidents,pages,kinds,no_alarm,services,at_fault
+development,"Online Boutique, RE1",125,86,24,0.0,9.88,5
+development,"Sock Shop, RE1",125,69,18,0.0,9.9,5
+development,"Train Ticket, RE1",125,87,21,0.0,50.48,5
+development,"Online Boutique, RE2",90,59,25,0.0,10.95,5
+development,"Sock Shop, RE2",90,46,22,0.0,13.72,5
+development,"Train Ticket, RE2",90,61,27,0.0,65.16,5
+development,"Online Boutique, RE3",30,26,10,0.0,10.73,4
+development,"Online Boutique, INESC",400,270,33,5.19,9.57,5
+development,"Sock Shop, INESC",354,96,24,8.33,6.39,5
+development,Hotel Reservation,136,133,15,8.27,16.11,9
+development,OpenTelemetry shop,32,26,13,7.69,18.58,8
+development,"Train Ticket, OpenRCA 2.0",269,228,126,9.65,45.26,25
+second test,AIOps 2025,355,238,82,16.39,21.86,20
+second test,Bank,120,70,36,7.14,17.66,13
+second test,Telecom,132,119,36,12.61,16.16,15
+second test,Market 1,36,15,13,0.0,16.67,11
+second test,Market 2,46,20,17,0.0,16.3,8
+last test,AIOps 2026,574,237,110,2.5316455696202556,71.7012987012987,55
+last test,RCA100,67,64,25,23.4375,18.285714285714285,9
+last test,"Sock Shop, 2023",79,68,15,0.0,13.823529411764707,8

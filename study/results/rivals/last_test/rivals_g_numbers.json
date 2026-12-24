@@ -1,0 +1,33 @@
+{
+ "G12": {
+  "rival": "logistic regression | 27",
+  "ratio": 0.9781972951568108,
+  "low": 0.9005355353990031,
+  "high": 1.0685539008313054,
+  "holds": true,
+  "systems": [
+   "net26",
+   "rca100",
+   "sock23"
+  ]
+ },
+ "G-R2": {
+  "rival": "LambdaMART and points | 27",
+  "ratio": 0.8863817046339377,
+  "low": 0.8010740792429375,
+  "high": 0.9778353885891029,
+  "of": 4
+ },
+ "G-R3": {
+  "similar incidents vote (knows who failed)": [
+   2.1455,
+   1.8856,
+   2.4636
+  ],
+  "failed before (knows who failed)": [
+   2.3981,
+   2.146,
+   2.7157
+  ]
+ }
+}

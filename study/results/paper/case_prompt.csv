@@ -1,0 +1,10 @@
+part,words
+Task,"You are the on-call engineer of a train ticket service. It is made of these parts: (all services, in a random order)."
+Task,"At 12:00:00 you were paged, because users see slow or failing requests at ts-ui-dashboard."
+Task,Exactly one part is broken and causes this. Parts that depend on it can raise alarms too.
+Alarms,Alarms (by how many standard deviations each signal is off its normal value):
+Alarms,"ts-route-service, since 11:50:19: request rate 5 up, processor use 57, response time 192, open sockets 4"
+Alarms,"ts-travel-service, since 11:50:28: response time 36, processor use 5, request rate 4 up, open sockets 5, error rate over 1000"
+Alarms,"ts-order-service, since 11:53:14: response time 136, processor use 18"
+Alarms,"ts-security-service, since 11:54:05: response time 48, open sockets 4, processor use 16"
+Question,Which part is broken? Answer with the exact name of one part from the list above and nothing else.

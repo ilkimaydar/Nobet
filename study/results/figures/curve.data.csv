@@ -1,0 +1,428 @@
+panel,system,method,closed_kinds,value,forecast
+a,"Online Boutique, RE1",our list / fixed rule,9,0.588,
+a,"Online Boutique, RE1",our list / fixed rule,12,0.639,
+a,"Online Boutique, RE1",our list / fixed rule,14,0.6807,
+a,"Online Boutique, RE1",our list / fixed rule,18,0.588,
+a,"Online Boutique, RE1",our list / fixed rule,19,0.4071,
+a,"Online Boutique, RE1",our list / fixed rule,20,0.4225,
+a,"Sock Shop, RE1",our list / fixed rule,9,0.5744,
+a,"Sock Shop, RE1",our list / fixed rule,12,0.4898,
+a,"Sock Shop, RE1",our list / fixed rule,14,0.5686,
+a,"Train Ticket, RE1",our list / fixed rule,9,0.1282,
+a,"Train Ticket, RE1",our list / fixed rule,12,0.1172,
+a,"Train Ticket, RE1",our list / fixed rule,14,0.1367,
+a,"Train Ticket, RE1",our list / fixed rule,18,0.1301,
+a,"Online Boutique, RE2",our list / fixed rule,9,0.5802,
+a,"Online Boutique, RE2",our list / fixed rule,12,0.5896,
+a,"Online Boutique, RE2",our list / fixed rule,14,0.5674,
+a,"Online Boutique, RE2",our list / fixed rule,18,0.496,
+a,"Online Boutique, RE2",our list / fixed rule,19,0.4243,
+a,"Online Boutique, RE2",our list / fixed rule,20,0.4981,
+a,"Sock Shop, RE2",our list / fixed rule,9,0.383,
+a,"Sock Shop, RE2",our list / fixed rule,12,0.4515,
+a,"Sock Shop, RE2",our list / fixed rule,14,0.3626,
+a,"Sock Shop, RE2",our list / fixed rule,18,0.3724,
+a,"Sock Shop, RE2",our list / fixed rule,19,0.3083,
+a,"Train Ticket, RE2",our list / fixed rule,9,0.1806,
+a,"Train Ticket, RE2",our list / fixed rule,12,0.1534,
+a,"Train Ticket, RE2",our list / fixed rule,14,0.1559,
+a,"Train Ticket, RE2",our list / fixed rule,18,0.1569,
+a,"Train Ticket, RE2",our list / fixed rule,19,0.5377,
+a,"Train Ticket, RE2",our list / fixed rule,20,0.3839,
+a,"Online Boutique, INESC",our list / fixed rule,9,0.5025,
+a,"Online Boutique, INESC",our list / fixed rule,12,0.3565,
+a,"Online Boutique, INESC",our list / fixed rule,14,0.4101,
+a,"Online Boutique, INESC",our list / fixed rule,18,0.4016,
+a,"Online Boutique, INESC",our list / fixed rule,19,0.3952,
+a,"Online Boutique, INESC",our list / fixed rule,20,0.3604,
+a,"Online Boutique, INESC",our list / fixed rule,25,0.3286,
+a,"Online Boutique, INESC",our list / fixed rule,29,0.3679,
+a,"Online Boutique, INESC",our list / fixed rule,30,0.4225,
+a,"Sock Shop, INESC",our list / fixed rule,9,0.3679,
+a,"Sock Shop, INESC",our list / fixed rule,12,0.3194,
+a,"Sock Shop, INESC",our list / fixed rule,14,0.3224,
+a,"Sock Shop, INESC",our list / fixed rule,18,0.2609,
+a,"Sock Shop, INESC",our list / fixed rule,19,0.244,
+a,"Sock Shop, INESC",our list / fixed rule,20,0.2251,
+a,Hotel Reservation,our list / fixed rule,9,1.0169,
+a,Hotel Reservation,our list / fixed rule,12,0.8704,
+a,OpenTelemetry shop,our list / fixed rule,9,0.833,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,9,0.3636,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,12,0.4774,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,14,0.5333,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,18,0.4672,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,19,0.2933,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,20,0.2741,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,25,0.3172,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,29,0.2336,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,30,0.2367,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,40,0.2054,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,50,0.1823,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,60,0.1486,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,80,0.1343,
+a,"Train Ticket, OpenRCA 2.0",our list / fixed rule,100,0.1161,
+a,AIOps 2025,our list / fixed rule,9,1.1448,
+a,AIOps 2025,our list / fixed rule,12,1.2031,
+a,AIOps 2025,our list / fixed rule,14,1.0893,
+a,AIOps 2025,our list / fixed rule,18,1.0304,
+a,AIOps 2025,our list / fixed rule,19,1.0088,
+a,AIOps 2025,our list / fixed rule,20,1.0304,
+a,AIOps 2025,our list / fixed rule,25,1.0315,
+a,AIOps 2025,our list / fixed rule,29,0.9599,
+a,AIOps 2025,our list / fixed rule,30,0.9385,
+a,AIOps 2025,our list / fixed rule,40,0.8518,
+a,AIOps 2025,our list / fixed rule,50,0.8449,
+a,AIOps 2025,our list / fixed rule,60,0.782,
+a,Bank,our list / fixed rule,9,0.6139,
+a,Bank,our list / fixed rule,12,0.6052,
+a,Bank,our list / fixed rule,14,0.7452,
+a,Bank,our list / fixed rule,18,0.6813,
+a,Bank,our list / fixed rule,19,0.5027,
+a,Bank,our list / fixed rule,20,0.4767,
+a,Bank,our list / fixed rule,25,0.5135,
+a,Bank,our list / fixed rule,29,0.4463,
+a,Bank,our list / fixed rule,30,0.4298,
+a,Telecom,our list / fixed rule,9,1.0126,
+a,Telecom,our list / fixed rule,12,1.0161,
+a,Telecom,our list / fixed rule,14,0.9872,
+a,Telecom,our list / fixed rule,18,0.9498,
+a,Telecom,our list / fixed rule,19,1.002,
+a,Telecom,our list / fixed rule,20,0.9396,
+a,Telecom,our list / fixed rule,25,0.9698,
+a,Telecom,our list / fixed rule,29,0.9341,
+a,Telecom,our list / fixed rule,30,0.9608,
+a,Market 1,our list / fixed rule,9,0.4195,
+a,Market 2,our list / fixed rule,9,0.5836,
+a,Market 2,our list / fixed rule,12,0.6021,
+a,Market 2,our list / fixed rule,14,0.4863,
+a,AIOps 2026,our list / fixed rule,9,0.9033,
+a,AIOps 2026,our list / fixed rule,12,0.9079,
+a,AIOps 2026,our list / fixed rule,14,1.0019,
+a,AIOps 2026,our list / fixed rule,18,0.8238,
+a,AIOps 2026,our list / fixed rule,19,0.7053,
+a,AIOps 2026,our list / fixed rule,20,0.8165,
+a,AIOps 2026,our list / fixed rule,25,0.8155,
+a,AIOps 2026,our list / fixed rule,29,0.8668,
+a,AIOps 2026,our list / fixed rule,30,0.7673,
+a,AIOps 2026,our list / fixed rule,40,0.6468,
+a,AIOps 2026,our list / fixed rule,50,0.6886,
+a,AIOps 2026,our list / fixed rule,60,0.6513,
+a,AIOps 2026,our list / fixed rule,80,0.6251,
+a,AIOps 2026,our list / fixed rule,100,0.5614,
+a,RCA100,our list / fixed rule,9,0.7665,
+a,RCA100,our list / fixed rule,12,0.8436,
+a,RCA100,our list / fixed rule,14,0.7437,
+a,RCA100,our list / fixed rule,18,0.6579,
+a,RCA100,our list / fixed rule,19,0.8991,
+a,RCA100,our list / fixed rule,20,0.6,
+a,"Sock Shop, 2023",our list / fixed rule,9,0.6258,
+a,"Sock Shop, 2023",our list / fixed rule,12,0.2871,
+a,mean of 9,our list / fixed rule,9,0.5234,
+a,mean of 9,our list / fixed rule,12,0.5098,
+a,mean of 9,our list / fixed rule,14,0.5318,
+a,mean of 9,our list / fixed rule,18,0.4853,
+a,mean of 9,our list / fixed rule,19,0.4793,
+a,mean of 9,our list / fixed rule,20,0.4546,
+b,AIOps 2026,rule: largest deviation first,9,43.27,
+b,AIOps 2026,rule: largest deviation first,12,52.21,
+b,AIOps 2026,rule: largest deviation first,14,51.835,
+b,AIOps 2026,rule: largest deviation first,18,53.935,
+b,AIOps 2026,rule: largest deviation first,19,45.445,
+b,AIOps 2026,rule: largest deviation first,20,45.915,
+b,AIOps 2026,rule: largest deviation first,25,50.0925,
+b,AIOps 2026,rule: largest deviation first,29,43.3925,
+b,AIOps 2026,rule: largest deviation first,30,40.6825,
+b,AIOps 2026,rule: largest deviation first,40,46.1925,
+b,AIOps 2026,rule: largest deviation first,50,43.7,
+b,AIOps 2026,rule: largest deviation first,60,43.9075,
+b,AIOps 2026,rule: largest deviation first,80,43.1033,
+b,AIOps 2026,rule: largest deviation first,100,43.68,
+b,AIOps 2026,equal points,9,40.85,
+b,AIOps 2026,equal points,12,50.26,
+b,AIOps 2026,equal points,14,45.0875,
+b,AIOps 2026,equal points,18,52.5875,
+b,AIOps 2026,equal points,19,33.2625,
+b,AIOps 2026,equal points,20,43.525,
+b,AIOps 2026,equal points,25,44.3975,
+b,AIOps 2026,equal points,29,44.1975,
+b,AIOps 2026,equal points,30,38.2425,
+b,AIOps 2026,equal points,40,42.585,
+b,AIOps 2026,equal points,50,38.255,
+b,AIOps 2026,equal points,60,39.2475,
+b,AIOps 2026,equal points,80,37.1,
+b,AIOps 2026,equal points,100,40.84,
+b,AIOps 2026,points from elsewhere,9,54.6725,
+b,AIOps 2026,points from elsewhere,12,57.9375,
+b,AIOps 2026,points from elsewhere,14,59.0325,
+b,AIOps 2026,points from elsewhere,18,62.7,
+b,AIOps 2026,points from elsewhere,19,53.5775,
+b,AIOps 2026,points from elsewhere,20,50.9775,
+b,AIOps 2026,points from elsewhere,25,54.88,
+b,AIOps 2026,points from elsewhere,29,52.5775,
+b,AIOps 2026,points from elsewhere,30,54.7,
+b,AIOps 2026,points from elsewhere,40,50.37,
+b,AIOps 2026,points from elsewhere,50,53.4525,
+b,AIOps 2026,points from elsewhere,60,50.1975,
+b,AIOps 2026,points from elsewhere,80,51.5233,
+b,AIOps 2026,points from elsewhere,100,54.01,
+b,AIOps 2026,own points,9,39.085,
+b,AIOps 2026,own points,12,47.4025,
+b,AIOps 2026,own points,14,51.935,
+b,AIOps 2026,own points,18,44.4325,
+b,AIOps 2026,own points,19,32.0525,
+b,AIOps 2026,own points,20,37.4875,
+b,AIOps 2026,own points,25,40.85,
+b,AIOps 2026,own points,29,37.6125,
+b,AIOps 2026,own points,30,31.2175,
+b,AIOps 2026,own points,40,29.875,
+b,AIOps 2026,own points,50,30.09,
+b,AIOps 2026,own points,60,28.595,
+b,AIOps 2026,own points,80,26.9433,
+b,AIOps 2026,own points,100,24.52,
+b,AIOps 2026,forecast from 20 closed kinds,20,45.2422,
+b,AIOps 2026,forecast from 20 closed kinds,25,49.9205,
+b,AIOps 2026,forecast from 20 closed kinds,29,43.4238,
+b,AIOps 2026,forecast from 20 closed kinds,30,44.2427,
+b,AIOps 2026,forecast from 20 closed kinds,40,43.6843,
+b,AIOps 2026,forecast from 20 closed kinds,50,43.3187,
+b,AIOps 2026,forecast from 20 closed kinds,60,43.0545,
+b,AIOps 2026,forecast from 20 closed kinds,80,42.6883,
+b,AIOps 2026,forecast from 20 closed kinds,100,42.4384,
+c,AIOps 2025,rule: largest deviation first,9,13.4313,
+c,AIOps 2025,rule: largest deviation first,12,12.4575,
+c,AIOps 2025,rule: largest deviation first,14,13.5575,
+c,AIOps 2025,rule: largest deviation first,18,14.5688,
+c,AIOps 2025,rule: largest deviation first,19,11.52,
+c,AIOps 2025,rule: largest deviation first,20,11.87,
+c,AIOps 2025,rule: largest deviation first,25,13.1038,
+c,AIOps 2025,rule: largest deviation first,29,11.86,
+c,AIOps 2025,rule: largest deviation first,30,11.9688,
+c,AIOps 2025,rule: largest deviation first,40,11.765,
+c,AIOps 2025,rule: largest deviation first,50,11.9297,
+c,AIOps 2025,rule: largest deviation first,60,11.7932,
+c,AIOps 2025,equal points,9,11.455,
+c,AIOps 2025,equal points,12,11.5462,
+c,AIOps 2025,equal points,14,12.2925,
+c,AIOps 2025,equal points,18,12.4062,
+c,AIOps 2025,equal points,19,9.76,
+c,AIOps 2025,equal points,20,9.9475,
+c,AIOps 2025,equal points,25,11.99,
+c,AIOps 2025,equal points,29,10.5425,
+c,AIOps 2025,equal points,30,10.7025,
+c,AIOps 2025,equal points,40,9.8388,
+c,AIOps 2025,equal points,50,10.1687,
+c,AIOps 2025,equal points,60,9.8818,
+c,AIOps 2025,points from elsewhere,9,11.585,
+c,AIOps 2025,points from elsewhere,12,11.25,
+c,AIOps 2025,points from elsewhere,14,12.105,
+c,AIOps 2025,points from elsewhere,18,13.1387,
+c,AIOps 2025,points from elsewhere,19,10.2425,
+c,AIOps 2025,points from elsewhere,20,10.4313,
+c,AIOps 2025,points from elsewhere,25,11.4112,
+c,AIOps 2025,points from elsewhere,29,10.8513,
+c,AIOps 2025,points from elsewhere,30,10.7,
+c,AIOps 2025,points from elsewhere,40,10.34,
+c,AIOps 2025,points from elsewhere,50,10.675,
+c,AIOps 2025,points from elsewhere,60,10.4545,
+c,AIOps 2025,own points,9,15.3763,
+c,AIOps 2025,own points,12,14.9875,
+c,AIOps 2025,own points,14,14.7688,
+c,AIOps 2025,own points,18,15.0113,
+c,AIOps 2025,own points,19,11.6212,
+c,AIOps 2025,own points,20,12.2313,
+c,AIOps 2025,own points,25,13.5162,
+c,AIOps 2025,own points,29,11.385,
+c,AIOps 2025,own points,30,11.2325,
+c,AIOps 2025,own points,40,10.0212,
+c,AIOps 2025,own points,50,10.0797,
+c,AIOps 2025,own points,60,9.2227,
+c,AIOps 2025,forecast from 20 closed kinds,20,13.6837,
+c,AIOps 2025,forecast from 20 closed kinds,25,14.7113,
+c,AIOps 2025,forecast from 20 closed kinds,29,13.1688,
+c,AIOps 2025,forecast from 20 closed kinds,30,13.3377,
+c,AIOps 2025,forecast from 20 closed kinds,40,13.1518,
+c,AIOps 2025,forecast from 20 closed kinds,50,13.037,
+c,AIOps 2025,forecast from 20 closed kinds,60,12.9595,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,9,32.4475,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,12,34.4287,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,14,37.8738,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,18,36.4175,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,19,34.135,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,20,33.1237,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,25,34.9,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,29,32.02,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,30,32.6413,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,40,31.88,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,50,31.9912,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,60,31.8588,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,80,31.8325,
+d,"Train Ticket, OpenRCA 2.0",rule: largest deviation first,100,31.5827,
+d,"Train Ticket, OpenRCA 2.0",equal points,9,24.8512,
+d,"Train Ticket, OpenRCA 2.0",equal points,12,28.3562,
+d,"Train Ticket, OpenRCA 2.0",equal points,14,29.8712,
+d,"Train Ticket, OpenRCA 2.0",equal points,18,31.6987,
+d,"Train Ticket, OpenRCA 2.0",equal points,19,21.7512,
+d,"Train Ticket, OpenRCA 2.0",equal points,20,26.06,
+d,"Train Ticket, OpenRCA 2.0",equal points,25,26.7125,
+d,"Train Ticket, OpenRCA 2.0",equal points,29,20.53,
+d,"Train Ticket, OpenRCA 2.0",equal points,30,18.3813,
+d,"Train Ticket, OpenRCA 2.0",equal points,40,22.68,
+d,"Train Ticket, OpenRCA 2.0",equal points,50,22.8062,
+d,"Train Ticket, OpenRCA 2.0",equal points,60,19.4037,
+d,"Train Ticket, OpenRCA 2.0",equal points,80,19.9862,
+d,"Train Ticket, OpenRCA 2.0",equal points,100,20.9135,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,9,20.7813,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,12,24.07,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,14,29.76,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,18,26.0775,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,19,21.2788,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,20,21.3075,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,25,22.9738,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,29,19.78,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,30,19.5913,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,40,23.1475,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,50,20.74,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,60,20.1875,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,80,20.7538,
+d,"Train Ticket, OpenRCA 2.0",points from elsewhere,100,19.7154,
+d,"Train Ticket, OpenRCA 2.0",own points,9,11.7963,
+d,"Train Ticket, OpenRCA 2.0",own points,12,16.435,
+d,"Train Ticket, OpenRCA 2.0",own points,14,20.1987,
+d,"Train Ticket, OpenRCA 2.0",own points,18,17.015,
+d,"Train Ticket, OpenRCA 2.0",own points,19,10.0125,
+d,"Train Ticket, OpenRCA 2.0",own points,20,9.0788,
+d,"Train Ticket, OpenRCA 2.0",own points,25,11.0712,
+d,"Train Ticket, OpenRCA 2.0",own points,29,7.4787,
+d,"Train Ticket, OpenRCA 2.0",own points,30,7.7262,
+d,"Train Ticket, OpenRCA 2.0",own points,40,6.5475,
+d,"Train Ticket, OpenRCA 2.0",own points,50,5.8312,
+d,"Train Ticket, OpenRCA 2.0",own points,60,4.735,
+d,"Train Ticket, OpenRCA 2.0",own points,80,4.275,
+d,"Train Ticket, OpenRCA 2.0",own points,100,3.6673,
+d,"Train Ticket, OpenRCA 2.0",forecast from 20 closed kinds,20,14.2081,
+d,"Train Ticket, OpenRCA 2.0",forecast from 20 closed kinds,25,16.901,
+d,"Train Ticket, OpenRCA 2.0",forecast from 20 closed kinds,29,12.1988,
+d,"Train Ticket, OpenRCA 2.0",forecast from 20 closed kinds,30,12.5953,
+d,"Train Ticket, OpenRCA 2.0",forecast from 20 closed kinds,40,11.7247,
+d,"Train Ticket, OpenRCA 2.0",forecast from 20 closed kinds,50,11.1869,
+d,"Train Ticket, OpenRCA 2.0",forecast from 20 closed kinds,60,10.8246,
+d,"Train Ticket, OpenRCA 2.0",forecast from 20 closed kinds,80,10.371,
+d,"Train Ticket, OpenRCA 2.0",forecast from 20 closed kinds,100,10.0992,
+forecast,"Online Boutique, RE1",lines that came,9,1.4166,4.5319
+forecast,"Online Boutique, RE1",lines that came,12,1.8368,4.8083
+forecast,"Online Boutique, RE1",lines that came,14,2.374,4.8709
+forecast,"Online Boutique, RE1",lines that came,18,2.0691,5.027
+forecast,"Online Boutique, RE1",lines that came,19,1.0006,2.5485
+forecast,"Sock Shop, RE1",lines that came,9,1.0332,4.2941
+forecast,"Sock Shop, RE1",lines that came,12,0.9477,4.2952
+forecast,"Sock Shop, RE1",lines that came,14,1.0721,4.3868
+forecast,"Train Ticket, RE1",lines that came,9,2.146,18.8363
+forecast,"Train Ticket, RE1",lines that came,12,2.1182,19.0267
+forecast,"Train Ticket, RE1",lines that came,14,2.4118,19.5371
+forecast,"Train Ticket, RE1",lines that came,18,2.531,19.6227
+forecast,"Online Boutique, RE2",lines that came,9,1.5708,4.641
+forecast,"Online Boutique, RE2",lines that came,12,1.6993,4.7389
+forecast,"Online Boutique, RE2",lines that came,14,1.7145,4.7761
+forecast,"Online Boutique, RE2",lines that came,18,1.6412,4.8224
+forecast,"Online Boutique, RE2",lines that came,19,1.1534,2.1828
+forecast,"Sock Shop, RE2",lines that came,9,1.6458,5.8055
+forecast,"Sock Shop, RE2",lines that came,12,1.9117,5.7744
+forecast,"Sock Shop, RE2",lines that came,14,1.592,5.7577
+forecast,"Sock Shop, RE2",lines that came,18,1.7349,5.8081
+forecast,"Sock Shop, RE2",lines that came,19,1.2789,2.4544
+forecast,"Train Ticket, RE2",lines that came,9,4.1036,25.8596
+forecast,"Train Ticket, RE2",lines that came,12,5.0907,26.5113
+forecast,"Train Ticket, RE2",lines that came,14,4.1314,25.731
+forecast,"Train Ticket, RE2",lines that came,18,4.9227,26.4118
+forecast,"Train Ticket, RE2",lines that came,19,3.095,9.8161
+forecast,"Online Boutique, INESC",lines that came,9,3.2048,5.1272
+forecast,"Online Boutique, INESC",lines that came,12,2.4627,4.8053
+forecast,"Online Boutique, INESC",lines that came,14,3.2657,5.2607
+forecast,"Online Boutique, INESC",lines that came,18,3.3145,5.5891
+forecast,"Online Boutique, INESC",lines that came,19,2.5946,3.2513
+forecast,"Sock Shop, INESC",lines that came,9,1.3801,3.0546
+forecast,"Sock Shop, INESC",lines that came,12,1.4545,3.0689
+forecast,"Sock Shop, INESC",lines that came,14,1.6691,3.1587
+forecast,"Sock Shop, INESC",lines that came,18,1.5069,3.0913
+forecast,"Sock Shop, INESC",lines that came,19,1.0163,1.7011
+forecast,Hotel Reservation,lines that came,9,6.5622,9.3135
+forecast,Hotel Reservation,lines that came,12,6.3254,9.4188
+forecast,OpenTelemetry shop,lines that came,9,9.5968,12.3899
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,9,9.7729,22.0542
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,12,14.1803,24.0114
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,14,17.3571,26.0943
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,18,13.5935,24.717
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,19,8.4251,13.5209
+forecast,AIOps 2025,lines that came,9,14.4837,15.9194
+forecast,AIOps 2025,lines that came,12,14.7141,16.2834
+forecast,AIOps 2025,lines that came,14,14.2466,15.8268
+forecast,AIOps 2025,lines that came,18,14.5859,16.2041
+forecast,AIOps 2025,lines that came,19,11.262,12.9408
+forecast,Bank,lines that came,9,6.673,9.5071
+forecast,Bank,lines that came,12,7.7755,10.6569
+forecast,Bank,lines that came,14,8.8518,11.1706
+forecast,Bank,lines that came,18,8.6978,11.2019
+forecast,Bank,lines that came,19,5.5566,7.6798
+forecast,Telecom,lines that came,9,14.6299,14.6014
+forecast,Telecom,lines that came,12,15.1929,15.0061
+forecast,Telecom,lines that came,14,14.9696,14.9802
+forecast,Telecom,lines that came,18,14.6318,14.7209
+forecast,Telecom,lines that came,19,14.3023,14.176
+forecast,Market 1,lines that came,9,5.4468,9.4148
+forecast,Market 2,lines that came,9,4.8544,8.6949
+forecast,Market 2,lines that came,12,5.8802,8.8519
+forecast,Market 2,lines that came,14,4.6058,8.7921
+forecast,AIOps 2026,lines that came,9,32.0548,45.8953
+forecast,AIOps 2026,lines that came,12,43.3364,50.5228
+forecast,AIOps 2026,lines that came,14,48.856,52.9887
+forecast,AIOps 2026,lines that came,18,39.6093,48.7891
+forecast,AIOps 2026,lines that came,19,29.8284,42.6353
+forecast,RCA100,lines that came,9,9.0943,11.9894
+forecast,RCA100,lines that came,12,11.1486,13.133
+forecast,RCA100,lines that came,14,11.3632,12.8451
+forecast,RCA100,lines that came,18,9.9623,13.0079
+forecast,RCA100,lines that came,19,11.5671,11.5806
+forecast,"Sock Shop, 2023",lines that came,9,3.0045,6.2419
+forecast,"Sock Shop, 2023",lines that came,12,1.9888,5.991
+forecast,"Online Boutique, RE1",lines that came,20,0.9654,2.5381
+forecast,"Online Boutique, RE2",lines that came,20,1.2928,2.1987
+forecast,"Train Ticket, RE2",lines that came,20,2.4461,9.4511
+forecast,"Online Boutique, INESC",lines that came,20,2.5434,3.3787
+forecast,"Online Boutique, INESC",lines that came,25,2.5389,3.657
+forecast,"Online Boutique, INESC",lines that came,29,2.508,2.664
+forecast,"Online Boutique, INESC",lines that came,30,2.564,2.6923
+forecast,"Sock Shop, INESC",lines that came,20,0.959,1.6657
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,20,8.1811,13.4494
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,25,9.1168,16.1227
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,29,6.0287,9.2715
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,30,6.6279,11.5808
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,40,5.4321,7.0702
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,50,5.4315,6.9929
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,60,4.4813,5.7952
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,80,4.1842,5.2174
+forecast,"Train Ticket, OpenRCA 2.0",lines that came,100,3.5731,4.0278
+forecast,AIOps 2025,lines that came,20,12.0346,13.5439
+forecast,AIOps 2025,lines that came,25,13.2746,14.4472
+forecast,AIOps 2025,lines that came,29,11.1117,12.0179
+forecast,AIOps 2025,lines that came,30,11.0874,11.8923
+forecast,AIOps 2025,lines that came,40,9.8889,10.6399
+forecast,AIOps 2025,lines that came,50,9.9932,10.6672
+forecast,AIOps 2025,lines that came,60,9.1715,9.9742
+forecast,Bank,lines that came,20,5.2183,6.9093
+forecast,Bank,lines that came,25,6.0939,8.2678
+forecast,Bank,lines that came,29,4.5923,6.0825
+forecast,Bank,lines that came,30,4.5534,6.0116
+forecast,Telecom,lines that came,20,13.6004,13.5967
+forecast,Telecom,lines that came,25,14.1037,14.2896
+forecast,Telecom,lines that came,29,13.5489,13.8438
+forecast,Telecom,lines that came,30,13.8144,13.849
+forecast,AIOps 2026,lines that came,20,34.2096,43.8879
+forecast,AIOps 2026,lines that came,25,37.8247,47.0749
+forecast,AIOps 2026,lines that came,29,33.6869,36.2379
+forecast,AIOps 2026,lines that came,30,27.7267,33.8132
+forecast,AIOps 2026,lines that came,40,26.3708,33.943
+forecast,AIOps 2026,lines that came,50,28.0127,33.0511
+forecast,AIOps 2026,lines that came,60,27.324,32.9799
+forecast,AIOps 2026,lines that came,80,26.174,29.5415
+forecast,AIOps 2026,lines that came,100,24.2885,28.97
+forecast,RCA100,lines that came,20,7.4655,9.3629

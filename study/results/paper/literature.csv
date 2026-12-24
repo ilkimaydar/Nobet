@@ -1,0 +1,58 @@
+key,value,unit,work,place,seen
+lit.kim_runs,1675,runs,kim2026ai,abstract; Table 3,abstract read by the writing step 2026-12-24; Table 3 by the reading step (published_numbers_DC.csv)
+lit.kim_incomplete,63.9,percent,kim2026ai,Table 3,the reading step full text (published_numbers_DC.csv)
+lit.sre_availability,99.99,percent,spadaccini2016oncall,chapter 11,page read by the writing step 2026-12-24
+lit.sre_minutes,13,minutes,spadaccini2016oncall,chapter 11,page read by the writing step 2026-12-24
+lit.fang_exact,20.7,percent,fang2026openrca,abstract,abstract read by the writing step 2026-12-24
+lit.storm_cut,98,percent,zhao2020understanding,abstract,abstract read by the writing step 2026-12-24
+lit.fluxrank_cases,70,cases,liu2019fluxrank,"Section VI-A, Table II","authors' copy read by the reading step and through a page reader by the writing step, 2026-12-24"
+lit.fluxrank_first,55,cases,liu2019fluxrank,"Table IV, three- and five-fold cross-validation","authors' copy read by the reading step and through a page reader by the writing step, 2026-12-24"
+lit.mepfl_home,93,percent,zhou2019latent,"Table 4, MLP: 0.933 Sock Shop, 0.937 Train Ticket","authors' copy read by the reading step and through a page reader by the writing step, 2026-12-24"
+lit.mepfl_other,33,percent,zhou2019latent,"Table 5, MLP: 0.335 Sock Shop, 0.332 Train Ticket","authors' copy read by the reading step and through a page reader by the writing step, 2026-12-24"
+lit.muhammad_k,15,candidates,muhammad2026where,"Section 6.2 (K=15 throughout), Section 7.1","arXiv PDF read through a page reader by the writing step, 2026-12-24"
+lit.muhammad_hit,98,percent,muhammad2026where,"Table 1, RE1, service level: 1.00, 1.00, 0.98; injection time known, about six minutes on each side (Appendix B)","arXiv PDF read through a page reader by the writing step, 2026-12-24"
+lit.bian_devices,6,devices,wang2025bian,Section 5.3,"authors' copy read by the reading step and through a page reader by the writing step, 2026-12-24"
+lit.bian_held,98,percent,wang2025bian,Section 5.3: over 98 percent of the time; no number of cases is given there,"authors' copy read by the reading step and through a page reader by the writing step, 2026-12-24"
+lit.cercl_lost,6.5,percent,tian2026cercl,"Appendix C, Limitations: no analyzer marks the root cause","arXiv PDF read by the reading step and through a page reader by the writing step, 2026-12-24"
+lit.decomp_k,15,candidates,bi2026free,Appendix A: at most 15 candidates of DecompRCA,"arXiv PDF read by the reading step and through a page reader by the writing step, 2026-12-24"
+lit.decomp_held,57.8,percent,bi2026free,Appendix A,"arXiv PDF read by the reading step and through a page reader by the writing step, 2026-12-24"
+lit.decomp_lost,42.2,percent,bi2026free,"Appendix A, 100 minus 57.8","computed by the writing step, 2026-12-24"
+lit.ghosh_blind,17,percent,ghosh2022fight,"Section 4.2.2, Finding 7: about 17 percent of 152 incidents","page read through a page reader by the writing step, 2026-12-24"
+lit.buljic_top5,99.7,percent,buljic2026graph,abstract,"abstract read by the writing step, 2026-12-24"
+lit.veyltrace_held,91,percent,kumar2026veyltrace,"release page v1.0.0: 0.910 pooled on RE2, injection time given","read by the reading step, 2026-12-24"
+lit.veyltrace_foreign,39,percent,kumar2026veyltrace,release page v1.0.0: 0.393 on Train Ticket with the cut from the two other shops,"read by the reading step, 2026-12-24"
+lit.hussain_logit,63,percent,hussain2026accuracy,"Table 4, RE2, logistic regression inside the systems: 0.626","read by the reading step, 2026-12-24"
+lit.hussain_model,44,percent,hussain2026accuracy,"Table 4, RE2, language model with the same facts: 0.441","read by the reading step, 2026-12-24"
+lit.hussain_out,54,percent,hussain2026accuracy,"Table 4, RE2, logistic regression with the system left out: 0.544","read by the reading step, 2026-12-24"
+lit.rule_low,91,percent,muhammad2026where,"Table 1, RCAEval RE1, K = 15, full rule (+stc): Train Ticket 0.91","read a third time by the reading step and through a page reader by the writing step with a narrow question, 2026-12-24"
+lit.rule_high,100,percent,muhammad2026where,"Table 1, RCAEval RE1, K = 15, full rule (+stc): Online Boutique 0.98, Sock Shop 1.00",same
+lit.rule_cases,90,cases,bi2026free,"Table 1: 27 of RCAEval, 63 of seven other sources; 52 of 90 is 57.8 percent, the paper does not print the denominator","arXiv PDF read through a page reader by the writing step, 2026-12-24"
+lit.rule_sources,8,sources,bi2026free,Table 1,same
+lit.vendor_a_low,5,incidents,wentworth2026how,page text,"page read through a page reader by the writing step, 2026-12-24"
+lit.vendor_a_high,10,incidents,wentworth2026how,page text,same
+lit.vendor_b,10,incidents,traversal2026how,FAQ,same
+lit.vendor_c_low,10,incidents,lee2026evaluate,page text,same
+lit.vendor_c_high,20,incidents,lee2026evaluate,page text,same
+lit.harness_bare,36,percent,huang2026selfevolving,"Table II, mean of four models: 36.1","arXiv PDF read by the reading step and through a page reader by the writing step, 2026-12-24"
+lit.harness_learned,59,percent,huang2026selfevolving,"Table II, mean of four models: 59.0",same
+lit.veyltrace_lost,9,percent,kumar2026veyltrace,release page v1.0.0: 0.910 held at a target of 0.90,"read by the reading step, 2026-12-24"
+lit.bian_lost,2,percent,wang2025bian,Section 5.3: over 98 percent held,"authors' copy read through a page reader by the writing step, 2026-12-24"
+lit.rule_lost_other,42,percent,bi2026free,Appendix A: 57.8 percent held,"arXiv PDF read through a page reader by the writing step, 2026-12-24"
+lit.rule_lost_own,9,percent,muhammad2026where,"Table 1, RE1, full rule: 0 to 9 percent lost","arXiv PDF read through a page reader by the writing step, 2026-12-24"
+lit.drozdov_lost,8,percent,drozdov2026coverage,Table 1: 91.8 percent held at a target of 90,abstract read by the writing step; full text by the reading step
+lit.lag_low,2,minutes,zhang2026bridging,Table 1: 146 failures of a bank; the last affected instance reacted after 2 to 5 minutes in 64 percent,"authors' copy read by the citation check (P01), 2026-12-24"
+lit.lag_high,5,minutes,zhang2026bridging,Table 1,same
+lit.krca_services,3,services,jiang2026krca,"Sections 4.1 and 4.4: three suspicious services, a compromise between accuracy and waiting time","authors' copy read by the citation check (P13), 2026-12-24"
+lit.opsagent_services,5,services,luo2026opsagent,Section 3.2: the five instances with the largest summed deviations of their metrics,"authors' copy read by the reading step, the writing step and the citation check, 2026-12-24"
+lit.fang_service,76.0,percent,fang2026openrca,"Section 3.2, Table 2: at least one right service named, mean of eleven models","arXiv PDF read by the citation check (P21), 2026-12-24"
+lit.evirca_solved,43.9,percent,wang2026evirca,"OpenRCA, 335 cases","arXiv page read by the citation check (P20), 2026-12-24"
+lit.buljic_home,0.86,mean over the first five places,buljic2026graph,"Table 1, RE1, learned rankers inside their systems: 0.862 to 0.867","arXiv PDF read by the reading step and the citation check (U16), 2026-12-24"
+lit.buljic_rule,0.80,mean over the first five places,buljic2026graph,"Table 1, RE1, largest deviation without learning: 0.797",same
+lit.buljic_out_low,0.51,mean over the first five places,buljic2026graph,"Table 1, RE1, tested system left out: 0.512 to 0.671",same
+lit.buljic_out_high,0.67,mean over the first five places,buljic2026graph,"Table 1, RE1",same
+lit.late_exact,80,percent,hussain2026accuracy,"Section 5.6, RE2: largest deviation, right first with the beginning of the fault given","preprint read by the citation check (U05), 2026-12-24"
+lit.late_two,7,percent,hussain2026accuracy,"Section 5.6, RE2: the same rule if the beginning is given two minutes late",same
+lit.veyltrace_size,3,services,kumar2026veyltrace,"release page v1.0.0: mean size of the set 3.1, 3.4 and 2.9 on the three shops","release page read by the reading step and the citation check (U06), 2026-12-24"
+lit.new_category,25,percent,chen2024automatic,Section 5: 163 of 653 incidents in one year of one email service,"arXiv PDF read by the reading step and the citation check (P94), 2026-12-24"
+lit.veyltrace_lost_foreign,61,percent,kumar2026veyltrace,"release page v1.0.0: 0.393 held on Train Ticket with the cut from the two other shops, 100 minus 39","computed by the writing step from the value read by the reading step and the citation check, 2026-12-24"
+lit.dejavu_real,99,failures,li2022actionable,"set C of the data release, Section 5.1 of the paper","the data step (data/DATASETS_DC.md, section on DejaVu) and the citation check (a note of ours, part C), 2026-12-24"

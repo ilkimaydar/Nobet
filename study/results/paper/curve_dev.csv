@@ -1,0 +1,327 @@
+part,set,system,closed_kinds,all_closed,method,lines,caught,histories
+development,inesc ob,"Online Boutique, INESC",9,False,best fixed rule,7.911397689101225,0.9536096643518518,16
+development,inesc ob,"Online Boutique, INESC",12,False,best fixed rule,7.099165696980546,0.9190228174603174,16
+development,inesc ob,"Online Boutique, INESC",15,False,best fixed rule,7.384927016615613,0.9375964506172839,16
+development,inesc ob,"Online Boutique, INESC",20,False,best fixed rule,6.962151171197224,0.9297542735042734,16
+development,inesc ob,"Online Boutique, INESC",25,False,best fixed rule,7.06015429197995,0.9555121527777779,16
+development,inesc ob,"Online Boutique, INESC",30,False,best fixed rule,6.924023600668337,0.9391203703703703,16
+development,inesc ob,"Online Boutique, INESC",32,True,best fixed rule,6.80956811219969,0.9274410774410774,33
+development,inesc ob,"Online Boutique, INESC",9,False,everything,9.541788825362016,1.0,16
+development,inesc ob,"Online Boutique, INESC",12,False,everything,9.521967368818874,1.0,16
+development,inesc ob,"Online Boutique, INESC",15,False,everything,9.506115404251371,1.0,16
+development,inesc ob,"Online Boutique, INESC",20,False,everything,9.492096426964848,1.0,16
+development,inesc ob,"Online Boutique, INESC",25,False,everything,9.544865745091897,1.0,16
+development,inesc ob,"Online Boutique, INESC",30,False,everything,9.528567077415762,1.0,16
+development,inesc ob,"Online Boutique, INESC",32,True,everything,9.516900837953468,1.0,33
+development,inesc ob,"Online Boutique, INESC",9,False,learned at home,7.878071480785297,0.9956164826127819,16
+development,inesc ob,"Online Boutique, INESC",12,False,learned at home,4.631286052432669,0.9632227891156462,16
+development,inesc ob,"Online Boutique, INESC",15,False,learned at home,4.364766734544695,0.9618851817042604,16
+development,inesc ob,"Online Boutique, INESC",20,False,learned at home,4.09702099800784,0.9685349190283399,16
+development,inesc ob,"Online Boutique, INESC",30,False,learned at home,3.7290439640768587,0.9845668859649124,16
+development,inesc ob,"Online Boutique, INESC",32,True,learned at home,3.3839693931799193,0.9409489633173843,33
+development,inesc ob,"Online Boutique, INESC",9,False,"learned at home, plain way",7.550713861476609,0.9933549694548871,16
+development,inesc ob,"Online Boutique, INESC",12,False,"learned at home, plain way",4.169472478318813,0.9526947328639057,16
+development,inesc ob,"Online Boutique, INESC",15,False,"learned at home, plain way",3.9062075037129858,0.9496769266917292,16
+development,inesc ob,"Online Boutique, INESC",20,False,"learned at home, plain way",3.6394927623546036,0.9534539473684208,16
+development,inesc ob,"Online Boutique, INESC",30,False,"learned at home, plain way",3.411885181704261,0.9551809210526316,16
+development,inesc ob,"Online Boutique, INESC",32,True,"learned at home, plain way",3.0585858585858587,0.9301834130781499,33
+development,inesc ob,"Online Boutique, INESC",9,False,learned elsewhere,6.160924228975215,0.9859233043546365,16
+development,inesc ob,"Online Boutique, INESC",12,False,learned elsewhere,4.1703391663683025,0.9296072522576282,16
+development,inesc ob,"Online Boutique, INESC",15,False,learned elsewhere,4.027821942007797,0.9366352078111946,16
+development,inesc ob,"Online Boutique, INESC",20,False,learned elsewhere,3.8860444380181223,0.9381813909774436,16
+development,inesc ob,"Online Boutique, INESC",25,False,learned elsewhere,3.8087415805137845,0.946842692669173,16
+development,inesc ob,"Online Boutique, INESC",30,False,learned elsewhere,3.7807078460038985,0.9226621240601505,16
+development,inesc ob,"Online Boutique, INESC",32,True,learned elsewhere,3.5996519075466447,0.9132661198450672,33
+development,inesc ob,"Online Boutique, INESC",9,False,nothing learned,7.802052276959761,0.9898210696010861,16
+development,inesc ob,"Online Boutique, INESC",12,False,nothing learned,5.319678598778693,0.9346351369495167,16
+development,inesc ob,"Online Boutique, INESC",15,False,nothing learned,5.245110751415576,0.9276294033695349,16
+development,inesc ob,"Online Boutique, INESC",20,False,nothing learned,5.099477359263544,0.9415217731829574,16
+development,inesc ob,"Online Boutique, INESC",25,False,nothing learned,5.265287894214704,0.9672354714912281,16
+development,inesc ob,"Online Boutique, INESC",30,False,nothing learned,4.738455078668894,0.9296326754385964,16
+development,inesc ob,"Online Boutique, INESC",32,True,nothing learned,4.621206425153793,0.9156850459482038,33
+development,inesc ss,"Sock Shop, INESC",9,False,best fixed rule,3.9013604797979795,0.8588888888888889,16
+development,inesc ss,"Sock Shop, INESC",12,False,best fixed rule,4.928949652777778,0.9375,16
+development,inesc ss,"Sock Shop, INESC",15,False,best fixed rule,4.680287247474747,0.9131944444444444,16
+development,inesc ss,"Sock Shop, INESC",20,False,best fixed rule,4.41126893939394,0.90625,16
+development,inesc ss,"Sock Shop, INESC",23,True,best fixed rule,4.430271464646465,0.9166666666666666,24
+development,inesc ss,"Sock Shop, INESC",9,False,everything,6.193724747474747,1.0,16
+development,inesc ss,"Sock Shop, INESC",12,False,everything,6.232271938131313,1.0,16
+development,inesc ss,"Sock Shop, INESC",15,False,everything,6.21010627104377,1.0,16
+development,inesc ss,"Sock Shop, INESC",20,False,everything,6.460440340909091,1.0,16
+development,inesc ss,"Sock Shop, INESC",23,True,everything,6.245044191919192,1.0,24
+development,inesc ss,"Sock Shop, INESC",9,False,learned at home,1.5316224747474747,0.875,16
+development,inesc ss,"Sock Shop, INESC",12,False,learned at home,1.714827967171717,0.9244791666666665,16
+development,inesc ss,"Sock Shop, INESC",15,False,learned at home,1.5803661616161615,0.9340277777777777,16
+development,inesc ss,"Sock Shop, INESC",20,False,learned at home,1.1549242424242423,0.859375,16
+development,inesc ss,"Sock Shop, INESC",23,True,learned at home,1.2575126262626262,0.9166666666666666,24
+development,inesc ss,"Sock Shop, INESC",9,False,"learned at home, plain way",1.2915246212121212,0.8624999999999999,16
+development,inesc ss,"Sock Shop, INESC",12,False,"learned at home, plain way",1.4723011363636362,0.9131944444444442,16
+development,inesc ss,"Sock Shop, INESC",15,False,"learned at home, plain way",1.368271254208754,0.9340277777777777,16
+development,inesc ss,"Sock Shop, INESC",20,False,"learned at home, plain way",1.0356770833333333,0.8567708333333334,16
+development,inesc ss,"Sock Shop, INESC",23,True,"learned at home, plain way",1.08125,0.9166666666666666,24
+development,inesc ss,"Sock Shop, INESC",9,False,learned elsewhere,1.314993686868687,0.8597222222222222,16
+development,inesc ss,"Sock Shop, INESC",12,False,learned elsewhere,1.518465909090909,0.921875,16
+development,inesc ss,"Sock Shop, INESC",15,False,learned elsewhere,1.5145938552188554,0.9131944444444444,16
+development,inesc ss,"Sock Shop, INESC",20,False,learned elsewhere,1.4054095643939395,0.8515625,16
+development,inesc ss,"Sock Shop, INESC",23,True,learned elsewhere,1.5141729797979795,0.9166666666666664,24
+development,inesc ss,"Sock Shop, INESC",9,False,nothing learned,1.9749684343434342,0.8498737373737374,16
+development,inesc ss,"Sock Shop, INESC",12,False,nothing learned,2.4145557133838382,0.9427083333333333,16
+development,inesc ss,"Sock Shop, INESC",15,False,nothing learned,2.6420191498316496,0.9652777777777777,16
+development,inesc ss,"Sock Shop, INESC",20,False,nothing learned,1.86500946969697,0.90625,16
+development,inesc ss,"Sock Shop, INESC",23,True,nothing learned,1.8750315656565657,0.9166666666666664,24
+development,ops hs,Hotel Reservation,9,False,best fixed rule,13.288082085738335,0.9825073653198654,16
+development,ops hs,Hotel Reservation,12,False,best fixed rule,11.59199059042809,0.9799821127946128,16
+development,ops hs,Hotel Reservation,14,True,best fixed rule,7.686438191438191,0.9554713804713806,15
+development,ops hs,Hotel Reservation,9,False,everything,16.825517075517073,1.0,16
+development,ops hs,Hotel Reservation,12,False,everything,17.035203974266473,1.0,16
+development,ops hs,Hotel Reservation,14,True,everything,16.681762866762867,1.0,15
+development,ops hs,Hotel Reservation,9,False,learned at home,15.478545875420874,0.9947916666666666,16
+development,ops hs,Hotel Reservation,12,False,learned at home,14.745328282828284,0.9955018939393938,16
+development,ops hs,Hotel Reservation,14,True,learned at home,11.843670033670033,0.9856060606060607,15
+development,ops hs,Hotel Reservation,9,False,"learned at home, plain way",14.784455417267917,0.9903724747474747,16
+development,ops hs,Hotel Reservation,12,False,"learned at home, plain way",14.068183321308322,0.9865056818181818,16
+development,ops hs,Hotel Reservation,14,True,"learned at home, plain way",10.721974506974508,0.9365319865319867,15
+development,ops hs,Hotel Reservation,9,False,learned elsewhere,15.260152492183742,0.9855455597643097,16
+development,ops hs,Hotel Reservation,12,False,learned elsewhere,15.269852543290042,0.9831649831649831,16
+development,ops hs,Hotel Reservation,14,True,learned elsewhere,14.314574314574315,0.9573232323232324,15
+development,ops hs,Hotel Reservation,9,False,nothing learned,14.865809884559885,0.9913720538720538,16
+development,ops hs,Hotel Reservation,12,False,nothing learned,14.558198051948052,0.9832965067340067,16
+development,ops hs,Hotel Reservation,14,True,nothing learned,13.18813371813372,0.9554713804713806,15
+development,ops otel-demo,OpenTelemetry shop,9,False,best fixed rule,12.140625,0.93359375,16
+development,ops otel-demo,OpenTelemetry shop,12,True,best fixed rule,12.288461538461538,0.903846153846154,13
+development,ops otel-demo,OpenTelemetry shop,9,False,everything,18.68359375,1.0,16
+development,ops otel-demo,OpenTelemetry shop,12,True,everything,18.78846153846154,1.0,13
+development,ops otel-demo,OpenTelemetry shop,9,False,learned at home,16.51953125,0.96484375,16
+development,ops otel-demo,OpenTelemetry shop,12,True,learned at home,15.538461538461538,0.9615384615384616,13
+development,ops otel-demo,OpenTelemetry shop,9,False,"learned at home, plain way",15.94921875,0.95703125,16
+development,ops otel-demo,OpenTelemetry shop,12,True,"learned at home, plain way",14.442307692307692,0.9423076923076923,13
+development,ops otel-demo,OpenTelemetry shop,9,False,learned elsewhere,17.13671875,0.96875,16
+development,ops otel-demo,OpenTelemetry shop,12,True,learned elsewhere,16.961538461538463,0.9615384615384616,13
+development,ops otel-demo,OpenTelemetry shop,9,False,nothing learned,16.328125,0.94140625,16
+development,ops otel-demo,OpenTelemetry shop,12,True,nothing learned,14.28846153846154,0.9423076923076924,13
+development,ops ts,"Train Ticket, OpenRCA",9,False,best fixed rule,35.807285731244065,0.9358974358974358,16
+development,ops ts,"Train Ticket, OpenRCA",12,False,best fixed rule,35.56630726120858,0.9301900584795321,16
+development,ops ts,"Train Ticket, OpenRCA",15,False,best fixed rule,34.10851476476476,0.9265202702702703,16
+development,ops ts,"Train Ticket, OpenRCA",20,False,best fixed rule,35.100769785115304,0.9286556603773585,16
+development,ops ts,"Train Ticket, OpenRCA",25,False,best fixed rule,32.928530665566555,0.9113036303630363,16
+development,ops ts,"Train Ticket, OpenRCA",30,False,best fixed rule,33.36580222800926,0.9188368055555555,16
+development,ops ts,"Train Ticket, OpenRCA",45,False,best fixed rule,34.034263545953365,0.9333847736625515,16
+development,ops ts,"Train Ticket, OpenRCA",60,False,best fixed rule,31.99609111952862,0.9094065656565655,16
+development,ops ts,"Train Ticket, OpenRCA",90,False,best fixed rule,31.455246913580247,0.9212962962962963,16
+development,ops ts,"Train Ticket, OpenRCA",125,True,best fixed rule,31.495943562610226,0.9047619047619048,126
+development,ops ts,"Train Ticket, OpenRCA",9,False,everything,45.480994776828105,0.9999999999999998,16
+development,ops ts,"Train Ticket, OpenRCA",12,False,everything,45.48899244639376,1.0,16
+development,ops ts,"Train Ticket, OpenRCA",15,False,everything,45.45716341341341,1.0,16
+development,ops ts,"Train Ticket, OpenRCA",20,False,everything,45.45463181341718,1.0,16
+development,ops ts,"Train Ticket, OpenRCA",25,False,everything,45.458257700770076,1.0,16
+development,ops ts,"Train Ticket, OpenRCA",30,False,everything,45.468330439814814,1.0,16
+development,ops ts,"Train Ticket, OpenRCA",45,False,everything,45.456550068587106,1.0,16
+development,ops ts,"Train Ticket, OpenRCA",60,False,everything,45.46342592592592,1.0,16
+development,ops ts,"Train Ticket, OpenRCA",90,False,everything,45.45927854938272,1.0,16
+development,ops ts,"Train Ticket, OpenRCA",125,True,everything,45.47601410934743,1.0,126
+development,ops ts,"Train Ticket, OpenRCA",9,False,learned at home,22.48670465337132,0.9396664292497623,16
+development,ops ts,"Train Ticket, OpenRCA",12,False,learned at home,16.41693165204678,0.9322398879142301,16
+development,ops ts,"Train Ticket, OpenRCA",15,False,learned at home,19.556709834834834,0.9565721971971973,16
+development,ops ts,"Train Ticket, OpenRCA",20,False,learned at home,13.570584381551361,0.9476349580712788,16
+development,ops ts,"Train Ticket, OpenRCA",30,False,learned at home,8.941927083333333,0.9290002893518517,16
+development,ops ts,"Train Ticket, OpenRCA",45,False,learned at home,6.549344135802469,0.9135716735253774,16
+development,ops ts,"Train Ticket, OpenRCA",60,False,learned at home,5.202977693602694,0.9095854377104378,16
+development,ops ts,"Train Ticket, OpenRCA",90,False,learned at home,4.937287808641974,0.9087094907407407,16
+development,ops ts,"Train Ticket, OpenRCA",125,True,learned at home,4.5134920634920634,0.9085097001763669,126
+development,ops ts,"Train Ticket, OpenRCA",9,False,"learned at home, plain way",18.56034840930674,0.9271664292497623,16
+development,ops ts,"Train Ticket, OpenRCA",12,False,"learned at home, plain way",13.556518031189086,0.9203003167641326,16
+development,ops ts,"Train Ticket, OpenRCA",15,False,"learned at home, plain way",16.784809809809808,0.9442880380380381,16
+development,ops ts,"Train Ticket, OpenRCA",20,False,"learned at home, plain way",10.829982311320755,0.9308208857442348,16
+development,ops ts,"Train Ticket, OpenRCA",30,False,"learned at home, plain way",7.408785445601851,0.9114583333333333,16
+development,ops ts,"Train Ticket, OpenRCA",45,False,"learned at home, plain way",5.560819615912209,0.9029363854595337,16
+development,ops ts,"Train Ticket, OpenRCA",60,False,"learned at home, plain way",4.574289772727273,0.9003261784511786,16
+development,ops ts,"Train Ticket, OpenRCA",90,False,"learned at home, plain way",4.435474537037036,0.9019579475308641,16
+development,ops ts,"Train Ticket, OpenRCA",125,True,"learned at home, plain way",4.10652557319224,0.9036596119929453,126
+development,ops ts,"Train Ticket, OpenRCA",9,False,learned elsewhere,25.998572530864195,0.903460351377018,16
+development,ops ts,"Train Ticket, OpenRCA",12,False,learned elsewhere,28.996865862573095,0.9293372319688108,16
+development,ops ts,"Train Ticket, OpenRCA",15,False,learned elsewhere,27.464842967967968,0.9174486986986987,16
+development,ops ts,"Train Ticket, OpenRCA",20,False,learned elsewhere,30.788318920335428,0.9452633647798742,16
+development,ops ts,"Train Ticket, OpenRCA",25,False,learned elsewhere,25.133969334433445,0.909584708470847,16
+development,ops ts,"Train Ticket, OpenRCA",30,False,learned elsewhere,26.39271195023148,0.9178602430555555,16
+development,ops ts,"Train Ticket, OpenRCA",45,False,learned elsewhere,23.163648834019202,0.8884173525377228,16
+development,ops ts,"Train Ticket, OpenRCA",60,False,learned elsewhere,23.341293139730638,0.8964646464646464,16
+development,ops ts,"Train Ticket, OpenRCA",90,False,learned elsewhere,22.844357638888887,0.8858024691358024,16
+development,ops ts,"Train Ticket, OpenRCA",125,True,learned elsewhere,25.829012345679008,0.906084656084656,126
+development,ops ts,"Train Ticket, OpenRCA",9,False,nothing learned,27.409374999999997,0.9257537986704653,16
+development,ops ts,"Train Ticket, OpenRCA",12,False,nothing learned,30.171469907407406,0.937475633528265,16
+development,ops ts,"Train Ticket, OpenRCA",15,False,nothing learned,29.34785723223223,0.9364927427427429,16
+development,ops ts,"Train Ticket, OpenRCA",20,False,nothing learned,28.07310993186583,0.933909853249476,16
+development,ops ts,"Train Ticket, OpenRCA",25,False,nothing learned,26.08301705170517,0.9250893839383938,16
+development,ops ts,"Train Ticket, OpenRCA",30,False,nothing learned,23.335007957175925,0.9145688657407407,16
+development,ops ts,"Train Ticket, OpenRCA",45,False,nothing learned,23.828116426611796,0.9181412894375857,16
+development,ops ts,"Train Ticket, OpenRCA",60,False,nothing learned,21.871291035353533,0.8994633838383839,16
+development,ops ts,"Train Ticket, OpenRCA",90,False,nothing learned,21.35824652777778,0.8834876543209876,16
+development,ops ts,"Train Ticket, OpenRCA",125,True,nothing learned,23.02354497354497,0.9074074074074072,126
+development,re1 ob,"Online Boutique, RE1",9,False,best fixed rule,3.5154861111111115,0.9267361111111113,16
+development,re1 ob,"Online Boutique, RE1",12,False,best fixed rule,3.6562500000000004,0.9266493055555556,16
+development,re1 ob,"Online Boutique, RE1",15,False,best fixed rule,3.3715277777777777,0.9427083333333334,16
+development,re1 ob,"Online Boutique, RE1",20,False,best fixed rule,2.55859375,0.9140625,16
+development,re1 ob,"Online Boutique, RE1",23,True,best fixed rule,2.506944444444444,0.9166666666666664,24
+development,re1 ob,"Online Boutique, RE1",9,False,everything,10.250208333333333,1.0,16
+development,re1 ob,"Online Boutique, RE1",12,False,everything,10.133854166666667,1.0,16
+development,re1 ob,"Online Boutique, RE1",15,False,everything,10.129050925925927,1.0,16
+development,re1 ob,"Online Boutique, RE1",20,False,everything,10.101302083333334,1.0,16
+development,re1 ob,"Online Boutique, RE1",23,True,everything,10.126388888888888,0.9999999999999998,24
+development,re1 ob,"Online Boutique, RE1",9,False,learned at home,2.491527777777778,0.9516666666666667,16
+development,re1 ob,"Online Boutique, RE1",12,False,learned at home,2.106857638888889,0.9445312500000003,16
+development,re1 ob,"Online Boutique, RE1",15,False,learned at home,1.84375,0.9652777777777779,16
+development,re1 ob,"Online Boutique, RE1",20,False,learned at home,1.56796875,0.9593749999999999,16
+development,re1 ob,"Online Boutique, RE1",23,True,learned at home,1.4333333333333333,0.9583333333333334,24
+development,re1 ob,"Online Boutique, RE1",9,False,"learned at home, plain way",2.181458333333333,0.9400694444444446,16
+development,re1 ob,"Online Boutique, RE1",12,False,"learned at home, plain way",1.8489583333333335,0.936371527777778,16
+development,re1 ob,"Online Boutique, RE1",15,False,"learned at home, plain way",1.6403935185185186,0.9472222222222222,16
+development,re1 ob,"Online Boutique, RE1",20,False,"learned at home, plain way",1.3635416666666667,0.953125,16
+development,re1 ob,"Online Boutique, RE1",23,True,"learned at home, plain way",1.3736111111111111,0.9499999999999998,24
+development,re1 ob,"Online Boutique, RE1",9,False,learned elsewhere,4.182847222222222,0.9451388888888891,16
+development,re1 ob,"Online Boutique, RE1",12,False,learned elsewhere,4.444444444444445,0.9516493055555556,16
+development,re1 ob,"Online Boutique, RE1",15,False,learned elsewhere,4.039699074074074,0.9524305555555556,16
+development,re1 ob,"Online Boutique, RE1",20,False,learned elsewhere,3.65234375,0.9450520833333333,16
+development,re1 ob,"Online Boutique, RE1",23,True,learned elsewhere,3.647916666666666,0.9263888888888886,24
+development,re1 ob,"Online Boutique, RE1",9,False,nothing learned,2.5396527777777775,0.9605555555555556,16
+development,re1 ob,"Online Boutique, RE1",12,False,nothing learned,2.6323784722222228,0.9493055555555556,16
+development,re1 ob,"Online Boutique, RE1",15,False,nothing learned,2.04537037037037,0.9462962962962964,16
+development,re1 ob,"Online Boutique, RE1",20,False,nothing learned,1.98046875,0.9479166666666667,16
+development,re1 ob,"Online Boutique, RE1",23,True,nothing learned,1.8083333333333336,0.9361111111111108,24
+development,re1 ss,"Sock Shop, RE1",9,False,best fixed rule,2.201736111111112,0.9722222222222224,16
+development,re1 ss,"Sock Shop, RE1",12,False,best fixed rule,2.259895833333333,0.986111111111111,16
+development,re1 ss,"Sock Shop, RE1",15,False,best fixed rule,1.8583333333333332,0.9375,16
+development,re1 ss,"Sock Shop, RE1",17,True,best fixed rule,2.0194444444444453,0.925925925925926,18
+development,re1 ss,"Sock Shop, RE1",9,False,everything,10.391782407407412,1.0000000000000002,16
+development,re1 ss,"Sock Shop, RE1",12,False,everything,10.447569444444445,1.0,16
+development,re1 ss,"Sock Shop, RE1",15,False,everything,10.246527777777779,1.0,16
+development,re1 ss,"Sock Shop, RE1",17,True,everything,10.36574074074074,1.0,18
+development,re1 ss,"Sock Shop, RE1",9,False,learned at home,1.441087962962963,0.9875000000000003,16
+development,re1 ss,"Sock Shop, RE1",12,False,learned at home,1.2694444444444448,0.965625,16
+development,re1 ss,"Sock Shop, RE1",15,False,learned at home,1.1475694444444442,0.9635416666666665,16
+development,re1 ss,"Sock Shop, RE1",17,True,learned at home,1.1777777777777778,0.9527777777777777,18
+development,re1 ss,"Sock Shop, RE1",9,False,"learned at home, plain way",1.3606481481481483,0.9843750000000002,16
+development,re1 ss,"Sock Shop, RE1",12,False,"learned at home, plain way",1.240277777777778,0.965625,16
+development,re1 ss,"Sock Shop, RE1",15,False,"learned at home, plain way",1.1159722222222221,0.9583333333333333,16
+development,re1 ss,"Sock Shop, RE1",17,True,"learned at home, plain way",1.049074074074074,0.8833333333333333,18
+development,re1 ss,"Sock Shop, RE1",9,False,learned elsewhere,1.2475694444444445,0.9375000000000002,16
+development,re1 ss,"Sock Shop, RE1",12,False,learned elsewhere,1.2548611111111114,0.9256944444444444,16
+development,re1 ss,"Sock Shop, RE1",15,False,learned elsewhere,1.16875,0.9166666666666665,16
+development,re1 ss,"Sock Shop, RE1",17,True,learned elsewhere,1.213888888888889,0.9222222222222222,18
+development,re1 ss,"Sock Shop, RE1",9,False,nothing learned,1.6247685185185188,0.9795138888888891,16
+development,re1 ss,"Sock Shop, RE1",12,False,nothing learned,1.4156250000000001,0.9468749999999999,16
+development,re1 ss,"Sock Shop, RE1",15,False,nothing learned,1.4163194444444445,0.9583333333333333,16
+development,re1 ss,"Sock Shop, RE1",17,True,nothing learned,1.2990740740740745,0.9388888888888888,18
+development,re1 tt,"Train Ticket, RE1",9,False,best fixed rule,21.84557291666666,0.9596354166666667,16
+development,re1 tt,"Train Ticket, RE1",12,False,best fixed rule,20.475578703703704,0.9364583333333332,16
+development,re1 tt,"Train Ticket, RE1",15,False,best fixed rule,19.099131944444444,0.9109375000000001,16
+development,re1 tt,"Train Ticket, RE1",20,True,best fixed rule,19.22063492063492,0.9428571428571432,21
+development,re1 tt,"Train Ticket, RE1",9,False,everything,50.796267361111106,1.0,16
+development,re1 tt,"Train Ticket, RE1",12,False,everything,50.87083333333334,1.0,16
+development,re1 tt,"Train Ticket, RE1",15,False,everything,50.5296875,1.0,16
+development,re1 tt,"Train Ticket, RE1",20,True,everything,50.71984126984128,1.0000000000000002,21
+development,re1 tt,"Train Ticket, RE1",9,False,learned at home,10.514930555555557,0.9914062500000002,16
+development,re1 tt,"Train Ticket, RE1",12,False,learned at home,4.779976851851852,0.9618055555555556,16
+development,re1 tt,"Train Ticket, RE1",15,False,learned at home,3.277256944444444,0.9432291666666666,16
+development,re1 tt,"Train Ticket, RE1",20,True,learned at home,2.6888888888888887,0.911904761904762,21
+development,re1 tt,"Train Ticket, RE1",9,False,"learned at home, plain way",8.597916666666668,0.9893229166666668,16
+development,re1 tt,"Train Ticket, RE1",12,False,"learned at home, plain way",4.1283564814814815,0.9604166666666667,16
+development,re1 tt,"Train Ticket, RE1",15,False,"learned at home, plain way",2.925868055555555,0.9140625,16
+development,re1 tt,"Train Ticket, RE1",20,True,"learned at home, plain way",2.5063492063492063,0.911904761904762,21
+development,re1 tt,"Train Ticket, RE1",9,False,learned elsewhere,16.583506944444444,0.98515625,16
+development,re1 tt,"Train Ticket, RE1",12,False,learned elsewhere,10.138425925925924,0.9503472222222222,16
+development,re1 tt,"Train Ticket, RE1",15,False,learned elsewhere,5.034375,0.9234375000000001,16
+development,re1 tt,"Train Ticket, RE1",20,True,learned elsewhere,4.605555555555556,0.9309523809523812,21
+development,re1 tt,"Train Ticket, RE1",9,False,nothing learned,12.827604166666667,0.9934895833333333,16
+development,re1 tt,"Train Ticket, RE1",12,False,nothing learned,7.694097222222222,0.9732638888888887,16
+development,re1 tt,"Train Ticket, RE1",15,False,nothing learned,6.586111111111111,0.9489583333333333,16
+development,re1 tt,"Train Ticket, RE1",20,True,nothing learned,6.365873015873017,0.9380952380952384,21
+development,re2 ob,"Online Boutique, RE2",9,False,best fixed rule,3.569661458333333,0.9615885416666667,16
+development,re2 ob,"Online Boutique, RE2",12,False,best fixed rule,3.4935897435897427,0.9663461538461537,16
+development,re2 ob,"Online Boutique, RE2",15,False,best fixed rule,3.263541666666666,0.9489583333333332,16
+development,re2 ob,"Online Boutique, RE2",20,False,best fixed rule,3.175,0.9770833333333333,16
+development,re2 ob,"Online Boutique, RE2",24,True,best fixed rule,2.940000000000001,0.92,25
+development,re2 ob,"Online Boutique, RE2",9,False,everything,10.945963541666666,1.0,16
+development,re2 ob,"Online Boutique, RE2",12,False,everything,10.905448717948717,1.0,16
+development,re2 ob,"Online Boutique, RE2",15,False,everything,10.998958333333333,1.0,16
+development,re2 ob,"Online Boutique, RE2",20,False,everything,10.929166666666667,1.0,16
+development,re2 ob,"Online Boutique, RE2",24,True,everything,10.96,1.0000000000000002,25
+development,re2 ob,"Online Boutique, RE2",9,False,learned at home,2.419270833333333,0.9212239583333335,16
+development,re2 ob,"Online Boutique, RE2",12,False,learned at home,2.6314102564102555,0.9487179487179488,16
+development,re2 ob,"Online Boutique, RE2",15,False,learned at home,2.1593749999999994,0.9645833333333333,16
+development,re2 ob,"Online Boutique, RE2",20,False,learned at home,1.4770833333333335,0.9645833333333333,16
+development,re2 ob,"Online Boutique, RE2",24,True,learned at home,1.1133333333333333,0.9133333333333333,25
+development,re2 ob,"Online Boutique, RE2",9,False,"learned at home, plain way",2.0807291666666665,0.9212239583333335,16
+development,re2 ob,"Online Boutique, RE2",12,False,"learned at home, plain way",2.3389423076923066,0.9487179487179488,16
+development,re2 ob,"Online Boutique, RE2",15,False,"learned at home, plain way",1.8947916666666664,0.9614583333333333,16
+development,re2 ob,"Online Boutique, RE2",20,False,"learned at home, plain way",1.28125,0.9645833333333333,16
+development,re2 ob,"Online Boutique, RE2",24,True,"learned at home, plain way",1.1,0.9133333333333333,25
+development,re2 ob,"Online Boutique, RE2",9,False,learned elsewhere,2.3372395833333335,0.9251302083333333,16
+development,re2 ob,"Online Boutique, RE2",12,False,learned elsewhere,2.473557692307692,0.9415064102564104,16
+development,re2 ob,"Online Boutique, RE2",15,False,learned elsewhere,2.227083333333333,0.9437499999999999,16
+development,re2 ob,"Online Boutique, RE2",20,False,learned elsewhere,2.0125,0.96875,16
+development,re2 ob,"Online Boutique, RE2",24,True,learned elsewhere,1.806666666666667,0.9266666666666666,25
+development,re2 ob,"Online Boutique, RE2",9,False,nothing learned,2.2552083333333335,0.9166666666666667,16
+development,re2 ob,"Online Boutique, RE2",12,False,nothing learned,2.8830128205128203,0.9647435897435898,16
+development,re2 ob,"Online Boutique, RE2",15,False,nothing learned,2.39375,0.9541666666666666,16
+development,re2 ob,"Online Boutique, RE2",20,False,nothing learned,2.00625,0.9416666666666667,16
+development,re2 ob,"Online Boutique, RE2",24,True,nothing learned,1.8533333333333335,0.9333333333333332,25
+development,re2 ss,"Sock Shop, RE2",9,False,best fixed rule,4.25,0.9302884615384616,16
+development,re2 ss,"Sock Shop, RE2",12,False,best fixed rule,4.179166666666667,0.921875,16
+development,re2 ss,"Sock Shop, RE2",15,False,best fixed rule,4.428571428571429,0.9568452380952381,16
+development,re2 ss,"Sock Shop, RE2",21,True,best fixed rule,4.18939393939394,0.9393939393939396,22
+development,re2 ss,"Sock Shop, RE2",9,False,everything,13.736378205128206,1.0,16
+development,re2 ss,"Sock Shop, RE2",12,False,everything,13.685416666666667,1.0,16
+development,re2 ss,"Sock Shop, RE2",15,False,everything,13.71577380952381,1.0,16
+development,re2 ss,"Sock Shop, RE2",21,True,everything,13.681818181818189,1.0000000000000002,22
+development,re2 ss,"Sock Shop, RE2",9,False,learned at home,1.6802884615384612,0.9791666666666665,16
+development,re2 ss,"Sock Shop, RE2",12,False,learned at home,1.9677083333333334,0.975,16
+development,re2 ss,"Sock Shop, RE2",15,False,learned at home,1.431547619047619,0.9613095238095238,16
+development,re2 ss,"Sock Shop, RE2",21,True,learned at home,1.462121212121212,0.9393939393939393,22
+development,re2 ss,"Sock Shop, RE2",9,False,"learned at home, plain way",1.5280448717948718,0.9759615384615383,16
+development,re2 ss,"Sock Shop, RE2",12,False,"learned at home, plain way",1.7635416666666666,0.9625,16
+development,re2 ss,"Sock Shop, RE2",15,False,"learned at home, plain way",1.360119047619048,0.9583333333333334,16
+development,re2 ss,"Sock Shop, RE2",21,True,"learned at home, plain way",1.3712121212121213,0.9393939393939393,22
+development,re2 ss,"Sock Shop, RE2",9,False,learned elsewhere,1.943108974358974,0.9647435897435899,16
+development,re2 ss,"Sock Shop, RE2",12,False,learned elsewhere,2.388541666666667,0.95625,16
+development,re2 ss,"Sock Shop, RE2",15,False,learned elsewhere,1.330357142857143,0.9553571428571429,16
+development,re2 ss,"Sock Shop, RE2",21,True,learned elsewhere,1.310606060606061,0.9242424242424244,22
+development,re2 ss,"Sock Shop, RE2",9,False,nothing learned,2.713141025641025,0.9567307692307692,16
+development,re2 ss,"Sock Shop, RE2",12,False,nothing learned,3.6364583333333336,0.9479166666666667,16
+development,re2 ss,"Sock Shop, RE2",15,False,nothing learned,2.501488095238096,0.9702380952380953,16
+development,re2 ss,"Sock Shop, RE2",21,True,nothing learned,2.1515151515151527,0.9242424242424244,22
+development,re2 tt,"Train Ticket, RE2",9,False,best fixed rule,38.868055555555564,0.9508101851851852,16
+development,re2 tt,"Train Ticket, RE2",12,False,best fixed rule,39.595833333333324,0.9520833333333334,16
+development,re2 tt,"Train Ticket, RE2",15,False,best fixed rule,44.44618055555555,0.9652777777777777,16
+development,re2 tt,"Train Ticket, RE2",20,False,best fixed rule,15.65922619047619,0.9434523809523809,16
+development,re2 tt,"Train Ticket, RE2",26,True,best fixed rule,11.51851851851852,0.9259259259259264,27
+development,re2 tt,"Train Ticket, RE2",9,False,everything,65.25810185185186,1.0,16
+development,re2 tt,"Train Ticket, RE2",12,False,everything,65.20763888888888,1.0,16
+development,re2 tt,"Train Ticket, RE2",15,False,everything,65.25868055555556,1.0,16
+development,re2 tt,"Train Ticket, RE2",20,False,everything,65.1860119047619,1.0,16
+development,re2 tt,"Train Ticket, RE2",26,True,everything,65.17901234567903,1.0000000000000004,27
+development,re2 tt,"Train Ticket, RE2",9,False,learned at home,7.766782407407407,0.9473379629629629,16
+development,re2 tt,"Train Ticket, RE2",12,False,learned at home,9.135416666666666,0.9590277777777778,16
+development,re2 tt,"Train Ticket, RE2",15,False,learned at home,8.231770833333332,0.9513888888888888,16
+development,re2 tt,"Train Ticket, RE2",20,False,learned at home,5.200892857142858,0.9375000000000001,16
+development,re2 tt,"Train Ticket, RE2",26,True,learned at home,4.28395061728395,0.9135802469135802,27
+development,re2 tt,"Train Ticket, RE2",9,False,"learned at home, plain way",6.52488425925926,0.9403935185185185,16
+development,re2 tt,"Train Ticket, RE2",12,False,"learned at home, plain way",7.600694444444444,0.9506944444444445,16
+development,re2 tt,"Train Ticket, RE2",15,False,"learned at home, plain way",6.9435763888888875,0.9496527777777778,16
+development,re2 tt,"Train Ticket, RE2",20,False,"learned at home, plain way",4.525297619047619,0.9315476190476191,16
+development,re2 tt,"Train Ticket, RE2",26,True,"learned at home, plain way",3.6913580246913575,0.9135802469135802,27
+development,re2 tt,"Train Ticket, RE2",9,False,learned elsewhere,13.802662037037042,0.9432870370370371,16
+development,re2 tt,"Train Ticket, RE2",12,False,learned elsewhere,14.727777777777774,0.9527777777777777,16
+development,re2 tt,"Train Ticket, RE2",15,False,learned elsewhere,14.936631944444446,0.9652777777777777,16
+development,re2 tt,"Train Ticket, RE2",20,False,learned elsewhere,6.147321428571429,0.9345238095238095,16
+development,re2 tt,"Train Ticket, RE2",26,True,learned elsewhere,2.598765432098766,0.9259259259259264,27
+development,re2 tt,"Train Ticket, RE2",9,False,nothing learned,7.542824074074075,0.9519675925925927,16
+development,re2 tt,"Train Ticket, RE2",12,False,nothing learned,8.656944444444443,0.9666666666666668,16
+development,re2 tt,"Train Ticket, RE2",15,False,nothing learned,7.271701388888888,0.9375,16
+development,re2 tt,"Train Ticket, RE2",20,False,nothing learned,6.367559523809524,0.9345238095238095,16
+development,re2 tt,"Train Ticket, RE2",26,True,nothing learned,4.623456790123458,0.9259259259259264,27
+development,re3 ob,"Online Boutique, RE3",9,True,best fixed rule,3.85,0.9000000000000001,10
+development,re3 ob,"Online Boutique, RE3",9,True,everything,10.716666666666669,1.0,10
+development,re3 ob,"Online Boutique, RE3",9,True,learned at home,0.9,0.9,10
+development,re3 ob,"Online Boutique, RE3",9,True,"learned at home, plain way",0.9,0.9,10
+development,re3 ob,"Online Boutique, RE3",9,True,learned elsewhere,0.9666666666666668,0.9666666666666668,10
+development,re3 ob,"Online Boutique, RE3",9,True,nothing learned,1.166666666666667,0.9,10

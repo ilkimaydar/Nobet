@@ -1,0 +1,43 @@
+system,key,made_at,closed_kinds,histories,expected,facts
+"Online Boutique, RE1",re1_ob,20,20,20,2.5638,27
+"Online Boutique, RE2",re2_ob,20,20,20,2.2002,27
+"Train Ticket, RE2",re2_tt,20,20,20,9.5332,27
+"Online Boutique, INESC",inesc_ob,20,20,20,3.4114,27
+"Online Boutique, INESC",inesc_ob,20,25,20,3.8821,27
+"Online Boutique, INESC",inesc_ob,20,29,20,3.0625,27
+"Online Boutique, INESC",inesc_ob,20,30,20,3.1296,27
+"Sock Shop, INESC",inesc_ss,20,20,20,1.6687,27
+"Train Ticket, OpenRCA 2.0",ops_ts,20,20,20,14.2081,27
+"Train Ticket, OpenRCA 2.0",ops_ts,20,25,20,16.901,27
+"Train Ticket, OpenRCA 2.0",ops_ts,20,29,20,12.1988,27
+"Train Ticket, OpenRCA 2.0",ops_ts,20,30,20,12.5953,27
+"Train Ticket, OpenRCA 2.0",ops_ts,20,40,20,11.7247,27
+"Train Ticket, OpenRCA 2.0",ops_ts,20,50,20,11.1869,27
+"Train Ticket, OpenRCA 2.0",ops_ts,20,60,20,10.8246,27
+"Train Ticket, OpenRCA 2.0",ops_ts,20,80,20,10.371,27
+"Train Ticket, OpenRCA 2.0",ops_ts,20,100,20,10.0992,27
+AIOps 2025,a25,20,20,20,13.6837,27
+AIOps 2025,a25,20,25,20,14.7113,27
+AIOps 2025,a25,20,29,20,13.1688,27
+AIOps 2025,a25,20,30,20,13.3377,27
+AIOps 2025,a25,20,40,20,13.1518,27
+AIOps 2025,a25,20,50,20,13.037,27
+AIOps 2025,a25,20,60,20,12.9595,27
+Bank,bank,20,20,20,7.0609,27
+Bank,bank,20,25,20,8.0503,27
+Bank,bank,20,29,20,6.3436,27
+Bank,bank,20,30,20,6.492,27
+Telecom,isp,20,20,20,13.6593,27
+Telecom,isp,20,25,20,14.1324,27
+Telecom,isp,20,29,20,13.5045,27
+Telecom,isp,20,30,20,13.5882,27
+AIOps 2026,net26,20,20,10,45.2422,27
+AIOps 2026,net26,20,25,10,49.9205,27
+AIOps 2026,net26,20,29,10,43.4238,27
+AIOps 2026,net26,20,30,10,44.2427,27
+AIOps 2026,net26,20,40,10,43.6843,27
+AIOps 2026,net26,20,50,10,43.3187,27
+AIOps 2026,net26,20,60,10,43.0545,27
+AIOps 2026,net26,20,80,10,42.6883,27
+AIOps 2026,net26,20,100,10,42.4384,27
+RCA100,rca100,20,20,10,9.5418,27

@@ -1,0 +1,33 @@
+{
+ "net26": {
+  "pages": 231,
+  "pages_in_the_order_of_time": 222,
+  "values": 80730,
+  "different": 5,
+  "own_points_different": 0,
+  "where": {
+   "kind fusion, 60 s, value": 1,
+   "time A fusion, 60 s, value": 1,
+   "time B fusion, 60 s, value": 2,
+   "time both fusion, 60 s, value": 1
+  }
+ },
+ "rca100": {
+  "pages": 49,
+  "pages_in_the_order_of_time": 39,
+  "values": 14940,
+  "different": 0,
+  "own_points_different": 0,
+  "where": {}
+ },
+ "sock23": {
+  "pages": 68,
+  "pages_in_the_order_of_time": 40,
+  "values": 16920,
+  "different": 1,
+  "own_points_different": 0,
+  "where": {
+   "kind fusion, 60 s, first K": 1
+  }
+ }
+}

@@ -1,0 +1,9 @@
+part,method,last_first,last_three,second_first,second_three,dev_first,dev_three
+learned,Our weights,52.57,73.39,44.31,65.72,77.25,92.33
+learned,Nothing learned,30.36,52.55,35.4,50.22,57.4,84.8
+learned,Learned elsewhere,42.46,59.29,40.02,60.94,65.26,85.05
+rule,Largest deviation first,19.9,46.24,10.91,39.0,32.26,61.84
+ranker,BARO,22.57,41.6,32.83,59.24,26.77,75.32
+ranker,N-Sigma,31.31,50.06,48.4,62.47,57.09,81.13
+ranker,CIE,33.19,51.23,36.07,58.95,50.2,81.21
+ranker,Fusion of the three,24.2,49.45,49.19,61.91,61.66,84.65

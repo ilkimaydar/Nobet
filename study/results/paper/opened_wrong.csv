@@ -1,0 +1,17 @@
+system,key,method,lines_wrong,lines,caught_wrong,caught
+AIOps 2025,a25,ours,12.4573,9.2195,0.9512,0.9024
+AIOps 2025,a25,rule,13.1341,11.7805,0.939,0.9024
+Bank,bank,ours,8.6806,5.1389,0.9583,0.9167
+Bank,bank,rule,12.9306,11.4167,0.9306,0.9167
+Telecom,isp,ours,14.1944,14.1667,0.8889,0.9167
+Telecom,isp,rule,14.6944,14.7222,0.9167,0.9167
+Market 1,market1,ours,9.1538,6.0769,0.9615,0.9231
+Market 1,market1,rule,14.5385,15.4615,0.9231,0.9231
+Market 2,market2,ours,11.5588,7.0,1.0,0.9412
+Market 2,market2,rule,12.5294,12.0588,0.9706,0.9412
+AIOps 2026,net26,ours,42.8909,20.7545,0.9409,0.9
+AIOps 2026,net26,rule,47.7136,43.3091,0.9318,0.9
+RCA100,rca100,ours,13.68,13.16,0.92,0.92
+RCA100,rca100,rule,14.96,13.64,0.94,0.92
+"Sock Shop, 2023",sock23,ours,7.8333,1.8,1.0,0.9333
+"Sock Shop, 2023",sock23,rule,9.3667,5.8,0.9667,0.9333

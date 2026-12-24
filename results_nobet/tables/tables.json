@@ -1,0 +1,716 @@
+[
+ {
+  "name": "table tests",
+  "source": "table_tests.csv",
+  "columns": [
+   {
+    "field": "test",
+    "head": "Test"
+   },
+   {
+    "field": "fixed",
+    "head": "Primary hypothesis",
+    "format": "text"
+   },
+   {
+    "field": "came",
+    "head": "Result",
+    "format": "text"
+   }
+  ]
+ },
+ {
+  "name": "opened main",
+  "source": "opened_main.csv",
+  "columns": [
+   {
+    "field": "method",
+    "head": "Method"
+   },
+   {
+    "field": "l1",
+    "head": "AIOps 2026",
+    "format": ".1f",
+    "best": "min"
+   },
+   {
+    "field": "l2",
+    "head": "RCA100",
+    "format": ".1f",
+    "best": "min"
+   },
+   {
+    "field": "l3",
+    "head": "Sock Shop",
+    "format": ".1f",
+    "best": "min"
+   },
+   {
+    "field": "last",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "last_low",
+     "last_high"
+    ]
+   },
+   {
+    "field": "last_shorter",
+    "head": "Of 3",
+    "format": "d"
+   },
+   {
+    "field": "five",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "five_low",
+     "five_high"
+    ]
+   },
+   {
+    "field": "five_shorter",
+    "head": "Of 5",
+    "format": "d"
+   },
+   {
+    "field": "dev",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "dev_low",
+     "dev_high"
+    ]
+   },
+   {
+    "field": "dev_shorter",
+    "head": "Of 12",
+    "format": "d"
+   }
+  ],
+  "rules_after": {
+   "field": "part"
+  },
+  "groups": [
+   {
+    "head": "Last test",
+    "columns": [
+     "l1",
+     "l2",
+     "l3",
+     "last",
+     "last_shorter"
+    ]
+   },
+   {
+    "head": "Second test, now open",
+    "columns": [
+     "five",
+     "five_shorter"
+    ]
+   },
+   {
+    "head": "Development",
+    "columns": [
+     "dev",
+     "dev_shorter"
+    ]
+   }
+  ],
+  "rename": {
+   "Our list": "**Our list**"
+  }
+ },
+ {
+  "name": "table facts",
+  "source": "table_facts.csv",
+  "columns": [
+   {
+    "field": "nr",
+    "head": "No.",
+    "format": "d"
+   },
+   {
+    "field": "fact",
+    "head": "Fact"
+   },
+   {
+    "field": "formula",
+    "head": "How it is measured"
+   },
+   {
+    "field": "scale",
+    "head": "Scale",
+    "format": ".2f"
+   },
+   {
+    "field": "start",
+    "head": "Start",
+    "format": ".0f"
+   },
+   {
+    "field": "example",
+    "head": "Example",
+    "format": ".2f"
+   },
+   {
+    "field": "elsewhere",
+    "head": "Elsewhere",
+    "format": ".2f"
+   }
+  ],
+  "rules_after": {
+   "field": "part"
+  }
+ },
+ {
+  "name": "table data",
+  "source": "table_data.csv",
+  "columns": [
+   {
+    "field": "system",
+    "head": "System"
+   },
+   {
+    "field": "incidents",
+    "head": "Incidents"
+   },
+   {
+    "field": "pages",
+    "head": "Pages"
+   },
+   {
+    "field": "kinds",
+    "head": "Kinds"
+   },
+   {
+    "field": "no_alarm",
+    "head": "No alarm",
+    "format": ".0f",
+    "suffix": "%"
+   },
+   {
+    "field": "services",
+    "head": "Services",
+    "format": ".0f"
+   },
+   {
+    "field": "at_fault",
+    "head": "At fault"
+   }
+  ],
+  "rules_after": {
+   "field": "part"
+  }
+ },
+ {
+  "name": "table first plan",
+  "source": "table_first_plan.csv",
+  "columns": [
+   {
+    "field": "nr",
+    "head": "No."
+   },
+   {
+    "field": "statement",
+    "head": "Statement"
+   },
+   {
+    "field": "limit",
+    "head": "Limit fixed in advance"
+   },
+   {
+    "field": "result",
+    "head": "Result",
+    "format": ".2f"
+   },
+   {
+    "field": "holds",
+    "head": "Holds"
+   }
+  ]
+ },
+ {
+  "name": "table first methods",
+  "source": "table_first_methods.csv",
+  "columns": [
+   {
+    "field": "method",
+    "head": "Method"
+   },
+   {
+    "field": "hs",
+    "head": "Hotel",
+    "format": ".1f",
+    "best": "min"
+   },
+   {
+    "field": "otel",
+    "head": "OTel",
+    "format": ".1f",
+    "best": "min"
+   },
+   {
+    "field": "ts",
+    "head": "Ticket",
+    "format": ".1f",
+    "best": "min"
+   },
+   {
+    "field": "ob",
+    "head": "Boutique",
+    "format": ".1f",
+    "best": "min"
+   },
+   {
+    "field": "ss",
+    "head": "Socks",
+    "format": ".1f",
+    "best": "min"
+   },
+   {
+    "field": "ratio",
+    "head": "Ratio",
+    "format": ".2f"
+   }
+  ]
+ },
+ {
+  "name": "table second plan",
+  "source": "table_second_plan.csv",
+  "columns": [
+   {
+    "field": "nr",
+    "head": "No."
+   },
+   {
+    "field": "statement",
+    "head": "Statement"
+   },
+   {
+    "field": "limit",
+    "head": "Limit fixed in advance"
+   },
+   {
+    "field": "result",
+    "head": "Result",
+    "format": "text"
+   },
+   {
+    "field": "holds",
+    "head": "Holds"
+   }
+  ],
+  "rules_after": {
+   "field": "part"
+  }
+ },
+ {
+  "name": "table last plan",
+  "source": "table_last_plan.csv",
+  "columns": [
+   {
+    "field": "nr",
+    "head": "No."
+   },
+   {
+    "field": "statement",
+    "head": "Statement"
+   },
+   {
+    "field": "limit",
+    "head": "Limit fixed in advance"
+   },
+   {
+    "field": "result",
+    "head": "Result",
+    "format": "text"
+   },
+   {
+    "field": "holds",
+    "head": "Holds"
+   }
+  ],
+  "rules_after": {
+   "field": "part"
+  }
+ },
+ {
+  "name": "table all systems",
+  "source": "table_all_systems.csv",
+  "columns": [
+   {
+    "field": "system",
+    "head": "System"
+   },
+   {
+    "field": "page",
+    "head": "Page",
+    "format": ".1f"
+   },
+   {
+    "field": "ours",
+    "head": "Our list",
+    "format": ".1f"
+   },
+   {
+    "field": "alarms",
+    "head": "No rankers",
+    "format": ".1f"
+   },
+   {
+    "field": "elsewhere",
+    "head": "Elsewhere",
+    "format": ".1f"
+   },
+   {
+    "field": "equal",
+    "head": "Nothing learned",
+    "format": ".1f"
+   },
+   {
+    "field": "largest",
+    "head": "Largest",
+    "format": ".1f"
+   },
+   {
+    "field": "best",
+    "head": "Best rule",
+    "format": ".1f"
+   },
+   {
+    "field": "asks",
+    "head": "Alerting",
+    "format": ".1f"
+   },
+   {
+    "field": "baro",
+    "head": "BARO",
+    "format": ".1f"
+   },
+   {
+    "field": "nsigma",
+    "head": "N-Sigma",
+    "format": ".1f"
+   },
+   {
+    "field": "cie",
+    "head": "CIE",
+    "format": ".1f"
+   },
+   {
+    "field": "fusion",
+    "head": "Fusion",
+    "format": ".1f"
+   },
+   {
+    "field": "best_ranker",
+    "head": "Best ranker",
+    "format": ".1f"
+   }
+  ],
+  "rules_after": {
+   "field": "part"
+  }
+ },
+ {
+  "name": "opened rates",
+  "source": "opened_rates.csv",
+  "columns": [
+   {
+    "field": "rate",
+    "head": "Miss rate",
+    "format": ".2f"
+   },
+   {
+    "field": "least",
+    "head": "Closed kinds needed",
+    "format": "d"
+   },
+   {
+    "field": "last_ratio",
+    "head": "Ratio",
+    "format": ".2f"
+   },
+   {
+    "field": "last_part",
+    "head": "Read",
+    "format": ".0f",
+    "suffix": "%"
+   },
+   {
+    "field": "last_caught",
+    "head": "Caught",
+    "format": ".0f",
+    "suffix": "%"
+   },
+   {
+    "field": "second_ratio",
+    "head": "Ratio",
+    "format": ".2f"
+   },
+   {
+    "field": "second_part",
+    "head": "Read",
+    "format": ".0f",
+    "suffix": "%"
+   },
+   {
+    "field": "second_caught",
+    "head": "Caught",
+    "format": ".0f",
+    "suffix": "%"
+   },
+   {
+    "field": "development_ratio",
+    "head": "Ratio",
+    "format": ".2f"
+   },
+   {
+    "field": "development_part",
+    "head": "Read",
+    "format": ".0f",
+    "suffix": "%"
+   },
+   {
+    "field": "development_caught",
+    "head": "Caught",
+    "format": ".0f",
+    "suffix": "%"
+   }
+  ],
+  "groups": [
+   {
+    "head": "Last test",
+    "columns": [
+     "last_ratio",
+     "last_part",
+     "last_caught"
+    ]
+   },
+   {
+    "head": "Second test, now open",
+    "columns": [
+     "second_ratio",
+     "second_part",
+     "second_caught"
+    ]
+   },
+   {
+    "head": "Development",
+    "columns": [
+     "development_ratio",
+     "development_part",
+     "development_caught"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "table all fixed",
+  "source": "table_all_fixed.csv",
+  "columns": [
+   {
+    "field": "method",
+    "head": "Rule"
+   },
+   {
+    "field": "last",
+    "head": "Last test",
+    "format": ".2f"
+   },
+   {
+    "field": "second",
+    "head": "Second test",
+    "format": ".2f"
+   },
+   {
+    "field": "development",
+    "head": "Development",
+    "format": ".2f"
+   }
+  ],
+  "where": {
+   "part": "rule"
+  }
+ },
+ {
+  "name": "table all fixed",
+  "source": "table_all_fixed.csv",
+  "columns": [
+   {
+    "field": "method",
+    "head": "Ranker"
+   },
+   {
+    "field": "last",
+    "head": "Last test",
+    "format": ".2f"
+   },
+   {
+    "field": "second",
+    "head": "Second test",
+    "format": ".2f"
+   },
+   {
+    "field": "development",
+    "head": "Development",
+    "format": ".2f"
+   }
+  ],
+  "where": {
+   "part": "ranker"
+  }
+ },
+ {
+  "name": "table order",
+  "source": "table_order.csv",
+  "columns": [
+   {
+    "field": "method",
+    "head": "Order by"
+   },
+   {
+    "field": "last_first",
+    "head": "First",
+    "format": ".0f",
+    "suffix": "%",
+    "best": "max"
+   },
+   {
+    "field": "last_three",
+    "head": "Top 3",
+    "format": ".0f",
+    "suffix": "%",
+    "best": "max"
+   },
+   {
+    "field": "second_first",
+    "head": "First",
+    "format": ".0f",
+    "suffix": "%",
+    "best": "max"
+   },
+   {
+    "field": "second_three",
+    "head": "Top 3",
+    "format": ".0f",
+    "suffix": "%",
+    "best": "max"
+   },
+   {
+    "field": "dev_first",
+    "head": "First",
+    "format": ".0f",
+    "suffix": "%",
+    "best": "max"
+   },
+   {
+    "field": "dev_three",
+    "head": "Top 3",
+    "format": ".0f",
+    "suffix": "%",
+    "best": "max"
+   }
+  ],
+  "rules_after": {
+   "field": "part"
+  },
+  "groups": [
+   {
+    "head": "Last test",
+    "columns": [
+     "last_first",
+     "last_three"
+    ]
+   },
+   {
+    "head": "Second test",
+    "columns": [
+     "second_first",
+     "second_three"
+    ]
+   },
+   {
+    "head": "Development",
+    "columns": [
+     "dev_first",
+     "dev_three"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "table parts",
+  "source": "table_parts.csv",
+  "columns": [
+   {
+    "field": "form",
+    "head": "Form",
+    "format": "text"
+   },
+   {
+    "field": "second",
+    "head": "Second test",
+    "format": ".2f"
+   },
+   {
+    "field": "development",
+    "head": "Development",
+    "format": ".2f"
+   }
+  ],
+  "rules_after": {
+   "field": "part"
+  }
+ },
+ {
+  "name": "table learners",
+  "source": "table_learners.csv",
+  "columns": [
+   {
+    "field": "learner",
+    "head": "Learner"
+   },
+   {
+    "field": "ratio",
+    "head": "Ratio",
+    "format": ".2f"
+   },
+   {
+    "field": "shorter",
+    "head": "Shorter",
+    "format": "text"
+   },
+   {
+    "field": "last",
+    "head": "Ratio",
+    "format": ".2f"
+   },
+   {
+    "field": "last_shorter",
+    "head": "Shorter",
+    "format": "text"
+   }
+  ],
+  "rules_after": {
+   "field": "part"
+  },
+  "groups": [
+   {
+    "head": "Opened systems",
+    "columns": [
+     "ratio",
+     "shorter"
+    ]
+   },
+   {
+    "head": "Last test",
+    "columns": [
+     "last",
+     "last_shorter"
+    ]
+   }
+  ]
+ }
+]

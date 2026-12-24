@@ -1,0 +1,9 @@
+{
+ "minutes": 10.3,
+ "folds": 5,
+ "pages": 40,
+ "rivals": "logistic regression|27;points|27;points|18",
+ "files": {
+  "job60/first17.npz": "b030147a5951779005ecc0a9ccfdb84a676acd66e4ef707cc9f462ef30c35ea7"
+ }
+}

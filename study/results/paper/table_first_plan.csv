@@ -1,0 +1,13 @@
+nr,statement,limit,result,holds
+1,The faulty service is caught in the order of time,"at least 0.87, lower end at least 0.84","0.891 [0.858, 0.919]",yes
+2,Lines divided by those of the best rule in hindsight,"at most 0.80, upper end below 1","0.90 [0.84, 0.96]",no
+2b,The same in every single system,at most 1.05,1.68,no
+3,The same for the two new applications,at most 0.85,"1.37 [1.21, 1.57]",no
+4a,Look-back window divided by our lines,"at least 2, lower end above 1","1.63 [1.52, 1.75]",no
+4b,Window per signal and severity divided by our lines,"at least 1.5, lower end above 1","1.38 [1.28, 1.47]",no
+5,Lines with six facts on age divided by lines without,between 0.9 and 1.1,"0.87 [0.84, 0.90]",no
+6,Our lines divided by those of weights learned at home,at most 1.5,"1.42 [1.33, 1.52]",yes
+7,Caught when the type of fault is new,at least 0.80,"0.950 [0.932, 0.966]",yes
+8,"Two incidents at once: the share, and looking again","below 0.80, and 0.85 or more with up to 2.5 times the lines","0.78, and 0.87 with 1.08 times",yes
+9,Lines with all weights one divided by ours,"at least 1.05, lower end above 1","1.06 [0.99, 1.14]",no
+10,Lines with the seven strengths alone divided by ours,between 0.9 and 1.1,"1.03 [1.01, 1.06]",yes

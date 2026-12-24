@@ -1,0 +1,28 @@
+part,nr,fact,formula,scale,start,example,elsewhere
+strength,1,Processor,strength of the largest alarm,0.993,1.0,0.7722895944151393,0.3012004028197382
+strength,2,Memory,strength of the largest alarm,0.394,1.0,1.3798481588207234,0.7614314720812182
+strength,3,Disk,strength of the largest alarm,0.686,1.0,1.3986260031110407,0.32243148688046647
+strength,4,Sockets,strength of the largest alarm,1.416,1.0,1.2951167690210992,0.1425353107344633
+strength,5,Response time,strength of the largest alarm,1.385,1.0,1.19727707306484,0.21915234657039712
+strength,6,Errors,strength of the largest alarm,0.79,1.0,0.5467792044194778,0.20512151898734177
+strength,7,Rising load,strength of the largest alarm,0.891,0.0,-0.1255820226193131,-0.10276094276094276
+strength,8,Falling load,strength of the largest alarm,0.49,1.0,0.5876975915979332,0.19509387755102042
+strength,9,Stopped,strength of the largest alarm,0.611,1.0,1.0,0.29792962356792146
+time,10,Nearest alarm,"exp(-g/60), g seconds from the page",0.344,0.0,1.7735702305599665,1.2307383720930232
+time,11,"Strongest alarm, short","exp(-h/60), h seconds from the page",0.363,0.0,0.6967480118588005,0.7622011019283746
+time,12,"Strongest alarm, long",exp(-h/240),0.295,0.0,-0.12492514760081785,-0.05733559322033898
+time,13,Age of the first alarm,seconds before the page / 100,1.774,0.0,0.12023225529534926,-0.0978793686583991
+time,14,First alarm is old,1 if more than 120 s before the page,0.382,0.0,-0.31617958378317446,-0.022157068062827225
+time,15,Order of the first alarm,"1/r, r place among all services",0.215,0.0,-0.48279109108648705,-0.21881395348837207
+count,16,Raised the page,1 or 0,0.204,0.0,-1.4977916903669555,-2.397852941176471
+count,17,Signals with an alarm,number,1.078,0.0,-0.01100011896799836,0.28166697588126155
+count,18,Number of alarms,ln(1 + number),0.564,0.0,-0.2876753793838078,-0.2015780141843972
+rankers,19,BARO,"ln(1 + score), quiet phase ends 60 s before the page",2.49,0.0,0.03110570202146529,0.013085943775100401
+rankers,20,N-Sigma,"ln(1 + score), quiet phase ends 60 s before the page",1.87,0.0,-0.09520003484374359,-0.052796791443850265
+rankers,21,CIE,"ln(1 + score), quiet phase ends 60 s before the page",2.05,0.0,-0.06467209081367184,0.10002195121951221
+rankers,22,BARO,"ln(1 + score), quiet phase ends 120 s before the page",2.63,0.0,0.0,-0.04679809885931559
+rankers,23,N-Sigma,"ln(1 + score), quiet phase ends 120 s before the page",1.86,0.0,0.03592038889381437,0.3965338709677419
+rankers,24,CIE,"ln(1 + score), quiet phase ends 120 s before the page",2.1,0.0,0.03326311086503041,-0.0748095238095238
+rankers,25,BARO,"ln(1 + score), quiet phase ends 300 s before the page",2.81,0.0,0.01979981434947513,-0.06248540925266904
+rankers,26,N-Sigma,"ln(1 + score), quiet phase ends 300 s before the page",2.06,0.0,0.1414132721042082,0.18492233009708736
+rankers,27,CIE,"ln(1 + score), quiet phase ends 300 s before the page",2.35,0.0,0.009041475933287113,-0.023130212765957447

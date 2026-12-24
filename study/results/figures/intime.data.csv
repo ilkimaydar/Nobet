@@ -1,0 +1,29 @@
+system,what,caught,of,share,low,high
+AIOps 2026,"first incidents, first list",93,101,0.9208,0.8499,0.9652
+AIOps 2026,"all pages, both lists",209,222,0.9414,0.9019,0.9685
+RCA100,"first incidents, first list",14,16,0.875,0.6165,0.9845
+RCA100,"all pages, both lists",37,39,0.9487,0.8268,0.9937
+"Sock Shop, 2023","first incidents, first list",6,6,1.0,0.5407,1.0
+"Sock Shop, 2023","all pages, both lists",39,40,0.975,0.8684,0.9994
+AIOps 2025,"first incidents, first list",64,73,0.8767,0.7788,0.942
+AIOps 2025,"all pages, both lists",172,190,0.9053,0.8544,0.9429
+Bank,"first incidents, first list",26,27,0.963,0.8103,0.9991
+Bank,"all pages, both lists",52,54,0.963,0.8725,0.9955
+Telecom,"first incidents, first list",24,27,0.8889,0.7084,0.9765
+Telecom,"all pages, both lists",90,95,0.9474,0.8814,0.9827
+Market 1,"first incidents, first list",4,4,1.0,0.3976,1.0
+Market 1,"all pages, both lists",4,4,1.0,0.3976,1.0
+Market 2,"first incidents, first list",8,8,1.0,0.6306,1.0
+Market 2,"all pages, both lists",10,10,1.0,0.6915,1.0
+"Online Boutique, INESC","first incidents, first list",19,24,0.7917,0.5785,0.9287
+"Online Boutique, INESC","all pages, both lists",233,246,0.9472,0.9113,0.9716
+"Sock Shop, INESC","first incidents, first list",15,15,1.0,0.782,1.0
+"Sock Shop, INESC","all pages, both lists",76,76,1.0,0.9526,1.0
+Hotel Reservation,"first incidents, first list",4,6,0.6667,0.2228,0.9567
+Hotel Reservation,"all pages, both lists",96,107,0.8972,0.8235,0.9476
+OpenTelemetry shop,"first incidents, first list",4,4,1.0,0.3976,1.0
+OpenTelemetry shop,"all pages, both lists",11,13,0.8462,0.5455,0.9808
+"Train Ticket, OpenRCA 2.0","first incidents, first list",106,117,0.906,0.838,0.9521
+"Train Ticket, OpenRCA 2.0","all pages, both lists",182,195,0.9333,0.8887,0.964
+10 opened systems,"first incidents, first list",274,305,0.8984,0.8588,0.9299
+10 opened systems,"all pages, both lists",926,990,0.9354,0.9182,0.9499

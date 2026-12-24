@@ -1,0 +1,17 @@
+system,method,lines,pages_an_hour
+inesc ob,"home, kinds",4.1687,3.4041
+inesc ob,rule: largest deviation first,4.6386,3.4041
+inesc ss,"home, kinds",1.2623,2.082
+inesc ss,rule: largest deviation first,1.6885,2.082
+re1 ob,"home, kinds",2.1163,5.5862
+re1 ob,rule: largest deviation first,0.8605,5.5862
+re1 tt,"home, kinds",3.6,1.5
+re1 tt,rule: largest deviation first,16.2,1.5
+re2 ob,"home, kinds",2.2857,2.1111
+re2 ob,rule: largest deviation first,1.7143,2.1111
+re2 ss,"home, kinds",2.7,1.7778
+re2 ss,rule: largest deviation first,3.7,1.7778
+re2 tt,"home, kinds",18.2273,3.2222
+re2 tt,rule: largest deviation first,6.5455,3.2222
+re3 ob,"home, kinds",1.2222,13.0
+re3 ob,rule: largest deviation first,2.3333,13.0

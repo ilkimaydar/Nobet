@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nobet"
+version = "0.1.0"
+description = "which services an agent on duty has to read when an alarm wakes it, with a miss rate that you choose"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE*", "THIRD_PARTY*"]
+authors = [{name = "Ilkim Aydar"}]
+keywords = ["root cause analysis", "on-call", "microservices", "conformal prediction", "alarms"]
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10"]
+
+[project.optional-dependencies]
+dev = ["matplotlib>=3.7", "pytest>=7", "hypothesis>=6"]
+
+[project.urls]
+Homepage = "https://github.com/ilkimaydar/Nobet"
+Repository = "https://github.com/ilkimaydar/Nobet"
+Demo = "https://huggingface.co/spaces/ilkimaydar/Nobet-demo"
+
+[tool.setuptools]
+packages = ["nobet"]
+
+[tool.setuptools.package-data]
+"nobet" = ["data/*.csv"]

@@ -1,0 +1,473 @@
+system,key,closed_kinds,method,histories,lines,caught,services,kinds,facts,role
+"Online Boutique, RE1",re1_ob,9,own points,20,1.8933,0.88,10.18,24,27,development
+"Online Boutique, RE1",re1_ob,9,equal points,20,2.2433,0.88,10.18,24,27,development
+"Online Boutique, RE1",re1_ob,9,points from elsewhere,20,2.62,0.9133,10.18,24,27,development
+"Online Boutique, RE1",re1_ob,9,rule: largest deviation first,20,3.22,0.9167,10.18,24,27,development
+"Online Boutique, RE1",re1_ob,12,own points,20,2.3375,0.9125,10.06,24,27,development
+"Online Boutique, RE1",re1_ob,12,equal points,20,2.85,0.9417,10.06,24,27,development
+"Online Boutique, RE1",re1_ob,12,points from elsewhere,20,2.8375,0.9167,10.06,24,27,development
+"Online Boutique, RE1",re1_ob,12,rule: largest deviation first,20,3.6583,0.925,10.06,24,27,development
+"Online Boutique, RE1",re1_ob,14,own points,20,2.835,0.955,10.19,24,27,development
+"Online Boutique, RE1",re1_ob,14,equal points,20,3.155,0.945,10.19,24,27,development
+"Online Boutique, RE1",re1_ob,14,points from elsewhere,20,2.84,0.9,10.19,24,27,development
+"Online Boutique, RE1",re1_ob,14,rule: largest deviation first,20,4.165,0.955,10.19,24,27,development
+"Online Boutique, RE1",re1_ob,18,own points,20,2.5333,0.9083,9.92,24,27,development
+"Online Boutique, RE1",re1_ob,18,equal points,20,3.25,0.9333,9.92,24,27,development
+"Online Boutique, RE1",re1_ob,18,points from elsewhere,20,2.9583,0.9417,9.92,24,27,development
+"Online Boutique, RE1",re1_ob,18,rule: largest deviation first,20,4.3083,0.9083,9.92,24,27,development
+"Online Boutique, RE1",re1_ob,19,own points,20,1.03,0.9,9.98,24,27,development
+"Online Boutique, RE1",re1_ob,19,equal points,20,1.88,0.88,9.98,24,27,development
+"Online Boutique, RE1",re1_ob,19,points from elsewhere,20,2.71,0.91,9.98,24,27,development
+"Online Boutique, RE1",re1_ob,19,rule: largest deviation first,20,2.53,0.92,9.98,24,27,development
+"Online Boutique, RE1",re1_ob,20,own points,20,0.9875,0.925,10.1,24,27,development
+"Online Boutique, RE1",re1_ob,20,equal points,20,2.0125,0.95,10.1,24,27,development
+"Online Boutique, RE1",re1_ob,20,points from elsewhere,20,2.5875,0.9,10.1,24,27,development
+"Online Boutique, RE1",re1_ob,20,rule: largest deviation first,20,2.3375,0.9125,10.1,24,27,development
+"Sock Shop, RE1",re1_ss,9,own points,20,1.0722,0.8722,10.32,18,27,development
+"Sock Shop, RE1",re1_ss,9,equal points,20,1.1611,0.9167,10.32,18,27,development
+"Sock Shop, RE1",re1_ss,9,points from elsewhere,20,1.3778,0.8889,10.32,18,27,development
+"Sock Shop, RE1",re1_ss,9,rule: largest deviation first,20,1.8667,0.9111,10.32,18,27,development
+"Sock Shop, RE1",re1_ss,12,own points,20,1.0,0.85,10.38,18,27,development
+"Sock Shop, RE1",re1_ss,12,equal points,20,1.2,0.8917,10.38,18,27,development
+"Sock Shop, RE1",re1_ss,12,points from elsewhere,20,1.45,0.8583,10.38,18,27,development
+"Sock Shop, RE1",re1_ss,12,rule: largest deviation first,20,2.0417,0.95,10.38,18,27,development
+"Sock Shop, RE1",re1_ss,14,own points,20,1.0875,0.9625,10.16,18,27,development
+"Sock Shop, RE1",re1_ss,14,equal points,20,1.1625,0.9375,10.16,18,27,development
+"Sock Shop, RE1",re1_ss,14,points from elsewhere,20,1.7375,0.975,10.16,18,27,development
+"Sock Shop, RE1",re1_ss,14,rule: largest deviation first,20,1.9125,0.975,10.16,18,27,development
+"Train Ticket, RE1",re1_tt,9,own points,20,2.2875,0.8708,50.65,21,27,development
+"Train Ticket, RE1",re1_tt,9,equal points,20,3.9,0.8625,50.65,21,27,development
+"Train Ticket, RE1",re1_tt,9,points from elsewhere,20,3.0875,0.8958,50.65,21,27,development
+"Train Ticket, RE1",re1_tt,9,rule: largest deviation first,20,17.8458,0.9208,50.65,21,27,development
+"Train Ticket, RE1",re1_tt,12,own points,20,2.2111,0.8944,50.98,21,27,development
+"Train Ticket, RE1",re1_tt,12,equal points,20,5.3556,0.9333,50.98,21,27,development
+"Train Ticket, RE1",re1_tt,12,points from elsewhere,20,3.4333,0.9,50.98,21,27,development
+"Train Ticket, RE1",re1_tt,12,rule: largest deviation first,20,18.8667,0.9333,50.98,21,27,development
+"Train Ticket, RE1",re1_tt,14,own points,20,2.4714,0.9286,49.84,21,27,development
+"Train Ticket, RE1",re1_tt,14,equal points,20,5.6286,0.8929,49.84,21,27,development
+"Train Ticket, RE1",re1_tt,14,points from elsewhere,20,3.6286,0.95,49.84,21,27,development
+"Train Ticket, RE1",re1_tt,14,rule: largest deviation first,20,18.0786,0.9071,49.84,21,27,development
+"Train Ticket, RE1",re1_tt,18,own points,20,2.6333,0.9667,50.57,21,27,development
+"Train Ticket, RE1",re1_tt,18,equal points,20,6.75,0.9667,50.57,21,27,development
+"Train Ticket, RE1",re1_tt,18,points from elsewhere,20,3.55,0.9833,50.57,21,27,development
+"Train Ticket, RE1",re1_tt,18,rule: largest deviation first,20,20.2333,0.95,50.57,21,27,development
+"Online Boutique, RE2",re2_ob,9,own points,20,1.7969,0.8875,10.74,25,27,development
+"Online Boutique, RE2",re2_ob,9,equal points,20,1.6344,0.8719,10.74,25,27,development
+"Online Boutique, RE2",re2_ob,9,points from elsewhere,20,1.5219,0.8656,10.74,25,27,development
+"Online Boutique, RE2",re2_ob,9,rule: largest deviation first,20,3.0969,0.9031,10.74,25,27,development
+"Online Boutique, RE2",re2_ob,12,own points,20,1.8846,0.9462,10.76,25,27,development
+"Online Boutique, RE2",re2_ob,12,equal points,20,2.0538,0.9385,10.76,25,27,development
+"Online Boutique, RE2",re2_ob,12,points from elsewhere,20,1.7385,0.9385,10.76,25,27,development
+"Online Boutique, RE2",re2_ob,12,rule: largest deviation first,20,3.1962,0.9308,10.76,25,27,development
+"Online Boutique, RE2",re2_ob,14,own points,20,1.8364,0.9682,10.79,25,27,development
+"Online Boutique, RE2",re2_ob,14,equal points,20,2.1636,0.9682,10.79,25,27,development
+"Online Boutique, RE2",re2_ob,14,points from elsewhere,20,1.8318,0.9364,10.79,25,27,development
+"Online Boutique, RE2",re2_ob,14,rule: largest deviation first,20,3.2364,0.9364,10.79,25,27,development
+"Online Boutique, RE2",re2_ob,18,own points,20,1.7786,0.9643,10.79,25,27,development
+"Online Boutique, RE2",re2_ob,18,equal points,20,2.2,0.9643,10.79,25,27,development
+"Online Boutique, RE2",re2_ob,18,points from elsewhere,20,2.0071,0.9786,10.79,25,27,development
+"Online Boutique, RE2",re2_ob,18,rule: largest deviation first,20,3.5857,0.9357,10.79,25,27,development
+"Online Boutique, RE2",re2_ob,19,own points,20,1.1667,0.925,10.75,25,27,development
+"Online Boutique, RE2",re2_ob,19,equal points,20,1.725,0.9167,10.75,25,27,development
+"Online Boutique, RE2",re2_ob,19,points from elsewhere,20,1.45,0.9583,10.75,25,27,development
+"Online Boutique, RE2",re2_ob,19,rule: largest deviation first,20,2.75,0.9333,10.75,25,27,development
+"Online Boutique, RE2",re2_ob,20,own points,20,1.32,0.92,10.77,25,27,development
+"Online Boutique, RE2",re2_ob,20,equal points,20,1.75,0.92,10.77,25,27,development
+"Online Boutique, RE2",re2_ob,20,points from elsewhere,20,1.46,0.9,10.77,25,27,development
+"Online Boutique, RE2",re2_ob,20,rule: largest deviation first,20,2.65,0.92,10.77,25,27,development
+"Sock Shop, RE2",re2_ss,9,own points,20,1.6808,0.9154,13.73,22,27,development
+"Sock Shop, RE2",re2_ss,9,equal points,20,2.4231,0.8846,13.73,22,27,development
+"Sock Shop, RE2",re2_ss,9,points from elsewhere,20,1.1269,0.95,13.73,22,27,development
+"Sock Shop, RE2",re2_ss,9,rule: largest deviation first,20,4.3885,0.9154,13.73,22,27,development
+"Sock Shop, RE2",re2_ss,12,own points,20,2.0,0.9,13.72,22,27,development
+"Sock Shop, RE2",re2_ss,12,equal points,20,3.325,0.915,13.72,22,27,development
+"Sock Shop, RE2",re2_ss,12,points from elsewhere,20,1.095,0.905,13.72,22,27,development
+"Sock Shop, RE2",re2_ss,12,rule: largest deviation first,20,4.43,0.905,13.72,22,27,development
+"Sock Shop, RE2",re2_ss,14,own points,20,1.675,0.8938,13.79,22,27,development
+"Sock Shop, RE2",re2_ss,14,equal points,20,3.4937,0.9375,13.79,22,27,development
+"Sock Shop, RE2",re2_ss,14,points from elsewhere,20,1.1438,0.925,13.79,22,27,development
+"Sock Shop, RE2",re2_ss,14,rule: largest deviation first,20,4.6188,0.9437,13.79,22,27,development
+"Sock Shop, RE2",re2_ss,18,own points,20,1.7875,0.95,13.69,22,27,development
+"Sock Shop, RE2",re2_ss,18,equal points,20,3.9875,0.9,13.69,22,27,development
+"Sock Shop, RE2",re2_ss,18,points from elsewhere,20,1.175,0.9375,13.69,22,27,development
+"Sock Shop, RE2",re2_ss,18,rule: largest deviation first,20,4.8,0.925,13.69,22,27,development
+"Sock Shop, RE2",re2_ss,19,own points,20,1.3,0.9,13.67,22,27,development
+"Sock Shop, RE2",re2_ss,19,equal points,20,2.5333,0.9,13.67,22,27,development
+"Sock Shop, RE2",re2_ss,19,points from elsewhere,20,1.1,0.9,13.67,22,27,development
+"Sock Shop, RE2",re2_ss,19,rule: largest deviation first,20,4.2167,0.9,13.67,22,27,development
+"Train Ticket, RE2",re2_tt,9,own points,20,5.5139,0.9222,65.4,27,27,development
+"Train Ticket, RE2",re2_tt,9,equal points,20,4.5861,0.9278,65.4,27,27,development
+"Train Ticket, RE2",re2_tt,9,points from elsewhere,20,7.9083,0.8667,65.4,27,27,development
+"Train Ticket, RE2",re2_tt,9,rule: largest deviation first,20,30.525,0.9417,65.4,27,27,development
+"Train Ticket, RE2",re2_tt,12,own points,20,5.86,0.9633,65.37,27,27,development
+"Train Ticket, RE2",re2_tt,12,equal points,20,5.6167,0.9467,65.37,27,27,development
+"Train Ticket, RE2",re2_tt,12,points from elsewhere,20,11.7067,0.94,65.37,27,27,development
+"Train Ticket, RE2",re2_tt,12,rule: largest deviation first,20,38.1967,0.93,65.37,27,27,development
+"Train Ticket, RE2",re2_tt,14,own points,20,4.7038,0.9115,65.4,27,27,development
+"Train Ticket, RE2",re2_tt,14,equal points,20,4.75,0.9231,65.4,27,27,development
+"Train Ticket, RE2",re2_tt,14,points from elsewhere,20,10.1154,0.9269,65.4,27,27,development
+"Train Ticket, RE2",re2_tt,14,rule: largest deviation first,20,30.1692,0.8923,65.4,27,27,development
+"Train Ticket, RE2",re2_tt,18,own points,20,5.6722,0.9167,65.28,27,27,development
+"Train Ticket, RE2",re2_tt,18,equal points,20,5.35,0.9333,65.28,27,27,development
+"Train Ticket, RE2",re2_tt,18,points from elsewhere,20,11.9167,0.9389,65.28,27,27,development
+"Train Ticket, RE2",re2_tt,18,rule: largest deviation first,20,36.15,0.9222,65.28,27,27,development
+"Train Ticket, RE2",re2_tt,19,own points,20,3.1625,0.95,65.42,27,27,development
+"Train Ticket, RE2",re2_tt,19,equal points,20,1.9812,0.9125,65.42,27,27,development
+"Train Ticket, RE2",re2_tt,19,points from elsewhere,20,5.9125,0.8938,65.42,27,27,development
+"Train Ticket, RE2",re2_tt,19,rule: largest deviation first,20,5.8812,0.875,65.42,27,27,development
+"Train Ticket, RE2",re2_tt,20,own points,20,2.55,0.8643,65.41,27,27,development
+"Train Ticket, RE2",re2_tt,20,equal points,20,2.0071,0.8786,65.41,27,27,development
+"Train Ticket, RE2",re2_tt,20,points from elsewhere,20,5.35,0.8786,65.41,27,27,development
+"Train Ticket, RE2",re2_tt,20,rule: largest deviation first,20,6.6429,0.9357,65.41,27,27,development
+"Online Boutique, INESC",inesc_ob,9,own points,20,3.3375,0.9125,9.51,33,27,development
+"Online Boutique, INESC",inesc_ob,9,equal points,20,5.3708,0.9292,9.51,33,27,development
+"Online Boutique, INESC",inesc_ob,9,points from elsewhere,20,2.8667,0.8937,9.51,33,27,development
+"Online Boutique, INESC",inesc_ob,9,rule: largest deviation first,20,6.6417,0.8812,9.51,33,27,development
+"Online Boutique, INESC",inesc_ob,12,own points,20,2.6595,0.8762,9.5,33,27,development
+"Online Boutique, INESC",inesc_ob,12,equal points,20,4.8286,0.8571,9.5,33,27,development
+"Online Boutique, INESC",inesc_ob,12,points from elsewhere,20,3.3048,0.919,9.5,33,27,development
+"Online Boutique, INESC",inesc_ob,12,rule: largest deviation first,20,7.4595,0.9119,9.5,33,27,development
+"Online Boutique, INESC",inesc_ob,14,own points,20,3.3711,0.9421,9.51,33,27,development
+"Online Boutique, INESC",inesc_ob,14,equal points,20,5.8026,0.9658,9.51,33,27,development
+"Online Boutique, INESC",inesc_ob,14,points from elsewhere,20,3.6184,0.9316,9.51,33,27,development
+"Online Boutique, INESC",inesc_ob,14,rule: largest deviation first,20,8.2211,0.95,9.51,33,27,development
+"Online Boutique, INESC",inesc_ob,18,own points,20,3.4267,0.9567,9.52,33,27,development
+"Online Boutique, INESC",inesc_ob,18,equal points,20,5.5733,0.95,9.52,33,27,development
+"Online Boutique, INESC",inesc_ob,18,points from elsewhere,20,3.7233,0.9633,9.52,33,27,development
+"Online Boutique, INESC",inesc_ob,18,rule: largest deviation first,20,8.5333,0.9633,9.52,33,27,development
+"Online Boutique, INESC",inesc_ob,19,own points,20,2.6929,0.9179,9.41,33,27,development
+"Online Boutique, INESC",inesc_ob,19,equal points,20,5.0286,0.9,9.41,33,27,development
+"Online Boutique, INESC",inesc_ob,19,points from elsewhere,20,2.7536,0.875,9.41,33,27,development
+"Online Boutique, INESC",inesc_ob,19,rule: largest deviation first,20,6.8143,0.9071,9.41,33,27,development
+"Online Boutique, INESC",inesc_ob,20,own points,20,2.6115,0.9269,9.42,33,27,development
+"Online Boutique, INESC",inesc_ob,20,equal points,20,5.0385,0.9154,9.42,33,27,development
+"Online Boutique, INESC",inesc_ob,20,points from elsewhere,20,3.2808,0.9346,9.42,33,27,development
+"Online Boutique, INESC",inesc_ob,20,rule: largest deviation first,20,7.2462,0.9192,9.42,33,27,development
+"Online Boutique, INESC",inesc_ob,25,own points,20,2.6063,0.9375,9.59,33,27,development
+"Online Boutique, INESC",inesc_ob,25,equal points,20,5.275,0.9688,9.59,33,27,development
+"Online Boutique, INESC",inesc_ob,25,points from elsewhere,20,3.2625,0.9375,9.59,33,27,development
+"Online Boutique, INESC",inesc_ob,25,rule: largest deviation first,20,7.9313,0.9437,9.59,33,27,development
+"Online Boutique, INESC",inesc_ob,29,own points,20,2.575,0.8875,9.32,33,27,development
+"Online Boutique, INESC",inesc_ob,29,equal points,20,4.9,0.8625,9.32,33,27,development
+"Online Boutique, INESC",inesc_ob,29,points from elsewhere,20,2.825,0.9125,9.32,33,27,development
+"Online Boutique, INESC",inesc_ob,29,rule: largest deviation first,20,7.0,0.9,9.32,33,27,development
+"Online Boutique, INESC",inesc_ob,30,own points,20,2.8167,0.9333,9.47,33,27,development
+"Online Boutique, INESC",inesc_ob,30,equal points,20,5.4167,0.9333,9.47,33,27,development
+"Online Boutique, INESC",inesc_ob,30,points from elsewhere,20,3.0,0.8667,9.47,33,27,development
+"Online Boutique, INESC",inesc_ob,30,rule: largest deviation first,20,6.6667,0.8833,9.47,33,27,development
+"Sock Shop, INESC",inesc_ss,9,own points,20,1.5,0.8367,6.28,24,27,development
+"Sock Shop, INESC",inesc_ss,9,equal points,20,1.9933,0.8333,6.28,24,27,development
+"Sock Shop, INESC",inesc_ss,9,points from elsewhere,20,2.6167,0.8333,6.28,24,27,development
+"Sock Shop, INESC",inesc_ss,9,rule: largest deviation first,20,4.0767,0.8567,6.28,24,27,development
+"Sock Shop, INESC",inesc_ss,12,own points,20,1.5625,0.9083,6.35,24,27,development
+"Sock Shop, INESC",inesc_ss,12,equal points,20,2.4333,0.9417,6.35,24,27,development
+"Sock Shop, INESC",inesc_ss,12,points from elsewhere,20,3.4583,0.9375,6.35,24,27,development
+"Sock Shop, INESC",inesc_ss,12,rule: largest deviation first,20,4.8917,0.925,6.35,24,27,development
+"Sock Shop, INESC",inesc_ss,14,own points,20,1.72,0.95,6.32,24,27,development
+"Sock Shop, INESC",inesc_ss,14,equal points,20,2.485,0.94,6.32,24,27,development
+"Sock Shop, INESC",inesc_ss,14,points from elsewhere,20,3.46,0.95,6.32,24,27,development
+"Sock Shop, INESC",inesc_ss,14,rule: largest deviation first,20,5.335,0.94,6.32,24,27,development
+"Sock Shop, INESC",inesc_ss,18,own points,20,1.5417,0.9417,6.42,24,27,development
+"Sock Shop, INESC",inesc_ss,18,equal points,20,2.7417,0.9417,6.42,24,27,development
+"Sock Shop, INESC",inesc_ss,18,points from elsewhere,20,3.675,0.925,6.42,24,27,development
+"Sock Shop, INESC",inesc_ss,18,rule: largest deviation first,20,5.9083,0.975,6.42,24,27,development
+"Sock Shop, INESC",inesc_ss,19,own points,20,1.02,0.95,6.15,24,27,development
+"Sock Shop, INESC",inesc_ss,19,equal points,20,1.77,0.92,6.15,24,27,development
+"Sock Shop, INESC",inesc_ss,19,points from elsewhere,20,2.4,0.95,6.15,24,27,development
+"Sock Shop, INESC",inesc_ss,19,rule: largest deviation first,20,4.18,0.94,6.15,24,27,development
+"Sock Shop, INESC",inesc_ss,20,own points,20,0.9875,0.875,6.42,24,27,development
+"Sock Shop, INESC",inesc_ss,20,equal points,20,1.7625,0.9,6.42,24,27,development
+"Sock Shop, INESC",inesc_ss,20,points from elsewhere,20,2.65,0.8875,6.42,24,27,development
+"Sock Shop, INESC",inesc_ss,20,rule: largest deviation first,20,4.3875,0.9125,6.42,24,27,development
+Hotel Reservation,ops_hs,9,own points,20,7.025,0.9083,16.36,15,27,development
+Hotel Reservation,ops_hs,9,equal points,20,6.8333,0.9,16.36,15,27,development
+Hotel Reservation,ops_hs,9,points from elsewhere,20,6.1417,0.9,16.36,15,27,development
+Hotel Reservation,ops_hs,9,rule: largest deviation first,20,6.9083,0.95,16.36,15,27,development
+Hotel Reservation,ops_hs,12,own points,20,6.7167,0.9667,16.45,15,27,development
+Hotel Reservation,ops_hs,12,equal points,20,7.65,0.9333,16.45,15,27,development
+Hotel Reservation,ops_hs,12,points from elsewhere,20,6.5167,0.9667,16.45,15,27,development
+Hotel Reservation,ops_hs,12,rule: largest deviation first,20,7.7167,0.9667,16.45,15,27,development
+OpenTelemetry shop,ops_otel-demo,9,own points,20,10.475,0.875,18.54,13,27,development
+OpenTelemetry shop,ops_otel-demo,9,equal points,20,12.6,0.9875,18.54,13,27,development
+OpenTelemetry shop,ops_otel-demo,9,points from elsewhere,20,8.5875,0.9125,18.54,13,27,development
+OpenTelemetry shop,ops_otel-demo,9,rule: largest deviation first,20,12.575,0.8875,18.54,13,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,9,own points,20,11.7963,0.8925,45.67,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,9,equal points,20,24.8512,0.9188,45.67,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,9,points from elsewhere,20,20.7813,0.8913,45.67,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,9,rule: largest deviation first,20,32.4475,0.8938,45.67,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,12,own points,20,16.435,0.925,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,12,equal points,20,28.3562,0.93,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,12,points from elsewhere,20,24.07,0.93,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,12,rule: largest deviation first,20,34.4287,0.925,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,14,own points,20,20.1987,0.9475,45.52,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,14,equal points,20,29.8712,0.9525,45.52,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,14,points from elsewhere,20,29.76,0.9425,45.52,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,14,rule: largest deviation first,20,37.8738,0.9538,45.52,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,18,own points,20,17.015,0.9313,45.61,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,18,equal points,20,31.6987,0.945,45.61,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,18,points from elsewhere,20,26.0775,0.9238,45.61,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,18,rule: largest deviation first,20,36.4175,0.945,45.61,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,19,own points,20,10.0125,0.9113,45.66,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,19,equal points,20,21.7512,0.89,45.66,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,19,points from elsewhere,20,21.2788,0.9,45.66,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,19,rule: largest deviation first,20,34.135,0.9075,45.66,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,20,own points,20,9.0788,0.9,45.66,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,20,equal points,20,26.06,0.9113,45.66,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,20,points from elsewhere,20,21.3075,0.8875,45.66,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,20,rule: largest deviation first,20,33.1237,0.8888,45.66,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,25,own points,20,11.0712,0.9188,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,25,equal points,20,26.7125,0.9238,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,25,points from elsewhere,20,22.9738,0.9025,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,25,rule: largest deviation first,20,34.9,0.94,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,29,own points,20,7.4787,0.8988,45.55,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,29,equal points,20,20.53,0.8963,45.55,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,29,points from elsewhere,20,19.78,0.905,45.55,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,29,rule: largest deviation first,20,32.02,0.8963,45.55,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,30,own points,20,7.7262,0.9013,45.56,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,30,equal points,20,18.3813,0.8738,45.56,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,30,points from elsewhere,20,19.5913,0.8937,45.56,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,30,rule: largest deviation first,20,32.6413,0.8875,45.56,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,40,own points,20,6.5475,0.8863,45.49,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,40,equal points,20,22.68,0.905,45.49,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,40,points from elsewhere,20,23.1475,0.9275,45.49,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,40,rule: largest deviation first,20,31.88,0.9012,45.49,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,50,own points,20,5.8312,0.9137,45.69,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,50,equal points,20,22.8062,0.9212,45.69,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,50,points from elsewhere,20,20.74,0.9062,45.69,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,50,rule: largest deviation first,20,31.9912,0.8987,45.69,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,60,own points,20,4.735,0.9163,45.54,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,60,equal points,20,19.4037,0.8913,45.54,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,60,points from elsewhere,20,20.1875,0.9025,45.54,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,60,rule: largest deviation first,20,31.8588,0.9062,45.54,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,80,own points,20,4.275,0.9163,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,80,equal points,20,19.9862,0.8962,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,80,points from elsewhere,20,20.7538,0.9125,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,80,rule: largest deviation first,20,31.8325,0.9088,45.57,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,100,own points,20,3.6673,0.8769,45.58,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,100,equal points,20,20.9135,0.8865,45.58,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,100,points from elsewhere,20,19.7154,0.8923,45.58,126,27,development
+"Train Ticket, OpenRCA 2.0",ops_ts,100,rule: largest deviation first,20,31.5827,0.8923,45.58,126,27,development
+AIOps 2025,a25,9,own points,20,15.3763,0.9237,21.94,82,27,second test
+AIOps 2025,a25,9,equal points,20,11.455,0.9125,21.94,82,27,second test
+AIOps 2025,a25,9,points from elsewhere,20,11.585,0.915,21.94,82,27,second test
+AIOps 2025,a25,9,rule: largest deviation first,20,13.4313,0.935,21.94,82,27,second test
+AIOps 2025,a25,12,own points,20,14.9875,0.9588,21.94,82,27,second test
+AIOps 2025,a25,12,equal points,20,11.5462,0.9175,21.94,82,27,second test
+AIOps 2025,a25,12,points from elsewhere,20,11.25,0.9175,21.94,82,27,second test
+AIOps 2025,a25,12,rule: largest deviation first,20,12.4575,0.8913,21.94,82,27,second test
+AIOps 2025,a25,14,own points,20,14.7688,0.9425,21.96,82,27,second test
+AIOps 2025,a25,14,equal points,20,12.2925,0.92,21.96,82,27,second test
+AIOps 2025,a25,14,points from elsewhere,20,12.105,0.9325,21.96,82,27,second test
+AIOps 2025,a25,14,rule: largest deviation first,20,13.5575,0.9263,21.96,82,27,second test
+AIOps 2025,a25,18,own points,20,15.0113,0.935,21.91,82,27,second test
+AIOps 2025,a25,18,equal points,20,12.4062,0.9275,21.91,82,27,second test
+AIOps 2025,a25,18,points from elsewhere,20,13.1387,0.9425,21.91,82,27,second test
+AIOps 2025,a25,18,rule: largest deviation first,20,14.5688,0.9488,21.91,82,27,second test
+AIOps 2025,a25,19,own points,20,11.6212,0.9,21.89,82,27,second test
+AIOps 2025,a25,19,equal points,20,9.76,0.885,21.89,82,27,second test
+AIOps 2025,a25,19,points from elsewhere,20,10.2425,0.8837,21.89,82,27,second test
+AIOps 2025,a25,19,rule: largest deviation first,20,11.52,0.8725,21.89,82,27,second test
+AIOps 2025,a25,20,own points,20,12.2313,0.9238,21.96,82,27,second test
+AIOps 2025,a25,20,equal points,20,9.9475,0.8838,21.96,82,27,second test
+AIOps 2025,a25,20,points from elsewhere,20,10.4313,0.8912,21.96,82,27,second test
+AIOps 2025,a25,20,rule: largest deviation first,20,11.87,0.89,21.96,82,27,second test
+AIOps 2025,a25,25,own points,20,13.5162,0.9363,21.92,82,27,second test
+AIOps 2025,a25,25,equal points,20,11.99,0.9325,21.92,82,27,second test
+AIOps 2025,a25,25,points from elsewhere,20,11.4112,0.9275,21.92,82,27,second test
+AIOps 2025,a25,25,rule: largest deviation first,20,13.1038,0.935,21.92,82,27,second test
+AIOps 2025,a25,29,own points,20,11.385,0.8962,21.95,82,27,second test
+AIOps 2025,a25,29,equal points,20,10.5425,0.9288,21.95,82,27,second test
+AIOps 2025,a25,29,points from elsewhere,20,10.8513,0.93,21.95,82,27,second test
+AIOps 2025,a25,29,rule: largest deviation first,20,11.86,0.8975,21.95,82,27,second test
+AIOps 2025,a25,30,own points,20,11.2325,0.9112,21.92,82,27,second test
+AIOps 2025,a25,30,equal points,20,10.7025,0.9187,21.92,82,27,second test
+AIOps 2025,a25,30,points from elsewhere,20,10.7,0.9125,21.92,82,27,second test
+AIOps 2025,a25,30,rule: largest deviation first,20,11.9688,0.9087,21.92,82,27,second test
+AIOps 2025,a25,40,own points,20,10.0212,0.9038,21.97,82,27,second test
+AIOps 2025,a25,40,equal points,20,9.8388,0.8938,21.97,82,27,second test
+AIOps 2025,a25,40,points from elsewhere,20,10.34,0.8938,21.97,82,27,second test
+AIOps 2025,a25,40,rule: largest deviation first,20,11.765,0.8875,21.97,82,27,second test
+AIOps 2025,a25,50,own points,20,10.0797,0.925,21.94,82,27,second test
+AIOps 2025,a25,50,equal points,20,10.1687,0.925,21.94,82,27,second test
+AIOps 2025,a25,50,points from elsewhere,20,10.675,0.9281,21.94,82,27,second test
+AIOps 2025,a25,50,rule: largest deviation first,20,11.9297,0.9125,21.94,82,27,second test
+AIOps 2025,a25,60,own points,20,9.2227,0.8955,22.05,82,27,second test
+AIOps 2025,a25,60,equal points,20,9.8818,0.9273,22.05,82,27,second test
+AIOps 2025,a25,60,points from elsewhere,20,10.4545,0.9341,22.05,82,27,second test
+AIOps 2025,a25,60,rule: largest deviation first,20,11.7932,0.9023,22.05,82,27,second test
+Bank,bank,9,own points,20,7.2296,0.8907,17.64,36,27,second test
+Bank,bank,9,equal points,20,9.9907,0.9204,17.64,36,27,second test
+Bank,bank,9,points from elsewhere,20,7.363,0.887,17.64,36,27,second test
+Bank,bank,9,rule: largest deviation first,20,11.7759,0.9074,17.64,36,27,second test
+Bank,bank,12,own points,20,8.1188,0.9292,17.63,36,27,second test
+Bank,bank,12,equal points,20,9.8667,0.9187,17.63,36,27,second test
+Bank,bank,12,points from elsewhere,20,8.1708,0.9208,17.63,36,27,second test
+Bank,bank,12,rule: largest deviation first,20,13.4146,0.9437,17.63,36,27,second test
+Bank,bank,14,own points,20,9.4477,0.9523,17.64,36,27,second test
+Bank,bank,14,equal points,20,10.3955,0.9364,17.64,36,27,second test
+Bank,bank,14,points from elsewhere,20,9.0727,0.9568,17.64,36,27,second test
+Bank,bank,14,rule: largest deviation first,20,12.6773,0.9273,17.64,36,27,second test
+Bank,bank,18,own points,20,9.2417,0.9611,17.7,36,27,second test
+Bank,bank,18,equal points,20,10.5889,0.9528,17.7,36,27,second test
+Bank,bank,18,points from elsewhere,20,9.1028,0.9528,17.7,36,27,second test
+Bank,bank,18,rule: largest deviation first,20,13.5639,0.9472,17.7,36,27,second test
+Bank,bank,19,own points,20,5.7147,0.9294,17.65,36,27,second test
+Bank,bank,19,equal points,20,9.3471,0.9059,17.65,36,27,second test
+Bank,bank,19,points from elsewhere,20,7.9176,0.9235,17.65,36,27,second test
+Bank,bank,19,rule: largest deviation first,20,11.3676,0.8971,17.65,36,27,second test
+Bank,bank,20,own points,20,5.4406,0.9062,17.63,36,27,second test
+Bank,bank,20,equal points,20,9.5938,0.9031,17.63,36,27,second test
+Bank,bank,20,points from elsewhere,20,7.4844,0.8844,17.63,36,27,second test
+Bank,bank,20,rule: largest deviation first,20,11.4125,0.8875,17.63,36,27,second test
+Bank,bank,25,own points,20,6.3318,0.9409,17.66,36,27,second test
+Bank,bank,25,equal points,20,9.8591,0.9136,17.66,36,27,second test
+Bank,bank,25,points from elsewhere,20,8.25,0.9273,17.66,36,27,second test
+Bank,bank,25,rule: largest deviation first,20,12.3318,0.9364,17.66,36,27,second test
+Bank,bank,29,own points,20,4.8643,0.9143,17.68,36,27,second test
+Bank,bank,29,equal points,20,8.85,0.8571,17.68,36,27,second test
+Bank,bank,29,points from elsewhere,20,7.2214,0.9143,17.68,36,27,second test
+Bank,bank,29,rule: largest deviation first,20,10.9,0.9286,17.68,36,27,second test
+Bank,bank,30,own points,20,4.6417,0.9167,17.65,36,27,second test
+Bank,bank,30,equal points,20,9.5083,0.9083,17.65,36,27,second test
+Bank,bank,30,points from elsewhere,20,7.8667,0.925,17.65,36,27,second test
+Bank,bank,30,rule: largest deviation first,20,10.8,0.825,17.65,36,27,second test
+Telecom,isp,9,own points,20,14.6926,0.9296,16.22,36,27,second test
+Telecom,isp,9,equal points,20,14.7204,0.9259,16.22,36,27,second test
+Telecom,isp,9,points from elsewhere,20,14.6111,0.9148,16.22,36,27,second test
+Telecom,isp,9,rule: largest deviation first,20,14.5093,0.9019,16.22,36,27,second test
+Telecom,isp,12,own points,20,15.2104,0.9458,16.2,36,27,second test
+Telecom,isp,12,equal points,20,15.1042,0.95,16.2,36,27,second test
+Telecom,isp,12,points from elsewhere,20,14.8479,0.9208,16.2,36,27,second test
+Telecom,isp,12,rule: largest deviation first,20,14.9688,0.9396,16.2,36,27,second test
+Telecom,isp,14,own points,20,15.0114,0.9545,16.2,36,27,second test
+Telecom,isp,14,equal points,20,14.8159,0.9227,16.2,36,27,second test
+Telecom,isp,14,points from elsewhere,20,15.225,0.9386,16.2,36,27,second test
+Telecom,isp,14,rule: largest deviation first,20,15.2068,0.9568,16.2,36,27,second test
+Telecom,isp,18,own points,20,14.6778,0.9389,16.24,36,27,second test
+Telecom,isp,18,equal points,20,15.275,0.9556,16.24,36,27,second test
+Telecom,isp,18,points from elsewhere,20,15.4694,0.9417,16.24,36,27,second test
+Telecom,isp,18,rule: largest deviation first,20,15.4528,0.9694,16.24,36,27,second test
+Telecom,isp,19,own points,20,14.3735,0.9118,16.24,36,27,second test
+Telecom,isp,19,equal points,20,14.6,0.9118,16.24,36,27,second test
+Telecom,isp,19,points from elsewhere,20,14.9529,0.9206,16.24,36,27,second test
+Telecom,isp,19,rule: largest deviation first,20,14.3441,0.9029,16.24,36,27,second test
+Telecom,isp,20,own points,20,13.7188,0.9,16.19,36,27,second test
+Telecom,isp,20,equal points,20,14.3938,0.8969,16.19,36,27,second test
+Telecom,isp,20,points from elsewhere,20,14.6719,0.9,16.19,36,27,second test
+Telecom,isp,20,rule: largest deviation first,20,14.6,0.9375,16.19,36,27,second test
+Telecom,isp,25,own points,20,14.1727,0.9273,16.22,36,27,second test
+Telecom,isp,25,equal points,20,14.8182,0.9364,16.22,36,27,second test
+Telecom,isp,25,points from elsewhere,20,14.8955,0.9318,16.22,36,27,second test
+Telecom,isp,25,rule: largest deviation first,20,14.6136,0.9273,16.22,36,27,second test
+Telecom,isp,29,own points,20,13.6714,0.9143,16.31,36,27,second test
+Telecom,isp,29,equal points,20,14.65,0.9286,16.31,36,27,second test
+Telecom,isp,29,points from elsewhere,20,15.1214,0.9286,16.31,36,27,second test
+Telecom,isp,29,rule: largest deviation first,20,14.6357,0.9286,16.31,36,27,second test
+Telecom,isp,30,own points,20,13.875,0.8833,16.17,36,27,second test
+Telecom,isp,30,equal points,20,14.7083,0.9167,16.17,36,27,second test
+Telecom,isp,30,points from elsewhere,20,14.9917,0.9083,16.17,36,27,second test
+Telecom,isp,30,rule: largest deviation first,20,14.4417,0.9,16.17,36,27,second test
+Market 1,market1,9,own points,20,6.125,0.9625,16.74,13,27,second test
+Market 1,market1,9,equal points,20,8.4625,0.9375,16.74,13,27,second test
+Market 1,market1,9,points from elsewhere,20,5.725,0.9375,16.74,13,27,second test
+Market 1,market1,9,rule: largest deviation first,20,14.6,0.9375,16.74,13,27,second test
+Market 2,market2,9,own points,20,6.525,0.925,16.25,17,27,second test
+Market 2,market2,9,equal points,20,10.2812,0.9375,16.25,17,27,second test
+Market 2,market2,9,points from elsewhere,20,6.0187,0.9375,16.25,17,27,second test
+Market 2,market2,9,rule: largest deviation first,20,11.1813,0.9125,16.25,17,27,second test
+Market 2,market2,12,own points,20,6.78,0.96,16.3,17,27,second test
+Market 2,market2,12,equal points,20,12.34,0.96,16.3,17,27,second test
+Market 2,market2,12,points from elsewhere,20,7.91,0.98,16.3,17,27,second test
+Market 2,market2,12,rule: largest deviation first,20,11.26,0.9,16.3,17,27,second test
+Market 2,market2,14,own points,20,5.9,0.9167,16.33,17,27,second test
+Market 2,market2,14,equal points,20,10.2667,0.9167,16.33,17,27,second test
+Market 2,market2,14,points from elsewhere,20,5.9,0.9167,16.33,17,27,second test
+Market 2,market2,14,rule: largest deviation first,20,12.1333,0.9667,16.33,17,27,second test
+AIOps 2026,net26,9,own points,10,39.085,0.875,71.68,110,27,last test
+AIOps 2026,net26,9,equal points,10,40.85,0.885,71.68,110,27,last test
+AIOps 2026,net26,9,points from elsewhere,10,54.6725,0.91,71.68,110,27,last test
+AIOps 2026,net26,9,rule: largest deviation first,10,43.27,0.855,71.68,110,27,last test
+AIOps 2026,net26,12,own points,10,47.4025,0.92,71.69,110,27,last test
+AIOps 2026,net26,12,equal points,10,50.26,0.935,71.69,110,27,last test
+AIOps 2026,net26,12,points from elsewhere,10,57.9375,0.9375,71.69,110,27,last test
+AIOps 2026,net26,12,rule: largest deviation first,10,52.21,0.9175,71.69,110,27,last test
+AIOps 2026,net26,14,own points,10,51.935,0.965,71.68,110,27,last test
+AIOps 2026,net26,14,equal points,10,45.0875,0.9075,71.68,110,27,last test
+AIOps 2026,net26,14,points from elsewhere,10,59.0325,0.9425,71.68,110,27,last test
+AIOps 2026,net26,14,rule: largest deviation first,10,51.835,0.935,71.68,110,27,last test
+AIOps 2026,net26,18,own points,10,44.4325,0.8975,71.65,110,27,last test
+AIOps 2026,net26,18,equal points,10,52.5875,0.95,71.65,110,27,last test
+AIOps 2026,net26,18,points from elsewhere,10,62.7,0.95,71.65,110,27,last test
+AIOps 2026,net26,18,rule: largest deviation first,10,53.935,0.935,71.65,110,27,last test
+AIOps 2026,net26,19,own points,10,32.0525,0.89,71.71,110,27,last test
+AIOps 2026,net26,19,equal points,10,33.2625,0.855,71.71,110,27,last test
+AIOps 2026,net26,19,points from elsewhere,10,53.5775,0.9075,71.71,110,27,last test
+AIOps 2026,net26,19,rule: largest deviation first,10,45.445,0.9175,71.71,110,27,last test
+AIOps 2026,net26,20,own points,10,37.4875,0.9225,71.69,110,27,last test
+AIOps 2026,net26,20,equal points,10,43.525,0.9325,71.69,110,27,last test
+AIOps 2026,net26,20,points from elsewhere,10,50.9775,0.8875,71.69,110,27,last test
+AIOps 2026,net26,20,rule: largest deviation first,10,45.915,0.9125,71.69,110,27,last test
+AIOps 2026,net26,25,own points,10,40.85,0.895,71.63,110,27,last test
+AIOps 2026,net26,25,equal points,10,44.3975,0.8975,71.63,110,27,last test
+AIOps 2026,net26,25,points from elsewhere,10,54.88,0.93,71.63,110,27,last test
+AIOps 2026,net26,25,rule: largest deviation first,10,50.0925,0.9325,71.63,110,27,last test
+AIOps 2026,net26,29,own points,10,37.6125,0.8875,71.71,110,27,last test
+AIOps 2026,net26,29,equal points,10,44.1975,0.9175,71.71,110,27,last test
+AIOps 2026,net26,29,points from elsewhere,10,52.5775,0.8925,71.71,110,27,last test
+AIOps 2026,net26,29,rule: largest deviation first,10,43.3925,0.8925,71.71,110,27,last test
+AIOps 2026,net26,30,own points,10,31.2175,0.8875,71.66,110,27,last test
+AIOps 2026,net26,30,equal points,10,38.2425,0.875,71.66,110,27,last test
+AIOps 2026,net26,30,points from elsewhere,10,54.7,0.915,71.66,110,27,last test
+AIOps 2026,net26,30,rule: largest deviation first,10,40.6825,0.875,71.66,110,27,last test
+AIOps 2026,net26,40,own points,10,29.875,0.8625,71.67,110,27,last test
+AIOps 2026,net26,40,equal points,10,42.585,0.9125,71.67,110,27,last test
+AIOps 2026,net26,40,points from elsewhere,10,50.37,0.885,71.67,110,27,last test
+AIOps 2026,net26,40,rule: largest deviation first,10,46.1925,0.9175,71.67,110,27,last test
+AIOps 2026,net26,50,own points,10,30.09,0.8775,71.71,110,27,last test
+AIOps 2026,net26,50,equal points,10,38.255,0.865,71.71,110,27,last test
+AIOps 2026,net26,50,points from elsewhere,10,53.4525,0.9025,71.71,110,27,last test
+AIOps 2026,net26,50,rule: largest deviation first,10,43.7,0.88,71.71,110,27,last test
+AIOps 2026,net26,60,own points,10,28.595,0.905,71.69,110,27,last test
+AIOps 2026,net26,60,equal points,10,39.2475,0.895,71.69,110,27,last test
+AIOps 2026,net26,60,points from elsewhere,10,50.1975,0.8775,71.69,110,27,last test
+AIOps 2026,net26,60,rule: largest deviation first,10,43.9075,0.91,71.69,110,27,last test
+AIOps 2026,net26,80,own points,10,26.9433,0.9167,71.66,110,27,last test
+AIOps 2026,net26,80,equal points,10,37.1,0.8667,71.66,110,27,last test
+AIOps 2026,net26,80,points from elsewhere,10,51.5233,0.8833,71.66,110,27,last test
+AIOps 2026,net26,80,rule: largest deviation first,10,43.1033,0.8933,71.66,110,27,last test
+AIOps 2026,net26,100,own points,10,24.52,0.96,71.7,110,27,last test
+AIOps 2026,net26,100,equal points,10,40.84,0.96,71.7,110,27,last test
+AIOps 2026,net26,100,points from elsewhere,10,54.01,0.92,71.7,110,27,last test
+AIOps 2026,net26,100,rule: largest deviation first,10,43.68,0.92,71.7,110,27,last test
+RCA100,rca100,9,own points,10,10.0125,0.9187,18.4,25,27,last test
+RCA100,rca100,9,equal points,10,10.9375,0.9125,18.4,25,27,last test
+RCA100,rca100,9,points from elsewhere,10,7.8,0.85,18.4,25,27,last test
+RCA100,rca100,9,rule: largest deviation first,10,13.0625,0.85,18.4,25,27,last test
+RCA100,rca100,12,own points,10,12.1615,0.9385,18.62,25,27,last test
+RCA100,rca100,12,equal points,10,10.7615,0.9,18.62,25,27,last test
+RCA100,rca100,12,points from elsewhere,10,11.3308,0.9462,18.62,25,27,last test
+RCA100,rca100,12,rule: largest deviation first,10,14.4154,0.9077,18.62,25,27,last test
+RCA100,rca100,14,own points,10,12.1364,0.9455,19.0,25,27,last test
+RCA100,rca100,14,equal points,10,11.9727,0.9455,19.0,25,27,last test
+RCA100,rca100,14,points from elsewhere,10,12.1545,0.9364,19.0,25,27,last test
+RCA100,rca100,14,rule: largest deviation first,10,16.3182,0.9545,19.0,25,27,last test
+RCA100,rca100,18,own points,10,10.7714,0.9429,19.03,25,27,last test
+RCA100,rca100,18,equal points,10,12.7571,0.9714,19.03,25,27,last test
+RCA100,rca100,18,points from elsewhere,10,11.3714,0.9,19.03,25,27,last test
+RCA100,rca100,18,rule: largest deviation first,10,16.3714,0.9571,19.03,25,27,last test
+RCA100,rca100,19,own points,10,12.3333,0.9,17.9,25,27,last test
+RCA100,rca100,19,equal points,10,11.1167,0.9333,17.9,25,27,last test
+RCA100,rca100,19,points from elsewhere,10,8.6833,0.8667,17.9,25,27,last test
+RCA100,rca100,19,rule: largest deviation first,10,13.7167,0.9333,17.9,25,27,last test
+RCA100,rca100,20,own points,10,7.92,0.8,18.1,25,27,last test
+RCA100,rca100,20,equal points,10,8.86,0.8,18.1,25,27,last test
+RCA100,rca100,20,points from elsewhere,10,10.08,0.96,18.1,25,27,last test
+RCA100,rca100,20,rule: largest deviation first,10,13.2,0.82,18.1,25,27,last test
+"Sock Shop, 2023",sock23,9,own points,10,3.2333,0.9167,13.83,15,27,last test
+"Sock Shop, 2023",sock23,9,equal points,10,7.1333,0.9333,13.83,15,27,last test
+"Sock Shop, 2023",sock23,9,points from elsewhere,10,2.6,0.8333,13.83,15,27,last test
+"Sock Shop, 2023",sock23,9,rule: largest deviation first,10,5.1667,0.8833,13.83,15,27,last test
+"Sock Shop, 2023",sock23,12,own points,10,2.0,0.8667,14.23,15,27,last test
+"Sock Shop, 2023",sock23,12,equal points,10,6.3333,0.8667,14.23,15,27,last test
+"Sock Shop, 2023",sock23,12,points from elsewhere,10,3.4,0.9333,14.23,15,27,last test
+"Sock Shop, 2023",sock23,12,rule: largest deviation first,10,6.9667,0.9667,14.23,15,27,last test

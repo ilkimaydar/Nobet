@@ -1,0 +1,12 @@
+re2-tt-034-home list (prompts_dev.jsonl of the design step, plan F)
+
+You are the on-call engineer of a train ticket service. It is made of these parts: ts-station-service, ts-voucher-service, ts-ticket-office-mongo, ts-consign-mongo, ts-user-service, ts-preserve-service, ts-admin-order-service, ts-ui-dashboard, ts-food-mongo, ts-ticket-office-service, ts-security-service, ts-admin-route-service, ts-order-other-service, ts-travel-plan-service, ts-admin-travel-service, ts-consign-price-service, ts-route-plan-service, ts-order-service, ts-auth-mongo, ts-train-service, ts-consign-service, ts-travel-service, ts-route-service, ts-config-mongo, ts-route-mongo, ts-food-map-mongo, ts-avatar-service, ts-price-service, ts-user-mongo, ts-assurance-service, ts-contacts-mongo, ts-order-other-mongo, ts-notification-mongo, ts-order-mongo, ts-payment-service, ts-seat-service, ts-travel-mongo, ts-preserve-mongo, ts-food-service, ts-admin-user-service, ts-auth-service, ts-admin-basic-info-service, ts-security-mongo, ts-station-mongo, ts-config-service, ts-cancel-service, ts-travel2-mongo, ts-execute-service, ts-assurance-mongo, ts-verification-code-service, ts-food-map-service, ts-ticketinfo-service, ts-voucher-mysql, ts-consign-price-mongo, ts-inside-payment-mongo, ts-preserve-other-mongo, ts-food-mysql, ts-news-service, ts-notification-service, ts-travel2-service, ts-train-mongo, ts-contacts-service, ts-rebook-service, ts-payment-mongo, ts-inside-payment-service, ts-price-mongo, ts-basic-service, ts-preserve-other-service.
+At 12:00:00 you were paged, because users see slow or failing requests at ts-ui-dashboard.
+Exactly one part is broken and causes this. Parts that depend on it can raise alarms too.
+Alarms (by how many standard deviations each signal is off its normal value):
+- ts-travel-service, since 11:50:13: open sockets 7, disk traffic 4, response time 18
+- ts-route-service, since 11:52:03: response time 304, processor use 48, open sockets 21
+- ts-contacts-service, since 11:52:28: response time 102, processor use 10
+- ts-seat-service, since 11:53:52: response time 19, processor use 5, request rate 4 down, open sockets 5
+
+Which part is broken? Answer with the exact name of one part from the list above and nothing else.

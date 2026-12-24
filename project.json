@@ -1,0 +1,54 @@
+{
+ "name": "Nobet",
+ "package": "nobet",
+ "summary": "which services an agent on duty has to read when an alarm wakes it, with a miss rate that you choose",
+ "version": "0.1.0",
+ "year": 2026,
+ "license": "MIT",
+ "license_texts": "CC-BY-4.0",
+ "authors": [
+  {
+   "family": "Aydar",
+   "given": "Ilkim",
+   "affiliation": "University of the District of Columbia"
+  }
+ ],
+ "keywords": [
+  "root cause analysis",
+  "on-call",
+  "microservices",
+  "conformal prediction",
+  "alarms"
+ ],
+ "python": ">=3.10",
+ "needs": [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.10"
+ ],
+ "dev": [
+  "matplotlib>=3.7",
+  "pytest>=7",
+  "hypothesis>=6"
+ ],
+ "packages": [
+  "nobet"
+ ],
+ "package_data": {
+  "nobet": [
+   "data/*.csv"
+  ]
+ },
+ "notebooks": [
+  "Quickstart",
+  "Benchmarks"
+ ],
+ "addresses": {
+  "github": "https://github.com/ilkimaydar/Nobet",
+  "pypi": "",
+  "arxiv": "",
+  "doi_preprint": "",
+  "doi_software": "",
+  "space": "https://huggingface.co/spaces/ilkimaydar/Nobet-demo"
+ }
+}

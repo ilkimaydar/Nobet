@@ -1,0 +1,11 @@
+key,value,unit,where
+stats.draws,2000,samples,"PLAN_G_method.md of the design step, 7.10: bootstrap over whole kinds"
+dev.forms,400,forms,"PLAN_E_draft.md, section 1: about 120 and about 200 forms; PLAN_G.md, section 1: about 90 more; together about 410, printed as about 400"
+test.close_minutes,20,minutes,"PLAN_G_method.md, 7.8: closed are the incidents with clock + 1200 s before the page"
+setting.new_kinds,40,kinds,"PLAN_G_method.md, 7.8: the first pages of the next 40 kinds are new"
+setting.histories,20,records,"PLAN_G.md, G8, and run_final.py: 20 random histories for every number of closed kinds (DC-48a: 12)"
+data.openrca_release,455,incidents,"card of the data set OpenRCA 2.0 (public release), read by the citation check, 2026-12-24 (U19)"
+data.net26_machines,72,machines,"repository page of AIOps 2026, read by the writing step, 2026-12-24"
+data.systems,20,systems,"twelve of development, five of the second test, three of the last test (PLAN_G.md, section 2)"
+data.last,3,systems,"PLAN_G.md, section 2"
+rivals.rules,16,rules,"PLAN_G_method.md, 7.7, and homelist/rivals.py: 17 fixed rules, one of them the reference"

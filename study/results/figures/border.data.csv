@@ -1,0 +1,217 @@
+system,method,share_hidden,closed_kinds,more_than_half_of_the_page
+"Online Boutique, INESC",nothing learned,0.0874534821903243,32,False
+"Online Boutique, INESC",rule: look-back window,0.1714317359054201,32,True
+"Online Boutique, INESC",rule: window around the question,0.21267752715121135,32,True
+"Online Boutique, INESC",rule: most severe first,0.10576630971367813,32,True
+"Online Boutique, INESC",rule: largest deviation first,0.0945602642971064,32,True
+"Online Boutique, INESC","rule: largest deviation first, capped at 100",0.09520961494645705,32,True
+"Online Boutique, INESC","rule: severity 1 or more, look-back",0.14499316473000684,32,True
+"Online Boutique, INESC","rule: severity 2 or more, look-back",0.09423558897243108,32,True
+"Online Boutique, INESC","rule: severity 3 or more, look-back",0.09684818105870738,32,True
+"Online Boutique, INESC","rule: importance x recency, half-life 15 s",0.15534226981595403,32,True
+"Online Boutique, INESC","rule: importance x recency, half-life 30 s",0.13152072099440518,32,True
+"Online Boutique, INESC","rule: importance x recency, half-life 60 s",0.11502240449608869,32,True
+"Online Boutique, INESC","rule: importance x recency, half-life 120 s",0.0947001341738184,32,True
+"Online Boutique, INESC","rule: importance x recency, half-life 300 s",0.11523442444495076,32,True
+"Online Boutique, INESC",rule: first K services by largest deviation,0.06804511278195488,32,True
+"Online Boutique, INESC",rule: first K services by number of alarms,0.1523929773929774,32,True
+"Online Boutique, INESC",rule: first K services by earliest severe alarm,0.13081567555251766,32,True
+"Sock Shop, INESC",nothing learned,0.0625,23,False
+"Sock Shop, INESC",rule: look-back window,0.24444444444444444,23,True
+"Sock Shop, INESC",rule: window around the question,0.2513888888888889,23,True
+"Sock Shop, INESC",rule: most severe first,0.08333333333333333,23,True
+"Sock Shop, INESC",rule: largest deviation first,0.1125,23,True
+"Sock Shop, INESC","rule: largest deviation first, capped at 100",0.1125,23,True
+"Sock Shop, INESC","rule: severity 1 or more, look-back",0.1597222222222222,23,True
+"Sock Shop, INESC","rule: severity 2 or more, look-back",0.16666666666666666,23,True
+"Sock Shop, INESC","rule: severity 3 or more, look-back",0.14583333333333334,23,True
+"Sock Shop, INESC","rule: importance x recency, half-life 15 s",0.18888888888888888,23,True
+"Sock Shop, INESC","rule: importance x recency, half-life 30 s",0.18055555555555555,23,True
+"Sock Shop, INESC","rule: importance x recency, half-life 60 s",0.18055555555555555,23,True
+"Sock Shop, INESC","rule: importance x recency, half-life 120 s",0.13888888888888887,23,True
+"Sock Shop, INESC","rule: importance x recency, half-life 300 s",0.125,23,True
+"Sock Shop, INESC",rule: first K services by largest deviation,0.12638888888888888,23,True
+"Sock Shop, INESC",rule: first K services by number of alarms,0.0625,23,True
+"Sock Shop, INESC",rule: first K services by earliest severe alarm,0.07083333333333333,23,True
+Hotel Reservation,nothing learned,0.05739057239057239,14,True
+Hotel Reservation,rule: look-back window,0.2386026936026936,14,True
+Hotel Reservation,rule: window around the question,0.3386147186147186,14,True
+Hotel Reservation,rule: most severe first,0.07937229437229437,14,True
+Hotel Reservation,rule: largest deviation first,0.07286195286195286,14,False
+Hotel Reservation,"rule: largest deviation first, capped at 100",0.06952861952861952,14,False
+Hotel Reservation,"rule: severity 1 or more, look-back",0.10984848484848486,14,True
+Hotel Reservation,"rule: severity 2 or more, look-back",0.06952861952861952,14,True
+Hotel Reservation,"rule: severity 3 or more, look-back",0.06952861952861952,14,True
+Hotel Reservation,"rule: importance x recency, half-life 15 s",0.234001924001924,14,True
+Hotel Reservation,"rule: importance x recency, half-life 30 s",0.0935978835978836,14,True
+Hotel Reservation,"rule: importance x recency, half-life 60 s",0.09225108225108226,14,True
+Hotel Reservation,"rule: importance x recency, half-life 120 s",0.07937229437229437,14,True
+Hotel Reservation,"rule: importance x recency, half-life 300 s",0.07937229437229437,14,True
+Hotel Reservation,rule: first K services by largest deviation,0.0823857623857624,14,True
+Hotel Reservation,rule: first K services by number of alarms,0.2245959595959596,14,True
+Hotel Reservation,rule: first K services by earliest severe alarm,0.24538961038961038,14,True
+OpenTelemetry shop,nothing learned,0.0,12,True
+OpenTelemetry shop,rule: look-back window,0.25,12,True
+OpenTelemetry shop,rule: window around the question,0.2692307692307692,12,True
+OpenTelemetry shop,rule: most severe first,0.25,12,True
+OpenTelemetry shop,rule: largest deviation first,0.21153846153846154,12,True
+OpenTelemetry shop,"rule: largest deviation first, capped at 100",0.19230769230769232,12,True
+OpenTelemetry shop,"rule: severity 1 or more, look-back",0.11538461538461539,12,True
+OpenTelemetry shop,"rule: severity 2 or more, look-back",0.11538461538461539,12,True
+OpenTelemetry shop,"rule: severity 3 or more, look-back",0.2692307692307692,12,True
+OpenTelemetry shop,"rule: importance x recency, half-life 15 s",0.3076923076923077,12,True
+OpenTelemetry shop,"rule: importance x recency, half-life 30 s",0.15384615384615385,12,True
+OpenTelemetry shop,"rule: importance x recency, half-life 60 s",0.11538461538461539,12,True
+OpenTelemetry shop,"rule: importance x recency, half-life 120 s",0.11538461538461539,12,True
+OpenTelemetry shop,"rule: importance x recency, half-life 300 s",0.1346153846153846,12,True
+OpenTelemetry shop,rule: first K services by largest deviation,0.28846153846153844,12,True
+OpenTelemetry shop,rule: first K services by number of alarms,0.15384615384615385,12,True
+OpenTelemetry shop,rule: first K services by earliest severe alarm,0.2692307692307692,12,True
+"Train Ticket, OpenRCA",nothing learned,0.11269841269841269,125,True
+"Train Ticket, OpenRCA",rule: look-back window,0.22447089947089946,125,True
+"Train Ticket, OpenRCA",rule: window around the question,0.11750440917107584,125,True
+"Train Ticket, OpenRCA",rule: most severe first,0.2151675485008818,125,True
+"Train Ticket, OpenRCA",rule: largest deviation first,0.2407407407407407,125,True
+"Train Ticket, OpenRCA","rule: largest deviation first, capped at 100",0.2407407407407407,125,True
+"Train Ticket, OpenRCA","rule: severity 1 or more, look-back",0.22076719576719578,125,True
+"Train Ticket, OpenRCA","rule: severity 2 or more, look-back",0.23042328042328042,125,True
+"Train Ticket, OpenRCA","rule: severity 3 or more, look-back",0.28112874779541447,125,True
+"Train Ticket, OpenRCA","rule: importance x recency, half-life 15 s",0.12808641975308643,125,True
+"Train Ticket, OpenRCA","rule: importance x recency, half-life 30 s",0.13690476190476192,125,True
+"Train Ticket, OpenRCA","rule: importance x recency, half-life 60 s",0.15321869488536158,125,True
+"Train Ticket, OpenRCA","rule: importance x recency, half-life 120 s",0.18033509700176367,125,True
+"Train Ticket, OpenRCA","rule: importance x recency, half-life 300 s",0.21913580246913578,125,True
+"Train Ticket, OpenRCA",rule: first K services by largest deviation,0.2407407407407407,125,True
+"Train Ticket, OpenRCA",rule: first K services by number of alarms,0.28095238095238095,125,True
+"Train Ticket, OpenRCA",rule: first K services by earliest severe alarm,0.7242063492063492,125,True
+"Online Boutique, RE1",nothing learned,0.016666666666666666,23,False
+"Online Boutique, RE1",rule: look-back window,0.4618055555555556,23,True
+"Online Boutique, RE1",rule: window around the question,0.40902777777777777,23,True
+"Online Boutique, RE1",rule: most severe first,0.016666666666666666,23,False
+"Online Boutique, RE1",rule: largest deviation first,0.016666666666666666,23,False
+"Online Boutique, RE1","rule: largest deviation first, capped at 100",0.016666666666666666,23,False
+"Online Boutique, RE1","rule: severity 1 or more, look-back",0.2034722222222222,23,True
+"Online Boutique, RE1","rule: severity 2 or more, look-back",0.06319444444444444,23,False
+"Online Boutique, RE1","rule: severity 3 or more, look-back",0.03541666666666667,23,False
+"Online Boutique, RE1","rule: importance x recency, half-life 15 s",0.34652777777777777,23,True
+"Online Boutique, RE1","rule: importance x recency, half-life 30 s",0.3138888888888889,23,True
+"Online Boutique, RE1","rule: importance x recency, half-life 60 s",0.2222222222222222,23,True
+"Online Boutique, RE1","rule: importance x recency, half-life 120 s",0.14097222222222225,23,True
+"Online Boutique, RE1","rule: importance x recency, half-life 300 s",0.04097222222222222,23,False
+"Online Boutique, RE1",rule: first K services by largest deviation,0.016666666666666666,23,False
+"Online Boutique, RE1",rule: first K services by number of alarms,0.12291666666666667,23,True
+"Online Boutique, RE1",rule: first K services by earliest severe alarm,0.06666666666666667,23,True
+"Sock Shop, RE1",nothing learned,0.0,17,False
+"Sock Shop, RE1",rule: look-back window,0.09259259259259259,17,True
+"Sock Shop, RE1",rule: window around the question,0.12222222222222223,17,True
+"Sock Shop, RE1",rule: most severe first,0.0,17,False
+"Sock Shop, RE1",rule: largest deviation first,0.0,17,False
+"Sock Shop, RE1","rule: largest deviation first, capped at 100",0.0,17,False
+"Sock Shop, RE1","rule: severity 1 or more, look-back",0.027777777777777776,17,False
+"Sock Shop, RE1","rule: severity 2 or more, look-back",0.0,17,False
+"Sock Shop, RE1","rule: severity 3 or more, look-back",0.0,17,False
+"Sock Shop, RE1","rule: importance x recency, half-life 15 s",0.05555555555555555,17,False
+"Sock Shop, RE1","rule: importance x recency, half-life 30 s",0.027777777777777776,17,False
+"Sock Shop, RE1","rule: importance x recency, half-life 60 s",0.0,17,False
+"Sock Shop, RE1","rule: importance x recency, half-life 120 s",0.0,17,False
+"Sock Shop, RE1","rule: importance x recency, half-life 300 s",0.0,17,False
+"Sock Shop, RE1",rule: first K services by largest deviation,0.0,17,False
+"Sock Shop, RE1",rule: first K services by number of alarms,0.0,17,False
+"Sock Shop, RE1",rule: first K services by earliest severe alarm,0.06944444444444445,17,True
+"Train Ticket, RE1",nothing learned,0.009523809523809525,20,False
+"Train Ticket, RE1",rule: look-back window,0.05873015873015872,20,False
+"Train Ticket, RE1",rule: window around the question,0.046825396825396826,20,False
+"Train Ticket, RE1",rule: most severe first,0.009523809523809525,20,False
+"Train Ticket, RE1",rule: largest deviation first,0.009523809523809525,20,False
+"Train Ticket, RE1","rule: largest deviation first, capped at 100",0.009523809523809525,20,False
+"Train Ticket, RE1","rule: severity 1 or more, look-back",0.011904761904761904,20,False
+"Train Ticket, RE1","rule: severity 2 or more, look-back",0.0380952380952381,20,False
+"Train Ticket, RE1","rule: severity 3 or more, look-back",0.01904761904761905,20,False
+"Train Ticket, RE1","rule: importance x recency, half-life 15 s",0.037301587301587294,20,False
+"Train Ticket, RE1","rule: importance x recency, half-life 30 s",0.037301587301587294,20,False
+"Train Ticket, RE1","rule: importance x recency, half-life 60 s",0.02142857142857143,20,False
+"Train Ticket, RE1","rule: importance x recency, half-life 120 s",0.02142857142857143,20,False
+"Train Ticket, RE1","rule: importance x recency, half-life 300 s",0.009523809523809525,20,False
+"Train Ticket, RE1",rule: first K services by largest deviation,0.009523809523809525,20,False
+"Train Ticket, RE1",rule: first K services by number of alarms,0.009523809523809525,20,False
+"Train Ticket, RE1",rule: first K services by earliest severe alarm,0.073015873015873,20,True
+"Online Boutique, RE2",nothing learned,0.0,24,False
+"Online Boutique, RE2",rule: look-back window,0.1733333333333333,24,True
+"Online Boutique, RE2",rule: window around the question,0.12666666666666665,24,True
+"Online Boutique, RE2",rule: most severe first,0.0,24,False
+"Online Boutique, RE2",rule: largest deviation first,0.0,24,False
+"Online Boutique, RE2","rule: largest deviation first, capped at 100",0.0,24,False
+"Online Boutique, RE2","rule: severity 1 or more, look-back",0.12666666666666668,24,True
+"Online Boutique, RE2","rule: severity 2 or more, look-back",0.06666666666666667,24,False
+"Online Boutique, RE2","rule: severity 3 or more, look-back",0.013333333333333332,24,False
+"Online Boutique, RE2","rule: importance x recency, half-life 15 s",0.15333333333333332,24,True
+"Online Boutique, RE2","rule: importance x recency, half-life 30 s",0.14,24,True
+"Online Boutique, RE2","rule: importance x recency, half-life 60 s",0.1,24,True
+"Online Boutique, RE2","rule: importance x recency, half-life 120 s",0.1,24,True
+"Online Boutique, RE2","rule: importance x recency, half-life 300 s",0.04,24,False
+"Online Boutique, RE2",rule: first K services by largest deviation,0.0,24,False
+"Online Boutique, RE2",rule: first K services by number of alarms,0.03333333333333333,24,False
+"Online Boutique, RE2",rule: first K services by earliest severe alarm,0.0,24,False
+"Sock Shop, RE2",nothing learned,0.045454545454545456,21,False
+"Sock Shop, RE2",rule: look-back window,0.11363636363636363,21,True
+"Sock Shop, RE2",rule: window around the question,0.09848484848484848,21,True
+"Sock Shop, RE2",rule: most severe first,0.0,21,False
+"Sock Shop, RE2",rule: largest deviation first,0.0,21,False
+"Sock Shop, RE2","rule: largest deviation first, capped at 100",0.0,21,False
+"Sock Shop, RE2","rule: severity 1 or more, look-back",0.0606060606060606,21,True
+"Sock Shop, RE2","rule: severity 2 or more, look-back",0.0,21,False
+"Sock Shop, RE2","rule: severity 3 or more, look-back",0.0606060606060606,21,True
+"Sock Shop, RE2","rule: importance x recency, half-life 15 s",0.08333333333333333,21,True
+"Sock Shop, RE2","rule: importance x recency, half-life 30 s",0.0606060606060606,21,True
+"Sock Shop, RE2","rule: importance x recency, half-life 60 s",0.0606060606060606,21,True
+"Sock Shop, RE2","rule: importance x recency, half-life 120 s",0.0606060606060606,21,True
+"Sock Shop, RE2","rule: importance x recency, half-life 300 s",0.0,21,False
+"Sock Shop, RE2",rule: first K services by largest deviation,0.0,21,False
+"Sock Shop, RE2",rule: first K services by number of alarms,0.0909090909090909,21,True
+"Sock Shop, RE2",rule: first K services by earliest severe alarm,0.0303030303030303,21,False
+"Train Ticket, RE2",nothing learned,0.0,26,False
+"Train Ticket, RE2",rule: look-back window,0.37037037037037035,26,True
+"Train Ticket, RE2",rule: window around the question,0.1111111111111111,26,True
+"Train Ticket, RE2",rule: most severe first,0.037037037037037035,26,False
+"Train Ticket, RE2",rule: largest deviation first,0.037037037037037035,26,False
+"Train Ticket, RE2","rule: largest deviation first, capped at 100",0.037037037037037035,26,False
+"Train Ticket, RE2","rule: severity 1 or more, look-back",0.07407407407407407,26,True
+"Train Ticket, RE2","rule: severity 2 or more, look-back",0.0,26,False
+"Train Ticket, RE2","rule: severity 3 or more, look-back",0.012345679012345678,26,False
+"Train Ticket, RE2","rule: importance x recency, half-life 15 s",0.07407407407407407,26,True
+"Train Ticket, RE2","rule: importance x recency, half-life 30 s",0.07407407407407407,26,True
+"Train Ticket, RE2","rule: importance x recency, half-life 60 s",0.04938271604938271,26,False
+"Train Ticket, RE2","rule: importance x recency, half-life 120 s",0.024691358024691357,26,False
+"Train Ticket, RE2","rule: importance x recency, half-life 300 s",0.04938271604938271,26,False
+"Train Ticket, RE2",rule: first K services by largest deviation,0.037037037037037035,26,False
+"Train Ticket, RE2",rule: first K services by number of alarms,0.1728395061728395,26,True
+"Train Ticket, RE2",rule: first K services by earliest severe alarm,0.037037037037037035,26,False
+"Online Boutique, RE3",nothing learned,0.0,9,False
+"Online Boutique, RE3",rule: look-back window,0.3,9,True
+"Online Boutique, RE3",rule: window around the question,0.3,9,True
+"Online Boutique, RE3",rule: most severe first,0.0,9,False
+"Online Boutique, RE3",rule: largest deviation first,0.0,9,False
+"Online Boutique, RE3","rule: largest deviation first, capped at 100",0.0,9,False
+"Online Boutique, RE3","rule: severity 1 or more, look-back",0.1,9,True
+"Online Boutique, RE3","rule: severity 2 or more, look-back",0.0,9,False
+"Online Boutique, RE3","rule: severity 3 or more, look-back",0.03333333333333333,9,True
+"Online Boutique, RE3","rule: importance x recency, half-life 15 s",0.3,9,True
+"Online Boutique, RE3","rule: importance x recency, half-life 30 s",0.3,9,True
+"Online Boutique, RE3","rule: importance x recency, half-life 60 s",0.14999999999999997,9,True
+"Online Boutique, RE3","rule: importance x recency, half-life 120 s",0.06666666666666667,9,True
+"Online Boutique, RE3","rule: importance x recency, half-life 300 s",0.03333333333333333,9,True
+"Online Boutique, RE3",rule: first K services by largest deviation,0.0,9,False
+"Online Boutique, RE3",rule: first K services by number of alarms,0.0,9,False
+"Online Boutique, RE3",rule: first K services by earliest severe alarm,0.06666666666666667,9,True
+"Online Boutique, INESC",learned at home,0.05909090909090909,32,False
+"Sock Shop, INESC",learned at home,0.041666666666666664,23,False
+Hotel Reservation,learned at home,0.11666666666666667,14,True
+OpenTelemetry shop,learned at home,0.07692307692307693,12,True
+"Train Ticket, OpenRCA",learned at home,0.006613756613756613,125,False
+"Online Boutique, RE1",learned at home,0.008333333333333333,23,False
+"Sock Shop, RE1",learned at home,0.0,17,False
+"Train Ticket, RE1",learned at home,0.009523809523809525,20,False
+"Online Boutique, RE2",learned at home,0.0,24,False
+"Sock Shop, RE2",learned at home,0.0,21,False
+"Train Ticket, RE2",learned at home,0.0,26,False
+"Online Boutique, RE3",learned at home,0.0,9,False

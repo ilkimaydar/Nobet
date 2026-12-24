@@ -1,0 +1,168 @@
+{
+ "machine": "Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13",
+ "made-up data if set": [],
+ "runs": [
+  {
+   "name": "DC-03",
+   "what": "RCAEval: alarms of 735 recordings",
+   "command": "cd src/extraction; PYTHONPATH=.. python3 rcaeval.py OUT",
+   "minutes": 7.1
+  },
+  {
+   "name": "DC-09",
+   "what": "RCAEval: services that stopped",
+   "command": "part of rcaeval.py",
+   "minutes": 1.0
+  },
+  {
+   "name": "DC-12e",
+   "what": "RCAEval: scores of three rankers at the page",
+   "command": "part of rcaeval.py",
+   "minutes": 4.8
+  },
+  {
+   "name": "DC-D03",
+   "what": "OpenRCA 2.0 and INESC TEC: alarms, first half",
+   "command": "cd src/extraction; python3 openrca2_inesc.py --jobs 8 --half dev --minutes 40",
+   "minutes": 14.0
+  },
+  {
+   "name": "DC-07",
+   "what": "the same, second half",
+   "command": "cd src/extraction; python3 openrca2_inesc.py --jobs 8 --half sealed --minutes 75",
+   "minutes": 12.3
+  },
+  {
+   "name": "DC-12r",
+   "what": "the same: scores of three rankers",
+   "command": "cd src/extraction; python3 openrca2_inesc_scores.py ../../data/pages_openrca2_inesc.json --jobs 8 --minutes 85",
+   "minutes": 24.5
+  },
+  {
+   "name": "DC-40a",
+   "what": "second test: alarms of AIOps 2025, Telecom, Market 1 and 2",
+   "command": "cd src/extraction; python3 run.py --jobs 8 --half all --history 300,1200 --sets a25,isp,market1,market2",
+   "minutes": 57.7
+  },
+  {
+   "name": "DC-40b",
+   "what": "second test: alarms of the bank",
+   "command": "cd src/extraction; python3 run.py --jobs 8 --half all --history 300,1200 --sets bank",
+   "minutes": 15.8
+  },
+  {
+   "name": "DC-43",
+   "what": "second test: scores of three rankers",
+   "command": "cd src/extraction; python3 second_test_scores.py ../../data/pages_second_test.json --jobs 8 --half all --sets a25,bank,isp,market1,market2",
+   "minutes": 60.1
+  },
+  {
+   "name": "DC-41",
+   "what": "second test: all hypotheses of plan E on its five systems",
+   "command": "an earlier form of the program, not contained; plan and result are stored",
+   "minutes": 28.0
+  },
+  {
+   "name": "DC-47",
+   "what": "choice of the fixed rule and of the points, all systems",
+   "command": "an earlier form of the program, not contained",
+   "minutes": 9.6
+  },
+  {
+   "name": "DC-48a",
+   "what": "lists by the number of closed kinds, development systems",
+   "command": "an earlier form of the program with the same list",
+   "minutes": 10.6
+  },
+  {
+   "name": "DC-48b",
+   "what": "the same, systems of the second test",
+   "command": "an earlier form of the program with the same list",
+   "minutes": 6.2
+  },
+  {
+   "name": "DC-57c",
+   "what": "final program on the five systems of the second test",
+   "command": "cd src/study; f() { for x in $1; do echo ../../data/alarms/$x.bin; done | paste -sd,; }; s() { for x in $1; do sha256sum ../../data/alarms/$x.bin | cut -c1-64; done | paste -sd,; }; X='a25 bank isp market1 market2'; PYTHONPATH=.. python3 run_final.py --files $(f \"$X\") --shas $(s \"$X\") --raw ../../data/scores/second_test.bin,../../data/scores/a25.bin --parts kind,time,curve,left,noise --jobs $(nproc) --out ../../out/second_test",
+   "minutes": 5.8
+  },
+  {
+   "name": "DC-57d",
+   "what": "final program on RCAEval",
+   "command": "cd src/study; f() { for x in $1; do echo ../../data/alarms/$x.bin; done | paste -sd,; }; s() { for x in $1; do sha256sum ../../data/alarms/$x.bin | cut -c1-64; done | paste -sd,; }; X='rcaeval'; PYTHONPATH=.. python3 run_final.py --files $(f \"$X\") --shas $(s \"$X\") --raw ../../data/scores/development.bin --parts kind,time,curve,left,noise --jobs $(nproc) --out ../../out/rcaeval",
+   "minutes": 4.7
+  },
+  {
+   "name": "DC-57e",
+   "what": "final program on OpenRCA 2.0 and INESC TEC",
+   "command": "cd src/study; f() { for x in $1; do echo ../../data/alarms/$x.bin; done | paste -sd,; }; s() { for x in $1; do sha256sum ../../data/alarms/$x.bin | cut -c1-64; done | paste -sd,; }; X='openrca2_inesc_1 openrca2_inesc_2'; PYTHONPATH=.. python3 run_final.py --files $(f \"$X\") --shas $(s \"$X\") --raw ../../data/scores/development.bin --parts kind,time,curve,left,noise --jobs $(nproc) --out ../../out/openrca2_inesc",
+   "minutes": 21.1
+  },
+  {
+   "name": "DC-58a",
+   "what": "last test: AIOps 2026, first part",
+   "command": "cd src/extraction; python3 scores_too.py --jobs 8 --half all --sets net26p1 --history 300,1200",
+   "minutes": 62.3
+  },
+  {
+   "name": "DC-58b",
+   "what": "last test: AIOps 2026, second part",
+   "command": "cd src/extraction; python3 scores_too.py --jobs 8 --half all --sets net26p2 --history 300,1200",
+   "minutes": 4.0
+  },
+  {
+   "name": "DC-58c",
+   "what": "last test: AIOps 2026, third part",
+   "command": "cd src/extraction; python3 scores_too.py --jobs 8 --half all --sets net26p3 --history 300,1200",
+   "minutes": 10.2
+  },
+  {
+   "name": "DC-58d",
+   "what": "last test: RCA100 and Sock Shop",
+   "command": "cd src/extraction; python3 scores_too.py --jobs 8 --half all --sets sock23,rca100 --history 300,1200",
+   "minutes": 13.0
+  },
+  {
+   "name": "DC-G1",
+   "what": "last test: logistic regression, the rival named beforehand (its command needs the files that the other programs make; see study/README.md)",
+   "command": "cd src/rivals; python3 rivals_g.py ...",
+   "minutes": 17.2
+  },
+  {
+   "name": "DC-G2",
+   "what": "last test: LambdaMART, alone and with our weights (its command needs the files that the other programs make; see study/README.md)",
+   "command": "cd src/rivals; python3 rivals_g.py ...",
+   "minutes": 24.6
+  },
+  {
+   "name": "DC-S5",
+   "what": "learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md)",
+   "command": "cd src/rivals; python3 rivals_g.py ...",
+   "minutes": 31.4
+  },
+  {
+   "name": "last-kind-time",
+   "what": "last test, AIOps 2026: every kind once new, order of time (its command needs the alarm files of AIOps 2026, which src/extraction/scores_too.py makes from the public address)",
+   "command": "cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts kind,time --draws 10 --jobs 1",
+   "minutes": 29.0
+  },
+  {
+   "name": "last-left-noise",
+   "what": "last test, AIOps 2026: causes left out, wrong causes (its command needs the alarm files of AIOps 2026, which src/extraction/scores_too.py makes from the public address)",
+   "command": "cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts left,noise --draws 10 --jobs 1",
+   "minutes": 58.0
+  },
+  {
+   "name": "last-curve",
+   "what": "last test, AIOps 2026: growing records (its command needs the alarm files of AIOps 2026, which src/extraction/scores_too.py makes from the public address)",
+   "command": "cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts curve --draws 10 --jobs 1",
+   "minutes": 115.0
+  },
+  {
+   "name": "last-shops",
+   "what": "last test, RCA100 and Sock Shop 2023: all parts",
+   "command": "cd src/study; f() { for x in $1; do echo ../../data/alarms/$x.bin; done | paste -sd,; }; s() { for x in $1; do sha256sum ../../data/alarms/$x.bin | cut -c1-64; done | paste -sd,; }; X='rca100 sock23'; PYTHONPATH=.. python3 run_final.py --files $(f \"$X\") --shas $(s \"$X\") --raw ../../data/scores/last_test.bin --parts kind,time,curve,left,noise --draws 10 --jobs $(nproc) --out ../../out/last_test",
+   "minutes": 5.0
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+key,system,role,incidents,pages,speaking,kinds,no_alarm,services,at_fault,types
+re1_ob,"Online Boutique, RE1",development,125,86,86,24,0.0,9.88,5,5
+re1_ss,"Sock Shop, RE1",development,125,69,69,18,0.0,9.9,5,5
+re1_tt,"Train Ticket, RE1",development,125,87,87,21,0.0,50.48,5,5
+re2_ob,"Online Boutique, RE2",development,90,59,59,25,0.0,10.95,5,6
+re2_ss,"Sock Shop, RE2",development,90,46,46,22,0.0,13.72,5,6
+re2_tt,"Train Ticket, RE2",development,90,61,61,27,0.0,65.16,5,6
+re3_ob,"Online Boutique, RE3",development,30,26,26,10,0.0,10.73,4,5
+inesc_ob,"Online Boutique, INESC",development,400,270,256,33,5.19,9.57,5,7
+inesc_ss,"Sock Shop, INESC",development,354,96,88,24,8.33,6.39,5,6
+ops_hs,Hotel Reservation,development,136,133,122,15,8.27,16.11,9,5
+ops_otel-demo,OpenTelemetry shop,development,32,26,24,13,7.69,18.58,8,6
+ops_ts,"Train Ticket, OpenRCA 2.0",development,269,228,206,126,9.65,45.26,25,20
+a25,AIOps 2025,second test,355,238,199,82,16.39,21.86,20,18
+bank,Bank,second test,120,70,65,36,7.14,17.66,13,8
+isp,Telecom,second test,132,119,104,36,12.61,16.16,15,5
+market1,Market 1,second test,36,15,15,13,0.0,16.67,11,10
+market2,Market 2,second test,46,20,20,17,0.0,16.3,8,9

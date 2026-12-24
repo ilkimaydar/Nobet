@@ -1,0 +1,7 @@
+key,value,rounding,unit,source
+agent.pages,85,int,pages,results/table_agent.csv
+agent.services_all,21.070588235294117,.0f,services,results/table_agent.csv
+agent.services_list,4.423529411764706,.1f,services,results/table_agent.csv
+agent.text,0.2974761162167482,pct0,fraction,results/table_agent.csv
+agent.table_holds_list,0.9058823529411765,pct0,fraction,results/table_agent.csv
+agent.table_holds_few,0.5764705882352941,pct0,fraction,results/table_agent.csv

@@ -1,0 +1,15 @@
+file,bytes,sha256,what,licence of the source,made by
+alarms/rcaeval.bin,242036,90741e1f275a22f81889a6583c4d0fbaedbee900d5ec40c8f6f0d81661340c6b,"RCAEval, nine recordings","MIT (Hugging Face), CC BY 4.0 (Zenodo)",src/extraction/rcaeval.py
+alarms/openrca2_inesc_1.bin,210652,d42c0e0a66f4b3502c30f22adbb90c6ef2fa931a66d2c5e189ef27a2c4de8185,"OpenRCA 2.0 (ops-lite) and INESC TEC, first half","Apache-2.0 (OpenRCA 2.0, card), CC BY 4.0 (INESC TEC)",src/extraction/openrca2_inesc.py --half dev
+alarms/openrca2_inesc_2.bin,168540,aed8e68f7178b8d09c6789da0d106afbc83a515378ee61baaf5735cdedd71448,"the same, second half","Apache-2.0 (OpenRCA 2.0, card), CC BY 4.0 (INESC TEC)",src/extraction/openrca2_inesc.py --half sealed
+alarms/a25.bin,154468,2306fb8369473d9e284e4f46f0774040fae3cae85e64defa4e4c9677184d4771,AIOps Challenge 2025,CC BY-NC 4.0,src/extraction/run.py --sets a25
+alarms/bank.bin,47924,091c3d4f7606aa6581efc0475e4fcda0342670c185e17926b4843de943a97683,"OpenRCA, Bank",CC BY-NC 4.0,src/extraction/run.py --sets bank
+alarms/isp.bin,30448,dcca0dcbc6f23fa7eaff0bb1b517367873fcf9bd5243593a503df7894b41a597,"DejaVu A, telecom",CC BY 4.0,src/extraction/run.py --sets isp
+alarms/market1.bin,10788,7a44c788db090fa6e8a9ac74c80aae51df77151a61f5a2ce77e157a1d697bc13,"OpenRCA, Market 1",CC BY-NC 4.0,src/extraction/run.py --sets market1
+alarms/market2.bin,13456,0b1acac5baffb7550074c98ea86f83b28050948db08b437219cc291d18a38966,"OpenRCA, Market 2",CC BY-NC 4.0,src/extraction/run.py --sets market2
+scores/development.bin,1111876,e7af4ff383549d2891b59704f921443601c8c4948d184da036ba5b7850f7945c,"scores of BARO, N-Sigma and CIE at the second of every page",as the alarm files,"src/extraction/rcaeval.py, openrca2_inesc_scores.py"
+scores/a25.bin,199984,195470c5dea820bb43133a724f87571d05950ed582c73734eb36401d028e65f3,"scores of BARO, N-Sigma and CIE at the second of every page",as the alarm files,src/extraction/second_test_scores.py
+scores/second_test.bin,150808,c000cbad60615851ef4ecae4ad56fa8aaeb0c197045ff0d9967ce42105ebed16,"scores of BARO, N-Sigma and CIE at the second of every page",as the alarm files,src/extraction/second_test_scores.py
+alarms/rca100.bin,23680,f4d2141e58aed5d8f889d9a04edef756789e096e6dd96cdc4c15995ae013a189,RCA100,"CC BY-NC-SA 4.0 (this file, too, stands under it)",src/extraction/scores_too.py --sets rca100
+alarms/sock23.bin,31484,3296c58e94a5854637ce115b586114c13b8b0731ba1fd3275bf8b26784a26906,Sock Shop of MetricSifter,BSD-3-Clause,src/extraction/scores_too.py --sets sock23
+scores/last_test.bin,78520,c3345a586f5a77d663af545271355e9b94266c3926ea092d0e678a46884548e5,"scores of BARO, N-Sigma and CIE at the second of every page, RCA100 and Sock Shop",as the alarm files,src/extraction/scores_too.py --sets rca100 and sock23

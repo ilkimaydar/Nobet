@@ -1,0 +1,429 @@
+system,key,incidents_of_the_kind,caught
+"Online Boutique, INESC",inesc_ob,5,1
+"Online Boutique, INESC",inesc_ob,5,1
+"Online Boutique, INESC",inesc_ob,3,1
+"Online Boutique, INESC",inesc_ob,6,1
+"Online Boutique, INESC",inesc_ob,3,1
+"Online Boutique, INESC",inesc_ob,3,1
+"Online Boutique, INESC",inesc_ob,5,0
+"Online Boutique, INESC",inesc_ob,7,1
+"Online Boutique, INESC",inesc_ob,4,1
+"Online Boutique, INESC",inesc_ob,20,1
+"Online Boutique, INESC",inesc_ob,7,1
+"Online Boutique, INESC",inesc_ob,20,1
+"Online Boutique, INESC",inesc_ob,8,1
+"Online Boutique, INESC",inesc_ob,3,1
+"Online Boutique, INESC",inesc_ob,2,1
+"Online Boutique, INESC",inesc_ob,4,0
+"Online Boutique, INESC",inesc_ob,10,1
+"Online Boutique, INESC",inesc_ob,10,0
+"Online Boutique, INESC",inesc_ob,10,1
+"Online Boutique, INESC",inesc_ob,9,0
+"Online Boutique, INESC",inesc_ob,2,0
+"Online Boutique, INESC",inesc_ob,4,1
+"Online Boutique, INESC",inesc_ob,19,1
+"Online Boutique, INESC",inesc_ob,14,1
+"Sock Shop, INESC",inesc_ss,3,1
+"Sock Shop, INESC",inesc_ss,2,1
+"Sock Shop, INESC",inesc_ss,6,1
+"Sock Shop, INESC",inesc_ss,1,1
+"Sock Shop, INESC",inesc_ss,1,1
+"Sock Shop, INESC",inesc_ss,2,1
+"Sock Shop, INESC",inesc_ss,12,1
+"Sock Shop, INESC",inesc_ss,1,1
+"Sock Shop, INESC",inesc_ss,1,1
+"Sock Shop, INESC",inesc_ss,1,1
+"Sock Shop, INESC",inesc_ss,1,1
+"Sock Shop, INESC",inesc_ss,3,1
+"Sock Shop, INESC",inesc_ss,8,1
+"Sock Shop, INESC",inesc_ss,11,1
+"Sock Shop, INESC",inesc_ss,5,1
+Hotel Reservation,ops_hs,1,1
+Hotel Reservation,ops_hs,1,1
+Hotel Reservation,ops_hs,9,0
+Hotel Reservation,ops_hs,3,0
+Hotel Reservation,ops_hs,3,1
+Hotel Reservation,ops_hs,1,1
+OpenTelemetry shop,ops_otel-demo,1,1
+OpenTelemetry shop,ops_otel-demo,2,1
+OpenTelemetry shop,ops_otel-demo,1,1
+OpenTelemetry shop,ops_otel-demo,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,4,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,0
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,0
+"Train Ticket, OpenRCA 2.0",ops_ts,1,0
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,0
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,5,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,0
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,0
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,3,0
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,0
+"Train Ticket, OpenRCA 2.0",ops_ts,1,0
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,1
+"Train Ticket, OpenRCA 2.0",ops_ts,2,1
+"Train Ticket, OpenRCA 2.0",ops_ts,1,0
+"Train Ticket, OpenRCA 2.0",ops_ts,1,0
+"Train Ticket, OpenRCA 2.0",ops_ts,3,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,3,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,4,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,3,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,3,1
+AIOps 2025,a25,7,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,3,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,6,1
+AIOps 2025,a25,3,1
+AIOps 2025,a25,3,1
+AIOps 2025,a25,6,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,2,0
+AIOps 2025,a25,2,0
+AIOps 2025,a25,1,1
+AIOps 2025,a25,2,0
+AIOps 2025,a25,1,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,1,0
+AIOps 2025,a25,1,0
+AIOps 2025,a25,1,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,4,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,15,1
+AIOps 2025,a25,13,1
+AIOps 2025,a25,6,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,4,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,2,0
+AIOps 2025,a25,1,1
+AIOps 2025,a25,2,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,3,1
+AIOps 2025,a25,1,0
+AIOps 2025,a25,1,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,3,0
+AIOps 2025,a25,1,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,1,1
+AIOps 2025,a25,1,0
+Bank,bank,1,1
+Bank,bank,1,1
+Bank,bank,1,1
+Bank,bank,2,1
+Bank,bank,3,1
+Bank,bank,1,1
+Bank,bank,3,1
+Bank,bank,3,1
+Bank,bank,3,1
+Bank,bank,3,1
+Bank,bank,3,1
+Bank,bank,2,1
+Bank,bank,2,1
+Bank,bank,1,1
+Bank,bank,2,1
+Bank,bank,2,1
+Bank,bank,2,1
+Bank,bank,1,1
+Bank,bank,2,1
+Bank,bank,1,1
+Bank,bank,1,1
+Bank,bank,1,1
+Bank,bank,2,0
+Bank,bank,1,1
+Bank,bank,2,1
+Bank,bank,1,1
+Bank,bank,1,1
+Telecom,isp,5,1
+Telecom,isp,7,1
+Telecom,isp,1,1
+Telecom,isp,4,1
+Telecom,isp,6,1
+Telecom,isp,4,0
+Telecom,isp,4,1
+Telecom,isp,6,1
+Telecom,isp,3,1
+Telecom,isp,1,1
+Telecom,isp,1,1
+Telecom,isp,4,1
+Telecom,isp,1,1
+Telecom,isp,2,0
+Telecom,isp,2,1
+Telecom,isp,4,1
+Telecom,isp,1,1
+Telecom,isp,3,1
+Telecom,isp,1,1
+Telecom,isp,4,1
+Telecom,isp,1,1
+Telecom,isp,1,1
+Telecom,isp,4,1
+Telecom,isp,1,1
+Telecom,isp,1,0
+Telecom,isp,1,1
+Telecom,isp,1,1
+Market 1,market1,1,1
+Market 1,market1,1,1
+Market 1,market1,1,1
+Market 1,market1,1,1
+Market 2,market2,2,1
+Market 2,market2,1,1
+Market 2,market2,1,1
+Market 2,market2,1,1
+Market 2,market2,1,1
+Market 2,market2,1,1
+Market 2,market2,1,1
+Market 2,market2,1,1
+AIOps 2026,net26,3,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,14,1
+AIOps 2026,net26,5,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,9,1
+AIOps 2026,net26,9,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,2,0
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,8,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,0
+AIOps 2026,net26,2,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,0
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,5,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,0
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,0
+AIOps 2026,net26,3,1
+AIOps 2026,net26,3,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,3,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,0
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,3,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,5,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,2,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,1
+AIOps 2026,net26,1,0
+AIOps 2026,net26,1,0
+RCA100,rca100,1,1
+RCA100,rca100,4,1
+RCA100,rca100,2,1
+RCA100,rca100,1,1
+RCA100,rca100,1,0
+RCA100,rca100,2,1
+RCA100,rca100,1,1
+RCA100,rca100,2,1
+RCA100,rca100,1,1
+RCA100,rca100,2,1
+RCA100,rca100,1,1
+RCA100,rca100,3,1
+RCA100,rca100,1,1
+RCA100,rca100,1,1
+RCA100,rca100,1,1
+RCA100,rca100,1,0
+"Sock Shop, 2023",sock23,5,1
+"Sock Shop, 2023",sock23,5,1
+"Sock Shop, 2023",sock23,5,1
+"Sock Shop, 2023",sock23,5,1
+"Sock Shop, 2023",sock23,5,1
+"Sock Shop, 2023",sock23,3,1

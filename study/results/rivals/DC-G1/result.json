@@ -1,0 +1,9 @@
+{
+ "minutes": 17.1,
+ "folds": 5,
+ "pages": 60,
+ "rivals": "logistic regression|27;points|27;points|18;nearest past services|27;fixed scores|18",
+ "files": {
+  "first_new.npz": "264a9bf060ae7869df91e76836f5f3e766036d5c874d566ac32e61b70b91affc"
+ }
+}

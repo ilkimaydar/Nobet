@@ -1,0 +1,119 @@
+system,key,closed_kinds,histories,hidden_ours,hidden_rule
+"Online Boutique, RE1",re1_ob,9,20,0.0389,0.0389
+"Online Boutique, RE1",re1_ob,12,20,0.0417,0.0417
+"Online Boutique, RE1",re1_ob,14,20,0.0464,0.0464
+"Online Boutique, RE1",re1_ob,18,20,0.0389,0.0389
+"Online Boutique, RE1",re1_ob,19,20,0.0447,0.0447
+"Online Boutique, RE1",re1_ob,20,20,0.0425,0.0425
+"Sock Shop, RE1",re1_ss,9,20,0.0,0.0
+"Sock Shop, RE1",re1_ss,12,20,0.0,0.0
+"Sock Shop, RE1",re1_ss,14,20,0.0,0.0
+"Train Ticket, RE1",re1_tt,9,20,0.0,0.0
+"Train Ticket, RE1",re1_tt,12,20,0.0,0.0
+"Train Ticket, RE1",re1_tt,14,20,0.0,0.0
+"Train Ticket, RE1",re1_tt,18,20,0.0,0.0
+"Online Boutique, RE2",re2_ob,9,20,0.0,0.0
+"Online Boutique, RE2",re2_ob,12,20,0.0,0.0
+"Online Boutique, RE2",re2_ob,14,20,0.0,0.0
+"Online Boutique, RE2",re2_ob,18,20,0.0,0.0
+"Online Boutique, RE2",re2_ob,19,20,0.0,0.0
+"Online Boutique, RE2",re2_ob,20,20,0.0,0.0
+"Sock Shop, RE2",re2_ss,9,20,0.0111,0.0
+"Sock Shop, RE2",re2_ss,12,20,0.0083,0.0
+"Sock Shop, RE2",re2_ss,14,20,0.0036,0.0
+"Sock Shop, RE2",re2_ss,18,20,0.0056,0.0
+"Sock Shop, RE2",re2_ss,19,20,0.0,0.0
+"Train Ticket, RE2",re2_tt,9,20,0.0111,0.05
+"Train Ticket, RE2",re2_tt,12,20,0.0,0.05
+"Train Ticket, RE2",re2_tt,14,20,0.0,0.0321
+"Train Ticket, RE2",re2_tt,18,20,0.0083,0.0306
+"Train Ticket, RE2",re2_tt,19,20,0.0079,0.0368
+"Train Ticket, RE2",re2_tt,20,20,0.0,0.0375
+"Online Boutique, INESC",inesc_ob,9,20,0.1167,0.05
+"Online Boutique, INESC",inesc_ob,12,20,0.0583,0.0458
+"Online Boutique, INESC",inesc_ob,14,20,0.0929,0.0643
+"Online Boutique, INESC",inesc_ob,18,20,0.1167,0.0722
+"Online Boutique, INESC",inesc_ob,19,20,0.0895,0.0579
+"Online Boutique, INESC",inesc_ob,20,20,0.09,0.065
+"Online Boutique, INESC",inesc_ob,25,20,0.104,0.062
+"Online Boutique, INESC",inesc_ob,29,20,0.0897,0.0638
+"Online Boutique, INESC",inesc_ob,30,20,0.0967,0.0633
+"Sock Shop, INESC",inesc_ss,9,20,0.0222,0.1056
+"Sock Shop, INESC",inesc_ss,12,20,0.0125,0.1167
+"Sock Shop, INESC",inesc_ss,14,20,0.0179,0.1214
+"Sock Shop, INESC",inesc_ss,18,20,0.0056,0.125
+"Sock Shop, INESC",inesc_ss,19,20,0.0079,0.1368
+"Sock Shop, INESC",inesc_ss,20,20,0.0,0.1225
+Hotel Reservation,ops_hs,9,20,0.0278,0.0556
+Hotel Reservation,ops_hs,12,20,0.0208,0.0625
+OpenTelemetry shop,ops_otel-demo,9,20,0.0889,0.2778
+"Train Ticket, OpenRCA 2.0",ops_ts,9,20,0.05,0.2889
+"Train Ticket, OpenRCA 2.0",ops_ts,12,20,0.05,0.2458
+"Train Ticket, OpenRCA 2.0",ops_ts,14,20,0.0679,0.3071
+"Train Ticket, OpenRCA 2.0",ops_ts,18,20,0.05,0.2778
+"Train Ticket, OpenRCA 2.0",ops_ts,19,20,0.0447,0.2895
+"Train Ticket, OpenRCA 2.0",ops_ts,20,20,0.0525,0.25
+"Train Ticket, OpenRCA 2.0",ops_ts,25,20,0.044,0.276
+"Train Ticket, OpenRCA 2.0",ops_ts,29,20,0.0483,0.25
+"Train Ticket, OpenRCA 2.0",ops_ts,30,20,0.0583,0.2567
+"Train Ticket, OpenRCA 2.0",ops_ts,40,20,0.045,0.2688
+"Train Ticket, OpenRCA 2.0",ops_ts,50,20,0.038,0.27
+"Train Ticket, OpenRCA 2.0",ops_ts,60,20,0.0283,0.2633
+"Train Ticket, OpenRCA 2.0",ops_ts,80,20,0.0156,0.2712
+"Train Ticket, OpenRCA 2.0",ops_ts,100,20,0.016,0.2685
+AIOps 2025,a25,9,20,0.1333,0.1389
+AIOps 2025,a25,12,20,0.1125,0.15
+AIOps 2025,a25,14,20,0.0964,0.1464
+AIOps 2025,a25,18,20,0.0694,0.1083
+AIOps 2025,a25,19,20,0.0974,0.1289
+AIOps 2025,a25,20,20,0.0825,0.145
+AIOps 2025,a25,25,20,0.1,0.156
+AIOps 2025,a25,29,20,0.0879,0.1362
+AIOps 2025,a25,30,20,0.0783,0.1417
+AIOps 2025,a25,40,20,0.08,0.1287
+AIOps 2025,a25,50,20,0.071,0.132
+AIOps 2025,a25,60,20,0.0733,0.1417
+Bank,bank,9,20,0.0556,0.2
+Bank,bank,12,20,0.0667,0.225
+Bank,bank,14,20,0.075,0.1893
+Bank,bank,18,20,0.0361,0.2167
+Bank,bank,19,20,0.0605,0.2
+Bank,bank,20,20,0.045,0.175
+Bank,bank,25,20,0.042,0.206
+Bank,bank,29,20,0.0276,0.2034
+Bank,bank,30,20,0.0367,0.1833
+Telecom,isp,9,20,0.4833,0.4611
+Telecom,isp,12,20,0.4208,0.4042
+Telecom,isp,14,20,0.3929,0.4071
+Telecom,isp,18,20,0.3583,0.425
+Telecom,isp,19,20,0.3895,0.4447
+Telecom,isp,20,20,0.3125,0.4075
+Telecom,isp,25,20,0.35,0.43
+Telecom,isp,29,20,0.3448,0.431
+Telecom,isp,30,20,0.345,0.4217
+Market 1,market1,9,20,0.0111,0.0889
+Market 2,market2,9,20,0.0333,0.2
+Market 2,market2,12,20,0.025,0.1875
+Market 2,market2,14,20,0.0071,0.1821
+AIOps 2026,net26,9,10,0.1,0.1556
+AIOps 2026,net26,12,10,0.0917,0.1583
+AIOps 2026,net26,14,10,0.0714,0.0857
+AIOps 2026,net26,18,10,0.0667,0.1222
+AIOps 2026,net26,19,10,0.0579,0.1105
+AIOps 2026,net26,20,10,0.085,0.12
+AIOps 2026,net26,25,10,0.084,0.144
+AIOps 2026,net26,29,10,0.0828,0.1172
+AIOps 2026,net26,30,10,0.0567,0.1033
+AIOps 2026,net26,40,10,0.0775,0.14
+AIOps 2026,net26,50,10,0.08,0.134
+AIOps 2026,net26,60,10,0.075,0.135
+AIOps 2026,net26,80,10,0.0688,0.1212
+AIOps 2026,net26,100,10,0.065,0.13
+RCA100,rca100,9,10,0.0556,0.1111
+RCA100,rca100,12,10,0.1833,0.1
+RCA100,rca100,14,10,0.1143,0.1214
+RCA100,rca100,18,10,0.1278,0.1278
+RCA100,rca100,19,10,0.1368,0.1316
+RCA100,rca100,20,10,0.105,0.09
+"Sock Shop, 2023",sock23,9,10,0.0,0.0
+"Sock Shop, 2023",sock23,12,10,0.0,0.0

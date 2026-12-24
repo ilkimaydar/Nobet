@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Nobet, please cite the software. A manuscript that describes the method is in preparation."
+title: "Nobet: which services an agent on duty has to read when an alarm wakes it, with a miss rate that you choose"
+type: software
+version: "0.1.0"
+license: MIT
+authors:
+  - family-names: "Aydar"
+    given-names: "Ilkim"
+    affiliation: "University of the District of Columbia"
+repository-code: "https://github.com/ilkimaydar/Nobet"

@@ -1,0 +1,16 @@
+system,key,left_out,ratio,caught,caught_control,pages
+AIOps 2025,a25,service,1.0316,0.8537,0.9146,82
+AIOps 2025,a25,type,0.9982,0.878,0.9146,82
+Bank,bank,service,1.0465,0.9167,0.9167,36
+Bank,bank,type,1.0179,0.8889,0.9074,36
+Telecom,isp,service,0.9921,0.9167,0.9259,36
+Telecom,isp,type,1.0392,0.8889,0.8704,36
+Market 1,market1,service,1.0127,0.9231,0.9231,13
+Market 1,market1,type,0.9957,0.9231,0.9231,13
+Market 2,market2,service,1.1593,0.9412,0.9412,17
+Market 2,market2,type,0.8223,0.9412,0.9412,17
+AIOps 2026,net26,service,1.0077,0.9091,0.9091,110
+AIOps 2026,net26,type,1.0814,0.9182,0.903,110
+RCA100,rca100,service,1.1869,0.88,0.9067,25
+RCA100,rca100,type,1.0358,0.92,0.9067,25
+"Sock Shop, 2023",sock23,service,0.9231,0.8667,0.9556,15

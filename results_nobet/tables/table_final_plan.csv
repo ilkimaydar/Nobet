@@ -1,0 +1,14 @@
+part,nr,statement,limit,result,holds
+main,a,"Lines divided by those of the best fixed rule, nine closed kinds","below 1, upper end below 1",open,open
+main,b,The same with all other kinds closed,"at most 0.75, upper end below 0.90",open,open
+others,1,First incidents of new kinds caught in the order of time,not below 0.90 in a one-sided test at 0.05,open,open
+others,2,"Next incident caught in the order of time, both lists",upper end at least 0.90,open,open
+others,3,"Lines divided by those with nothing learned, at twenty kinds and at all",at most 0.90 in both,open,open
+others,4,Lines divided by those of the score learned elsewhere,at most 0.90,open,open
+others,5,Lines of the best other learner divided by ours,at least 0.90,open,open
+others,6,Lines divided by those of the best rule in hindsight,below 1,open,open
+others,7,Statement (b) on the four other systems,"mean at most 0.85, below 1 on three or more",open,open
+others,8,"Service left out of the record: lines against a record of equal size, and share caught","at most 1.15 times, at least 0.85",open,open
+others,9,"Share caught, kinds with one or two incidents against kinds with more",less than 0.10 apart,open,open
+others,10,"Hidden kinds and allowance tell whether over half of the page is read, all five systems",right in 85% of the cases or more,open,open
+others,11,The number of closed kinds after Eq. (7) tells the same along the curves,right in 80% of the cases or more,open,open

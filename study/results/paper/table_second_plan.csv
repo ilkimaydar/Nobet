@@ -1,0 +1,14 @@
+part,nr,statement,limit,result,holds
+primary,a,"Lines divided by those of the fixed rule, nine closed kinds","below 1, upper end below 1","1.22 [1.20, 1.25]",no
+primary,b,The same with all other kinds closed,"at most 0.75, upper end below 0.90","0.88 [0.85, 0.91]",no
+secondary,1,First incidents of new kinds caught in the order of time,not below 0.90 by an exact test,67 of 73,yes
+secondary,2,"All incidents caught in the order of time, both lists",upper end at least 0.90,"0.93 [0.89, 0.97]",yes
+secondary,3,Lines divided by those of the start without learning,at most 0.90 with twenty and with all kinds,1.17 and 0.97,no
+secondary,4,Lines divided by those of weights learned elsewhere,at most 0.90,"0.95 [0.92, 0.98]",no
+secondary,5,"Lines of the best rival that learns from the same incidents, divided by ours",at least 0.90,"0.898 [0.869, 0.927]",no
+secondary,6,Lines divided by those of the best rule in hindsight,below 1,"0.96 [0.92, 1.00]",yes
+secondary,7,"Statement (b), geometric mean of the four other systems","at most 0.85, and below 1 in three","0.89, and in 3",no
+secondary,8,Lines and share caught if the service has no closed incident,"at most 1.15 times, at least 0.85","1.03 times, 0.87",yes
+secondary,9,"Share caught, rare against frequent kinds",less than 0.10 apart,0.89 and 0.97,yes
+secondary,10,Hidden causes tell long lists from short ones,in 0.85 of the cases,0.87,yes
+secondary,11,The number of closed kinds tells when lists get short,in 0.80 of the cases,0.92,yes

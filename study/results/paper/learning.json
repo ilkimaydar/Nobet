@@ -1,0 +1,7 @@
+{
+ "pages": 1180,
+ "lines": 30911,
+ "points_sha256": "bf7997199bbbfa486b42fb6b7db135a7eb53a9de0f6505ebf0187415a3d7d189",
+ "incidents": 735,
+ "incidents_source": "RCAEval: 375 + 270 + 90 cases, DATASETS_DC.md section 3"
+}

@@ -1,0 +1,16 @@
+part,method,f1,f2,f3,f4,f5,ratio,caught
+ours,"Our list, learned at home",open,open,open,open,open,open,open
+learners,"Random forest, learned at home",open,open,open,open,open,open,open
+learners,"LambdaRank, learned at home",open,open,open,open,open,open,open
+learners,Nothing learned,open,open,open,open,open,open,open
+learners,Learned elsewhere,open,open,open,open,open,open,open
+rules,Best fixed rule,open,open,open,open,open,open,open
+rules,Best rule in hindsight,open,open,open,open,open,open,open
+rules,Fixed number of services,open,open,open,open,open,open,open
+rules,Most severe first,open,open,open,open,open,open,open
+rules,Look-back window,open,open,open,open,open,open,open
+rankers,BARO,open,open,open,open,open,open,open
+rankers,CIE,open,open,open,open,open,open,open
+rankers,Fusion of Veyltrace,open,open,open,open,open,open,open
+prior,"Failed before, alarms not read",open,open,open,open,open,open,open
+prior,Similar incidents vote,open,open,open,open,open,open,open

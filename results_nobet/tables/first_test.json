@@ -1,0 +1,341 @@
+{
+ "source_sha256": {
+  "records.csv": "5dda509603a4783181e24f9b5071cd96f34ed5d1dc7a2b141d689cc11491db33",
+  "sets.csv": "b9d109f95bbd15f06acded99346ba20165aaa2a7d3584986a10f99b17858d111",
+  "hypotheses2.json": "55284146cd0a512f13a4b402171e3cc361a7e22ddec9c93b8ec0e3cbc31ce2d1"
+ },
+ "hypotheses": {
+  "systems": [
+   "inesc ob",
+   "inesc ss",
+   "ops hs",
+   "ops otel-demo",
+   "ops ts"
+  ],
+  "H1": {
+   "value": 0.8906009244992296,
+   "low": 0.857826569772781,
+   "high": 0.9189652804482777,
+   "n": 649,
+   "exact": [
+    0.8640161247916681,
+    0.9135645450110242
+   ],
+   "each": {
+    "inesc ob": [
+     0.891,
+     247
+    ],
+    "inesc ss": [
+     0.962,
+     78
+    ],
+    "ops hs": [
+     0.823,
+     113
+    ],
+    "ops otel-demo": [
+     0.786,
+     14
+    ],
+    "ops ts": [
+     0.909,
+     197
+    ]
+   },
+   "holds": true
+  },
+  "H1 with kinds as units": {
+   "value": 0.9403453689167975,
+   "low": 0.9192096004932631,
+   "high": 0.959529527994958,
+   "n": 637,
+   "exact": [
+    0.9190357337466784,
+    0.9574426842321145
+   ],
+   "each": {
+    "inesc ob": [
+     0.939,
+     246
+    ],
+    "inesc ss": [
+     1.0,
+     76
+    ],
+    "ops hs": [
+     0.925,
+     107
+    ],
+    "ops otel-demo": [
+     0.846,
+     13
+    ],
+    "ops ts": [
+     0.933,
+     195
+    ]
+   }
+  },
+  "H2": {
+   "value": 0.8983398471966161,
+   "low": 0.8383008275556101,
+   "high": 0.9626557533578417,
+   "p": 0.001999000499750125,
+   "each": {
+    "inesc ob": 0.96,
+    "inesc ss": 0.575,
+    "ops hs": 1.684,
+    "ops otel-demo": 1.115,
+    "ops ts": 0.565
+   },
+   "holds": false,
+   "p_holm": 0.00399800099950025
+  },
+  "H2b": {
+   "value": 1.684,
+   "holds": false
+  },
+  "H3": {
+   "value": 1.3701110542854797,
+   "low": 1.2128281773776997,
+   "high": 1.5728665887683608,
+   "p": 0.0009995002498750624,
+   "each": {
+    "ops hs": 1.684,
+    "ops otel-demo": 1.115
+   },
+   "holds": false,
+   "p_holm": 0.00399800099950025
+  },
+  "H4a": {
+   "value": 1.6307464891995076,
+   "low": 1.5241252320445209,
+   "high": 1.7460971233630471,
+   "p": 0.0009995002498750624,
+   "each": {
+    "inesc ob": 1.699,
+    "inesc ss": 2.76,
+    "ops hs": 1.119,
+    "ops otel-demo": 1.173,
+    "ops ts": 1.873
+   },
+   "holds": false,
+   "p_holm": 0.00399800099950025
+  },
+  "H4b": {
+   "value": 1.3750335703828438,
+   "low": 1.2849844223081197,
+   "high": 1.4708498006312825,
+   "p": 0.0009995002498750624,
+   "each": {
+    "inesc ob": 1.745,
+    "inesc ss": 2.337,
+    "ops hs": 0.688,
+    "ops otel-demo": 0.95,
+    "ops ts": 1.843
+   },
+   "holds": false,
+   "p_holm": 0.00399800099950025
+  },
+  "H5": {
+   "value": 0.8693596185299773,
+   "low": 0.8416987755464712,
+   "high": 0.8987357427215692,
+   "p": 0.0009995002498750624,
+   "each": {
+    "inesc ob": 0.843,
+    "inesc ss": 1.199,
+    "ops hs": 0.868,
+    "ops otel-demo": 0.761,
+    "ops ts": 0.744
+   },
+   "holds": false
+  },
+  "H6": {
+   "value": 1.421801988064821,
+   "low": 1.3313183370870947,
+   "high": 1.5185369438342033,
+   "p": 0.0009995002498750624,
+   "each": {
+    "inesc ob": 1.249,
+    "inesc ss": 2.178,
+    "ops hs": 0.914,
+    "ops otel-demo": 0.718,
+    "ops ts": 3.255
+   },
+   "holds": true
+  },
+  "H7": {
+   "value": 0.9497126436781609,
+   "low": 0.9316851286326411,
+   "high": 0.9657003382453652,
+   "n": 696,
+   "exact": [
+    0.930753448039759,
+    0.9647265226024002
+   ],
+   "each": {
+    "inesc ob": [
+     0.969,
+     256
+    ],
+    "inesc ss": [
+     0.943,
+     88
+    ],
+    "ops hs": [
+     0.984,
+     122
+    ],
+    "ops otel-demo": [
+     0.958,
+     24
+    ],
+    "ops ts": [
+     0.908,
+     206
+    ]
+   },
+   "holds": true
+  },
+  "H8": {
+   "ours": 0.7787356321839081,
+   "again": 0.8735632183908046,
+   "lines": 1.0847432102587962,
+   "holds": true
+  },
+  "H9": {
+   "value": 1.06175036210271,
+   "low": 0.9889113299560869,
+   "high": 1.1402001721415755,
+   "p": 0.11294352823588207,
+   "each": {
+    "inesc ob": 0.943,
+    "inesc ss": 0.786,
+    "ops hs": 0.988,
+    "ops otel-demo": 1.193,
+    "ops ts": 1.546
+   },
+   "holds": false
+  },
+  "H10": {
+   "value": 1.0339520699971656,
+   "low": 1.0136568691725718,
+   "high": 1.0560030478036146,
+   "p": 0.001999000499750125,
+   "each": {
+    "inesc ob": 1.029,
+    "inesc ss": 1.015,
+    "ops hs": 1.055,
+    "ops otel-demo": 1.05,
+    "ops ts": 1.021
+   },
+   "holds": true
+  },
+  "all weights one / best single rule": {
+   "value": 0.9538126580523003,
+   "low": 0.9001532289597903,
+   "high": 1.0157257731765934,
+   "p": 0.12593703148425786,
+   "each": {
+    "inesc ob": 0.905,
+    "inesc ss": 0.452,
+    "ops hs": 1.663,
+    "ops otel-demo": 1.33,
+    "ops ts": 0.873
+   }
+  },
+  "seven strengths / best single rule": {
+   "value": 0.9288403445698786,
+   "low": 0.8715251542216139,
+   "high": 0.9933626811003159,
+   "p": 0.031984007996002,
+   "each": {
+    "inesc ob": 0.988,
+    "inesc ss": 0.584,
+    "ops hs": 1.776,
+    "ops otel-demo": 1.17,
+    "ops ts": 0.577
+   }
+  }
+ },
+ "systems": {
+  "inesc ob": {
+   "best_single_rule": "first K services by largest deviation",
+   "best": 4.859375,
+   "elsewhere": 4.6640625,
+   "equal": 4.3984375,
+   "home": 3.734375,
+   "window": 7.92578125,
+   "per_signal": 8.140625,
+   "everything": 9.5703125
+  },
+  "inesc ss": {
+   "best_single_rule": "first K services by number of alarms",
+   "best": 3.875,
+   "elsewhere": 2.227272727272727,
+   "equal": 1.75,
+   "home": 1.0227272727272727,
+   "window": 6.1477272727272725,
+   "per_signal": 5.204545454545454,
+   "everything": 6.386363636363637
+  },
+  "ops hs": {
+   "best_single_rule": "largest deviation first",
+   "best": 7.622950819672131,
+   "elsewhere": 12.836065573770492,
+   "equal": 12.680327868852459,
+   "home": 14.049180327868852,
+   "window": 14.368852459016393,
+   "per_signal": 8.836065573770492,
+   "everything": 16.10655737704918
+  },
+  "ops otel-demo": {
+   "best_single_rule": "severity 2 or more, look-back",
+   "best": 11.25,
+   "elsewhere": 12.541666666666666,
+   "equal": 14.958333333333334,
+   "home": 17.458333333333332,
+   "window": 14.708333333333334,
+   "per_signal": 11.916666666666666,
+   "everything": 18.583333333333332
+  },
+  "ops ts": {
+   "best_single_rule": "severity 2 or more, look-back",
+   "best": 28.66504854368932,
+   "elsewhere": 16.194174757281555,
+   "equal": 25.02912621359223,
+   "home": 4.975728155339806,
+   "window": 30.33009708737864,
+   "per_signal": 29.839805825242717,
+   "everything": 45.262135922330096
+  }
+ },
+ "ratio": {
+  "elsewhere": 0.8983398471966161,
+  "equal": 0.9538126580523003,
+  "home": 0.6318318969432051,
+  "window": 1.4649645519239038,
+  "per_signal": 1.2352474475079416,
+  "everything": 1.780377679177504
+ },
+ "best_fixed_rule": {
+  "name": "largest deviation first",
+  "ratio_elsewhere": 0.7687845448737513,
+  "ratio_home": 0.5407114009737211
+ },
+ "requests": {
+  "pages": 59,
+  "types": 8,
+  "first_elsewhere": 0.15254237288135594,
+  "first_home": 0.847457627118644,
+  "first_equal": 0.4915254237288136
+ },
+ "development": {
+  "ratio": 0.5071858867673739,
+  "low": 0.4601925821408806,
+  "high": 0.5494877032982916,
+  "systems": 7
+ }
+}

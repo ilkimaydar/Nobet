@@ -1,0 +1,2358 @@
+page,cause,kind,asked_by,service,signal,age,size
+0,adservice,cpu,frontend,checkoutservice,processor,559,5.0396842
+0,adservice,cpu,frontend,shippingservice,processor,450,7.127189745
+0,adservice,cpu,frontend,main,processor,436,6.727171322
+0,adservice,cpu,frontend,checkoutservice,processor,408,4.75682846
+0,adservice,cpu,frontend,main,processor,304,6.349604208
+0,adservice,cpu,frontend,adservice,processor,286,1217.748086
+0,adservice,cpu,frontend,paymentservice,processor,267,4.489848193
+0,adservice,cpu,frontend,frontend,load down,205,8
+0,adservice,cpu,frontend,frontend-external,load down,205,8
+0,adservice,cpu,frontend,cartservice,load down,204,5.656854249
+0,adservice,cpu,frontend,productcatalogservice,load down,204,4.237852377
+0,adservice,cpu,frontend,cartservice,latency,196,456.1401437
+0,adservice,cpu,frontend,adservice,processor,186,812.7493386
+0,adservice,cpu,frontend,productcatalogservice,latency,168,10.67871883
+0,adservice,cpu,frontend,recommendationservice,latency,166,11.98645662
+0,adservice,cpu,frontend,frontend,latency,165,13.45434264
+0,adservice,cpu,frontend,frontend,processor,162,6.349604208
+0,adservice,cpu,frontend,currencyservice,latency,148,8
+0,adservice,cpu,frontend,frontend,processor,142,6.349604208
+0,adservice,cpu,frontend,adservice,processor,139,1217.748086
+0,adservice,cpu,frontend,redis,processor,112,5.993228308
+0,adservice,cpu,frontend,adservice,processor,94,1217.748086
+0,adservice,cpu,frontend,adservice,load up,45,8.979696386
+0,adservice,cpu,frontend,frontend,load up,45,7.550994501
+0,adservice,cpu,frontend,frontend,processor,44,6.349604208
+0,adservice,cpu,frontend,recommendationservice,latency,36,6.727171322
+0,adservice,cpu,frontend,recommendationservice,processor,17,4.75682846
+0,adservice,cpu,frontend,frontend,latency,5,7.127189745
+0,adservice,cpu,frontend,currencyservice,processor,-1,5.656854249
+0,adservice,cpu,frontend,recommendationservice,load down,-2,4
+0,adservice,cpu,frontend,cartservice,latency,-3,6.349604208
+0,adservice,cpu,frontend,recommendationservice,latency,-3,4.489848193
+0,adservice,cpu,frontend,frontend,processor,-20,4.237852377
+0,adservice,cpu,frontend,main,processor,-23,4.237852377
+1,adservice,cpu,frontend,frontend,processor,385,8
+1,adservice,cpu,frontend,checkoutservice,latency,306,10.67871883
+1,adservice,cpu,frontend,recommendationservice,latency,306,5.0396842
+1,adservice,cpu,frontend,frontend,latency,296,5.993228308
+1,adservice,cpu,frontend,adservice,processor,254,152.2185107
+1,adservice,cpu,frontend,checkoutservice,latency,226,10.67871883
+1,adservice,cpu,frontend,frontend,processor,197,8
+1,adservice,cpu,frontend,cartservice,latency,156,5.0396842
+1,adservice,cpu,frontend,frontend,processor,118,5.0396842
+1,adservice,cpu,frontend,cartservice,latency,9,5.0396842
+1,adservice,cpu,frontend,currencyservice,latency,9,4.75682846
+1,adservice,cpu,frontend,frontend,latency,5,5.993228308
+2,adservice,cpu,frontend,cartservice,processor,593,5.0396842
+2,adservice,cpu,frontend,checkoutservice,latency,585,5.0396842
+2,adservice,cpu,frontend,adservice,processor,513,90.50966799
+2,adservice,cpu,frontend,checkoutservice,latency,485,5.0396842
+2,adservice,cpu,frontend,checkoutservice,latency,460,5.0396842
+2,adservice,cpu,frontend,cartservice,latency,425,8.475704755
+2,adservice,cpu,frontend,paymentservice,load up,417,6.727171322
+2,adservice,cpu,frontend,paymentservice,load up,335,6.727171322
+2,adservice,cpu,frontend,frontend,latency,287,15.101989
+2,adservice,cpu,frontend,frontend,processor,163,6.349604208
+2,adservice,cpu,frontend,productcatalogservice,processor,131,7.127189745
+2,adservice,cpu,frontend,redis,processor,13,4.489848193
+2,adservice,cpu,frontend,paymentservice,load up,10,9.51365692
+2,adservice,cpu,frontend,checkoutservice,load up,7,5.993228308
+2,adservice,cpu,frontend,emailservice,load up,7,5.339359417
+2,adservice,cpu,frontend,shippingservice,load up,7,5.993228308
+2,adservice,cpu,frontend,productcatalogservice,latency,7,11.3137085
+2,adservice,cpu,frontend,checkoutservice,processor,5,4.489848193
+2,adservice,cpu,frontend,frontend,latency,5,15.101989
+2,adservice,cpu,frontend,paymentservice,latency,4,11.98645662
+2,adservice,cpu,frontend,currencyservice,latency,2,9.51365692
+2,adservice,cpu,frontend,shippingservice,latency,-3,4.489848193
+2,adservice,cpu,frontend,cartservice,latency,-8,6.349604208
+2,adservice,cpu,frontend,checkoutservice,latency,-18,4
+2,adservice,cpu,frontend,cartservice,processor,-60,5.993228308
+3,adservice,delay,frontend,currencyservice,processor,438,6.349604208
+3,adservice,delay,frontend,recommendationservice,load down,436,7.127189745
+3,adservice,delay,frontend,cartservice,latency,429,40.3174736
+3,adservice,delay,frontend,shippingservice,latency,428,40.3174736
+3,adservice,delay,frontend,main,processor,427,4.75682846
+3,adservice,delay,frontend,productcatalogservice,processor,417,6.349604208
+3,adservice,delay,frontend,main,processor,384,4.237852377
+3,adservice,delay,frontend,shippingservice,processor,370,4.75682846
+3,adservice,delay,frontend,paymentservice,latency,362,10.0793684
+3,adservice,delay,frontend,currencyservice,latency,335,50.79683366
+3,adservice,delay,frontend,shippingservice,latency,331,40.3174736
+3,adservice,delay,frontend,checkoutservice,latency,329,76.10925536
+3,adservice,delay,frontend,frontend,latency,324,8
+3,adservice,delay,frontend,currencyservice,processor,323,6.349604208
+3,adservice,delay,frontend,productcatalogservice,processor,303,5.0396842
+3,adservice,delay,frontend,paymentservice,latency,302,10.0793684
+3,adservice,delay,frontend,checkoutservice,latency,153,76.10925536
+3,adservice,delay,frontend,adservice,latency,148,966.5272962
+3,adservice,delay,frontend,paymentservice,latency,142,10.0793684
+3,adservice,delay,frontend,checkoutservice,latency,139,45.254834
+3,adservice,delay,frontend,adservice,latency,129,767.1332234
+3,adservice,delay,frontend,productcatalogservice,processor,36,4.237852377
+3,adservice,delay,frontend,frontend,latency,24,8
+3,adservice,delay,frontend,emailservice,processor,21,4.237852377
+3,adservice,delay,frontend,cartservice,latency,19,10.0793684
+3,adservice,delay,frontend,redis,processor,4,4
+3,adservice,delay,frontend,cartservice,latency,-9,10.67871883
+3,adservice,delay,frontend,shippingservice,latency,-29,35.91878555
+3,adservice,delay,frontend,paymentservice,load up,-30,5.993228308
+3,adservice,delay,frontend,recommendationservice,load up,-30,5.656854249
+3,adservice,delay,frontend,currencyservice,latency,-31,23.97291323
+3,adservice,delay,frontend,frontend,latency,-31,8.475704755
+3,adservice,delay,frontend,cartservice,latency,-36,10.67871883
+4,adservice,disk,frontend,emailservice,latency,524,8.979696386
+4,adservice,disk,frontend,frontend-external,load up,523,4.489848193
+4,adservice,disk,frontend,adservice,load down,522,5.993228308
+4,adservice,disk,frontend,recommendationservice,load down,522,5.0396842
+4,adservice,disk,frontend,currencyservice,latency,520,13.45434264
+4,adservice,disk,frontend,frontend,load up,519,5.339359417
+4,adservice,disk,frontend,frontend,latency,517,15.101989
+4,adservice,disk,frontend,frontend,latency,515,5.0396842
+4,adservice,disk,frontend,adservice,latency,515,12.69920842
+4,adservice,disk,frontend,recommendationservice,latency,515,4.75682846
+4,adservice,disk,frontend,cartservice,latency,514,17.95939277
+4,adservice,disk,frontend,frontend,processor,501,8
+4,adservice,disk,frontend,productcatalogservice,processor,496,4.75682846
+4,adservice,disk,frontend,productcatalogservice,latency,487,7.550994501
+4,adservice,disk,frontend,redis,processor,480,5.656854249
+4,adservice,disk,frontend,shippingservice,processor,479,7.550994501
+4,adservice,disk,frontend,recommendationservice,processor,474,6.727171322
+4,adservice,disk,frontend,cartservice,latency,418,6.727171322
+4,adservice,disk,frontend,redis,processor,358,6.727171322
+4,adservice,disk,frontend,adservice,load down,358,5.0396842
+4,adservice,disk,frontend,recommendationservice,load down,358,4.237852377
+4,adservice,disk,frontend,recommendationservice,processor,335,5.993228308
+4,adservice,disk,frontend,redis,processor,314,6.727171322
+4,adservice,disk,frontend,adservice,processor,271,152.2185107
+4,adservice,disk,frontend,emailservice,processor,267,7.127189745
+4,adservice,disk,frontend,emailservice,latency,234,11.3137085
+4,adservice,disk,frontend,adservice,latency,229,12.69920842
+4,adservice,disk,frontend,emailservice,processor,194,7.127189745
+4,adservice,disk,frontend,redis,processor,159,5.993228308
+4,adservice,disk,frontend,currencyservice,processor,59,6.727171322
+4,adservice,disk,frontend,cartservice,latency,3,608.8740429
+4,adservice,disk,frontend,frontend,latency,2,33.90281902
+4,adservice,disk,frontend,productcatalogservice,processor,0,5.993228308
+4,adservice,disk,frontend,currencyservice,latency,-7,8.979696386
+4,adservice,disk,frontend,recommendationservice,latency,-10,19.02731384
+4,adservice,disk,frontend,frontend,latency,-15,14.25437949
+4,adservice,disk,frontend,productcatalogservice,processor,-18,5.993228308
+4,adservice,disk,frontend,recommendationservice,processor,-20,5.0396842
+4,adservice,disk,frontend,productcatalogservice,latency,-27,5.339359417
+4,adservice,disk,frontend,main,processor,-32,5.339359417
+4,adservice,disk,frontend,currencyservice,processor,-36,5.339359417
+4,adservice,disk,frontend,cartservice,latency,-39,4.237852377
+4,adservice,disk,frontend,recommendationservice,latency,-42,4
+4,adservice,disk,frontend,productcatalogservice,processor,-46,5.993228308
+4,adservice,disk,frontend,currencyservice,memory,-52,5.656854249
+4,adservice,disk,frontend,redis,processor,-54,4
+5,adservice,disk,frontend,shippingservice,processor,600,6.349604208
+5,adservice,disk,frontend,currencyservice,processor,557,7.127189745
+5,adservice,disk,frontend,shippingservice,processor,535,5.656854249
+5,adservice,disk,frontend,checkoutservice,processor,440,4
+5,adservice,disk,frontend,cartservice,latency,437,28.50875898
+5,adservice,disk,frontend,redis,processor,424,8
+5,adservice,disk,frontend,adservice,latency,418,8.979696386
+5,adservice,disk,frontend,productcatalogservice,processor,365,5.993228308
+5,adservice,disk,frontend,productcatalogservice,latency,341,8
+5,adservice,disk,frontend,cartservice,latency,332,28.50875898
+5,adservice,disk,frontend,recommendationservice,latency,326,4
+5,adservice,disk,frontend,adservice,processor,298,181.019336
+5,adservice,disk,frontend,productcatalogservice,latency,298,5.339359417
+5,adservice,disk,frontend,emailservice,latency,272,14.25437949
+5,adservice,disk,frontend,adservice,latency,267,8.979696386
+5,adservice,disk,frontend,redis,processor,217,8
+5,adservice,disk,frontend,adservice,latency,209,4.237852377
+5,adservice,disk,frontend,frontend,processor,178,6.727171322
+5,adservice,disk,frontend,emailservice,processor,149,7.550994501
+5,adservice,disk,frontend,frontend,processor,134,4.489848193
+5,adservice,disk,frontend,adservice,load down,105,5.656854249
+5,adservice,disk,frontend,redis,processor,77,5.993228308
+5,adservice,disk,frontend,cartservice,latency,7,161.2698944
+5,adservice,disk,frontend,recommendationservice,load down,6,4.489848193
+5,adservice,disk,frontend,frontend,latency,3,12.69920842
+5,adservice,disk,frontend,recommendationservice,latency,-2,7.550994501
+5,adservice,disk,frontend,redis,processor,-5,5.339359417
+5,adservice,disk,frontend,frontend,processor,-12,4.75682846
+5,adservice,disk,frontend,productcatalogservice,processor,-13,5.993228308
+5,adservice,disk,frontend,main,processor,-16,4.75682846
+5,adservice,disk,frontend,main,processor,-32,4.75682846
+6,adservice,disk,frontend,emailservice,latency,546,15.101989
+6,adservice,disk,frontend,checkoutservice,processor,514,4.489848193
+6,adservice,disk,frontend,recommendationservice,processor,379,6.349604208
+6,adservice,disk,frontend,adservice,latency,329,16.95140951
+6,adservice,disk,frontend,adservice,processor,328,170.8595013
+6,adservice,disk,frontend,productcatalogservice,latency,325,9.51365692
+6,adservice,disk,frontend,redis,processor,310,7.127189745
+6,adservice,disk,frontend,emailservice,latency,301,15.101989
+6,adservice,disk,frontend,adservice,load down,270,5.0396842
+6,adservice,disk,frontend,adservice,latency,265,4.237852377
+6,adservice,disk,frontend,frontend,processor,243,4.489848193
+6,adservice,disk,frontend,currencyservice,processor,189,4.237852377
+6,adservice,disk,frontend,cartservice,processor,183,6.727171322
+6,adservice,disk,frontend,cartservice,latency,180,7.127189745
+6,adservice,disk,frontend,redis,processor,149,5.0396842
+6,adservice,disk,frontend,cartservice,processor,134,4.237852377
+6,adservice,disk,frontend,main,processor,123,6.349604208
+6,adservice,disk,frontend,redis,processor,106,4.75682846
+6,adservice,disk,frontend,main,processor,79,6.349604208
+6,adservice,disk,frontend,recommendationservice,latency,44,5.993228308
+6,adservice,disk,frontend,cartservice,processor,40,4
+6,adservice,disk,frontend,frontend,latency,0,10.0793684
+6,adservice,disk,frontend,cartservice,latency,-1,9.51365692
+7,adservice,loss,frontend,frontend,latency,467,5.993228308
+7,adservice,loss,frontend,cartservice,latency,462,170.8595013
+7,adservice,loss,frontend,emailservice,processor,454,4.489848193
+7,adservice,loss,frontend,adservice,processor,453,15.101989
+7,adservice,loss,frontend,paymentservice,processor,446,6.727171322
+7,adservice,loss,frontend,recommendationservice,processor,428,5.656854249
+7,adservice,loss,frontend,adservice,processor,392,20.1587368
+7,adservice,loss,frontend,shippingservice,processor,364,7.127189745
+7,adservice,loss,frontend,paymentservice,processor,281,6.349604208
+7,adservice,loss,frontend,shippingservice,processor,201,4.75682846
+7,adservice,loss,frontend,adservice,processor,152,20.1587368
+7,adservice,loss,frontend,checkoutservice,latency,148,170.8595013
+7,adservice,loss,frontend,redis,processor,141,4.489848193
+7,adservice,loss,frontend,currencyservice,processor,131,5.0396842
+7,adservice,loss,frontend,adservice,latency,129,812.7493386
+7,adservice,loss,frontend,checkoutservice,latency,110,5.993228308
+7,adservice,loss,frontend,recommendationservice,processor,29,5.339359417
+7,adservice,loss,frontend,emailservice,processor,27,5.0396842
+7,adservice,loss,frontend,frontend,processor,25,7.127189745
+7,adservice,loss,frontend,checkoutservice,latency,24,4.75682846
+7,adservice,loss,frontend,checkoutservice,latency,19,4.489848193
+7,adservice,loss,frontend,productcatalogservice,processor,8,7.550994501
+7,adservice,loss,frontend,frontend,latency,0,30.20397801
+7,adservice,loss,frontend,cartservice,latency,-2,16.95140951
+7,adservice,loss,frontend,paymentservice,latency,-14,4.489848193
+7,adservice,loss,frontend,redis,processor,-25,4.75682846
+7,adservice,loss,frontend,productcatalogservice,latency,-36,4.489848193
+7,adservice,loss,frontend,productcatalogservice,processor,-37,4.237852377
+7,adservice,loss,frontend,cartservice,latency,-37,10.0793684
+7,adservice,loss,frontend,paymentservice,latency,-44,4.237852377
+8,adservice,loss,frontend,adservice,processor,504,23.97291323
+8,adservice,loss,frontend,emailservice,processor,430,4.489848193
+8,adservice,loss,frontend,frontend,processor,372,7.550994501
+8,adservice,loss,frontend,redis,processor,359,8
+8,adservice,loss,frontend,cartservice,processor,353,5.656854249
+8,adservice,loss,frontend,productcatalogservice,processor,349,5.0396842
+8,adservice,loss,frontend,frontend,processor,339,7.550994501
+8,adservice,loss,frontend,shippingservice,processor,338,4
+8,adservice,loss,frontend,adservice,processor,335,23.97291323
+8,adservice,loss,frontend,productcatalogservice,processor,173,5.0396842
+8,adservice,loss,frontend,checkoutservice,latency,168,23.97291323
+8,adservice,loss,frontend,currencyservice,processor,99,7.127189745
+8,adservice,loss,frontend,adservice,latency,96,25.39841683
+8,adservice,loss,frontend,frontend,processor,82,7.550994501
+8,adservice,loss,frontend,paymentservice,load up,62,5.993228308
+8,adservice,loss,frontend,frontend,processor,18,7.127189745
+8,adservice,loss,frontend,frontend,latency,18,9.51365692
+8,adservice,loss,frontend,recommendationservice,latency,18,4.237852377
+8,adservice,loss,frontend,redis,processor,10,4.237852377
+8,adservice,loss,frontend,paymentservice,load down,3,4.489848193
+8,adservice,loss,frontend,currencyservice,processor,-5,7.127189745
+9,adservice,loss,frontend,paymentservice,processor,321,7.550994501
+9,adservice,loss,frontend,shippingservice,processor,279,5.0396842
+9,adservice,loss,frontend,frontend,processor,192,4.489848193
+9,adservice,loss,frontend,recommendationservice,processor,191,7.127189745
+9,adservice,loss,frontend,paymentservice,load up,160,5.656854249
+9,adservice,loss,frontend,recommendationservice,processor,112,4.75682846
+9,adservice,loss,frontend,frontend,processor,82,4.489848193
+9,adservice,loss,frontend,emailservice,processor,70,7.127189745
+9,adservice,loss,frontend,adservice,processor,45,35.91878555
+9,adservice,loss,frontend,checkoutservice,latency,35,33.90281902
+9,adservice,loss,frontend,currencyservice,processor,32,5.0396842
+9,adservice,loss,frontend,productcatalogservice,processor,15,4.237852377
+9,adservice,loss,frontend,currencyservice,processor,12,5.0396842
+9,adservice,loss,frontend,frontend,latency,0,8.979696386
+9,adservice,loss,frontend,checkoutservice,latency,-2,33.90281902
+9,adservice,loss,frontend,cartservice,latency,-12,14.25437949
+9,adservice,loss,frontend,frontend,latency,-50,4.75682846
+10,adservice,mem,frontend,recommendationservice,latency,596,4.489848193
+10,adservice,mem,frontend,frontend,latency,588,5.656854249
+10,adservice,mem,frontend,checkoutservice,load up,478,6.727171322
+10,adservice,mem,frontend,adservice,processor,398,90.50966799
+10,adservice,mem,frontend,adservice,memory,398,256
+10,adservice,mem,frontend,productcatalogservice,processor,373,4.237852377
+10,adservice,mem,frontend,frontend,latency,297,9.51365692
+10,adservice,mem,frontend,recommendationservice,latency,295,6.349604208
+10,adservice,mem,frontend,shippingservice,latency,234,9.51365692
+10,adservice,mem,frontend,recommendationservice,latency,227,6.349604208
+10,adservice,mem,frontend,cartservice,latency,222,4.489848193
+10,adservice,mem,frontend,currencyservice,load up,24,5.339359417
+10,adservice,mem,frontend,productcatalogservice,load up,24,5.339359417
+10,adservice,mem,frontend,checkoutservice,load up,14,4
+10,adservice,mem,frontend,currencyservice,latency,3,5.993228308
+10,adservice,mem,frontend,productcatalogservice,latency,3,7.550994501
+10,adservice,mem,frontend,frontend,latency,1,11.98645662
+10,adservice,mem,frontend,frontend,processor,-1,6.727171322
+10,adservice,mem,frontend,adservice,latency,-3,4.489848193
+10,adservice,mem,frontend,cartservice,latency,-12,5.993228308
+10,adservice,mem,frontend,shippingservice,latency,-12,4.75682846
+11,adservice,mem,frontend-external,recommendationservice,latency,533,5.993228308
+11,adservice,mem,frontend-external,cartservice,latency,403,4.489848193
+11,adservice,mem,frontend-external,adservice,processor,332,114.0350359
+11,adservice,mem,frontend-external,adservice,memory,332,241.631824
+11,adservice,mem,frontend-external,cartservice,processor,329,6.727171322
+11,adservice,mem,frontend-external,cartservice,processor,311,5.656854249
+11,adservice,mem,frontend-external,checkoutservice,processor,300,4.237852377
+11,adservice,mem,frontend-external,productcatalogservice,processor,265,5.656854249
+11,adservice,mem,frontend-external,frontend,processor,235,7.127189745
+11,adservice,mem,frontend-external,frontend,latency,221,4.237852377
+11,adservice,mem,frontend-external,shippingservice,latency,152,5.993228308
+11,adservice,mem,frontend-external,emailservice,processor,39,7.127189745
+11,adservice,mem,frontend-external,cartservice,processor,19,4.75682846
+11,adservice,mem,frontend-external,frontend-external,errors,0,9975792.319
+11,adservice,mem,frontend-external,emailservice,load up,-28,5.993228308
+11,adservice,mem,frontend-external,adservice,processor,-58,4.237852377
+12,adservice,mem,frontend,emailservice,load up,356,6.727171322
+12,adservice,mem,frontend,checkoutservice,latency,309,8.979696386
+12,adservice,mem,frontend,recommendationservice,latency,304,5.656854249
+12,adservice,mem,frontend,adservice,processor,261,191.7833058
+12,adservice,mem,frontend,adservice,memory,261,256
+12,adservice,mem,frontend,adservice,latency,228,7.127189745
+12,adservice,mem,frontend,recommendationservice,latency,220,5.656854249
+12,adservice,mem,frontend,frontend,processor,197,5.0396842
+12,adservice,mem,frontend,emailservice,processor,91,4.75682846
+12,adservice,mem,frontend,currencyservice,latency,7,5.339359417
+12,adservice,mem,frontend,productcatalogservice,latency,7,5.339359417
+12,adservice,mem,frontend,frontend,latency,5,6.727171322
+12,adservice,mem,frontend,adservice,processor,-34,7.127189745
+13,adservice,mem,frontend,recommendationservice,latency,596,5.339359417
+13,adservice,mem,frontend,checkoutservice,processor,572,4.489848193
+13,adservice,mem,frontend,cartservice,latency,510,5.339359417
+13,adservice,mem,frontend,paymentservice,load up,485,5.339359417
+13,adservice,mem,frontend,emailservice,processor,444,7.127189745
+13,adservice,mem,frontend,adservice,processor,409,161.2698944
+13,adservice,mem,frontend,adservice,memory,409,256
+13,adservice,mem,frontend,emailservice,load up,352,7.550994501
+13,adservice,mem,frontend,paymentservice,load up,352,5.339359417
+13,adservice,mem,frontend,recommendationservice,latency,300,10.0793684
+13,adservice,mem,frontend,paymentservice,load up,297,8
+13,adservice,mem,frontend,frontend,processor,289,8.475704755
+13,adservice,mem,frontend,cartservice,latency,289,9.51365692
+13,adservice,mem,frontend,emailservice,processor,239,4.237852377
+13,adservice,mem,frontend,recommendationservice,latency,235,10.0793684
+13,adservice,mem,frontend,cartservice,latency,173,9.51365692
+13,adservice,mem,frontend,checkoutservice,latency,168,5.339359417
+13,adservice,mem,frontend,emailservice,processor,64,6.727171322
+13,adservice,mem,frontend,adservice,processor,61,6.349604208
+13,adservice,mem,frontend,paymentservice,load up,49,8
+13,adservice,mem,frontend,shippingservice,load up,49,6.349604208
+13,adservice,mem,frontend,adservice,processor,22,5.656854249
+13,adservice,mem,frontend,currencyservice,latency,7,8
+13,adservice,mem,frontend,productcatalogservice,latency,7,7.550994501
+13,adservice,mem,frontend,frontend,latency,5,9.51365692
+13,adservice,mem,frontend,paymentservice,latency,5,4.75682846
+13,adservice,mem,frontend,recommendationservice,latency,-3,4
+14,adservice,mem,frontend,recommendationservice,latency,595,5.0396842
+14,adservice,mem,frontend,adservice,processor,563,170.8595013
+14,adservice,mem,frontend,adservice,memory,563,170.8595013
+14,adservice,mem,frontend,adservice,latency,530,8.475704755
+14,adservice,mem,frontend,productcatalogservice,memory,528,4.489848193
+14,adservice,mem,frontend,cartservice,processor,520,6.349604208
+14,adservice,mem,frontend,paymentservice,load up,518,6.727171322
+14,adservice,mem,frontend,recommendationservice,latency,507,5.0396842
+14,adservice,mem,frontend,frontend,processor,486,4.75682846
+14,adservice,mem,frontend,frontend,processor,391,4
+14,adservice,mem,frontend,cartservice,latency,388,8.475704755
+14,adservice,mem,frontend,emailservice,load up,384,8
+14,adservice,mem,frontend,frontend,latency,296,10.67871883
+14,adservice,mem,frontend,productcatalogservice,latency,293,8
+14,adservice,mem,frontend,adservice,processor,256,8.979696386
+14,adservice,mem,frontend,cartservice,processor,255,5.0396842
+14,adservice,mem,frontend,shippingservice,latency,226,7.127189745
+14,adservice,mem,frontend,cartservice,processor,220,4
+14,adservice,mem,frontend,adservice,processor,217,8
+14,adservice,mem,frontend,currencyservice,latency,6,7.127189745
+14,adservice,mem,frontend,productcatalogservice,latency,6,8
+14,adservice,mem,frontend,frontend,latency,5,11.98645662
+14,adservice,mem,frontend,productcatalogservice,processor,-2,7.127189745
+14,adservice,mem,frontend,frontend,processor,-12,7.127189745
+15,cartservice,cpu,frontend,recommendationservice,latency,595,4.75682846
+15,cartservice,cpu,frontend,cartservice,processor,417,80.63494719
+15,cartservice,cpu,frontend,recommendationservice,latency,298,4.75682846
+15,cartservice,cpu,frontend,checkoutservice,latency,296,4.75682846
+15,cartservice,cpu,frontend,recommendationservice,latency,214,4.75682846
+15,cartservice,cpu,frontend,cartservice,processor,50,6.727171322
+15,cartservice,cpu,frontend,productcatalogservice,latency,2,7.550994501
+15,cartservice,cpu,frontend,frontend,latency,0,10.67871883
+15,cartservice,cpu,frontend,paymentservice,latency,-2,4.237852377
+15,cartservice,cpu,frontend,adservice,latency,-3,4.75682846
+15,cartservice,cpu,frontend,cartservice,latency,-3,5.656854249
+15,cartservice,cpu,frontend,currencyservice,latency,-3,4.75682846
+15,cartservice,cpu,frontend,frontend,processor,-18,5.993228308
+16,cartservice,cpu,frontend,checkoutservice,latency,597,6.349604208
+16,cartservice,cpu,frontend,recommendationservice,latency,597,4.237852377
+16,cartservice,cpu,frontend,adservice,load up,577,4.75682846
+16,cartservice,cpu,frontend,frontend-external,load up,577,5.0396842
+16,cartservice,cpu,frontend,checkoutservice,latency,507,6.349604208
+16,cartservice,cpu,frontend,cartservice,latency,506,5.993228308
+16,cartservice,cpu,frontend,emailservice,processor,398,4.75682846
+16,cartservice,cpu,frontend,frontend,processor,370,7.127189745
+16,cartservice,cpu,frontend,cartservice,processor,275,107.6347412
+16,cartservice,cpu,frontend,emailservice,processor,251,4.75682846
+16,cartservice,cpu,frontend,frontend,processor,176,5.993228308
+16,cartservice,cpu,frontend,cartservice,latency,114,4.489848193
+16,cartservice,cpu,frontend,emailservice,processor,101,4.75682846
+16,cartservice,cpu,frontend,currencyservice,latency,3,5.339359417
+16,cartservice,cpu,frontend,productcatalogservice,latency,3,5.339359417
+16,cartservice,cpu,frontend,frontend,latency,0,8.979696386
+17,cartservice,cpu,frontend,recommendationservice,latency,597,5.339359417
+17,cartservice,cpu,frontend,frontend,processor,545,6.349604208
+17,cartservice,cpu,frontend,emailservice,load up,502,8
+17,cartservice,cpu,frontend,cartservice,latency,502,8.475704755
+17,cartservice,cpu,frontend,checkoutservice,load up,493,10.0793684
+17,cartservice,cpu,frontend,emailservice,load up,448,6.727171322
+17,cartservice,cpu,frontend,cartservice,processor,434,135.6112761
+17,cartservice,cpu,frontend,emailservice,load up,313,6.727171322
+17,cartservice,cpu,frontend,currencyservice,latency,296,5.993228308
+17,cartservice,cpu,frontend,frontend,latency,296,11.3137085
+17,cartservice,cpu,frontend,frontend,processor,153,6.349604208
+17,cartservice,cpu,frontend,emailservice,load up,23,5.339359417
+17,cartservice,cpu,frontend,emailservice,processor,7,4
+17,cartservice,cpu,frontend,adservice,latency,4,5.993228308
+17,cartservice,cpu,frontend,currencyservice,latency,4,5.993228308
+17,cartservice,cpu,frontend,frontend,latency,4,11.3137085
+17,cartservice,cpu,frontend,productcatalogservice,latency,4,8.979696386
+17,cartservice,cpu,frontend,redis,processor,-6,4.237852377
+17,cartservice,cpu,frontend,cartservice,latency,-6,4.489848193
+17,cartservice,cpu,frontend,emailservice,load up,-8,5.339359417
+17,cartservice,cpu,frontend,checkoutservice,processor,-12,4.489848193
+18,cartservice,cpu,frontend,recommendationservice,latency,600,5.0396842
+18,cartservice,cpu,frontend,cartservice,processor,558,64
+18,cartservice,cpu,frontend,emailservice,processor,522,5.339359417
+18,cartservice,cpu,frontend,cartservice,processor,471,64
+18,cartservice,cpu,frontend,frontend,processor,405,5.339359417
+18,cartservice,cpu,frontend,emailservice,processor,380,5.339359417
+18,cartservice,cpu,frontend,cartservice,processor,376,64
+18,cartservice,cpu,frontend,recommendationservice,latency,304,5.0396842
+18,cartservice,cpu,frontend,cartservice,processor,298,64
+18,cartservice,cpu,frontend,checkoutservice,processor,272,4.489848193
+18,cartservice,cpu,frontend,productcatalogservice,processor,130,6.727171322
+18,cartservice,cpu,frontend,frontend,latency,5,8.475704755
+18,cartservice,cpu,frontend,adservice,latency,3,4.489848193
+18,cartservice,cpu,frontend,currencyservice,latency,3,4.75682846
+18,cartservice,cpu,frontend,productcatalogservice,latency,3,5.656854249
+18,cartservice,cpu,frontend,cartservice,latency,-2,5.656854249
+19,cartservice,cpu,frontend,recommendationservice,latency,599,5.656854249
+19,cartservice,cpu,frontend,emailservice,processor,533,6.349604208
+19,cartservice,cpu,frontend,cartservice,processor,454,114.0350359
+19,cartservice,cpu,frontend,shippingservice,load up,342,5.993228308
+19,cartservice,cpu,frontend,emailservice,load up,337,6.727171322
+19,cartservice,cpu,frontend,recommendationservice,latency,298,5.0396842
+19,cartservice,cpu,frontend,emailservice,load up,296,6.727171322
+19,cartservice,cpu,frontend,paymentservice,load up,296,5.993228308
+19,cartservice,cpu,frontend,frontend,latency,287,11.3137085
+19,cartservice,cpu,frontend,cartservice,latency,253,11.3137085
+19,cartservice,cpu,frontend,recommendationservice,latency,222,5.0396842
+19,cartservice,cpu,frontend,frontend,processor,177,6.349604208
+19,cartservice,cpu,frontend,productcatalogservice,processor,174,5.993228308
+19,cartservice,cpu,frontend,frontend,processor,132,5.656854249
+19,cartservice,cpu,frontend,cartservice,latency,100,11.3137085
+19,cartservice,cpu,frontend,cartservice,latency,51,7.550994501
+19,cartservice,cpu,frontend,checkoutservice,load up,29,5.993228308
+19,cartservice,cpu,frontend,emailservice,load up,29,6.727171322
+19,cartservice,cpu,frontend,paymentservice,load up,29,5.993228308
+19,cartservice,cpu,frontend,shippingservice,processor,9,4.237852377
+19,cartservice,cpu,frontend,adservice,latency,5,7.127189745
+19,cartservice,cpu,frontend,currencyservice,latency,5,6.727171322
+19,cartservice,cpu,frontend,productcatalogservice,latency,5,6.727171322
+19,cartservice,cpu,frontend,frontend,latency,1,11.3137085
+19,cartservice,cpu,frontend,checkoutservice,latency,0,8.979696386
+19,cartservice,cpu,frontend,productcatalogservice,processor,-50,4.489848193
+20,cartservice,delay,frontend,frontend,latency,281,26.90868529
+20,cartservice,delay,frontend,productcatalogservice,processor,80,8
+20,cartservice,delay,frontend,cartservice,processor,50,4.237852377
+20,cartservice,delay,frontend,frontend,processor,50,7.127189745
+20,cartservice,delay,frontend,adservice,processor,37,4.75682846
+20,cartservice,delay,frontend,recommendationservice,processor,33,6.349604208
+20,cartservice,delay,frontend,frontend,latency,6,42.71487533
+20,cartservice,delay,frontend,shippingservice,processor,5,5.0396842
+20,cartservice,delay,frontend,adservice,load up,3,5.0396842
+20,cartservice,delay,frontend,productcatalogservice,processor,0,4.489848193
+20,cartservice,delay,frontend,cartservice,latency,-2,2169.780417
+20,cartservice,delay,frontend,cartservice,latency,-7,2733.752021
+20,cartservice,delay,frontend,checkoutservice,latency,-7,456.1401437
+20,cartservice,delay,frontend,redis,processor,-8,5.656854249
+20,cartservice,delay,frontend,frontend,latency,-9,341.7190027
+20,cartservice,delay,frontend,checkoutservice,latency,-17,683.4380053
+20,cartservice,delay,frontend,currencyservice,processor,-23,4.237852377
+20,cartservice,delay,frontend,recommendationservice,processor,-59,4.489848193
+21,cartservice,delay,frontend,checkoutservice,processor,293,8.979696386
+21,cartservice,delay,frontend,checkoutservice,processor,250,8.979696386
+21,cartservice,delay,frontend,frontend,latency,248,40.3174736
+21,cartservice,delay,frontend,productcatalogservice,processor,233,6.727171322
+21,cartservice,delay,frontend,adservice,load up,232,7.550994501
+21,cartservice,delay,frontend,checkoutservice,processor,218,5.339359417
+21,cartservice,delay,frontend,productcatalogservice,processor,188,6.727171322
+21,cartservice,delay,frontend,adservice,load down,152,5.993228308
+21,cartservice,delay,frontend,frontend-external,load down,152,4.237852377
+21,cartservice,delay,frontend,productcatalogservice,processor,140,4.489848193
+21,cartservice,delay,frontend,shippingservice,processor,133,4.489848193
+21,cartservice,delay,frontend,frontend,latency,120,20.1587368
+21,cartservice,delay,frontend,productcatalogservice,processor,6,5.0396842
+21,cartservice,delay,frontend,frontend,latency,0,40.3174736
+21,cartservice,delay,frontend,cartservice,latency,-1,2298.802275
+21,cartservice,delay,frontend,redis,processor,-5,4.75682846
+21,cartservice,delay,frontend,cartservice,latency,-5,2733.752021
+21,cartservice,delay,frontend,checkoutservice,latency,-5,406.3746693
+21,cartservice,delay,frontend,frontend,latency,-10,362.038672
+21,cartservice,delay,frontend,checkoutservice,latency,-12,645.0795775
+21,cartservice,delay,frontend,productcatalogservice,processor,-20,5.0396842
+21,cartservice,delay,frontend,main,processor,-47,4.237852377
+22,cartservice,delay,frontend,shippingservice,processor,294,5.0396842
+22,cartservice,delay,frontend,checkoutservice,processor,284,6.349604208
+22,cartservice,delay,frontend,productcatalogservice,processor,275,7.127189745
+22,cartservice,delay,frontend,shippingservice,processor,268,5.0396842
+22,cartservice,delay,frontend,adservice,load down,251,5.0396842
+22,cartservice,delay,frontend,recommendationservice,latency,244,5.656854249
+22,cartservice,delay,frontend,frontend,latency,243,28.50875898
+22,cartservice,delay,frontend,frontend,processor,237,7.550994501
+22,cartservice,delay,frontend,main,processor,232,5.0396842
+22,cartservice,delay,frontend,currencyservice,latency,232,4.75682846
+22,cartservice,delay,frontend,frontend,processor,191,7.550994501
+22,cartservice,delay,frontend,adservice,processor,169,6.727171322
+22,cartservice,delay,frontend,frontend-external,errors,145,9975792.319
+22,cartservice,delay,frontend,emailservice,processor,60,4.75682846
+22,cartservice,delay,frontend,adservice,load down,18,4.237852377
+22,cartservice,delay,frontend,frontend,latency,0,28.50875898
+22,cartservice,delay,frontend,cartservice,latency,-2,1722.155858
+22,cartservice,delay,frontend,cartservice,latency,-2,2169.780417
+22,cartservice,delay,frontend,checkoutservice,latency,-4,430.5389646
+22,cartservice,delay,frontend,frontend,latency,-9,341.7190027
+22,cartservice,delay,frontend,checkoutservice,latency,-19,683.4380053
+22,cartservice,delay,frontend,checkoutservice,processor,-22,4.237852377
+22,cartservice,delay,frontend,adservice,processor,-29,5.656854249
+22,cartservice,delay,frontend,frontend,processor,-35,4.75682846
+22,cartservice,delay,frontend,main,processor,-44,4.489848193
+22,cartservice,delay,frontend,recommendationservice,processor,-45,5.0396842
+22,cartservice,delay,frontend,adservice,processor,-50,5.0396842
+22,cartservice,delay,frontend,frontend,processor,-53,4.237852377
+22,cartservice,delay,frontend,redis,processor,-60,4.237852377
+23,cartservice,delay,frontend,recommendationservice,processor,300,7.550994501
+23,cartservice,delay,frontend,recommendationservice,latency,299,6.349604208
+23,cartservice,delay,frontend,cartservice,processor,298,8
+23,cartservice,delay,frontend,productcatalogservice,latency,298,4
+23,cartservice,delay,frontend,cartservice,processor,283,7.127189745
+23,cartservice,delay,frontend,emailservice,processor,255,5.656854249
+23,cartservice,delay,frontend,checkoutservice,processor,200,6.727171322
+23,cartservice,delay,frontend,main,processor,187,5.0396842
+23,cartservice,delay,frontend,shippingservice,processor,180,7.550994501
+23,cartservice,delay,frontend,productcatalogservice,load up,151,6.349604208
+23,cartservice,delay,frontend,recommendationservice,load up,151,6.727171322
+23,cartservice,delay,frontend,adservice,load up,133,7.550994501
+23,cartservice,delay,frontend,frontend,latency,131,8.475704755
+23,cartservice,delay,frontend,redis,processor,130,5.339359417
+23,cartservice,delay,frontend,frontend,processor,111,8.979696386
+23,cartservice,delay,frontend,productcatalogservice,processor,111,7.550994501
+23,cartservice,delay,frontend,shippingservice,processor,13,4.489848193
+23,cartservice,delay,frontend,cartservice,latency,2,2169.780417
+23,cartservice,delay,frontend,frontend,latency,0,17.95939277
+23,cartservice,delay,frontend,cartservice,latency,-3,1448.154688
+23,cartservice,delay,frontend,checkoutservice,latency,-4,430.5389646
+23,cartservice,delay,frontend,frontend,latency,-8,203.1873347
+23,cartservice,delay,frontend,redis,processor,-12,5.0396842
+23,cartservice,delay,frontend,checkoutservice,latency,-18,645.0795775
+23,cartservice,delay,frontend,adservice,load up,-19,7.550994501
+23,cartservice,delay,frontend,emailservice,processor,-20,4.489848193
+23,cartservice,delay,frontend,main,processor,-20,4.489848193
+23,cartservice,delay,frontend,redis,processor,-35,5.0396842
+23,cartservice,delay,frontend,frontend,processor,-36,8
+23,cartservice,delay,frontend,recommendationservice,processor,-38,5.0396842
+23,cartservice,delay,frontend,adservice,processor,-41,4.237852377
+23,cartservice,delay,frontend,paymentservice,load up,-58,4
+24,cartservice,delay,frontend,cartservice,processor,236,7.550994501
+24,cartservice,delay,frontend,productcatalogservice,processor,217,4.489848193
+24,cartservice,delay,frontend,paymentservice,latency,215,4.489848193
+24,cartservice,delay,frontend,adservice,processor,214,8
+24,cartservice,delay,frontend,recommendationservice,latency,193,21.35743767
+24,cartservice,delay,frontend,shippingservice,processor,192,5.339359417
+24,cartservice,delay,frontend,frontend,processor,185,7.550994501
+24,cartservice,delay,frontend,frontend,latency,184,15.101989
+24,cartservice,delay,frontend,redis,processor,181,4.75682846
+24,cartservice,delay,frontend,productcatalogservice,latency,180,7.127189745
+24,cartservice,delay,frontend,adservice,load up,179,5.0396842
+24,cartservice,delay,frontend,currencyservice,latency,171,5.656854249
+24,cartservice,delay,frontend,productcatalogservice,processor,166,4.489848193
+24,cartservice,delay,frontend,adservice,latency,164,4.75682846
+24,cartservice,delay,frontend,frontend,processor,155,7.550994501
+24,cartservice,delay,frontend,adservice,processor,130,8
+24,cartservice,delay,frontend,redis,processor,34,8
+24,cartservice,delay,frontend,adservice,load down,3,4.237852377
+24,cartservice,delay,frontend,recommendationservice,load down,3,4
+24,cartservice,delay,frontend,cartservice,latency,0,1625.498677
+24,cartservice,delay,frontend,cartservice,latency,0,1933.054592
+24,cartservice,delay,frontend,frontend,latency,0,16
+24,cartservice,delay,frontend,checkoutservice,latency,-1,430.5389646
+24,cartservice,delay,frontend,frontend,processor,-5,4.75682846
+24,cartservice,delay,frontend,frontend,latency,-10,228.0700718
+24,cartservice,delay,frontend,checkoutservice,latency,-15,724.0773439
+24,cartservice,delay,frontend,productcatalogservice,processor,-19,5.656854249
+24,cartservice,delay,frontend,main,processor,-25,8
+24,cartservice,delay,frontend,redis,processor,-41,4.237852377
+24,cartservice,delay,frontend,adservice,processor,-46,8
+24,cartservice,delay,frontend,recommendationservice,processor,-58,8.475704755
+25,cartservice,disk,frontend,currencyservice,latency,348,4.75682846
+25,cartservice,disk,frontend,frontend,latency,348,6.727171322
+25,cartservice,disk,frontend,shippingservice,processor,347,7.550994501
+25,cartservice,disk,frontend,adservice,latency,343,4.237852377
+25,cartservice,disk,frontend,cartservice,latency,337,90.50966799
+25,cartservice,disk,frontend,productcatalogservice,latency,322,8
+25,cartservice,disk,frontend,productcatalogservice,processor,207,7.127189745
+25,cartservice,disk,frontend,shippingservice,processor,187,7.550994501
+25,cartservice,disk,frontend,productcatalogservice,processor,163,7.127189745
+25,cartservice,disk,frontend,frontend,processor,84,6.349604208
+25,cartservice,disk,frontend,cartservice,latency,36,287.3502844
+25,cartservice,disk,frontend,cartservice,processor,22,12.69920842
+25,cartservice,disk,frontend,cartservice,latency,22,114.0350359
+25,cartservice,disk,frontend,checkoutservice,latency,17,17.95939277
+25,cartservice,disk,frontend,shippingservice,processor,9,6.349604208
+25,cartservice,disk,frontend,currencyservice,latency,8,16
+25,cartservice,disk,frontend,recommendationservice,latency,7,8.979696386
+25,cartservice,disk,frontend,adservice,processor,5,6.349604208
+25,cartservice,disk,frontend,adservice,load up,4,8.979696386
+25,cartservice,disk,frontend,frontend,load up,3,5.0396842
+25,cartservice,disk,frontend,emailservice,latency,1,6.727171322
+25,cartservice,disk,frontend,frontend,latency,0,20.1587368
+25,cartservice,disk,frontend,recommendationservice,latency,0,8.979696386
+25,cartservice,disk,frontend,main,processor,-2,4.75682846
+25,cartservice,disk,frontend,adservice,latency,-2,11.3137085
+25,cartservice,disk,frontend,checkoutservice,latency,-2,30.20397801
+25,cartservice,disk,frontend,redis,processor,-5,7.550994501
+25,cartservice,disk,frontend,frontend,latency,-5,7.127189745
+25,cartservice,disk,frontend,emailservice,latency,-14,6.727171322
+25,cartservice,disk,frontend,productcatalogservice,latency,-19,7.550994501
+25,cartservice,disk,frontend,shippingservice,processor,-21,4.489848193
+25,cartservice,disk,frontend,shippingservice,latency,-28,4.489848193
+25,cartservice,disk,frontend,productcatalogservice,latency,-32,4
+25,cartservice,disk,frontend,currencyservice,processor,-34,4.75682846
+25,cartservice,disk,frontend,emailservice,latency,-44,6.349604208
+26,cartservice,disk,frontend,frontend,processor,313,8.475704755
+26,cartservice,disk,frontend,adservice,processor,289,11.98645662
+26,cartservice,disk,frontend,adservice,processor,213,5.656854249
+26,cartservice,disk,frontend,shippingservice,processor,198,6.349604208
+26,cartservice,disk,frontend,main,processor,186,8
+26,cartservice,disk,frontend,productcatalogservice,processor,171,4.75682846
+26,cartservice,disk,frontend,adservice,latency,160,4.489848193
+26,cartservice,disk,frontend,emailservice,processor,159,7.550994501
+26,cartservice,disk,frontend,shippingservice,processor,94,6.349604208
+26,cartservice,disk,frontend,recommendationservice,processor,83,5.339359417
+26,cartservice,disk,frontend,emailservice,processor,40,6.349604208
+26,cartservice,disk,frontend,cartservice,latency,40,101.5936673
+26,cartservice,disk,frontend,cartservice,processor,34,14.25437949
+26,cartservice,disk,frontend,checkoutservice,latency,31,23.97291323
+26,cartservice,disk,frontend,emailservice,latency,31,11.98645662
+26,cartservice,disk,frontend,cartservice,latency,29,76.10925536
+26,cartservice,disk,frontend,checkoutservice,latency,25,17.95939277
+26,cartservice,disk,frontend,currencyservice,latency,25,28.50875898
+26,cartservice,disk,frontend,adservice,latency,9,12.69920842
+26,cartservice,disk,frontend,recommendationservice,latency,8,4.489848193
+26,cartservice,disk,frontend,frontend,latency,5,10.67871883
+26,cartservice,disk,frontend,recommendationservice,latency,5,7.127189745
+26,cartservice,disk,frontend,frontend,latency,5,13.45434264
+26,cartservice,disk,frontend,paymentservice,latency,-1,6.727171322
+26,cartservice,disk,frontend,productcatalogservice,processor,-5,5.656854249
+26,cartservice,disk,frontend,productcatalogservice,latency,-5,8.979696386
+26,cartservice,disk,frontend,redis,processor,-7,5.339359417
+26,cartservice,disk,frontend,productcatalogservice,latency,-19,4.237852377
+26,cartservice,disk,frontend,paymentservice,latency,-40,6.349604208
+26,cartservice,disk,frontend,recommendationservice,latency,-47,4.489848193
+26,cartservice,disk,frontend,frontend-external,load up,-50,4.489848193
+27,cartservice,disk,frontend,emailservice,latency,329,5.993228308
+27,cartservice,disk,frontend,productcatalogservice,memory,319,4.75682846
+27,cartservice,disk,frontend,frontend-external,load up,294,5.656854249
+27,cartservice,disk,frontend,productcatalogservice,processor,293,6.727171322
+27,cartservice,disk,frontend,frontend,processor,287,7.127189745
+27,cartservice,disk,frontend,shippingservice,memory,269,4.489848193
+27,cartservice,disk,frontend,adservice,latency,266,8
+27,cartservice,disk,frontend,currencyservice,latency,266,10.0793684
+27,cartservice,disk,frontend,productcatalogservice,processor,248,6.727171322
+27,cartservice,disk,frontend,frontend,latency,246,8
+27,cartservice,disk,frontend,checkoutservice,latency,245,17.95939277
+27,cartservice,disk,frontend,emailservice,latency,190,5.993228308
+27,cartservice,disk,frontend,redis,processor,169,8.475704755
+27,cartservice,disk,frontend,frontend,load down,72,4.489848193
+27,cartservice,disk,frontend,cartservice,latency,35,128
+27,cartservice,disk,frontend,emailservice,latency,35,5.993228308
+27,cartservice,disk,frontend,cartservice,processor,22,16.95140951
+27,cartservice,disk,frontend,cartservice,latency,15,64
+27,cartservice,disk,frontend,checkoutservice,latency,15,11.98645662
+27,cartservice,disk,frontend,redis,processor,6,6.727171322
+27,cartservice,disk,frontend,frontend,latency,1,6.727171322
+27,cartservice,disk,frontend,paymentservice,latency,-14,5.656854249
+27,cartservice,disk,frontend,redis,processor,-19,6.349604208
+27,cartservice,disk,frontend,recommendationservice,latency,-19,4.75682846
+27,cartservice,disk,frontend,productcatalogservice,processor,-28,4.489848193
+27,cartservice,disk,frontend,redis,processor,-38,5.339359417
+27,cartservice,disk,frontend,checkoutservice,latency,-39,7.550994501
+27,cartservice,disk,frontend,paymentservice,processor,-46,5.0396842
+28,cartservice,loss,frontend,currencyservice,latency,341,11.98645662
+28,cartservice,loss,frontend,shippingservice,latency,328,26.90868529
+28,cartservice,loss,frontend,checkoutservice,memory,280,10.0793684
+28,cartservice,loss,frontend,emailservice,memory,278,10.0793684
+28,cartservice,loss,frontend,redis,memory,278,10.0793684
+28,cartservice,loss,frontend,productcatalogservice,memory,277,11.3137085
+28,cartservice,loss,frontend,shippingservice,memory,276,9.51365692
+28,cartservice,loss,frontend,frontend,memory,270,9.51365692
+28,cartservice,loss,frontend,currencyservice,memory,267,10.0793684
+28,cartservice,loss,frontend,main,memory,261,10.0793684
+28,cartservice,loss,frontend,recommendationservice,memory,259,10.0793684
+28,cartservice,loss,frontend,shippingservice,latency,258,26.90868529
+28,cartservice,loss,frontend,paymentservice,memory,256,9.51365692
+28,cartservice,loss,frontend,cartservice,memory,235,10.0793684
+28,cartservice,loss,frontend,paymentservice,processor,232,6.727171322
+28,cartservice,loss,frontend,adservice,memory,217,10.0793684
+28,cartservice,loss,frontend,cartservice,processor,144,6.349604208
+28,cartservice,loss,frontend,main,processor,124,4.237852377
+28,cartservice,loss,frontend,adservice,load up,115,7.127189745
+28,cartservice,loss,frontend,cartservice,load up,115,8.979696386
+28,cartservice,loss,frontend,frontend,load up,115,5.993228308
+28,cartservice,loss,frontend,frontend-external,load up,115,5.339359417
+28,cartservice,loss,frontend,productcatalogservice,load up,115,5.339359417
+28,cartservice,loss,frontend,recommendationservice,load up,115,5.993228308
+28,cartservice,loss,frontend,cartservice,latency,110,683.4380053
+28,cartservice,loss,frontend,frontend,latency,110,8.979696386
+28,cartservice,loss,frontend,productcatalogservice,processor,76,8.979696386
+28,cartservice,loss,frontend,cartservice,latency,70,683.4380053
+28,cartservice,loss,frontend,shippingservice,latency,49,26.90868529
+28,cartservice,loss,frontend,cartservice,latency,28,683.4380053
+28,cartservice,loss,frontend,cartservice,load down,18,8.979696386
+28,cartservice,loss,frontend,checkoutservice,latency,18,161.2698944
+28,cartservice,loss,frontend,frontend,latency,16,23.97291323
+28,cartservice,loss,frontend,checkoutservice,latency,9,14.25437949
+28,cartservice,loss,frontend,cartservice,latency,-8,8
+28,cartservice,loss,frontend,recommendationservice,latency,-11,7.127189745
+28,cartservice,loss,frontend,redis,processor,-16,5.656854249
+28,cartservice,loss,frontend,frontend,latency,-16,4.489848193
+28,cartservice,loss,frontend,productcatalogservice,latency,-17,5.339359417
+28,cartservice,loss,frontend,recommendationservice,latency,-22,5.339359417
+28,cartservice,loss,frontend,productcatalogservice,processor,-25,5.656854249
+28,cartservice,loss,frontend,recommendationservice,processor,-27,6.727171322
+28,cartservice,loss,frontend,frontend,processor,-33,6.349604208
+28,cartservice,loss,frontend,shippingservice,processor,-51,5.0396842
+28,cartservice,loss,frontend,frontend,latency,-55,4.489848193
+29,cartservice,mem,frontend,frontend,processor,472,6.727171322
+29,cartservice,mem,frontend,cartservice,processor,326,57.01751796
+29,cartservice,mem,frontend,cartservice,memory,326,161.2698944
+29,cartservice,mem,frontend,cartservice,latency,264,17.95939277
+29,cartservice,mem,frontend,checkoutservice,latency,248,8.979696386
+29,cartservice,mem,frontend,frontend,processor,241,5.0396842
+29,cartservice,mem,frontend,recommendationservice,latency,224,5.656854249
+29,cartservice,mem,frontend,shippingservice,latency,224,5.339359417
+29,cartservice,mem,frontend,frontend,processor,25,5.0396842
+29,cartservice,mem,frontend,productcatalogservice,load up,19,4.75682846
+29,cartservice,mem,frontend,frontend,latency,10,7.550994501
+29,cartservice,mem,frontend,currencyservice,latency,7,4.75682846
+29,cartservice,mem,frontend,productcatalogservice,latency,2,4.489848193
+30,cartservice,mem,frontend,recommendationservice,latency,600,4
+30,cartservice,mem,frontend,cartservice,processor,472,114.0350359
+30,cartservice,mem,frontend,cartservice,memory,472,152.2185107
+30,cartservice,mem,frontend,frontend,processor,272,5.656854249
+30,cartservice,mem,frontend,emailservice,load up,193,8
+30,cartservice,mem,frontend,cartservice,processor,92,7.550994501
+30,cartservice,mem,frontend,emailservice,load up,53,8
+30,cartservice,mem,frontend,checkoutservice,load up,51,7.550994501
+30,cartservice,mem,frontend,paymentservice,load up,51,6.727171322
+30,cartservice,mem,frontend,emailservice,processor,15,4.237852377
+30,cartservice,mem,frontend,currencyservice,latency,10,6.349604208
+30,cartservice,mem,frontend,emailservice,load up,8,5.339359417
+30,cartservice,mem,frontend,checkoutservice,load up,7,5.993228308
+30,cartservice,mem,frontend,paymentservice,load up,7,5.339359417
+30,cartservice,mem,frontend,adservice,latency,5,4.75682846
+30,cartservice,mem,frontend,frontend,latency,5,10.67871883
+30,cartservice,mem,frontend,productcatalogservice,latency,5,5.993228308
+30,cartservice,mem,frontend,emailservice,load up,-16,5.339359417
+31,cartservice,mem,frontend,recommendationservice,latency,596,4.237852377
+31,cartservice,mem,frontend,checkoutservice,load up,540,6.727171322
+31,cartservice,mem,frontend,emailservice,load up,540,6.727171322
+31,cartservice,mem,frontend,checkoutservice,load up,375,6.727171322
+31,cartservice,mem,frontend,cartservice,processor,335,80.63494719
+31,cartservice,mem,frontend,cartservice,memory,335,161.2698944
+31,cartservice,mem,frontend,checkoutservice,load up,306,8
+31,cartservice,mem,frontend,paymentservice,load up,306,7.550994501
+31,cartservice,mem,frontend,cartservice,latency,249,19.02731384
+31,cartservice,mem,frontend,checkoutservice,latency,237,11.3137085
+31,cartservice,mem,frontend,shippingservice,latency,234,6.349604208
+31,cartservice,mem,frontend,paymentservice,load up,201,6.727171322
+31,cartservice,mem,frontend,recommendationservice,latency,178,4.237852377
+31,cartservice,mem,frontend,paymentservice,load up,139,6.727171322
+31,cartservice,mem,frontend,checkoutservice,load up,132,8
+31,cartservice,mem,frontend,paymentservice,load up,46,6.727171322
+31,cartservice,mem,frontend,checkoutservice,load up,44,5.993228308
+31,cartservice,mem,frontend,frontend,processor,10,6.349604208
+31,cartservice,mem,frontend,frontend,latency,4,8.979696386
+31,cartservice,mem,frontend,adservice,latency,3,4.75682846
+31,cartservice,mem,frontend,productcatalogservice,latency,3,4.75682846
+31,cartservice,mem,frontend,paymentservice,load up,0,6.727171322
+31,cartservice,mem,frontend,checkoutservice,load up,-7,5.993228308
+31,cartservice,mem,frontend,emailservice,load up,-7,5.993228308
+31,cartservice,mem,frontend,frontend,processor,-22,5.656854249
+31,cartservice,mem,frontend,frontend,processor,-45,5.656854249
+31,cartservice,mem,frontend,checkoutservice,load up,-55,5.339359417
+31,cartservice,mem,frontend,paymentservice,load up,-60,5.339359417
+32,cartservice,mem,frontend,recommendationservice,latency,600,4.489848193
+32,cartservice,mem,frontend,cartservice,processor,484,135.6112761
+32,cartservice,mem,frontend,cartservice,memory,484,161.2698944
+32,cartservice,mem,frontend,adservice,processor,465,11.3137085
+32,cartservice,mem,frontend,cartservice,latency,443,5.993228308
+32,cartservice,mem,frontend,productcatalogservice,processor,385,8
+32,cartservice,mem,frontend,productcatalogservice,processor,340,4.237852377
+32,cartservice,mem,frontend,emailservice,processor,262,5.993228308
+32,cartservice,mem,frontend,cartservice,latency,152,6.349604208
+32,cartservice,mem,frontend,emailservice,processor,124,5.993228308
+32,cartservice,mem,frontend,cartservice,processor,118,4.237852377
+32,cartservice,mem,frontend,currencyservice,latency,6,5.656854249
+32,cartservice,mem,frontend,productcatalogservice,latency,6,5.656854249
+32,cartservice,mem,frontend,frontend,latency,5,10.0793684
+32,cartservice,mem,frontend,redis,processor,1,5.993228308
+32,cartservice,mem,frontend,checkoutservice,processor,-12,5.339359417
+32,cartservice,mem,frontend,checkoutservice,latency,-14,4.489848193
+32,cartservice,mem,frontend,emailservice,load up,-51,5.339359417
+33,cartservice,mem,frontend,emailservice,load up,551,8
+33,cartservice,mem,frontend,emailservice,load up,459,8
+33,cartservice,mem,frontend,emailservice,load up,358,8
+33,cartservice,mem,frontend,paymentservice,load up,358,8
+33,cartservice,mem,frontend,cartservice,memory,354,161.2698944
+33,cartservice,mem,frontend,frontend,processor,347,6.727171322
+33,cartservice,mem,frontend,cartservice,processor,345,76.10925536
+33,cartservice,mem,frontend,frontend,processor,328,6.727171322
+33,cartservice,mem,frontend,emailservice,load up,306,8
+33,cartservice,mem,frontend,recommendationservice,latency,305,8.979696386
+33,cartservice,mem,frontend,currencyservice,latency,300,5.993228308
+33,cartservice,mem,frontend,checkoutservice,latency,261,10.0793684
+33,cartservice,mem,frontend,cartservice,latency,254,17.95939277
+33,cartservice,mem,frontend,shippingservice,latency,245,13.45434264
+33,cartservice,mem,frontend,recommendationservice,latency,228,8.979696386
+33,cartservice,mem,frontend,emailservice,load up,185,8
+33,cartservice,mem,frontend,frontend,processor,158,6.727171322
+33,cartservice,mem,frontend,frontend,processor,94,8.475704755
+33,cartservice,mem,frontend,frontend,processor,48,8.475704755
+33,cartservice,mem,frontend,emailservice,load up,29,6.727171322
+33,cartservice,mem,frontend,paymentservice,load up,29,6.727171322
+33,cartservice,mem,frontend,productcatalogservice,processor,15,6.349604208
+33,cartservice,mem,frontend,currencyservice,latency,7,5.993228308
+33,cartservice,mem,frontend,productcatalogservice,latency,7,5.993228308
+33,cartservice,mem,frontend,frontend,latency,5,7.127189745
+33,cartservice,mem,frontend,frontend,processor,2,8.475704755
+33,cartservice,mem,frontend,productcatalogservice,processor,-3,6.349604208
+33,cartservice,mem,frontend,currencyservice,load up,-14,4.237852377
+33,cartservice,mem,frontend,cartservice,processor,-51,4
+34,checkoutservice,cpu,frontend,productcatalogservice,processor,560,6.727171322
+34,checkoutservice,cpu,frontend,paymentservice,processor,346,5.0396842
+34,checkoutservice,cpu,frontend,productcatalogservice,latency,304,5.656854249
+34,checkoutservice,cpu,frontend,frontend,latency,301,6.727171322
+34,checkoutservice,cpu,frontend,checkoutservice,processor,235,215.2694823
+34,checkoutservice,cpu,frontend,checkoutservice,memory,235,8
+34,checkoutservice,cpu,frontend,checkoutservice,latency,3,4.75682846
+34,checkoutservice,cpu,frontend,productcatalogservice,latency,3,5.993228308
+34,checkoutservice,cpu,frontend,frontend,latency,1,7.127189745
+34,checkoutservice,cpu,frontend,cartservice,latency,-2,8
+34,checkoutservice,cpu,frontend,redis,processor,-17,4.489848193
+35,checkoutservice,cpu,frontend,checkoutservice,latency,592,8.979696386
+35,checkoutservice,cpu,frontend,productcatalogservice,processor,434,5.993228308
+35,checkoutservice,cpu,frontend,productcatalogservice,processor,417,5.339359417
+35,checkoutservice,cpu,frontend,productcatalogservice,processor,354,4.75682846
+35,checkoutservice,cpu,frontend,frontend,latency,301,6.727171322
+35,checkoutservice,cpu,frontend,cartservice,latency,300,7.127189745
+35,checkoutservice,cpu,frontend,checkoutservice,latency,300,8.979696386
+35,checkoutservice,cpu,frontend,productcatalogservice,latency,300,5.339359417
+35,checkoutservice,cpu,frontend,checkoutservice,processor,278,383.5666117
+35,checkoutservice,cpu,frontend,checkoutservice,memory,278,8
+35,checkoutservice,cpu,frontend,paymentservice,load up,277,6.727171322
+35,checkoutservice,cpu,frontend,frontend,processor,244,5.656854249
+35,checkoutservice,cpu,frontend,cartservice,latency,214,7.127189745
+35,checkoutservice,cpu,frontend,checkoutservice,latency,214,4.75682846
+35,checkoutservice,cpu,frontend,frontend,processor,160,4.75682846
+35,checkoutservice,cpu,frontend,emailservice,processor,67,4.489848193
+35,checkoutservice,cpu,frontend,checkoutservice,latency,62,4.237852377
+35,checkoutservice,cpu,frontend,cartservice,latency,17,7.550994501
+35,checkoutservice,cpu,frontend,checkoutservice,load up,5,5.339359417
+35,checkoutservice,cpu,frontend,emailservice,load up,5,5.339359417
+35,checkoutservice,cpu,frontend,paymentservice,load up,5,5.339359417
+35,checkoutservice,cpu,frontend,productcatalogservice,latency,3,5.656854249
+35,checkoutservice,cpu,frontend,frontend,latency,0,8.979696386
+35,checkoutservice,cpu,frontend,adservice,latency,-2,4.237852377
+35,checkoutservice,cpu,frontend,productcatalogservice,processor,-6,4.75682846
+35,checkoutservice,cpu,frontend,productcatalogservice,processor,-32,4.75682846
+36,checkoutservice,cpu,frontend,emailservice,processor,516,6.349604208
+36,checkoutservice,cpu,frontend,redis,processor,498,5.339359417
+36,checkoutservice,cpu,frontend,productcatalogservice,processor,477,6.727171322
+36,checkoutservice,cpu,frontend,productcatalogservice,memory,476,4.237852377
+36,checkoutservice,cpu,frontend,productcatalogservice,processor,461,6.727171322
+36,checkoutservice,cpu,frontend,frontend,latency,310,6.727171322
+36,checkoutservice,cpu,frontend,checkoutservice,latency,308,5.0396842
+36,checkoutservice,cpu,frontend,productcatalogservice,latency,308,4.237852377
+36,checkoutservice,cpu,frontend,recommendationservice,latency,308,4.237852377
+36,checkoutservice,cpu,frontend,productcatalogservice,processor,290,5.656854249
+36,checkoutservice,cpu,frontend,frontend,processor,269,7.550994501
+36,checkoutservice,cpu,frontend,frontend,latency,10,6.349604208
+36,checkoutservice,cpu,frontend,productcatalogservice,latency,6,4.489848193
+36,checkoutservice,cpu,frontend,checkoutservice,latency,5,4.75682846
+36,checkoutservice,cpu,frontend,checkoutservice,processor,-4,215.2694823
+36,checkoutservice,cpu,frontend,checkoutservice,memory,-4,7.550994501
+37,checkoutservice,delay,frontend,shippingservice,processor,518,7.550994501
+37,checkoutservice,delay,frontend,checkoutservice,memory,515,10.0793684
+37,checkoutservice,delay,frontend,shippingservice,processor,441,7.550994501
+37,checkoutservice,delay,frontend,frontend,latency,429,15.101989
+37,checkoutservice,delay,frontend,currencyservice,latency,428,5.656854249
+37,checkoutservice,delay,frontend,frontend,processor,415,6.727171322
+37,checkoutservice,delay,frontend,productcatalogservice,latency,408,4.489848193
+37,checkoutservice,delay,frontend,cartservice,latency,405,4.75682846
+37,checkoutservice,delay,frontend,frontend,processor,371,6.727171322
+37,checkoutservice,delay,frontend,cartservice,load up,302,7.550994501
+37,checkoutservice,delay,frontend,frontend-external,load up,302,5.656854249
+37,checkoutservice,delay,frontend,checkoutservice,latency,250,1824.560575
+37,checkoutservice,delay,frontend,emailservice,processor,234,6.727171322
+37,checkoutservice,delay,frontend,checkoutservice,latency,230,2169.780417
+37,checkoutservice,delay,frontend,main,processor,194,4.489848193
+37,checkoutservice,delay,frontend,checkoutservice,processor,185,4.489848193
+37,checkoutservice,delay,frontend,paymentservice,processor,143,5.0396842
+37,checkoutservice,delay,frontend,redis,processor,107,7.127189745
+37,checkoutservice,delay,frontend,redis,processor,60,7.127189745
+37,checkoutservice,delay,frontend,frontend,latency,0,25.39841683
+37,checkoutservice,delay,frontend,recommendationservice,latency,-19,8.475704755
+37,checkoutservice,delay,frontend,redis,processor,-22,4.237852377
+37,checkoutservice,delay,frontend,recommendationservice,latency,-49,9.51365692
+37,checkoutservice,delay,frontend,cartservice,latency,-50,256
+38,checkoutservice,delay,frontend,currencyservice,processor,282,6.727171322
+38,checkoutservice,delay,frontend,productcatalogservice,processor,260,4.75682846
+38,checkoutservice,delay,frontend,emailservice,processor,228,7.550994501
+38,checkoutservice,delay,frontend,shippingservice,processor,179,5.339359417
+38,checkoutservice,delay,frontend,emailservice,processor,164,4.75682846
+38,checkoutservice,delay,frontend,emailservice,processor,57,4.237852377
+38,checkoutservice,delay,frontend,adservice,processor,32,5.0396842
+38,checkoutservice,delay,frontend,adservice,load up,26,5.339359417
+38,checkoutservice,delay,frontend,checkoutservice,latency,26,2048
+38,checkoutservice,delay,frontend,checkoutservice,latency,11,2169.780417
+38,checkoutservice,delay,frontend,cartservice,processor,5,7.127189745
+38,checkoutservice,delay,frontend,frontend,latency,0,30.20397801
+38,checkoutservice,delay,frontend,adservice,processor,-11,4.75682846
+38,checkoutservice,delay,frontend,frontend,processor,-23,5.339359417
+38,checkoutservice,delay,frontend,redis,processor,-32,5.339359417
+38,checkoutservice,delay,frontend,main,processor,-33,5.0396842
+38,checkoutservice,delay,frontend,productcatalogservice,processor,-37,4.237852377
+38,checkoutservice,delay,frontend,frontend,processor,-52,4.489848193
+38,checkoutservice,delay,frontend,shippingservice,processor,-58,4.75682846
+39,checkoutservice,delay,frontend,recommendationservice,processor,306,5.993228308
+39,checkoutservice,delay,frontend,paymentservice,processor,286,4.75682846
+39,checkoutservice,delay,frontend,main,processor,285,7.127189745
+39,checkoutservice,delay,frontend,productcatalogservice,processor,285,7.127189745
+39,checkoutservice,delay,frontend,paymentservice,load up,221,5.339359417
+39,checkoutservice,delay,frontend,adservice,processor,99,5.993228308
+39,checkoutservice,delay,frontend,adservice,load down,87,5.339359417
+39,checkoutservice,delay,frontend,frontend,processor,68,4.489848193
+39,checkoutservice,delay,frontend,redis,processor,67,4.237852377
+39,checkoutservice,delay,frontend,emailservice,processor,25,5.0396842
+39,checkoutservice,delay,frontend,adservice,processor,6,5.993228308
+39,checkoutservice,delay,frontend,productcatalogservice,processor,1,5.0396842
+39,checkoutservice,delay,frontend,cartservice,latency,0,22.627417
+39,checkoutservice,delay,frontend,frontend,latency,0,16.95140951
+39,checkoutservice,delay,frontend,checkoutservice,latency,-5,1824.560575
+39,checkoutservice,delay,frontend,checkoutservice,latency,-10,2169.780417
+39,checkoutservice,delay,frontend,cartservice,latency,-19,22.627417
+39,checkoutservice,delay,frontend,adservice,processor,-52,4
+40,checkoutservice,delay,frontend,recommendationservice,latency,259,7.127189745
+40,checkoutservice,delay,frontend,adservice,processor,245,5.339359417
+40,checkoutservice,delay,frontend,adservice,processor,227,5.339359417
+40,checkoutservice,delay,frontend,main,processor,169,6.349604208
+40,checkoutservice,delay,frontend,shippingservice,processor,167,5.0396842
+40,checkoutservice,delay,frontend,recommendationservice,processor,155,5.0396842
+40,checkoutservice,delay,frontend,main,processor,124,8
+40,checkoutservice,delay,frontend,shippingservice,processor,122,4.489848193
+40,checkoutservice,delay,frontend,frontend,latency,90,19.02731384
+40,checkoutservice,delay,frontend,checkoutservice,latency,60,1722.155858
+40,checkoutservice,delay,frontend,checkoutservice,latency,45,1290.159155
+40,checkoutservice,delay,frontend,redis,processor,31,7.127189745
+40,checkoutservice,delay,frontend,frontend,latency,14,19.02731384
+40,checkoutservice,delay,frontend,frontend,processor,6,6.349604208
+40,checkoutservice,delay,frontend,cartservice,latency,-1,322.5397888
+40,checkoutservice,delay,frontend,recommendationservice,latency,-10,4
+40,checkoutservice,delay,frontend,recommendationservice,processor,-11,6.727171322
+40,checkoutservice,delay,frontend,recommendationservice,processor,-56,6.349604208
+41,checkoutservice,delay,frontend,adservice,load up,590,5.656854249
+41,checkoutservice,delay,frontend,recommendationservice,load up,590,6.349604208
+41,checkoutservice,delay,frontend,frontend-external,load up,588,5.339359417
+41,checkoutservice,delay,frontend,productcatalogservice,load up,588,5.656854249
+41,checkoutservice,delay,frontend,frontend,latency,580,8.475704755
+41,checkoutservice,delay,frontend,shippingservice,processor,545,7.550994501
+41,checkoutservice,delay,frontend,cartservice,latency,545,25.39841683
+41,checkoutservice,delay,frontend,currencyservice,processor,430,7.127189745
+41,checkoutservice,delay,frontend,checkoutservice,latency,295,2048
+41,checkoutservice,delay,frontend,shippingservice,processor,288,7.550994501
+41,checkoutservice,delay,frontend,checkoutservice,latency,286,2435.496172
+41,checkoutservice,delay,frontend,paymentservice,processor,277,4.75682846
+41,checkoutservice,delay,frontend,emailservice,processor,263,5.0396842
+41,checkoutservice,delay,frontend,currencyservice,processor,242,5.339359417
+41,checkoutservice,delay,frontend,productcatalogservice,processor,226,7.127189745
+41,checkoutservice,delay,frontend,shippingservice,processor,174,5.656854249
+41,checkoutservice,delay,frontend,adservice,load up,105,7.550994501
+41,checkoutservice,delay,frontend,currencyservice,processor,4,5.339359417
+41,checkoutservice,delay,frontend,checkoutservice,processor,0,4
+41,checkoutservice,delay,frontend,frontend,latency,0,14.25437949
+41,checkoutservice,delay,frontend,productcatalogservice,processor,-1,5.0396842
+41,checkoutservice,delay,frontend,emailservice,processor,-12,4.75682846
+41,checkoutservice,delay,frontend,frontend,processor,-12,5.0396842
+41,checkoutservice,delay,frontend,redis,processor,-44,4.489848193
+42,checkoutservice,disk,frontend,emailservice,processor,398,6.727171322
+42,checkoutservice,disk,frontend,frontend-external,load down,385,5.339359417
+42,checkoutservice,disk,frontend,frontend,processor,344,8.475704755
+42,checkoutservice,disk,frontend,emailservice,processor,322,6.727171322
+42,checkoutservice,disk,frontend,cartservice,latency,314,383.5666117
+42,checkoutservice,disk,frontend,frontend,latency,314,16.95140951
+42,checkoutservice,disk,frontend,productcatalogservice,processor,311,5.0396842
+42,checkoutservice,disk,frontend,currencyservice,latency,310,5.656854249
+42,checkoutservice,disk,frontend,productcatalogservice,latency,310,8.979696386
+42,checkoutservice,disk,frontend,frontend,processor,301,6.349604208
+42,checkoutservice,disk,frontend,shippingservice,processor,291,5.339359417
+42,checkoutservice,disk,frontend,currencyservice,processor,283,5.0396842
+42,checkoutservice,disk,frontend,frontend,latency,280,5.339359417
+42,checkoutservice,disk,frontend,recommendationservice,latency,279,7.550994501
+42,checkoutservice,disk,frontend,frontend,processor,271,6.349604208
+42,checkoutservice,disk,frontend,emailservice,processor,156,6.727171322
+42,checkoutservice,disk,frontend,adservice,processor,105,10.0793684
+42,checkoutservice,disk,frontend,emailservice,latency,99,16.95140951
+42,checkoutservice,disk,frontend,checkoutservice,processor,97,215.2694823
+42,checkoutservice,disk,frontend,checkoutservice,memory,97,5.656854249
+42,checkoutservice,disk,frontend,productcatalogservice,latency,84,5.993228308
+42,checkoutservice,disk,frontend,checkoutservice,latency,80,8.979696386
+42,checkoutservice,disk,frontend,emailservice,processor,48,4.489848193
+42,checkoutservice,disk,frontend,checkoutservice,latency,29,8
+42,checkoutservice,disk,frontend,cartservice,latency,19,23.97291323
+42,checkoutservice,disk,frontend,frontend,latency,0,8.979696386
+42,checkoutservice,disk,frontend,redis,processor,-1,5.993228308
+42,checkoutservice,disk,frontend,currencyservice,processor,-2,4.75682846
+42,checkoutservice,disk,frontend,frontend,processor,-6,5.339359417
+42,checkoutservice,disk,frontend,productcatalogservice,processor,-16,5.0396842
+42,checkoutservice,disk,frontend,redis,processor,-38,4
+43,checkoutservice,disk,frontend,main,processor,276,6.349604208
+43,checkoutservice,disk,frontend,cartservice,load down,239,5.0396842
+43,checkoutservice,disk,frontend,frontend-external,load up,238,4
+43,checkoutservice,disk,frontend,cartservice,latency,226,304.4370214
+43,checkoutservice,disk,frontend,frontend,latency,225,11.3137085
+43,checkoutservice,disk,frontend,redis,processor,221,5.656854249
+43,checkoutservice,disk,frontend,recommendationservice,processor,216,7.127189745
+43,checkoutservice,disk,frontend,redis,processor,204,5.339359417
+43,checkoutservice,disk,frontend,currencyservice,processor,201,4.75682846
+43,checkoutservice,disk,frontend,emailservice,latency,200,9.51365692
+43,checkoutservice,disk,frontend,productcatalogservice,latency,199,8.475704755
+43,checkoutservice,disk,frontend,frontend,latency,191,5.339359417
+43,checkoutservice,disk,frontend,frontend,processor,157,7.127189745
+43,checkoutservice,disk,frontend,adservice,processor,134,7.550994501
+43,checkoutservice,disk,frontend,frontend,processor,108,5.339359417
+43,checkoutservice,disk,frontend,shippingservice,processor,105,4.489848193
+43,checkoutservice,disk,frontend,adservice,processor,91,7.550994501
+43,checkoutservice,disk,frontend,checkoutservice,processor,11,203.1873347
+43,checkoutservice,disk,frontend,checkoutservice,memory,11,5.993228308
+43,checkoutservice,disk,frontend,redis,processor,4,4
+43,checkoutservice,disk,frontend,cartservice,latency,4,15.101989
+43,checkoutservice,disk,frontend,productcatalogservice,latency,3,8
+43,checkoutservice,disk,frontend,frontend,latency,1,6.349604208
+43,checkoutservice,disk,frontend,emailservice,latency,-4,4.489848193
+43,checkoutservice,disk,frontend,checkoutservice,latency,-15,15.101989
+43,checkoutservice,disk,frontend,frontend,latency,-25,4.489848193
+43,checkoutservice,disk,frontend,productcatalogservice,latency,-26,5.656854249
+43,checkoutservice,disk,frontend,checkoutservice,latency,-35,17.95939277
+43,checkoutservice,disk,frontend,frontend,processor,-52,5.993228308
+43,checkoutservice,disk,frontend,frontend,latency,-55,4.489848193
+43,checkoutservice,disk,frontend,cartservice,latency,-56,4.237852377
+44,checkoutservice,mem,frontend,emailservice,processor,565,5.993228308
+44,checkoutservice,mem,frontend,checkoutservice,latency,564,203.1873347
+44,checkoutservice,mem,frontend,checkoutservice,processor,551,512
+44,checkoutservice,mem,frontend,checkoutservice,memory,551,912.2802874
+44,checkoutservice,mem,frontend,adservice,load down,537,5.0396842
+44,checkoutservice,mem,frontend,frontend,processor,530,5.0396842
+44,checkoutservice,mem,frontend,frontend,load up,529,5.656854249
+44,checkoutservice,mem,frontend,productcatalogservice,processor,523,4.75682846
+44,checkoutservice,mem,frontend,shippingservice,processor,514,7.550994501
+44,checkoutservice,mem,frontend,emailservice,processor,503,5.993228308
+44,checkoutservice,mem,frontend,redis,processor,495,4.237852377
+44,checkoutservice,mem,frontend,adservice,processor,492,6.727171322
+44,checkoutservice,mem,frontend,checkoutservice,load up,455,5.339359417
+44,checkoutservice,mem,frontend,currencyservice,processor,453,7.550994501
+44,checkoutservice,mem,frontend,emailservice,processor,436,5.0396842
+44,checkoutservice,mem,frontend,adservice,processor,306,6.727171322
+44,checkoutservice,mem,frontend,emailservice,processor,271,4.75682846
+44,checkoutservice,mem,frontend,emailservice,processor,252,4.237852377
+44,checkoutservice,mem,frontend,main,processor,252,7.550994501
+44,checkoutservice,mem,frontend,recommendationservice,latency,234,12.69920842
+44,checkoutservice,mem,frontend,checkoutservice,memory,197,11.3137085
+44,checkoutservice,mem,frontend,currencyservice,processor,191,6.727171322
+44,checkoutservice,mem,frontend,recommendationservice,latency,188,12.69920842
+44,checkoutservice,mem,frontend,redis,processor,169,6.349604208
+44,checkoutservice,mem,frontend,productcatalogservice,processor,166,4.75682846
+44,checkoutservice,mem,frontend,main,processor,143,7.550994501
+44,checkoutservice,mem,frontend,checkoutservice,load up,77,6.727171322
+44,checkoutservice,mem,frontend,emailservice,load up,46,7.550994501
+44,checkoutservice,mem,frontend,cartservice,latency,8,161.2698944
+44,checkoutservice,mem,frontend,productcatalogservice,latency,8,9.51365692
+44,checkoutservice,mem,frontend,recommendationservice,latency,8,8
+44,checkoutservice,mem,frontend,frontend,latency,1,8
+44,checkoutservice,mem,frontend,main,processor,-6,4.75682846
+44,checkoutservice,mem,frontend,recommendationservice,processor,-18,4.237852377
+44,checkoutservice,mem,frontend,main,processor,-19,4.75682846
+44,checkoutservice,mem,frontend,shippingservice,latency,-21,6.349604208
+44,checkoutservice,mem,frontend,adservice,processor,-29,4.237852377
+44,checkoutservice,mem,frontend,currencyservice,latency,-42,5.656854249
+45,checkoutservice,mem,frontend-external,frontend,latency,566,16
+45,checkoutservice,mem,frontend-external,currencyservice,latency,557,10.0793684
+45,checkoutservice,mem,frontend-external,productcatalogservice,latency,547,9.51365692
+45,checkoutservice,mem,frontend-external,recommendationservice,latency,547,14.25437949
+45,checkoutservice,mem,frontend-external,cartservice,latency,542,8.475704755
+45,checkoutservice,mem,frontend-external,productcatalogservice,processor,523,5.339359417
+45,checkoutservice,mem,frontend-external,currencyservice,processor,518,7.550994501
+45,checkoutservice,mem,frontend-external,frontend-external,load down,507,4.75682846
+45,checkoutservice,mem,frontend-external,adservice,load down,501,5.993228308
+45,checkoutservice,mem,frontend-external,cartservice,load down,501,6.349604208
+45,checkoutservice,mem,frontend-external,productcatalogservice,load down,501,5.0396842
+45,checkoutservice,mem,frontend-external,recommendationservice,load down,501,7.127189745
+45,checkoutservice,mem,frontend-external,productcatalogservice,latency,497,4.75682846
+45,checkoutservice,mem,frontend-external,productcatalogservice,processor,479,4.237852377
+45,checkoutservice,mem,frontend-external,currencyservice,processor,442,6.727171322
+45,checkoutservice,mem,frontend-external,adservice,processor,383,8
+45,checkoutservice,mem,frontend-external,currencyservice,processor,360,6.727171322
+45,checkoutservice,mem,frontend-external,cartservice,load up,335,6.349604208
+45,checkoutservice,mem,frontend-external,recommendationservice,load up,335,7.127189745
+45,checkoutservice,mem,frontend-external,redis,processor,324,6.727171322
+45,checkoutservice,mem,frontend-external,redis,processor,300,6.727171322
+45,checkoutservice,mem,frontend-external,redis,processor,208,4.75682846
+45,checkoutservice,mem,frontend-external,frontend,latency,181,11.98645662
+45,checkoutservice,mem,frontend-external,redis,processor,164,5.0396842
+45,checkoutservice,mem,frontend-external,checkoutservice,processor,163,483.2636481
+45,checkoutservice,mem,frontend-external,productcatalogservice,latency,161,10.0793684
+45,checkoutservice,mem,frontend-external,recommendationservice,latency,161,14.25437949
+45,checkoutservice,mem,frontend-external,emailservice,processor,158,8
+45,checkoutservice,mem,frontend-external,cartservice,latency,157,10.67871883
+45,checkoutservice,mem,frontend-external,checkoutservice,processor,137,483.2636481
+45,checkoutservice,mem,frontend-external,checkoutservice,memory,137,861.0779292
+45,checkoutservice,mem,frontend-external,checkoutservice,latency,136,322.5397888
+45,checkoutservice,mem,frontend-external,productcatalogservice,processor,106,8
+45,checkoutservice,mem,frontend-external,recommendationservice,latency,91,10.67871883
+45,checkoutservice,mem,frontend-external,frontend,processor,68,5.339359417
+45,checkoutservice,mem,frontend-external,redis,processor,50,5.339359417
+45,checkoutservice,mem,frontend-external,recommendationservice,processor,17,4.75682846
+45,checkoutservice,mem,frontend-external,frontend-external,errors,0,9975792.319
+45,checkoutservice,mem,frontend-external,adservice,processor,-8,5.656854249
+45,checkoutservice,mem,frontend-external,redis,processor,-13,4.75682846
+45,checkoutservice,mem,frontend-external,emailservice,processor,-18,4.75682846
+45,checkoutservice,mem,frontend-external,redis,processor,-38,4.75682846
+45,checkoutservice,mem,frontend-external,adservice,processor,-58,5.656854249
+46,checkoutservice,mem,frontend,frontend,processor,585,5.656854249
+46,checkoutservice,mem,frontend,shippingservice,processor,558,7.127189745
+46,checkoutservice,mem,frontend,currencyservice,processor,534,6.349604208
+46,checkoutservice,mem,frontend,frontend-external,load up,524,7.127189745
+46,checkoutservice,mem,frontend,adservice,load down,521,5.0396842
+46,checkoutservice,mem,frontend,cartservice,load down,521,4.75682846
+46,checkoutservice,mem,frontend,frontend,load down,521,4.75682846
+46,checkoutservice,mem,frontend,cartservice,latency,516,152.2185107
+46,checkoutservice,mem,frontend,frontend,processor,508,5.656854249
+46,checkoutservice,mem,frontend,frontend,latency,495,17.95939277
+46,checkoutservice,mem,frontend,recommendationservice,latency,491,14.25437949
+46,checkoutservice,mem,frontend,frontend,processor,472,5.339359417
+46,checkoutservice,mem,frontend,adservice,processor,463,5.993228308
+46,checkoutservice,mem,frontend,recommendationservice,processor,457,6.349604208
+46,checkoutservice,mem,frontend,currencyservice,processor,436,6.349604208
+46,checkoutservice,mem,frontend,emailservice,processor,397,7.127189745
+46,checkoutservice,mem,frontend,emailservice,processor,270,7.127189745
+46,checkoutservice,mem,frontend,checkoutservice,latency,246,362.038672
+46,checkoutservice,mem,frontend,emailservice,processor,224,7.127189745
+46,checkoutservice,mem,frontend,frontend-external,load up,209,6.349604208
+46,checkoutservice,mem,frontend,shippingservice,processor,191,5.0396842
+46,checkoutservice,mem,frontend,frontend,load down,189,4.489848193
+46,checkoutservice,mem,frontend,emailservice,load up,156,6.727171322
+46,checkoutservice,mem,frontend,frontend,processor,150,6.727171322
+46,checkoutservice,mem,frontend,checkoutservice,processor,90,287.3502844
+46,checkoutservice,mem,frontend,currencyservice,processor,62,4.75682846
+46,checkoutservice,mem,frontend,checkoutservice,latency,20,362.038672
+46,checkoutservice,mem,frontend,checkoutservice,processor,13,287.3502844
+46,checkoutservice,mem,frontend,checkoutservice,memory,13,861.0779292
+46,checkoutservice,mem,frontend,frontend,latency,10,19.02731384
+46,checkoutservice,mem,frontend,redis,processor,-14,4.237852377
+46,checkoutservice,mem,frontend,adservice,load down,-19,4.489848193
+46,checkoutservice,mem,frontend,frontend,load down,-19,7.127189745
+46,checkoutservice,mem,frontend,recommendationservice,load down,-19,5.0396842
+46,checkoutservice,mem,frontend,cartservice,latency,-19,11.98645662
+46,checkoutservice,mem,frontend,recommendationservice,latency,-29,9.51365692
+46,checkoutservice,mem,frontend,productcatalogservice,processor,-42,5.0396842
+46,checkoutservice,mem,frontend,frontend,processor,-52,4.237852377
+47,currencyservice,cpu,frontend,checkoutservice,latency,598,5.656854249
+47,currencyservice,cpu,frontend,currencyservice,processor,590,25.39841683
+47,currencyservice,cpu,frontend,cartservice,latency,492,8.475704755
+47,currencyservice,cpu,frontend,checkoutservice,latency,483,4.75682846
+47,currencyservice,cpu,frontend,emailservice,processor,356,5.339359417
+47,currencyservice,cpu,frontend,checkoutservice,load up,348,9.51365692
+47,currencyservice,cpu,frontend,emailservice,load up,348,8
+47,currencyservice,cpu,frontend,paymentservice,latency,326,12.69920842
+47,currencyservice,cpu,frontend,paymentservice,latency,291,12.69920842
+47,currencyservice,cpu,frontend,paymentservice,latency,251,12.69920842
+47,currencyservice,cpu,frontend,emailservice,latency,190,5.0396842
+47,currencyservice,cpu,frontend,emailservice,load up,13,4
+47,currencyservice,cpu,frontend,paymentservice,load up,13,4.75682846
+47,currencyservice,cpu,frontend,checkoutservice,processor,10,7.550994501
+47,currencyservice,cpu,frontend,shippingservice,processor,9,4.237852377
+47,currencyservice,cpu,frontend,cartservice,latency,9,6.349604208
+47,currencyservice,cpu,frontend,frontend,latency,0,6.727171322
+47,currencyservice,cpu,frontend,productcatalogservice,latency,-1,5.0396842
+47,currencyservice,cpu,frontend,emailservice,load up,-13,4
+48,currencyservice,cpu,frontend,productcatalogservice,processor,553,5.656854249
+48,currencyservice,cpu,frontend,emailservice,processor,494,4.75682846
+48,currencyservice,cpu,frontend,frontend,latency,305,7.127189745
+48,currencyservice,cpu,frontend,productcatalogservice,latency,305,5.339359417
+48,currencyservice,cpu,frontend,cartservice,latency,300,10.0793684
+48,currencyservice,cpu,frontend,checkoutservice,latency,300,8.475704755
+48,currencyservice,cpu,frontend,productcatalogservice,processor,299,5.656854249
+48,currencyservice,cpu,frontend,checkoutservice,processor,293,4.75682846
+48,currencyservice,cpu,frontend,productcatalogservice,processor,253,5.656854249
+48,currencyservice,cpu,frontend,checkoutservice,latency,234,8.475704755
+48,currencyservice,cpu,frontend,cartservice,latency,230,10.0793684
+48,currencyservice,cpu,frontend,emailservice,load up,224,7.127189745
+48,currencyservice,cpu,frontend,paymentservice,load up,224,6.727171322
+48,currencyservice,cpu,frontend,redis,processor,143,4.237852377
+48,currencyservice,cpu,frontend,paymentservice,processor,112,4.489848193
+48,currencyservice,cpu,frontend,checkoutservice,latency,81,4.237852377
+48,currencyservice,cpu,frontend,currencyservice,processor,46,30.20397801
+48,currencyservice,cpu,frontend,frontend,latency,5,7.127189745
+48,currencyservice,cpu,frontend,productcatalogservice,latency,3,4.75682846
+48,currencyservice,cpu,frontend,checkoutservice,processor,1,4
+48,currencyservice,cpu,frontend,cartservice,latency,-2,4.75682846
+48,currencyservice,cpu,frontend,cartservice,latency,-58,4.489848193
+49,currencyservice,cpu,frontend,paymentservice,load up,355,6.727171322
+49,currencyservice,cpu,frontend,checkoutservice,load up,320,8
+49,currencyservice,cpu,frontend,emailservice,load up,320,6.727171322
+49,currencyservice,cpu,frontend,paymentservice,load up,320,6.727171322
+49,currencyservice,cpu,frontend,frontend,latency,301,6.727171322
+49,currencyservice,cpu,frontend,productcatalogservice,latency,301,4.75682846
+49,currencyservice,cpu,frontend,checkoutservice,load up,296,8
+49,currencyservice,cpu,frontend,paymentservice,load up,296,6.727171322
+49,currencyservice,cpu,frontend,checkoutservice,processor,280,4.489848193
+49,currencyservice,cpu,frontend,currencyservice,processor,209,25.39841683
+49,currencyservice,cpu,frontend,checkoutservice,latency,125,5.339359417
+49,currencyservice,cpu,frontend,productcatalogservice,memory,83,4.237852377
+49,currencyservice,cpu,frontend,productcatalogservice,processor,60,8.979696386
+49,currencyservice,cpu,frontend,checkoutservice,latency,49,4.237852377
+49,currencyservice,cpu,frontend,frontend,latency,5,7.550994501
+49,currencyservice,cpu,frontend,adservice,latency,4,5.0396842
+49,currencyservice,cpu,frontend,productcatalogservice,latency,4,4.75682846
+49,currencyservice,cpu,frontend,cartservice,latency,0,5.339359417
+50,currencyservice,cpu,frontend,frontend,processor,567,6.727171322
+50,currencyservice,cpu,frontend,cartservice,latency,558,20.1587368
+50,currencyservice,cpu,frontend,checkoutservice,latency,553,8.979696386
+50,currencyservice,cpu,frontend,emailservice,load up,334,5.993228308
+50,currencyservice,cpu,frontend,frontend,latency,310,7.127189745
+50,currencyservice,cpu,frontend,productcatalogservice,latency,306,5.656854249
+50,currencyservice,cpu,frontend,currencyservice,processor,275,30.20397801
+50,currencyservice,cpu,frontend,emailservice,load up,58,6.727171322
+50,currencyservice,cpu,frontend,productcatalogservice,latency,9,5.656854249
+50,currencyservice,cpu,frontend,frontend,latency,5,6.727171322
+50,currencyservice,cpu,frontend,adservice,latency,4,4.75682846
+51,currencyservice,delay,frontend,currencyservice,latency,295,38.05462768
+51,currencyservice,delay,frontend,shippingservice,latency,292,33.90281902
+51,currencyservice,delay,frontend,currencyservice,processor,271,4.237852377
+51,currencyservice,delay,frontend,adservice,load up,255,6.727171322
+51,currencyservice,delay,frontend,frontend-external,load up,255,5.339359417
+51,currencyservice,delay,frontend,frontend-external,load up,205,5.339359417
+51,currencyservice,delay,frontend,shippingservice,processor,180,4.237852377
+51,currencyservice,delay,frontend,frontend,latency,161,6.727171322
+51,currencyservice,delay,frontend,cartservice,latency,160,30.20397801
+51,currencyservice,delay,frontend,frontend,processor,118,4
+51,currencyservice,delay,frontend,adservice,latency,68,8
+51,currencyservice,delay,frontend,redis,processor,58,5.993228308
+51,currencyservice,delay,frontend,emailservice,processor,16,7.550994501
+51,currencyservice,delay,frontend,checkoutservice,latency,0,767.1332234
+51,currencyservice,delay,frontend,frontend,latency,0,21.35743767
+51,currencyservice,delay,frontend,currencyservice,latency,-5,767.1332234
+51,currencyservice,delay,frontend,adservice,processor,-16,5.0396842
+51,currencyservice,delay,frontend,frontend,latency,-20,80.63494719
+51,currencyservice,delay,frontend,checkoutservice,latency,-23,215.2694823
+51,currencyservice,delay,frontend,currencyservice,processor,-38,5.339359417
+51,currencyservice,delay,frontend,productcatalogservice,processor,-38,4.75682846
+51,currencyservice,delay,frontend,currencyservice,latency,-44,170.8595013
+51,currencyservice,delay,frontend,checkoutservice,processor,-60,4.237852377
+52,currencyservice,delay,frontend,adservice,processor,305,4
+52,currencyservice,delay,frontend,redis,processor,147,6.349604208
+52,currencyservice,delay,frontend,shippingservice,memory,139,4.75682846
+52,currencyservice,delay,frontend,shippingservice,processor,61,5.656854249
+52,currencyservice,delay,frontend,redis,processor,53,5.656854249
+52,currencyservice,delay,frontend,checkoutservice,latency,0,812.7493386
+52,currencyservice,delay,frontend,frontend,latency,0,241.631824
+52,currencyservice,delay,frontend,redis,processor,-5,5.656854249
+52,currencyservice,delay,frontend,currencyservice,latency,-5,1084.890209
+52,currencyservice,delay,frontend,checkoutservice,latency,-10,430.5389646
+52,currencyservice,delay,frontend,frontend,latency,-10,383.5666117
+52,currencyservice,delay,frontend,currencyservice,latency,-20,143.6751422
+52,currencyservice,delay,frontend,redis,processor,-27,5.656854249
+52,currencyservice,delay,frontend,frontend,processor,-36,8
+52,currencyservice,delay,frontend,currencyservice,processor,-44,5.993228308
+52,currencyservice,delay,frontend,shippingservice,processor,-53,5.0396842
+53,currencyservice,delay,frontend,shippingservice,memory,279,4
+53,currencyservice,delay,frontend,paymentservice,processor,244,6.727171322
+53,currencyservice,delay,frontend,adservice,processor,224,7.127189745
+53,currencyservice,delay,frontend,shippingservice,processor,219,7.127189745
+53,currencyservice,delay,frontend,redis,processor,151,8
+53,currencyservice,delay,frontend,main,processor,145,4.75682846
+53,currencyservice,delay,frontend,cartservice,processor,143,4.75682846
+53,currencyservice,delay,frontend,emailservice,processor,110,5.339359417
+53,currencyservice,delay,frontend,adservice,load down,89,4.489848193
+53,currencyservice,delay,frontend,frontend,latency,85,120.815912
+53,currencyservice,delay,frontend,checkoutservice,latency,0,861.0779292
+53,currencyservice,delay,frontend,frontend,latency,0,120.815912
+53,currencyservice,delay,frontend,currencyservice,latency,-5,966.5272962
+53,currencyservice,delay,frontend,checkoutservice,latency,-9,574.7005687
+53,currencyservice,delay,frontend,frontend,latency,-11,383.5666117
+53,currencyservice,delay,frontend,currencyservice,latency,-18,608.8740429
+53,currencyservice,delay,frontend,main,processor,-22,5.0396842
+53,currencyservice,delay,frontend,recommendationservice,processor,-39,5.0396842
+53,currencyservice,delay,frontend,frontend,processor,-45,6.727171322
+53,currencyservice,delay,frontend,productcatalogservice,processor,-45,6.349604208
+53,currencyservice,delay,frontend,cartservice,latency,-47,11.98645662
+53,currencyservice,delay,frontend,productcatalogservice,processor,-58,4.489848193
+54,currencyservice,delay,frontend,emailservice,processor,214,7.127189745
+54,currencyservice,delay,frontend,productcatalogservice,processor,194,4.75682846
+54,currencyservice,delay,frontend,adservice,processor,193,5.0396842
+54,currencyservice,delay,frontend,emailservice,processor,64,7.550994501
+54,currencyservice,delay,frontend,redis,processor,31,4
+54,currencyservice,delay,frontend,frontend,latency,0,120.815912
+54,currencyservice,delay,frontend,checkoutservice,latency,-5,912.2802874
+54,currencyservice,delay,frontend,currencyservice,latency,-5,966.5272962
+54,currencyservice,delay,frontend,checkoutservice,latency,-10,724.0773439
+54,currencyservice,delay,frontend,frontend,latency,-11,362.038672
+54,currencyservice,delay,frontend,productcatalogservice,processor,-18,5.339359417
+54,currencyservice,delay,frontend,frontend,processor,-22,4.489848193
+54,currencyservice,delay,frontend,currencyservice,latency,-25,1024
+54,currencyservice,delay,frontend,main,processor,-28,4.489848193
+54,currencyservice,delay,frontend,currencyservice,processor,-36,5.0396842
+55,currencyservice,delay,frontend,productcatalogservice,processor,305,5.993228308
+55,currencyservice,delay,frontend,checkoutservice,processor,276,5.656854249
+55,currencyservice,delay,frontend,adservice,load up,270,5.656854249
+55,currencyservice,delay,frontend,currencyservice,processor,261,7.127189745
+55,currencyservice,delay,frontend,shippingservice,processor,251,5.339359417
+55,currencyservice,delay,frontend,main,processor,222,6.727171322
+55,currencyservice,delay,frontend,currencyservice,processor,216,7.127189745
+55,currencyservice,delay,frontend,shippingservice,processor,207,5.339359417
+55,currencyservice,delay,frontend,adservice,processor,128,6.349604208
+55,currencyservice,delay,frontend,currencyservice,processor,103,7.127189745
+55,currencyservice,delay,frontend,checkoutservice,latency,3,812.7493386
+55,currencyservice,delay,frontend,frontend,latency,3,128
+55,currencyservice,delay,frontend,checkoutservice,latency,-2,456.1401437
+55,currencyservice,delay,frontend,currencyservice,latency,-2,1084.890209
+55,currencyservice,delay,frontend,frontend,latency,-15,406.3746693
+55,currencyservice,delay,frontend,currencyservice,processor,-25,4.75682846
+55,currencyservice,delay,frontend,currencyservice,latency,-27,5467.504043
+55,currencyservice,delay,frontend,frontend,processor,-50,4.489848193
+55,currencyservice,delay,frontend,currencyservice,processor,-54,4.237852377
+56,currencyservice,disk,frontend,currencyservice,processor,296,7.127189745
+56,currencyservice,disk,frontend,cartservice,latency,289,8.475704755
+56,currencyservice,disk,frontend,frontend,latency,289,7.550994501
+56,currencyservice,disk,frontend,adservice,processor,266,6.727171322
+56,currencyservice,disk,frontend,currencyservice,memory,177,6.727171322
+56,currencyservice,disk,frontend,currencyservice,memory,112,6.727171322
+56,currencyservice,disk,frontend,checkoutservice,processor,14,4.237852377
+56,currencyservice,disk,frontend,currencyservice,processor,12,13.45434264
+56,currencyservice,disk,frontend,currencyservice,latency,9,76.10925536
+56,currencyservice,disk,frontend,checkoutservice,latency,4,19.02731384
+56,currencyservice,disk,frontend,frontend,latency,2,8.475704755
+56,currencyservice,disk,frontend,frontend,latency,1,14.25437949
+56,currencyservice,disk,frontend,cartservice,processor,0,4.489848193
+56,currencyservice,disk,frontend,currencyservice,latency,-6,16
+56,currencyservice,disk,frontend,currencyservice,processor,-7,13.45434264
+56,currencyservice,disk,frontend,checkoutservice,latency,-7,35.91878555
+56,currencyservice,disk,frontend,shippingservice,processor,-9,4.489848193
+56,currencyservice,disk,frontend,redis,processor,-14,5.993228308
+56,currencyservice,disk,frontend,cartservice,latency,-14,15.101989
+56,currencyservice,disk,frontend,cartservice,latency,-21,6.727171322
+56,currencyservice,disk,frontend,paymentservice,latency,-23,6.727171322
+56,currencyservice,disk,frontend,recommendationservice,processor,-24,5.339359417
+56,currencyservice,disk,frontend,adservice,processor,-26,4.75682846
+56,currencyservice,disk,frontend,currencyservice,memory,-27,4.237852377
+56,currencyservice,disk,frontend,recommendationservice,latency,-27,4.75682846
+56,currencyservice,disk,frontend,adservice,latency,-27,4.237852377
+56,currencyservice,disk,frontend,frontend,processor,-30,4.237852377
+56,currencyservice,disk,frontend,redis,processor,-40,5.993228308
+56,currencyservice,disk,frontend,shippingservice,processor,-60,4.489848193
+57,currencyservice,disk,frontend,checkoutservice,processor,296,7.550994501
+57,currencyservice,disk,frontend,checkoutservice,processor,214,7.550994501
+57,currencyservice,disk,frontend,checkoutservice,processor,197,7.127189745
+57,currencyservice,disk,frontend,cartservice,latency,168,191.7833058
+57,currencyservice,disk,frontend,currencyservice,latency,168,6.349604208
+57,currencyservice,disk,frontend,shippingservice,processor,163,5.656854249
+57,currencyservice,disk,frontend,frontend,latency,163,15.101989
+57,currencyservice,disk,frontend,adservice,latency,152,4.237852377
+57,currencyservice,disk,frontend,recommendationservice,latency,151,4.237852377
+57,currencyservice,disk,frontend,productcatalogservice,latency,148,4.489848193
+57,currencyservice,disk,frontend,redis,processor,143,4.489848193
+57,currencyservice,disk,frontend,shippingservice,processor,142,5.656854249
+57,currencyservice,disk,frontend,main,processor,140,4.489848193
+57,currencyservice,disk,frontend,currencyservice,processor,129,4.237852377
+57,currencyservice,disk,frontend,paymentservice,processor,121,5.993228308
+57,currencyservice,disk,frontend,productcatalogservice,processor,106,4.75682846
+57,currencyservice,disk,frontend,productcatalogservice,latency,18,6.727171322
+57,currencyservice,disk,frontend,frontend,latency,9,5.993228308
+57,currencyservice,disk,frontend,cartservice,latency,7,10.67871883
+57,currencyservice,disk,frontend,currencyservice,latency,-2,40.3174736
+57,currencyservice,disk,frontend,currencyservice,processor,-4,13.45434264
+57,currencyservice,disk,frontend,currencyservice,latency,-7,42.71487533
+57,currencyservice,disk,frontend,frontend,latency,-7,13.45434264
+57,currencyservice,disk,frontend,checkoutservice,latency,-7,28.50875898
+57,currencyservice,disk,frontend,cartservice,latency,-17,10.0793684
+57,currencyservice,disk,frontend,checkoutservice,latency,-17,26.90868529
+57,currencyservice,disk,frontend,adservice,processor,-18,4.489848193
+57,currencyservice,disk,frontend,recommendationservice,latency,-19,5.656854249
+57,currencyservice,disk,frontend,shippingservice,processor,-24,4
+57,currencyservice,disk,frontend,productcatalogservice,processor,-26,5.0396842
+57,currencyservice,disk,frontend,adservice,processor,-34,4.237852377
+57,currencyservice,disk,frontend,frontend,processor,-47,4.489848193
+57,currencyservice,disk,frontend,emailservice,latency,-54,5.656854249
+57,currencyservice,disk,frontend,redis,processor,-60,4.237852377
+58,currencyservice,disk,frontend,cartservice,latency,475,17.95939277
+58,currencyservice,disk,frontend,frontend,processor,428,5.656854249
+58,currencyservice,disk,frontend,adservice,load down,401,5.0396842
+58,currencyservice,disk,frontend,currencyservice,latency,397,42.71487533
+58,currencyservice,disk,frontend,main,processor,395,8
+58,currencyservice,disk,frontend,paymentservice,processor,394,7.127189745
+58,currencyservice,disk,frontend,productcatalogservice,processor,391,5.0396842
+58,currencyservice,disk,frontend,cartservice,latency,389,17.95939277
+58,currencyservice,disk,frontend,currencyservice,processor,381,16.95140951
+58,currencyservice,disk,frontend,frontend,latency,380,9.51365692
+58,currencyservice,disk,frontend,adservice,latency,378,8
+58,currencyservice,disk,frontend,recommendationservice,latency,376,5.339359417
+58,currencyservice,disk,frontend,frontend,latency,375,5.0396842
+58,currencyservice,disk,frontend,emailservice,latency,373,7.127189745
+58,currencyservice,disk,frontend,redis,processor,349,6.727171322
+58,currencyservice,disk,frontend,checkoutservice,processor,314,4.75682846
+58,currencyservice,disk,frontend,emailservice,processor,241,7.550994501
+58,currencyservice,disk,frontend,checkoutservice,processor,234,4.237852377
+58,currencyservice,disk,frontend,redis,processor,195,6.727171322
+58,currencyservice,disk,frontend,checkoutservice,latency,171,25.39841683
+58,currencyservice,disk,frontend,currencyservice,processor,168,16.95140951
+58,currencyservice,disk,frontend,currencyservice,latency,168,42.71487533
+58,currencyservice,disk,frontend,checkoutservice,latency,157,35.91878555
+58,currencyservice,disk,frontend,currencyservice,latency,156,12.69920842
+58,currencyservice,disk,frontend,redis,processor,150,6.727171322
+58,currencyservice,disk,frontend,cartservice,latency,138,7.127189745
+58,currencyservice,disk,frontend,paymentservice,processor,133,7.127189745
+58,currencyservice,disk,frontend,paymentservice,processor,113,6.349604208
+58,currencyservice,disk,frontend,adservice,processor,106,5.339359417
+58,currencyservice,disk,frontend,main,processor,104,8
+58,currencyservice,disk,frontend,shippingservice,processor,94,4.237852377
+58,currencyservice,disk,frontend,emailservice,latency,78,5.656854249
+58,currencyservice,disk,frontend,paymentservice,latency,43,6.349604208
+58,currencyservice,disk,frontend,main,processor,41,4.75682846
+58,currencyservice,disk,frontend,paymentservice,processor,30,6.349604208
+58,currencyservice,disk,frontend,productcatalogservice,processor,30,4
+58,currencyservice,disk,frontend,cartservice,latency,16,4.75682846
+58,currencyservice,disk,frontend,frontend,latency,15,16
+58,currencyservice,disk,frontend,paymentservice,processor,11,6.349604208
+58,currencyservice,disk,frontend,main,processor,-35,4.75682846
+58,currencyservice,disk,frontend,paymentservice,processor,-35,5.0396842
+59,currencyservice,disk,frontend,checkoutservice,processor,347,5.339359417
+59,currencyservice,disk,frontend,cartservice,load down,336,5.0396842
+59,currencyservice,disk,frontend,emailservice,processor,324,5.0396842
+59,currencyservice,disk,frontend,main,processor,322,4.75682846
+59,currencyservice,disk,frontend,currencyservice,processor,312,13.45434264
+59,currencyservice,disk,frontend,currencyservice,processor,266,16.95140951
+59,currencyservice,disk,frontend,cartservice,latency,252,14.25437949
+59,currencyservice,disk,frontend,frontend,latency,252,5.656854249
+59,currencyservice,disk,frontend,productcatalogservice,latency,252,7.550994501
+59,currencyservice,disk,frontend,recommendationservice,latency,252,6.727171322
+59,currencyservice,disk,frontend,adservice,latency,247,4.237852377
+59,currencyservice,disk,frontend,adservice,latency,207,4.237852377
+59,currencyservice,disk,frontend,checkoutservice,latency,33,23.97291323
+59,currencyservice,disk,frontend,currencyservice,latency,33,35.91878555
+59,currencyservice,disk,frontend,currencyservice,processor,30,16.95140951
+59,currencyservice,disk,frontend,checkoutservice,latency,23,38.05462768
+59,currencyservice,disk,frontend,currencyservice,latency,18,25.39841683
+59,currencyservice,disk,frontend,paymentservice,latency,13,13.45434264
+59,currencyservice,disk,frontend,frontend,latency,9,11.98645662
+59,currencyservice,disk,frontend,adservice,processor,-1,5.656854249
+59,currencyservice,disk,frontend,cartservice,latency,-7,4.75682846
+59,currencyservice,disk,frontend,productcatalogservice,processor,-11,4.237852377
+59,currencyservice,disk,frontend,checkoutservice,processor,-26,4.75682846
+59,currencyservice,disk,frontend,emailservice,latency,-52,8
+59,currencyservice,disk,frontend,recommendationservice,processor,-55,4.237852377
+60,currencyservice,loss,frontend,shippingservice,latency,324,28.50875898
+60,currencyservice,loss,frontend,recommendationservice,latency,303,14.25437949
+60,currencyservice,loss,frontend,frontend,latency,302,30.20397801
+60,currencyservice,loss,frontend,cartservice,latency,296,861.0779292
+60,currencyservice,loss,frontend,frontend,processor,293,4.489848193
+60,currencyservice,loss,frontend,currencyservice,processor,291,4.75682846
+60,currencyservice,loss,frontend,recommendationservice,latency,278,14.25437949
+60,currencyservice,loss,frontend,checkoutservice,latency,276,90.50966799
+60,currencyservice,loss,frontend,currencyservice,latency,275,38.05462768
+60,currencyservice,loss,frontend,main,processor,239,5.993228308
+60,currencyservice,loss,frontend,main,processor,212,5.993228308
+60,currencyservice,loss,frontend,currencyservice,processor,92,4.489848193
+60,currencyservice,loss,frontend,cartservice,latency,83,170.8595013
+60,currencyservice,loss,frontend,shippingservice,processor,75,5.339359417
+60,currencyservice,loss,frontend,productcatalogservice,processor,55,5.993228308
+60,currencyservice,loss,frontend,adservice,processor,37,8
+60,currencyservice,loss,frontend,cartservice,latency,13,170.8595013
+60,currencyservice,loss,frontend,frontend,latency,10,7.127189745
+60,currencyservice,loss,frontend,productcatalogservice,processor,9,5.0396842
+60,currencyservice,loss,frontend,adservice,load up,7,7.127189745
+60,currencyservice,loss,frontend,checkoutservice,latency,5,101.5936673
+60,currencyservice,loss,frontend,frontend,latency,0,32
+60,currencyservice,loss,frontend,currencyservice,latency,0,40.3174736
+60,currencyservice,loss,frontend,shippingservice,processor,-4,5.339359417
+60,currencyservice,loss,frontend,recommendationservice,latency,-4,6.727171322
+60,currencyservice,loss,frontend,currencyservice,latency,-5,40.3174736
+60,currencyservice,loss,frontend,adservice,processor,-8,8
+60,currencyservice,loss,frontend,productcatalogservice,latency,-15,5.656854249
+60,currencyservice,loss,frontend,recommendationservice,latency,-16,6.349604208
+60,currencyservice,loss,frontend,checkoutservice,latency,-25,11.3137085
+60,currencyservice,loss,frontend,shippingservice,processor,-47,5.0396842
+61,currencyservice,mem,frontend,adservice,processor,595,8.475704755
+61,currencyservice,mem,frontend,frontend,load up,590,5.993228308
+61,currencyservice,mem,frontend,paymentservice,processor,575,4.237852377
+61,currencyservice,mem,frontend,redis,processor,573,6.727171322
+61,currencyservice,mem,frontend,checkoutservice,processor,552,4.75682846
+61,currencyservice,mem,frontend,productcatalogservice,processor,498,4.489848193
+61,currencyservice,mem,frontend,frontend,processor,478,8.979696386
+61,currencyservice,mem,frontend,frontend,processor,415,5.339359417
+61,currencyservice,mem,frontend,adservice,processor,401,8.475704755
+61,currencyservice,mem,frontend,redis,processor,400,6.727171322
+61,currencyservice,mem,frontend,adservice,load up,380,8.475704755
+61,currencyservice,mem,frontend,emailservice,processor,379,5.993228308
+61,currencyservice,mem,frontend,frontend-external,load down,379,6.727171322
+61,currencyservice,mem,frontend,frontend,processor,373,4.489848193
+61,currencyservice,mem,frontend,recommendationservice,load down,370,4.237852377
+61,currencyservice,mem,frontend,shippingservice,processor,363,7.127189745
+61,currencyservice,mem,frontend,shippingservice,latency,362,7.550994501
+61,currencyservice,mem,frontend,cartservice,latency,361,4
+61,currencyservice,mem,frontend,main,processor,339,4.237852377
+61,currencyservice,mem,frontend,recommendationservice,processor,267,7.127189745
+61,currencyservice,mem,frontend,currencyservice,processor,152,5.993228308
+61,currencyservice,mem,frontend,frontend,processor,65,8.979696386
+61,currencyservice,mem,frontend,currencyservice,processor,8,191.7833058
+61,currencyservice,mem,frontend,currencyservice,memory,5,241.631824
+61,currencyservice,mem,frontend,cartservice,latency,2,71.83757109
+61,currencyservice,mem,frontend,currencyservice,latency,2,1933.054592
+61,currencyservice,mem,frontend,frontend,latency,0,120.815912
+61,currencyservice,mem,frontend,adservice,latency,-3,20.1587368
+61,currencyservice,mem,frontend,checkoutservice,latency,-3,341.7190027
+61,currencyservice,mem,frontend,recommendationservice,latency,-3,42.71487533
+61,currencyservice,mem,frontend,frontend,load down,-4,5.0396842
+61,currencyservice,mem,frontend,adservice,load up,-7,6.349604208
+61,currencyservice,mem,frontend,productcatalogservice,latency,-13,20.1587368
+61,currencyservice,mem,frontend,shippingservice,latency,-18,16.95140951
+61,currencyservice,mem,frontend,adservice,processor,-20,5.993228308
+61,currencyservice,mem,frontend,frontend,processor,-21,8.979696386
+61,currencyservice,mem,frontend,productcatalogservice,processor,-22,10.67871883
+61,currencyservice,mem,frontend,frontend,load down,-24,4.489848193
+61,currencyservice,mem,frontend,frontend-external,load down,-24,4.237852377
+61,currencyservice,mem,frontend,redis,processor,-27,11.98645662
+61,currencyservice,mem,frontend,recommendationservice,load down,-28,5.339359417
+61,currencyservice,mem,frontend,cartservice,load down,-31,4.237852377
+61,currencyservice,mem,frontend,adservice,processor,-32,5.993228308
+61,currencyservice,mem,frontend,main,processor,-51,7.550994501
+62,currencyservice,mem,frontend,main,processor,589,5.656854249
+62,currencyservice,mem,frontend,productcatalogservice,processor,576,5.339359417
+62,currencyservice,mem,frontend,cartservice,latency,552,645.0795775
+62,currencyservice,mem,frontend,shippingservice,processor,551,5.0396842
+62,currencyservice,mem,frontend,frontend,processor,550,5.656854249
+62,currencyservice,mem,frontend,checkoutservice,load up,532,4.75682846
+62,currencyservice,mem,frontend,currencyservice,latency,532,10.67871883
+62,currencyservice,mem,frontend,recommendationservice,latency,532,16.95140951
+62,currencyservice,mem,frontend,frontend,latency,530,21.35743767
+62,currencyservice,mem,frontend,adservice,latency,527,8.979696386
+62,currencyservice,mem,frontend,frontend,load down,508,8
+62,currencyservice,mem,frontend,productcatalogservice,latency,502,5.339359417
+62,currencyservice,mem,frontend,productcatalogservice,processor,488,5.339359417
+62,currencyservice,mem,frontend,productcatalogservice,latency,477,5.339359417
+62,currencyservice,mem,frontend,currencyservice,processor,413,6.727171322
+62,currencyservice,mem,frontend,shippingservice,processor,351,6.727171322
+62,currencyservice,mem,frontend,frontend,processor,333,5.339359417
+62,currencyservice,mem,frontend,productcatalogservice,processor,273,5.339359417
+62,currencyservice,mem,frontend,paymentservice,processor,265,4.489848193
+62,currencyservice,mem,frontend,cartservice,processor,243,6.349604208
+62,currencyservice,mem,frontend,currencyservice,processor,143,5.0396842
+62,currencyservice,mem,frontend,emailservice,processor,127,4
+62,currencyservice,mem,frontend,productcatalogservice,processor,116,4.489848193
+62,currencyservice,mem,frontend,adservice,load up,114,5.0396842
+62,currencyservice,mem,frontend,cartservice,latency,107,57.01751796
+62,currencyservice,mem,frontend,shippingservice,processor,96,5.0396842
+62,currencyservice,mem,frontend,cartservice,latency,2,71.83757109
+62,currencyservice,mem,frontend,currencyservice,latency,2,2435.496172
+62,currencyservice,mem,frontend,frontend,latency,0,135.6112761
+62,currencyservice,mem,frontend,adservice,load up,-3,5.993228308
+62,currencyservice,mem,frontend,adservice,latency,-3,21.35743767
+62,currencyservice,mem,frontend,checkoutservice,latency,-3,322.5397888
+62,currencyservice,mem,frontend,productcatalogservice,latency,-3,22.627417
+62,currencyservice,mem,frontend,recommendationservice,latency,-3,57.01751796
+62,currencyservice,mem,frontend,shippingservice,latency,-3,16
+62,currencyservice,mem,frontend,currencyservice,processor,-6,181.019336
+62,currencyservice,mem,frontend,currencyservice,memory,-6,241.631824
+62,currencyservice,mem,frontend,productcatalogservice,processor,-16,8
+62,currencyservice,mem,frontend,redis,processor,-19,10.0793684
+62,currencyservice,mem,frontend,frontend,processor,-24,9.51365692
+62,currencyservice,mem,frontend,recommendationservice,processor,-24,4.75682846
+62,currencyservice,mem,frontend,adservice,processor,-28,7.127189745
+62,currencyservice,mem,frontend,shippingservice,processor,-31,5.0396842
+62,currencyservice,mem,frontend,cartservice,processor,-32,6.349604208
+62,currencyservice,mem,frontend,main,processor,-48,5.993228308
+62,currencyservice,mem,frontend,emailservice,processor,-57,4.237852377
+63,currencyservice,mem,frontend,shippingservice,processor,588,7.550994501
+63,currencyservice,mem,frontend,cartservice,latency,533,17.95939277
+63,currencyservice,mem,frontend,adservice,latency,513,6.727171322
+63,currencyservice,mem,frontend,frontend,latency,511,5.339359417
+63,currencyservice,mem,frontend,recommendationservice,processor,508,7.127189745
+63,currencyservice,mem,frontend,shippingservice,processor,468,5.0396842
+63,currencyservice,mem,frontend,recommendationservice,processor,458,7.127189745
+63,currencyservice,mem,frontend,shippingservice,processor,455,5.0396842
+63,currencyservice,mem,frontend,frontend-external,load up,339,7.550994501
+63,currencyservice,mem,frontend,productcatalogservice,processor,337,6.349604208
+63,currencyservice,mem,frontend,adservice,processor,331,5.0396842
+63,currencyservice,mem,frontend,frontend,load up,301,5.993228308
+63,currencyservice,mem,frontend,frontend-external,load up,301,7.550994501
+63,currencyservice,mem,frontend,adservice,load down,297,5.993228308
+63,currencyservice,mem,frontend,cartservice,load down,297,4.489848193
+63,currencyservice,mem,frontend,productcatalogservice,load down,297,4.489848193
+63,currencyservice,mem,frontend,cartservice,latency,293,10.0793684
+63,currencyservice,mem,frontend,currencyservice,processor,262,181.019336
+63,currencyservice,mem,frontend,currencyservice,processor,244,181.019336
+63,currencyservice,mem,frontend,cartservice,load down,210,4.489848193
+63,currencyservice,mem,frontend,cartservice,processor,203,5.0396842
+63,currencyservice,mem,frontend,cartservice,latency,193,9.51365692
+63,currencyservice,mem,frontend,adservice,processor,176,5.0396842
+63,currencyservice,mem,frontend,adservice,latency,153,7.127189745
+63,currencyservice,mem,frontend,cartservice,latency,153,6.727171322
+63,currencyservice,mem,frontend,cartservice,load down,149,4
+63,currencyservice,mem,frontend,frontend,load down,149,5.656854249
+63,currencyservice,mem,frontend,adservice,processor,132,4.489848193
+63,currencyservice,mem,frontend,shippingservice,processor,125,7.550994501
+63,currencyservice,mem,frontend,frontend,processor,22,8.475704755
+63,currencyservice,mem,frontend,cartservice,processor,21,7.550994501
+63,currencyservice,mem,frontend,currencyservice,processor,7,181.019336
+63,currencyservice,mem,frontend,currencyservice,memory,7,241.631824
+63,currencyservice,mem,frontend,productcatalogservice,load down,4,4.237852377
+63,currencyservice,mem,frontend,currencyservice,latency,3,1824.560575
+63,currencyservice,mem,frontend,frontend,latency,0,107.6347412
+63,currencyservice,mem,frontend,adservice,latency,-2,10.67871883
+63,currencyservice,mem,frontend,cartservice,latency,-2,16.95140951
+63,currencyservice,mem,frontend,checkoutservice,latency,-2,362.038672
+63,currencyservice,mem,frontend,recommendationservice,latency,-2,42.71487533
+63,currencyservice,mem,frontend,productcatalogservice,latency,-7,20.1587368
+63,currencyservice,mem,frontend,shippingservice,latency,-7,15.101989
+63,currencyservice,mem,frontend,frontend,processor,-22,8
+63,currencyservice,mem,frontend,productcatalogservice,processor,-25,9.51365692
+63,currencyservice,mem,frontend,cartservice,processor,-26,8
+63,currencyservice,mem,frontend,redis,processor,-26,8.475704755
+63,currencyservice,mem,frontend,adservice,processor,-31,7.127189745
+63,currencyservice,mem,frontend,emailservice,latency,-37,6.727171322
+64,productcatalogservice,cpu,frontend,shippingservice,processor,593,5.0396842
+64,productcatalogservice,cpu,frontend,frontend,latency,593,11.3137085
+64,productcatalogservice,cpu,frontend,productcatalogservice,processor,581,170.8595013
+64,productcatalogservice,cpu,frontend,recommendationservice,latency,566,10.67871883
+64,productcatalogservice,cpu,frontend,cartservice,latency,551,16.95140951
+64,productcatalogservice,cpu,frontend,frontend,processor,545,4.489848193
+64,productcatalogservice,cpu,frontend,frontend,load up,536,6.727171322
+64,productcatalogservice,cpu,frontend,frontend,latency,536,11.3137085
+64,productcatalogservice,cpu,frontend,frontend,latency,495,5.0396842
+64,productcatalogservice,cpu,frontend,adservice,load down,494,6.349604208
+64,productcatalogservice,cpu,frontend,frontend,load down,492,5.993228308
+64,productcatalogservice,cpu,frontend,frontend-external,load down,492,5.339359417
+64,productcatalogservice,cpu,frontend,productcatalogservice,processor,422,170.8595013
+64,productcatalogservice,cpu,frontend,productcatalogservice,memory,421,10.0793684
+64,productcatalogservice,cpu,frontend,adservice,load up,373,6.727171322
+64,productcatalogservice,cpu,frontend,recommendationservice,processor,336,6.727171322
+64,productcatalogservice,cpu,frontend,frontend,load down,272,6.727171322
+64,productcatalogservice,cpu,frontend,frontend-external,load down,272,5.993228308
+64,productcatalogservice,cpu,frontend,shippingservice,processor,238,4.237852377
+64,productcatalogservice,cpu,frontend,cartservice,latency,226,5.0396842
+64,productcatalogservice,cpu,frontend,productcatalogservice,processor,93,6.727171322
+64,productcatalogservice,cpu,frontend,recommendationservice,load down,43,8.475704755
+64,productcatalogservice,cpu,frontend,cartservice,latency,8,483.2636481
+64,productcatalogservice,cpu,frontend,frontend,load down,3,5.339359417
+64,productcatalogservice,cpu,frontend,frontend-external,load down,3,5.339359417
+64,productcatalogservice,cpu,frontend,adservice,load up,0,5.339359417
+64,productcatalogservice,cpu,frontend,frontend,latency,0,14.25437949
+64,productcatalogservice,cpu,frontend,checkoutservice,processor,-2,4.489848193
+64,productcatalogservice,cpu,frontend,currencyservice,latency,-3,4.489848193
+64,productcatalogservice,cpu,frontend,recommendationservice,latency,-4,4.75682846
+64,productcatalogservice,cpu,frontend,currencyservice,processor,-6,4.75682846
+64,productcatalogservice,cpu,frontend,frontend,processor,-13,7.127189745
+64,productcatalogservice,cpu,frontend,adservice,latency,-24,6.349604208
+64,productcatalogservice,cpu,frontend,adservice,processor,-26,5.0396842
+64,productcatalogservice,cpu,frontend,redis,processor,-26,6.727171322
+64,productcatalogservice,cpu,frontend,emailservice,processor,-45,6.349604208
+65,productcatalogservice,cpu,frontend,shippingservice,processor,507,5.339359417
+65,productcatalogservice,cpu,frontend,frontend-external,load up,399,8
+65,productcatalogservice,cpu,frontend,recommendationservice,load up,398,5.0396842
+65,productcatalogservice,cpu,frontend,cartservice,load down,392,4.489848193
+65,productcatalogservice,cpu,frontend,adservice,load up,391,7.550994501
+65,productcatalogservice,cpu,frontend,frontend,latency,386,14.25437949
+65,productcatalogservice,cpu,frontend,currencyservice,processor,376,5.0396842
+65,productcatalogservice,cpu,frontend,paymentservice,processor,376,4.489848193
+65,productcatalogservice,cpu,frontend,productcatalogservice,processor,374,5.339359417
+65,productcatalogservice,cpu,frontend,cartservice,latency,372,16
+65,productcatalogservice,cpu,frontend,recommendationservice,processor,362,16
+65,productcatalogservice,cpu,frontend,frontend,processor,355,5.993228308
+65,productcatalogservice,cpu,frontend,emailservice,processor,336,6.349604208
+65,productcatalogservice,cpu,frontend,emailservice,processor,288,4.489848193
+65,productcatalogservice,cpu,frontend,shippingservice,processor,265,4.75682846
+65,productcatalogservice,cpu,frontend,recommendationservice,processor,228,16
+65,productcatalogservice,cpu,frontend,adservice,processor,46,5.0396842
+65,productcatalogservice,cpu,frontend,currencyservice,processor,43,5.339359417
+65,productcatalogservice,cpu,frontend,adservice,processor,2,4.75682846
+65,productcatalogservice,cpu,frontend,redis,processor,1,7.127189745
+65,productcatalogservice,cpu,frontend,cartservice,latency,1,5.656854249
+65,productcatalogservice,cpu,frontend,frontend,latency,0,10.0793684
+65,productcatalogservice,cpu,frontend,productcatalogservice,processor,-5,170.8595013
+65,productcatalogservice,cpu,frontend,productcatalogservice,memory,-5,9.51365692
+65,productcatalogservice,cpu,frontend,checkoutservice,latency,-13,10.67871883
+65,productcatalogservice,cpu,frontend,adservice,processor,-47,4.75682846
+66,productcatalogservice,cpu,frontend,recommendationservice,latency,597,8.979696386
+66,productcatalogservice,cpu,frontend,recommendationservice,processor,594,7.550994501
+66,productcatalogservice,cpu,frontend,productcatalogservice,processor,584,161.2698944
+66,productcatalogservice,cpu,frontend,cartservice,processor,580,5.656854249
+66,productcatalogservice,cpu,frontend,currencyservice,processor,579,4.75682846
+66,productcatalogservice,cpu,frontend,frontend,latency,573,11.3137085
+66,productcatalogservice,cpu,frontend,adservice,processor,570,6.727171322
+66,productcatalogservice,cpu,frontend,cartservice,processor,560,5.656854249
+66,productcatalogservice,cpu,frontend,frontend,latency,495,11.3137085
+66,productcatalogservice,cpu,frontend,redis,processor,494,8
+66,productcatalogservice,cpu,frontend,productcatalogservice,processor,485,161.2698944
+66,productcatalogservice,cpu,frontend,cartservice,latency,467,30.20397801
+66,productcatalogservice,cpu,frontend,checkoutservice,latency,461,9.51365692
+66,productcatalogservice,cpu,frontend,frontend,processor,443,7.550994501
+66,productcatalogservice,cpu,frontend,adservice,processor,440,6.727171322
+66,productcatalogservice,cpu,frontend,productcatalogservice,processor,415,161.2698944
+66,productcatalogservice,cpu,frontend,redis,processor,415,5.339359417
+66,productcatalogservice,cpu,frontend,productcatalogservice,memory,415,8.979696386
+66,productcatalogservice,cpu,frontend,currencyservice,processor,389,4.75682846
+66,productcatalogservice,cpu,frontend,frontend,processor,284,8
+66,productcatalogservice,cpu,frontend,cartservice,processor,248,7.127189745
+66,productcatalogservice,cpu,frontend,emailservice,processor,161,4.75682846
+66,productcatalogservice,cpu,frontend,shippingservice,processor,145,5.656854249
+66,productcatalogservice,cpu,frontend,adservice,processor,130,6.727171322
+66,productcatalogservice,cpu,frontend,cartservice,latency,121,17.95939277
+66,productcatalogservice,cpu,frontend,cartservice,latency,76,19.02731384
+66,productcatalogservice,cpu,frontend,shippingservice,processor,13,6.727171322
+66,productcatalogservice,cpu,frontend,cartservice,latency,6,19.02731384
+66,productcatalogservice,cpu,frontend,recommendationservice,latency,1,5.993228308
+66,productcatalogservice,cpu,frontend,frontend,latency,0,8.979696386
+66,productcatalogservice,cpu,frontend,frontend,processor,-14,8
+66,productcatalogservice,cpu,frontend,adservice,processor,-26,5.0396842
+67,productcatalogservice,cpu,frontend,emailservice,processor,405,7.550994501
+67,productcatalogservice,cpu,frontend,emailservice,load up,398,8
+67,productcatalogservice,cpu,frontend,frontend,processor,387,4.237852377
+67,productcatalogservice,cpu,frontend,adservice,latency,361,5.339359417
+67,productcatalogservice,cpu,frontend,frontend,latency,361,8
+67,productcatalogservice,cpu,frontend,productcatalogservice,latency,361,6.349604208
+67,productcatalogservice,cpu,frontend,checkoutservice,latency,352,8
+67,productcatalogservice,cpu,frontend,recommendationservice,latency,351,4.237852377
+67,productcatalogservice,cpu,frontend,productcatalogservice,memory,303,8.979696386
+67,productcatalogservice,cpu,frontend,cartservice,latency,280,10.67871883
+67,productcatalogservice,cpu,frontend,checkoutservice,latency,265,8
+67,productcatalogservice,cpu,frontend,checkoutservice,latency,135,8
+67,productcatalogservice,cpu,frontend,emailservice,processor,64,4.75682846
+67,productcatalogservice,cpu,frontend,adservice,latency,60,5.339359417
+67,productcatalogservice,cpu,frontend,productcatalogservice,latency,60,8.475704755
+67,productcatalogservice,cpu,frontend,frontend,latency,56,8.475704755
+67,productcatalogservice,cpu,frontend,cartservice,latency,50,45.254834
+67,productcatalogservice,cpu,frontend,recommendationservice,latency,50,4.237852377
+67,productcatalogservice,cpu,frontend,productcatalogservice,processor,16,170.8595013
+67,productcatalogservice,cpu,frontend,productcatalogservice,memory,16,9.51365692
+67,productcatalogservice,cpu,frontend,frontend,errors,0,9975792.319
+67,productcatalogservice,cpu,frontend,frontend-external,errors,0,9975792.319
+67,productcatalogservice,cpu,frontend,checkoutservice,load up,-10,4.237852377
+67,productcatalogservice,cpu,frontend,frontend,processor,-14,7.550994501
+67,productcatalogservice,cpu,frontend,cartservice,processor,-17,21.35743767
+67,productcatalogservice,cpu,frontend,cartservice,memory,-17,6.349604208
+67,productcatalogservice,cpu,frontend,productcatalogservice,latency,-21,7.127189745
+67,productcatalogservice,cpu,frontend,redis,processor,-30,5.339359417
+67,productcatalogservice,cpu,frontend,frontend,processor,-32,5.0396842
+67,productcatalogservice,cpu,frontend,adservice,latency,-35,5.339359417
+67,productcatalogservice,cpu,frontend,cartservice,latency,-42,67.80563804
+67,productcatalogservice,cpu,frontend,recommendationservice,latency,-47,11.98645662
+67,productcatalogservice,cpu,frontend,frontend,processor,-58,5.0396842
+68,productcatalogservice,cpu,frontend,productcatalogservice,processor,513,4.75682846
+68,productcatalogservice,cpu,frontend,emailservice,processor,486,8.475704755
+68,productcatalogservice,cpu,frontend,productcatalogservice,processor,464,4.237852377
+68,productcatalogservice,cpu,frontend,cartservice,latency,458,14.25437949
+68,productcatalogservice,cpu,frontend,cartservice,processor,415,5.0396842
+68,productcatalogservice,cpu,frontend,checkoutservice,load up,396,7.127189745
+68,productcatalogservice,cpu,frontend,productcatalogservice,latency,307,5.0396842
+68,productcatalogservice,cpu,frontend,frontend,latency,305,5.993228308
+68,productcatalogservice,cpu,frontend,adservice,latency,302,4.75682846
+68,productcatalogservice,cpu,frontend,cartservice,latency,297,4
+68,productcatalogservice,cpu,frontend,emailservice,processor,143,4.237852377
+68,productcatalogservice,cpu,frontend,redis,processor,82,4
+68,productcatalogservice,cpu,frontend,productcatalogservice,processor,23,161.2698944
+68,productcatalogservice,cpu,frontend,productcatalogservice,memory,23,9.51365692
+68,productcatalogservice,cpu,frontend,frontend,latency,5,6.349604208
+68,productcatalogservice,cpu,frontend,productcatalogservice,latency,5,5.993228308
+68,productcatalogservice,cpu,frontend,cartservice,processor,1,6.349604208
+68,productcatalogservice,cpu,frontend,checkoutservice,latency,0,8
+68,productcatalogservice,cpu,frontend,productcatalogservice,latency,-51,5.993228308
+69,productcatalogservice,delay,frontend,shippingservice,memory,313,5.0396842
+69,productcatalogservice,delay,frontend,adservice,latency,307,7.127189745
+69,productcatalogservice,delay,frontend,adservice,load up,287,9.51365692
+69,productcatalogservice,delay,frontend,recommendationservice,latency,282,143.6751422
+69,productcatalogservice,delay,frontend,productcatalogservice,processor,265,4.75682846
+69,productcatalogservice,delay,frontend,cartservice,latency,258,21.35743767
+69,productcatalogservice,delay,frontend,frontend,latency,235,6.349604208
+69,productcatalogservice,delay,frontend,currencyservice,latency,228,20.1587368
+69,productcatalogservice,delay,frontend,redis,processor,193,6.349604208
+69,productcatalogservice,delay,frontend,recommendationservice,processor,185,6.727171322
+69,productcatalogservice,delay,frontend,currencyservice,latency,185,13.45434264
+69,productcatalogservice,delay,frontend,shippingservice,latency,184,12.69920842
+69,productcatalogservice,delay,frontend,emailservice,processor,180,6.727171322
+69,productcatalogservice,delay,frontend,redis,processor,148,6.349604208
+69,productcatalogservice,delay,frontend,adservice,latency,102,5.339359417
+69,productcatalogservice,delay,frontend,currencyservice,processor,40,6.349604208
+69,productcatalogservice,delay,frontend,adservice,latency,22,5.656854249
+69,productcatalogservice,delay,frontend,paymentservice,processor,12,6.349604208
+69,productcatalogservice,delay,frontend,checkoutservice,latency,4,683.4380053
+69,productcatalogservice,delay,frontend,recommendationservice,latency,4,143.6751422
+69,productcatalogservice,delay,frontend,frontend,latency,2,45.254834
+69,productcatalogservice,delay,frontend,shippingservice,processor,1,7.127189745
+69,productcatalogservice,delay,frontend,main,processor,-1,5.993228308
+69,productcatalogservice,delay,frontend,productcatalogservice,latency,-5,542.4451043
+69,productcatalogservice,delay,frontend,checkoutservice,latency,-8,203.1873347
+69,productcatalogservice,delay,frontend,recommendationservice,latency,-8,1024
+69,productcatalogservice,delay,frontend,frontend,latency,-10,861.0779292
+69,productcatalogservice,delay,frontend,emailservice,processor,-25,4.489848193
+69,productcatalogservice,delay,frontend,productcatalogservice,processor,-29,4.75682846
+69,productcatalogservice,delay,frontend,shippingservice,processor,-30,6.727171322
+69,productcatalogservice,delay,frontend,productcatalogservice,latency,-31,3866.109185
+69,productcatalogservice,delay,frontend,frontend,processor,-35,9.51365692
+69,productcatalogservice,delay,frontend,currencyservice,processor,-40,9.51365692
+69,productcatalogservice,delay,frontend,adservice,latency,-43,5.656854249
+69,productcatalogservice,delay,frontend,adservice,processor,-45,5.656854249
+69,productcatalogservice,delay,frontend,productcatalogservice,memory,-47,4
+70,productcatalogservice,delay,frontend,redis,processor,296,6.727171322
+70,productcatalogservice,delay,frontend,productcatalogservice,processor,263,4.75682846
+70,productcatalogservice,delay,frontend,checkoutservice,processor,252,4.75682846
+70,productcatalogservice,delay,frontend,paymentservice,processor,252,5.339359417
+70,productcatalogservice,delay,frontend,shippingservice,processor,241,8.979696386
+70,productcatalogservice,delay,frontend,recommendationservice,processor,236,4.489848193
+70,productcatalogservice,delay,frontend,redis,processor,205,6.727171322
+70,productcatalogservice,delay,frontend,emailservice,processor,199,5.0396842
+70,productcatalogservice,delay,frontend,redis,processor,126,6.349604208
+70,productcatalogservice,delay,frontend,redis,processor,81,5.339359417
+70,productcatalogservice,delay,frontend,adservice,processor,16,4
+70,productcatalogservice,delay,frontend,checkoutservice,latency,0,512
+70,productcatalogservice,delay,frontend,frontend,latency,0,114.0350359
+70,productcatalogservice,delay,frontend,productcatalogservice,latency,0,767.1332234
+70,productcatalogservice,delay,frontend,recommendationservice,latency,0,114.0350359
+70,productcatalogservice,delay,frontend,frontend,latency,-10,1366.876011
+70,productcatalogservice,delay,frontend,recommendationservice,latency,-10,1084.890209
+70,productcatalogservice,delay,frontend,productcatalogservice,latency,-14,11585.2375
+70,productcatalogservice,delay,frontend,checkoutservice,latency,-15,287.3502844
+70,productcatalogservice,delay,frontend,redis,processor,-21,4.75682846
+70,productcatalogservice,delay,frontend,main,processor,-24,6.727171322
+70,productcatalogservice,delay,frontend,productcatalogservice,processor,-24,6.349604208
+70,productcatalogservice,delay,frontend,frontend,processor,-27,5.656854249
+70,productcatalogservice,delay,frontend,shippingservice,processor,-39,6.349604208
+70,productcatalogservice,delay,frontend,main,processor,-41,6.727171322
+70,productcatalogservice,delay,frontend,currencyservice,processor,-45,10.67871883
+70,productcatalogservice,delay,frontend,recommendationservice,processor,-45,6.349604208
+71,productcatalogservice,delay,frontend,emailservice,processor,240,7.127189745
+71,productcatalogservice,delay,frontend,frontend,processor,149,7.127189745
+71,productcatalogservice,delay,frontend,cartservice,processor,15,4
+71,productcatalogservice,delay,frontend,recommendationservice,latency,1,203.1873347
+71,productcatalogservice,delay,frontend,frontend,latency,0,128
+71,productcatalogservice,delay,frontend,productcatalogservice,latency,0,861.0779292
+71,productcatalogservice,delay,frontend,checkoutservice,latency,-2,608.8740429
+71,productcatalogservice,delay,frontend,emailservice,processor,-9,5.0396842
+71,productcatalogservice,delay,frontend,recommendationservice,latency,-10,1084.890209
+71,productcatalogservice,delay,frontend,frontend,latency,-12,1366.876011
+71,productcatalogservice,delay,frontend,recommendationservice,processor,-14,5.0396842
+71,productcatalogservice,delay,frontend,productcatalogservice,latency,-14,10935.00809
+71,productcatalogservice,delay,frontend,checkoutservice,latency,-17,362.038672
+71,productcatalogservice,delay,frontend,main,processor,-18,5.993228308
+71,productcatalogservice,delay,frontend,adservice,processor,-33,5.656854249
+71,productcatalogservice,delay,frontend,productcatalogservice,processor,-33,6.349604208
+71,productcatalogservice,delay,frontend,shippingservice,processor,-33,4.489848193
+71,productcatalogservice,delay,frontend,main,processor,-40,5.993228308
+71,productcatalogservice,delay,frontend,currencyservice,processor,-41,8.979696386
+71,productcatalogservice,delay,frontend,frontend,processor,-45,7.127189745
+71,productcatalogservice,delay,frontend,paymentservice,processor,-49,5.0396842
+71,productcatalogservice,delay,frontend,productcatalogservice,processor,-50,5.993228308
+71,productcatalogservice,delay,frontend,recommendationservice,processor,-50,5.0396842
+71,productcatalogservice,delay,frontend,adservice,processor,-52,5.0396842
+72,productcatalogservice,delay,frontend,recommendationservice,latency,309,4.75682846
+72,productcatalogservice,delay,frontend,redis,processor,293,6.349604208
+72,productcatalogservice,delay,frontend,shippingservice,latency,270,22.627417
+72,productcatalogservice,delay,frontend,recommendationservice,processor,254,8.475704755
+72,productcatalogservice,delay,frontend,adservice,processor,231,4
+72,productcatalogservice,delay,frontend,currencyservice,processor,228,4.75682846
+72,productcatalogservice,delay,frontend,shippingservice,latency,225,22.627417
+72,productcatalogservice,delay,frontend,main,processor,212,4.489848193
+72,productcatalogservice,delay,frontend,recommendationservice,processor,206,4.489848193
+72,productcatalogservice,delay,frontend,shippingservice,latency,175,22.627417
+72,productcatalogservice,delay,frontend,currencyservice,processor,159,4.75682846
+72,productcatalogservice,delay,frontend,shippingservice,latency,140,22.627417
+72,productcatalogservice,delay,frontend,frontend,latency,136,5.0396842
+72,productcatalogservice,delay,frontend,productcatalogservice,processor,98,7.550994501
+72,productcatalogservice,delay,frontend,emailservice,processor,94,5.993228308
+72,productcatalogservice,delay,frontend,frontend,latency,1,135.6112761
+72,productcatalogservice,delay,frontend,productcatalogservice,latency,0,1024
+72,productcatalogservice,delay,frontend,recommendationservice,latency,0,170.8595013
+72,productcatalogservice,delay,frontend,frontend,latency,-5,1149.401137
+72,productcatalogservice,delay,frontend,currencyservice,processor,-8,8.979696386
+72,productcatalogservice,delay,frontend,recommendationservice,latency,-9,1024
+72,productcatalogservice,delay,frontend,checkoutservice,latency,-9,406.3746693
+72,productcatalogservice,delay,frontend,productcatalogservice,latency,-10,10935.00809
+72,productcatalogservice,delay,frontend,frontend,processor,-16,6.727171322
+72,productcatalogservice,delay,frontend,checkoutservice,latency,-19,271.2225522
+72,productcatalogservice,delay,frontend,shippingservice,processor,-25,5.339359417
+72,productcatalogservice,delay,frontend,frontend,processor,-31,6.349604208
+72,productcatalogservice,delay,frontend,currencyservice,processor,-36,8.979696386
+72,productcatalogservice,delay,frontend,recommendationservice,processor,-38,6.349604208
+72,productcatalogservice,delay,frontend,redis,processor,-45,5.993228308
+72,productcatalogservice,delay,frontend,main,processor,-47,5.656854249
+72,productcatalogservice,delay,frontend,productcatalogservice,processor,-56,5.993228308
+72,productcatalogservice,delay,frontend,shippingservice,processor,-56,5.656854249
+73,productcatalogservice,delay,frontend,checkoutservice,processor,305,5.339359417
+73,productcatalogservice,delay,frontend,recommendationservice,processor,250,7.550994501
+73,productcatalogservice,delay,frontend,currencyservice,processor,223,6.349604208
+73,productcatalogservice,delay,frontend,main,processor,219,4.237852377
+73,productcatalogservice,delay,frontend,paymentservice,processor,205,8.475704755
+73,productcatalogservice,delay,frontend,currencyservice,processor,193,6.349604208
+73,productcatalogservice,delay,frontend,frontend,processor,186,6.727171322
+73,productcatalogservice,delay,frontend,adservice,load up,129,8.979696386
+73,productcatalogservice,delay,frontend,paymentservice,processor,59,5.993228308
+73,productcatalogservice,delay,frontend,currencyservice,processor,29,5.0396842
+73,productcatalogservice,delay,frontend,currencyservice,processor,9,4.489848193
+73,productcatalogservice,delay,frontend,frontend,latency,3,143.6751422
+73,productcatalogservice,delay,frontend,recommendationservice,latency,2,322.5397888
+73,productcatalogservice,delay,frontend,productcatalogservice,latency,0,1084.890209
+73,productcatalogservice,delay,frontend,checkoutservice,latency,-1,608.8740429
+73,productcatalogservice,delay,frontend,main,processor,-10,8
+73,productcatalogservice,delay,frontend,frontend,latency,-10,1290.159155
+73,productcatalogservice,delay,frontend,checkoutservice,latency,-11,406.3746693
+73,productcatalogservice,delay,frontend,recommendationservice,latency,-13,1024
+73,productcatalogservice,delay,frontend,productcatalogservice,latency,-15,10935.00809
+73,productcatalogservice,delay,frontend,frontend,processor,-21,5.993228308
+73,productcatalogservice,delay,frontend,shippingservice,processor,-24,6.349604208
+73,productcatalogservice,delay,frontend,redis,processor,-47,5.993228308
+73,productcatalogservice,delay,frontend,productcatalogservice,processor,-50,6.349604208
+73,productcatalogservice,delay,frontend,frontend,processor,-53,6.349604208
+74,productcatalogservice,disk,frontend,currencyservice,latency,361,6.349604208
+74,productcatalogservice,disk,frontend,redis,processor,341,6.727171322
+74,productcatalogservice,disk,frontend,productcatalogservice,processor,319,14.25437949
+74,productcatalogservice,disk,frontend,emailservice,processor,305,7.127189745
+74,productcatalogservice,disk,frontend,frontend,processor,240,6.349604208
+74,productcatalogservice,disk,frontend,frontend,load down,203,5.339359417
+74,productcatalogservice,disk,frontend,adservice,load down,196,5.339359417
+74,productcatalogservice,disk,frontend,cartservice,load down,196,5.339359417
+74,productcatalogservice,disk,frontend,productcatalogservice,load down,196,4.237852377
+74,productcatalogservice,disk,frontend,recommendationservice,load down,196,4.489848193
+74,productcatalogservice,disk,frontend,frontend,processor,195,6.349604208
+74,productcatalogservice,disk,frontend,cartservice,latency,189,30.20397801
+74,productcatalogservice,disk,frontend,frontend,latency,183,8.979696386
+74,productcatalogservice,disk,frontend,redis,processor,174,5.0396842
+74,productcatalogservice,disk,frontend,emailservice,processor,167,4.489848193
+74,productcatalogservice,disk,frontend,recommendationservice,processor,166,6.349604208
+74,productcatalogservice,disk,frontend,adservice,processor,165,5.0396842
+74,productcatalogservice,disk,frontend,productcatalogservice,memory,158,7.127189745
+74,productcatalogservice,disk,frontend,emailservice,processor,153,4.489848193
+74,productcatalogservice,disk,frontend,adservice,processor,149,5.0396842
+74,productcatalogservice,disk,frontend,frontend,latency,148,4.489848193
+74,productcatalogservice,disk,frontend,adservice,load up,114,4.75682846
+74,productcatalogservice,disk,frontend,recommendationservice,processor,88,4.237852377
+74,productcatalogservice,disk,frontend,productcatalogservice,memory,55,7.127189745
+74,productcatalogservice,disk,frontend,recommendationservice,latency,53,19.02731384
+74,productcatalogservice,disk,frontend,productcatalogservice,latency,50,228.0700718
+74,productcatalogservice,disk,frontend,checkoutservice,latency,48,38.05462768
+74,productcatalogservice,disk,frontend,productcatalogservice,processor,38,20.1587368
+74,productcatalogservice,disk,frontend,productcatalogservice,latency,35,10.0793684
+74,productcatalogservice,disk,frontend,cartservice,latency,35,10.0793684
+74,productcatalogservice,disk,frontend,recommendationservice,latency,33,53.81737058
+74,productcatalogservice,disk,frontend,checkoutservice,latency,29,20.1587368
+74,productcatalogservice,disk,frontend,frontend,latency,20,4.237852377
+74,productcatalogservice,disk,frontend,frontend,latency,15,8
+74,productcatalogservice,disk,frontend,cartservice,latency,8,8
+74,productcatalogservice,disk,frontend,frontend,processor,7,4.75682846
+74,productcatalogservice,disk,frontend,frontend,processor,-9,4.489848193
+74,productcatalogservice,disk,frontend,emailservice,latency,-10,11.98645662
+74,productcatalogservice,disk,frontend,paymentservice,latency,-11,11.3137085
+74,productcatalogservice,disk,frontend,adservice,latency,-16,5.656854249
+74,productcatalogservice,disk,frontend,cartservice,latency,-31,10.0793684
+74,productcatalogservice,disk,frontend,frontend,latency,-32,4.237852377
+74,productcatalogservice,disk,frontend,checkoutservice,latency,-55,5.339359417
+75,productcatalogservice,disk,frontend,recommendationservice,processor,325,7.127189745
+75,productcatalogservice,disk,frontend,cartservice,latency,307,22.627417
+75,productcatalogservice,disk,frontend,checkoutservice,processor,305,4.75682846
+75,productcatalogservice,disk,frontend,frontend,processor,302,6.727171322
+75,productcatalogservice,disk,frontend,frontend,latency,300,12.69920842
+75,productcatalogservice,disk,frontend,redis,processor,293,7.127189745
+75,productcatalogservice,disk,frontend,redis,processor,270,7.127189745
+75,productcatalogservice,disk,frontend,adservice,latency,266,5.339359417
+75,productcatalogservice,disk,frontend,productcatalogservice,latency,266,71.83757109
+75,productcatalogservice,disk,frontend,productcatalogservice,processor,146,15.101989
+75,productcatalogservice,disk,frontend,adservice,load down,139,5.339359417
+75,productcatalogservice,disk,frontend,adservice,latency,131,5.339359417
+75,productcatalogservice,disk,frontend,frontend,latency,131,5.0396842
+75,productcatalogservice,disk,frontend,productcatalogservice,latency,111,71.83757109
+75,productcatalogservice,disk,frontend,recommendationservice,latency,101,16
+75,productcatalogservice,disk,frontend,emailservice,processor,94,6.727171322
+75,productcatalogservice,disk,frontend,productcatalogservice,memory,44,6.727171322
+75,productcatalogservice,disk,frontend,recommendationservice,latency,36,16
+75,productcatalogservice,disk,frontend,productcatalogservice,latency,33,71.83757109
+75,productcatalogservice,disk,frontend,productcatalogservice,processor,31,30.20397801
+75,productcatalogservice,disk,frontend,checkoutservice,latency,27,17.95939277
+75,productcatalogservice,disk,frontend,paymentservice,latency,27,10.67871883
+75,productcatalogservice,disk,frontend,checkoutservice,latency,17,16
+75,productcatalogservice,disk,frontend,productcatalogservice,latency,17,8
+75,productcatalogservice,disk,frontend,recommendationservice,latency,11,33.90281902
+75,productcatalogservice,disk,frontend,frontend,latency,7,8.979696386
+75,productcatalogservice,disk,frontend,cartservice,latency,-4,5.993228308
+75,productcatalogservice,disk,frontend,currencyservice,processor,-19,6.727171322
+75,productcatalogservice,disk,frontend,frontend,processor,-38,4.237852377
+76,productcatalogservice,disk,frontend,emailservice,processor,256,7.127189745
+76,productcatalogservice,disk,frontend,main,processor,232,5.0396842
+76,productcatalogservice,disk,frontend,currencyservice,processor,211,5.993228308
+76,productcatalogservice,disk,frontend,checkoutservice,latency,119,17.95939277
+76,productcatalogservice,disk,frontend,recommendationservice,processor,41,7.550994501
+76,productcatalogservice,disk,frontend,productcatalogservice,processor,35,28.50875898
+76,productcatalogservice,disk,frontend,productcatalogservice,memory,35,6.727171322
+76,productcatalogservice,disk,frontend,recommendationservice,latency,33,23.97291323
+76,productcatalogservice,disk,frontend,productcatalogservice,latency,30,203.1873347
+76,productcatalogservice,disk,frontend,checkoutservice,latency,19,17.95939277
+76,productcatalogservice,disk,frontend,productcatalogservice,latency,18,10.67871883
+76,productcatalogservice,disk,frontend,recommendationservice,latency,13,35.91878555
+76,productcatalogservice,disk,frontend,frontend,latency,12,10.0793684
+76,productcatalogservice,disk,frontend,checkoutservice,latency,9,19.02731384
+76,productcatalogservice,disk,frontend,paymentservice,latency,9,10.67871883
+76,productcatalogservice,disk,frontend,frontend,processor,4,4.75682846
+76,productcatalogservice,disk,frontend,cartservice,latency,0,7.127189745
+76,productcatalogservice,disk,frontend,emailservice,latency,-1,6.727171322
+76,productcatalogservice,disk,frontend,shippingservice,processor,-8,6.349604208
+76,productcatalogservice,disk,frontend,currencyservice,processor,-13,4.75682846
+76,productcatalogservice,disk,frontend,adservice,processor,-14,5.0396842
+76,productcatalogservice,disk,frontend,frontend,processor,-15,4.237852377
+76,productcatalogservice,disk,frontend,frontend,latency,-17,5.993228308
+76,productcatalogservice,disk,frontend,redis,processor,-23,5.0396842
+76,productcatalogservice,disk,frontend,emailservice,latency,-35,4.75682846
+76,productcatalogservice,disk,frontend,redis,processor,-42,5.0396842
+76,productcatalogservice,disk,frontend,paymentservice,processor,-45,5.0396842
+76,productcatalogservice,disk,frontend,recommendationservice,processor,-58,6.349604208
+77,productcatalogservice,loss,frontend,adservice,processor,325,5.0396842
+77,productcatalogservice,loss,frontend,adservice,load down,304,7.127189745
+77,productcatalogservice,loss,frontend,frontend,latency,298,10.67871883
+77,productcatalogservice,loss,frontend,frontend,processor,217,7.550994501
+77,productcatalogservice,loss,frontend,shippingservice,processor,187,5.656854249
+77,productcatalogservice,loss,frontend,adservice,processor,186,4
+77,productcatalogservice,loss,frontend,cartservice,processor,179,5.339359417
+77,productcatalogservice,loss,frontend,recommendationservice,processor,170,8
+77,productcatalogservice,loss,frontend,adservice,load down,104,4.75682846
+77,productcatalogservice,loss,frontend,frontend,latency,97,11.98645662
+77,productcatalogservice,loss,frontend,cartservice,latency,95,21.35743767
+77,productcatalogservice,loss,frontend,recommendationservice,latency,95,32
+77,productcatalogservice,loss,frontend,shippingservice,processor,69,5.339359417
+77,productcatalogservice,loss,frontend,cartservice,processor,65,5.656854249
+77,productcatalogservice,loss,frontend,main,processor,61,4.75682846
+77,productcatalogservice,loss,frontend,cartservice,processor,34,5.656854249
+77,productcatalogservice,loss,frontend,emailservice,processor,26,4
+77,productcatalogservice,loss,frontend,productcatalogservice,memory,18,5.993228308
+77,productcatalogservice,loss,frontend,frontend,latency,10,12.69920842
+77,productcatalogservice,loss,frontend,frontend,latency,5,40.3174736
+77,productcatalogservice,loss,frontend,recommendationservice,latency,5,40.3174736
+77,productcatalogservice,loss,frontend,checkoutservice,latency,2,45.254834
+77,productcatalogservice,loss,frontend,productcatalogservice,latency,0,6.727171322
+77,productcatalogservice,loss,frontend,productcatalogservice,latency,-5,9.51365692
+77,productcatalogservice,loss,frontend,adservice,processor,-6,5.0396842
+77,productcatalogservice,loss,frontend,recommendationservice,latency,-8,11.3137085
+77,productcatalogservice,loss,frontend,adservice,latency,-9,47.94582646
+77,productcatalogservice,loss,frontend,currencyservice,latency,-12,5.656854249
+77,productcatalogservice,loss,frontend,shippingservice,processor,-19,5.339359417
+77,productcatalogservice,loss,frontend,adservice,load up,-26,4.75682846
+77,productcatalogservice,loss,frontend,shippingservice,latency,-29,5.0396842
+77,productcatalogservice,loss,frontend,adservice,processor,-31,5.0396842
+77,productcatalogservice,loss,frontend,recommendationservice,processor,-41,4.75682846
+78,productcatalogservice,loss,frontend,productcatalogservice,processor,289,8.475704755
+78,productcatalogservice,loss,frontend,frontend,processor,226,6.349604208
+78,productcatalogservice,loss,frontend,main,processor,171,4
+78,productcatalogservice,loss,frontend,adservice,processor,83,4.237852377
+78,productcatalogservice,loss,frontend,frontend,latency,60,11.98645662
+78,productcatalogservice,loss,frontend,productcatalogservice,processor,46,5.993228308
+78,productcatalogservice,loss,frontend,paymentservice,processor,37,5.0396842
+78,productcatalogservice,loss,frontend,recommendationservice,latency,13,114.0350359
+78,productcatalogservice,loss,frontend,frontend,latency,5,32
+78,productcatalogservice,loss,frontend,productcatalogservice,latency,4,5.0396842
+78,productcatalogservice,loss,frontend,frontend,processor,-4,9.51365692
+78,productcatalogservice,loss,frontend,checkoutservice,latency,-5,76.10925536
+78,productcatalogservice,loss,frontend,checkoutservice,load up,-6,7.550994501
+78,productcatalogservice,loss,frontend,emailservice,load up,-6,6.727171322
+78,productcatalogservice,loss,frontend,paymentservice,load up,-6,4
+78,productcatalogservice,loss,frontend,adservice,latency,-9,28.50875898
+78,productcatalogservice,loss,frontend,recommendationservice,latency,-9,13.45434264
+78,productcatalogservice,loss,frontend,productcatalogservice,latency,-10,7.550994501
+78,productcatalogservice,loss,frontend,productcatalogservice,processor,-25,5.993228308
+78,productcatalogservice,loss,frontend,redis,processor,-40,4.75682846
+78,productcatalogservice,loss,frontend,adservice,processor,-41,5.0396842
+78,productcatalogservice,loss,frontend,frontend,processor,-49,9.51365692
+79,productcatalogservice,loss,frontend,paymentservice,processor,303,6.727171322
+79,productcatalogservice,loss,frontend,checkoutservice,processor,296,5.0396842
+79,productcatalogservice,loss,frontend,adservice,load down,286,5.339359417
+79,productcatalogservice,loss,frontend,frontend-external,load up,280,8
+79,productcatalogservice,loss,frontend,recommendationservice,load up,280,7.550994501
+79,productcatalogservice,loss,frontend,frontend,latency,275,9.51365692
+79,productcatalogservice,loss,frontend,productcatalogservice,processor,268,5.0396842
+79,productcatalogservice,loss,frontend,productcatalogservice,processor,253,5.993228308
+79,productcatalogservice,loss,frontend,frontend,processor,247,5.656854249
+79,productcatalogservice,loss,frontend,currencyservice,processor,180,5.993228308
+79,productcatalogservice,loss,frontend,main,processor,177,5.656854249
+79,productcatalogservice,loss,frontend,recommendationservice,processor,171,4.489848193
+79,productcatalogservice,loss,frontend,redis,processor,128,4.237852377
+79,productcatalogservice,loss,frontend,paymentservice,processor,53,6.727171322
+79,productcatalogservice,loss,frontend,frontend,latency,4,11.3137085
+79,productcatalogservice,loss,frontend,recommendationservice,latency,2,47.94582646
+79,productcatalogservice,loss,frontend,frontend,latency,0,35.91878555
+79,productcatalogservice,loss,frontend,checkoutservice,latency,-5,135.6112761
+79,productcatalogservice,loss,frontend,adservice,latency,-10,50.79683366
+79,productcatalogservice,loss,frontend,productcatalogservice,latency,-12,10.67871883
+79,productcatalogservice,loss,frontend,productcatalogservice,latency,-19,5.0396842
+79,productcatalogservice,loss,frontend,adservice,latency,-20,4.75682846
+79,productcatalogservice,loss,frontend,recommendationservice,latency,-30,7.127189745
+79,productcatalogservice,loss,frontend,productcatalogservice,processor,-45,5.656854249
+79,productcatalogservice,loss,frontend,shippingservice,processor,-50,5.339359417
+79,productcatalogservice,loss,frontend,shippingservice,latency,-52,4.489848193
+80,productcatalogservice,loss,frontend,adservice,load up,263,6.727171322
+80,productcatalogservice,loss,frontend,main,processor,150,6.727171322
+80,productcatalogservice,loss,frontend,frontend,processor,147,7.127189745
+80,productcatalogservice,loss,frontend,currencyservice,processor,136,6.727171322
+80,productcatalogservice,loss,frontend,productcatalogservice,processor,104,6.349604208
+80,productcatalogservice,loss,frontend,frontend,latency,65,22.627417
+80,productcatalogservice,loss,frontend,adservice,processor,30,4.75682846
+80,productcatalogservice,loss,frontend,frontend,latency,30,22.627417
+80,productcatalogservice,loss,frontend,recommendationservice,latency,20,47.94582646
+80,productcatalogservice,loss,frontend,productcatalogservice,memory,19,23.97291323
+80,productcatalogservice,loss,frontend,adservice,latency,16,64
+80,productcatalogservice,loss,frontend,cartservice,latency,15,5.339359417
+80,productcatalogservice,loss,frontend,currencyservice,latency,4,8.979696386
+80,productcatalogservice,loss,frontend,frontend,latency,4,40.3174736
+80,productcatalogservice,loss,frontend,checkoutservice,latency,4,114.0350359
+80,productcatalogservice,loss,frontend,recommendationservice,latency,0,23.97291323
+80,productcatalogservice,loss,frontend,productcatalogservice,latency,0,7.550994501
+80,productcatalogservice,loss,frontend,productcatalogservice,latency,-10,9.51365692
+80,productcatalogservice,loss,frontend,main,processor,-15,6.349604208
+80,productcatalogservice,loss,frontend,adservice,latency,-20,4.237852377
+80,productcatalogservice,loss,frontend,recommendationservice,processor,-21,5.993228308
+80,productcatalogservice,loss,frontend,frontend,processor,-27,6.349604208
+80,productcatalogservice,loss,frontend,checkoutservice,latency,-30,8.475704755
+80,productcatalogservice,loss,frontend,productcatalogservice,processor,-41,5.993228308
+80,productcatalogservice,loss,frontend,currencyservice,processor,-42,4
+80,productcatalogservice,loss,frontend,redis,processor,-50,5.0396842
+81,productcatalogservice,loss,frontend,frontend,processor,318,5.993228308
+81,productcatalogservice,loss,frontend,emailservice,processor,236,4.75682846
+81,productcatalogservice,loss,frontend,frontend,load up,173,5.339359417
+81,productcatalogservice,loss,frontend,adservice,load down,165,4.489848193
+81,productcatalogservice,loss,frontend,productcatalogservice,processor,159,4.489848193
+81,productcatalogservice,loss,frontend,cartservice,latency,155,95.89165292
+81,productcatalogservice,loss,frontend,frontend,latency,155,4.489848193
+81,productcatalogservice,loss,frontend,adservice,processor,113,6.349604208
+81,productcatalogservice,loss,frontend,adservice,load down,15,7.550994501
+81,productcatalogservice,loss,frontend,recommendationservice,latency,14,53.81737058
+81,productcatalogservice,loss,frontend,cartservice,latency,10,542.4451043
+81,productcatalogservice,loss,frontend,adservice,processor,9,4.489848193
+81,productcatalogservice,loss,frontend,frontend,processor,8,4.75682846
+81,productcatalogservice,loss,frontend,frontend,latency,1,26.90868529
+81,productcatalogservice,loss,frontend,frontend,latency,1,5.0396842
+81,productcatalogservice,loss,frontend,productcatalogservice,latency,-5,7.550994501
+81,productcatalogservice,loss,frontend,recommendationservice,latency,-9,10.0793684
+81,productcatalogservice,loss,frontend,adservice,latency,-10,23.97291323
+81,productcatalogservice,loss,frontend,checkoutservice,latency,-10,90.50966799
+81,productcatalogservice,loss,frontend,productcatalogservice,latency,-38,4
+82,productcatalogservice,mem,frontend,adservice,processor,590,6.727171322
+82,productcatalogservice,mem,frontend,shippingservice,processor,559,7.550994501
+82,productcatalogservice,mem,frontend,currencyservice,processor,557,6.349604208
+82,productcatalogservice,mem,frontend,productcatalogservice,processor,546,4.489848193
+82,productcatalogservice,mem,frontend,main,processor,511,5.656854249
+82,productcatalogservice,mem,frontend,adservice,load up,510,5.993228308
+82,productcatalogservice,mem,frontend,frontend,processor,488,4.489848193
+82,productcatalogservice,mem,frontend,productcatalogservice,processor,479,4.489848193
+82,productcatalogservice,mem,frontend,emailservice,processor,420,5.656854249
+82,productcatalogservice,mem,frontend,recommendationservice,processor,391,8
+82,productcatalogservice,mem,frontend,adservice,load down,378,6.727171322
+82,productcatalogservice,mem,frontend,frontend-external,load up,377,5.339359417
+82,productcatalogservice,mem,frontend,shippingservice,processor,363,7.550994501
+82,productcatalogservice,mem,frontend,cartservice,latency,349,128
+82,productcatalogservice,mem,frontend,frontend,latency,321,12.69920842
+82,productcatalogservice,mem,frontend,shippingservice,processor,319,6.727171322
+82,productcatalogservice,mem,frontend,currencyservice,processor,241,6.727171322
+82,productcatalogservice,mem,frontend,shippingservice,processor,239,4
+82,productcatalogservice,mem,frontend,emailservice,processor,238,4.237852377
+82,productcatalogservice,mem,frontend,redis,processor,235,4.237852377
+82,productcatalogservice,mem,frontend,productcatalogservice,processor,163,6.727171322
+82,productcatalogservice,mem,frontend,paymentservice,processor,152,5.0396842
+82,productcatalogservice,mem,frontend,adservice,load down,142,6.727171322
+82,productcatalogservice,mem,frontend,cartservice,latency,138,128
+82,productcatalogservice,mem,frontend,frontend,latency,135,12.69920842
+82,productcatalogservice,mem,frontend,recommendationservice,latency,134,15.101989
+82,productcatalogservice,mem,frontend,frontend-external,load up,133,5.339359417
+82,productcatalogservice,mem,frontend,productcatalogservice,processor,119,6.727171322
+82,productcatalogservice,mem,frontend,adservice,load down,34,5.0396842
+82,productcatalogservice,mem,frontend,frontend,latency,25,16
+82,productcatalogservice,mem,frontend,cartservice,latency,24,4.75682846
+82,productcatalogservice,mem,frontend,currencyservice,processor,19,5.0396842
+82,productcatalogservice,mem,frontend,recommendationservice,latency,3,161.2698944
+82,productcatalogservice,mem,frontend,frontend,latency,0,20.1587368
+82,productcatalogservice,mem,frontend,adservice,latency,-2,17.95939277
+82,productcatalogservice,mem,frontend,productcatalogservice,latency,-2,383.5666117
+82,productcatalogservice,mem,frontend,shippingservice,processor,-4,8
+82,productcatalogservice,mem,frontend,checkoutservice,latency,-7,271.2225522
+82,productcatalogservice,mem,frontend,currencyservice,latency,-7,13.45434264
+82,productcatalogservice,mem,frontend,productcatalogservice,processor,-8,152.2185107
+82,productcatalogservice,mem,frontend,redis,processor,-8,7.127189745
+82,productcatalogservice,mem,frontend,productcatalogservice,memory,-8,1084.890209
+82,productcatalogservice,mem,frontend,emailservice,processor,-10,10.67871883
+82,productcatalogservice,mem,frontend,shippingservice,latency,-17,15.101989
+82,productcatalogservice,mem,frontend,frontend,processor,-23,8.475704755
+82,productcatalogservice,mem,frontend,currencyservice,processor,-25,5.0396842
+82,productcatalogservice,mem,frontend,adservice,processor,-30,5.656854249
+82,productcatalogservice,mem,frontend,recommendationservice,load down,-34,4.237852377
+82,productcatalogservice,mem,frontend,frontend,memory,-35,5.993228308
+82,productcatalogservice,mem,frontend,frontend,processor,-41,8.979696386
+82,productcatalogservice,mem,frontend,redis,processor,-42,7.127189745
+82,productcatalogservice,mem,frontend,currencyservice,processor,-45,4.237852377
+82,productcatalogservice,mem,frontend,recommendationservice,processor,-57,4.237852377
+83,productcatalogservice,mem,frontend,adservice,processor,564,10.67871883
+83,productcatalogservice,mem,frontend,paymentservice,processor,563,6.349604208
+83,productcatalogservice,mem,frontend,recommendationservice,load up,479,5.0396842
+83,productcatalogservice,mem,frontend,cartservice,latency,476,13.45434264
+83,productcatalogservice,mem,frontend,adservice,latency,471,6.349604208
+83,productcatalogservice,mem,frontend,adservice,processor,440,7.127189745
+83,productcatalogservice,mem,frontend,adservice,processor,422,7.127189745
+83,productcatalogservice,mem,frontend,cartservice,latency,421,13.45434264
+83,productcatalogservice,mem,frontend,adservice,latency,341,8
+83,productcatalogservice,mem,frontend,frontend,latency,339,5.656854249
+83,productcatalogservice,mem,frontend,productcatalogservice,latency,338,4.237852377
+83,productcatalogservice,mem,frontend,recommendationservice,processor,325,6.727171322
+83,productcatalogservice,mem,frontend,cartservice,latency,316,13.45434264
+83,productcatalogservice,mem,frontend,shippingservice,processor,305,6.349604208
+83,productcatalogservice,mem,frontend,shippingservice,processor,286,4.237852377
+83,productcatalogservice,mem,frontend,paymentservice,processor,285,4.237852377
+83,productcatalogservice,mem,frontend,redis,processor,277,6.349604208
+83,productcatalogservice,mem,frontend,adservice,processor,235,5.993228308
+83,productcatalogservice,mem,frontend,productcatalogservice,processor,219,4.237852377
+83,productcatalogservice,mem,frontend,cartservice,latency,201,13.45434264
+83,productcatalogservice,mem,frontend,recommendationservice,load down,106,5.656854249
+83,productcatalogservice,mem,frontend,adservice,load up,96,6.349604208
+83,productcatalogservice,mem,frontend,adservice,latency,96,8
+83,productcatalogservice,mem,frontend,emailservice,processor,84,7.550994501
+83,productcatalogservice,mem,frontend,checkoutservice,latency,40,152.2185107
+83,productcatalogservice,mem,frontend,recommendationservice,latency,35,60.40795601
+83,productcatalogservice,mem,frontend,productcatalogservice,processor,32,152.2185107
+83,productcatalogservice,mem,frontend,productcatalogservice,memory,32,1084.890209
+83,productcatalogservice,mem,frontend,productcatalogservice,latency,30,107.6347412
+83,productcatalogservice,mem,frontend,main,processor,20,8.475704755
+83,productcatalogservice,mem,frontend,redis,processor,20,6.349604208
+83,productcatalogservice,mem,frontend,recommendationservice,processor,19,5.993228308
+83,productcatalogservice,mem,frontend,frontend,processor,17,11.98645662
+83,productcatalogservice,mem,frontend,adservice,load up,17,6.349604208
+83,productcatalogservice,mem,frontend,currencyservice,latency,15,9.51365692
+83,productcatalogservice,mem,frontend,frontend,latency,14,7.127189745
+83,productcatalogservice,mem,frontend,shippingservice,latency,10,16
+83,productcatalogservice,mem,frontend,emailservice,processor,6,6.349604208
+83,productcatalogservice,mem,frontend,currencyservice,processor,1,10.0793684
+83,productcatalogservice,mem,frontend,adservice,processor,-1,6.727171322
+83,productcatalogservice,mem,frontend,redis,processor,-3,6.349604208
+83,productcatalogservice,mem,frontend,emailservice,processor,-15,6.349604208
+83,productcatalogservice,mem,frontend,cartservice,latency,-15,38.05462768
+83,productcatalogservice,mem,frontend,main,processor,-25,5.339359417
+83,productcatalogservice,mem,frontend,cartservice,processor,-26,5.0396842
+84,productcatalogservice,mem,frontend,productcatalogservice,latency,596,6.727171322
+84,productcatalogservice,mem,frontend,adservice,processor,514,6.349604208
+84,productcatalogservice,mem,frontend,frontend,processor,434,8.475704755
+84,productcatalogservice,mem,frontend,main,processor,334,8
+84,productcatalogservice,mem,frontend,redis,processor,334,6.727171322
+84,productcatalogservice,mem,frontend,cartservice,load down,293,5.339359417
+84,productcatalogservice,mem,frontend,recommendationservice,load down,293,7.127189745
+84,productcatalogservice,mem,frontend,frontend,load up,291,5.993228308
+84,productcatalogservice,mem,frontend,redis,processor,290,5.656854249
+84,productcatalogservice,mem,frontend,main,processor,278,8
+84,productcatalogservice,mem,frontend,recommendationservice,latency,272,152.2185107
+84,productcatalogservice,mem,frontend,adservice,processor,262,6.349604208
+84,productcatalogservice,mem,frontend,checkoutservice,latency,253,114.0350359
+84,productcatalogservice,mem,frontend,productcatalogservice,processor,249,143.6751422
+84,productcatalogservice,mem,frontend,cartservice,latency,242,76.10925536
+84,productcatalogservice,mem,frontend,currencyservice,processor,177,6.727171322
+84,productcatalogservice,mem,frontend,recommendationservice,load up,158,7.127189745
+84,productcatalogservice,mem,frontend,redis,processor,138,5.0396842
+84,productcatalogservice,mem,frontend,recommendationservice,latency,135,16.95140951
+84,productcatalogservice,mem,frontend,adservice,processor,130,5.0396842
+84,productcatalogservice,mem,frontend,shippingservice,processor,122,7.550994501
+84,productcatalogservice,mem,frontend,cartservice,latency,115,53.81737058
+84,productcatalogservice,mem,frontend,checkoutservice,latency,115,114.0350359
+84,productcatalogservice,mem,frontend,redis,processor,108,5.0396842
+84,productcatalogservice,mem,frontend,recommendationservice,processor,105,7.127189745
+84,productcatalogservice,mem,frontend,productcatalogservice,latency,101,483.2636481
+84,productcatalogservice,mem,frontend,adservice,processor,88,4.75682846
+84,productcatalogservice,mem,frontend,currencyservice,processor,51,6.727171322
+84,productcatalogservice,mem,frontend,productcatalogservice,processor,11,143.6751422
+84,productcatalogservice,mem,frontend,productcatalogservice,memory,11,1024
+84,productcatalogservice,mem,frontend,checkoutservice,latency,5,85.42975067
+84,productcatalogservice,mem,frontend,productcatalogservice,latency,5,812.7493386
+84,productcatalogservice,mem,frontend,recommendationservice,latency,5,152.2185107
+84,productcatalogservice,mem,frontend,frontend,latency,0,28.50875898
+84,productcatalogservice,mem,frontend,currencyservice,latency,-5,25.39841683
+84,productcatalogservice,mem,frontend,frontend,processor,-8,9.51365692
+84,productcatalogservice,mem,frontend,recommendationservice,load down,-8,4.489848193
+84,productcatalogservice,mem,frontend,cartservice,latency,-10,76.10925536
+84,productcatalogservice,mem,frontend,main,processor,-11,6.727171322
+84,productcatalogservice,mem,frontend,productcatalogservice,load up,-11,5.656854249
+84,productcatalogservice,mem,frontend,shippingservice,latency,-15,21.35743767
+84,productcatalogservice,mem,frontend,currencyservice,processor,-31,7.550994501
+84,productcatalogservice,mem,frontend,redis,processor,-32,5.993228308
+84,productcatalogservice,mem,frontend,shippingservice,processor,-39,4.237852377
+84,productcatalogservice,mem,frontend,adservice,processor,-43,5.656854249
+84,productcatalogservice,mem,frontend,recommendationservice,processor,-55,5.656854249
+84,productcatalogservice,mem,frontend,main,processor,-57,5.339359417
+85,productcatalogservice,mem,frontend,emailservice,processor,575,7.127189745
+85,productcatalogservice,mem,frontend,productcatalogservice,processor,545,4.237852377
+85,productcatalogservice,mem,frontend,frontend,latency,545,9.51365692
+85,productcatalogservice,mem,frontend,emailservice,processor,511,7.127189745
+85,productcatalogservice,mem,frontend,redis,processor,489,8.475704755
+85,productcatalogservice,mem,frontend,frontend,latency,480,9.51365692
+85,productcatalogservice,mem,frontend,frontend,latency,450,8
+85,productcatalogservice,mem,frontend,adservice,latency,449,8.475704755
+85,productcatalogservice,mem,frontend,recommendationservice,latency,448,20.1587368
+85,productcatalogservice,mem,frontend,frontend,load down,434,5.0396842
+85,productcatalogservice,mem,frontend,productcatalogservice,latency,428,10.0793684
+85,productcatalogservice,mem,frontend,adservice,processor,413,8
+85,productcatalogservice,mem,frontend,frontend,processor,394,7.127189745
+85,productcatalogservice,mem,frontend,shippingservice,processor,385,5.339359417
+85,productcatalogservice,mem,frontend,frontend-external,load up,341,5.656854249
+85,productcatalogservice,mem,frontend,frontend-external,load up,307,5.656854249
+85,productcatalogservice,mem,frontend,shippingservice,processor,256,5.339359417
+85,productcatalogservice,mem,frontend,emailservice,processor,247,5.656854249
+85,productcatalogservice,mem,frontend,productcatalogservice,processor,198,7.127189745
+85,productcatalogservice,mem,frontend,emailservice,processor,149,4.75682846
+85,productcatalogservice,mem,frontend,shippingservice,processor,133,4.489848193
+85,productcatalogservice,mem,frontend,adservice,load up,125,5.339359417
+85,productcatalogservice,mem,frontend,checkoutservice,latency,124,20.1587368
+85,productcatalogservice,mem,frontend,checkoutservice,processor,123,4.237852377
+85,productcatalogservice,mem,frontend,frontend,processor,112,6.727171322
+85,productcatalogservice,mem,frontend,redis,processor,88,5.339359417
+85,productcatalogservice,mem,frontend,frontend,processor,66,8.979696386
+85,productcatalogservice,mem,frontend,adservice,processor,63,11.3137085
+85,productcatalogservice,mem,frontend,emailservice,processor,52,5.656854249
+85,productcatalogservice,mem,frontend,redis,processor,43,7.550994501
+85,productcatalogservice,mem,frontend,emailservice,processor,29,5.656854249
+85,productcatalogservice,mem,frontend,productcatalogservice,load down,15,6.349604208
+85,productcatalogservice,mem,frontend,frontend,load down,13,5.339359417
+85,productcatalogservice,mem,frontend,adservice,load up,11,5.0396842
+85,productcatalogservice,mem,frontend,productcatalogservice,processor,9,152.2185107
+85,productcatalogservice,mem,frontend,productcatalogservice,memory,9,1084.890209
+85,productcatalogservice,mem,frontend,checkoutservice,latency,8,152.2185107
+85,productcatalogservice,mem,frontend,productcatalogservice,latency,8,1448.154688
+85,productcatalogservice,mem,frontend,recommendationservice,latency,8,191.7833058
+85,productcatalogservice,mem,frontend,recommendationservice,load down,5,8.475704755
+85,productcatalogservice,mem,frontend,shippingservice,processor,4,5.0396842
+85,productcatalogservice,mem,frontend,frontend,latency,4,17.95939277
+85,productcatalogservice,mem,frontend,currencyservice,latency,-2,20.1587368
+85,productcatalogservice,mem,frontend,shippingservice,latency,-7,17.95939277
+85,productcatalogservice,mem,frontend,main,processor,-10,5.339359417
+85,productcatalogservice,mem,frontend,frontend,processor,-11,8.979696386
+85,productcatalogservice,mem,frontend,emailservice,processor,-15,5.0396842
+85,productcatalogservice,mem,frontend,productcatalogservice,load down,-16,4.489848193
+85,productcatalogservice,mem,frontend,currencyservice,processor,-18,5.0396842
+85,productcatalogservice,mem,frontend,redis,processor,-21,7.550994501
+85,productcatalogservice,mem,frontend,productcatalogservice,load down,-33,4.489848193
+85,productcatalogservice,mem,frontend,recommendationservice,load up,-41,4.237852377
