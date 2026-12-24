@@ -42,7 +42,8 @@ read.main_early,0.8397073495177918,pct0,fraction,results/rows_read.csv
 read.main_early_pages,58,int,pages,results/rows_read.csv
 read.main_late,0.5627764545763865,pct0,fraction,results/rows_read.csv
 read.main_late_pages,67,int,pages,results/rows_read.csv
-read.first_saves,0.043255406925865714,pct0,fraction,results/rows_read.csv
+read.first_saves,0.02118034135307434,pct0,fraction,results/read_in_time.csv
+read.first_saves_lines,0.043255406925865714,pct0,fraction,results/rows_read.csv
 read.only_ours,11,int,pages,results/read_in_time.csv
 read.only_rule,3,int,pages,results/read_in_time.csv
 read.rca_start,13.179487179487179,.1f,lines,results/last/rca100.npz

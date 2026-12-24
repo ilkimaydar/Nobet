@@ -66,6 +66,9 @@ last.order_cie,33.19,.0f,percent,results/table_order.csv
 last.service_ratio,0.0077188146106135225,pct0,fraction,results/last_verdicts.json
 last.service_caught,0.9090909090909091,pct0,fraction,results/last_verdicts.json
 last.service_control,0.9090909090909091,pct0,fraction,results/last_verdicts.json
+last.shops_caught,35,int,causes,results/last_verdicts.json
+last.shops_of,40,int,causes,results/last_verdicts.json
+last.shops_control,37.0,.0f,causes,results/last_verdicts.json
 last.short,0.6033,pct0,fraction,results/last_history.csv
 last.short_low,0.5634,pct0,fraction,results/last_history.csv
 last.short_high,0.6385,pct0,fraction,results/last_history.csv

@@ -9,6 +9,7 @@ split.k12,1.0054,pct0,fraction,results/table_division.csv
 split.k14,0.101,pct0,fraction,results/table_division.csv
 split.k18,0.1871,pct0,fraction,results/table_division.csv
 split.k20,0.2881,pct0,fraction,results/table_division.csv
+split.k25,0.081,pct0,fraction,results/table_division.csv
 split.k30,0.2683,pct0,fraction,results/table_division.csv
 split.ours_missed,0.0819,pct0,fraction,results/split_groups.csv
 split.missed,0.1006,pct0,fraction,results/split_groups.csv

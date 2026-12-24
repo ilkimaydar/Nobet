@@ -71,7 +71,7 @@ print([(line.service, line.read) for line in todo.read(page)])
 |---|---|---|
 | package, verification, tables, figures | any computer with two processors | minutes |
 | lists of the opened systems from the stored alarms | the same | hours |
-| all runs but the last test | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 11.9 hours together, most of it for reading public recordings |
+| all runs but the last test | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 8.5 hours together, most of it for reading public recordings |
 | last test | two processors, one process | 207 minutes in four pieces |
 
 No graphics processor was used.
@@ -163,11 +163,12 @@ In the order of time, the first list held the cause of 113 of 123 new kinds. The
 ## Where it does not help
 
 * **Learning can cost more than it brings.** On RCA100 the learned list is longer than the one with equal weights (table above).
-* **Between twelve and eighteen closed kinds a plain division is enough.** Nine closed kinds set the cut and the others teach: this simple way was as short as ours or shorter there. Over all seventeen opened systems it needs 9 percent more lines (`study/src/study/split_rival.py`).
+* **Between twelve and eighteen closed kinds a plain division is enough.** Nine closed kinds set the cut and the others teach: this simple way was as short as ours or shorter there. With exactly nine closed kinds and with twenty to thirty it needs 8 to 29 percent more lines. Over all seventeen opened systems it needs 9 percent more lines (`study/src/study/split_rival.py`).
 * **The forecast of the length is too long on average.** `reading.py` says beforehand how long the lists will be. We had declared that between 0.90 and 1.10 of the forecast lines would come; 0.83 came.
 * **Weights of other systems.** They helped between shops. On the network they led to 52.5 lines, more than the fixed rule.
 * **Neither alarms nor rankers set the causes apart.** In the telecommunication system of the second test the list holds 14.2 services per page, nearly all of them, and every other method reads as much.
 * **Very few closed kinds.** In the second market the ranker BARO alone needs 5.5 services per page and our list 7.0. Before the ninth kind is closed, a list at a miss rate of 0.10 leaves nothing off.
+* **A service that never failed before.** We took all incidents of one service out of the record and asked for its page. On the two shops of the last test the list then held 35 of 40 causes; with a random record of the same size it held 37.
 * **The faulty service raises no alarm.** The promise does not cover it, and it is an average over incidents, not a statement about one given list.
 * The systems of the first two tests shaped the method, so their numbers are optimistic.
 
