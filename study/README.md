@@ -11,14 +11,15 @@ The notebook `Nobet_Benchmarks.ipynb` at the top of the repository repeats the m
 | folder | content |
 |---|---|
 | `src/homelist/` | the method: alarm rule (`alarms.py`), facts of a line (`facts.py`), weights (`points.py`), the list with its promise and the expected length (`reading.py`), fixed rules (`rivals.py`) |
-| `src/study/` | the study: `data.py` reads alarm files and scores, `run_final.py` makes every number of the results, `read_final.py` and `report_final.py` make tables and the verdicts of the last plan, `learn_elsewhere.py` the weights from other systems (`elsewhere.json`) |
+| `src/study/` | the study: `data.py` reads alarm files and scores, `run_final.py` makes every number of the results, `read_final.py` and `report_final.py` make tables and the verdicts of the last plan, `learn_elsewhere.py` the weights from other systems (`elsewhere.json`), `split_rival.py` with `read_split.py` the plain way that divides the closed incidents into two parts |
 | `src/extraction/` | from public recordings to alarm files and scores: `rcaeval.py`; `openrca2_inesc.py`; `run.py` (AIOps 2025, OpenRCA, DejaVu); `second_test_scores.py` its scores; `fresh2.py` with `scores_too.py` (AIOps 2026, RCA100, Sock Shop 2023); `loaders.py` fetches and checks all files |
+| `src/agent/` | the test with a small language model: `make_prompts.py` the prompts, `ask.py` with `llm.py` the answers, `score.py` the scores |
 | `src/rivals/` | learned rivals (logistic regression, LambdaMART and others) on the same facts and examples; the folder holds the form of the package at that time |
 | `src/second_program/` | the method once more, written from the text alone by a separate session of the AI system, which had not seen the first program (`twin_g.py`, `kernel_g.cpp`), with every choice that the text had left open (`CHOICES.md`); `compare_stored.py` compares its lists with the stored ones, page by page |
 | `theory/` | a program that tests the statements behind the method on small worlds in exact fractions (`exact_worlds.py`) |
-| `src/tables/recount.py` | counts the main numbers again from the result files, with code of its own |
+| `src/tables/` | `recount.py` counts the main numbers again from the result files, with code of its own; `second_count.py` does so for the numbers of the later analyses and of the agent test; `agent_table.py` makes the table of the agent test |
 | `data/` | alarm files and scores of the opened systems, made by the programs in `src/extraction/`; licences in `data/alarm_files.csv` |
-| `results/` | `systems/`: one result file per system; `paper/`: the numbers behind every table and figure, `printed_numbers.csv` lists every number of the text with its file; `development/`: trials that shaped the method |
+| `results/` | `systems/`: one result file per system; `paper/`: the numbers behind every table and figure, `printed_numbers.csv` lists every number of the text with its file; `agent/` prompts, answers and scores; `split_rival/` the rows of the divided record; `development/`: trials that shaped the method |
 | `plans/` | hypotheses, limits and programs that were fixed before each test, with all amendments |
 | `tests/` | unit tests, and a test that repeats known results |
 
@@ -42,13 +43,17 @@ The notebook `Nobet_Benchmarks.ipynb` at the top of the repository repeats the m
 | `results/paper/table_first_methods.csv` | first test (stored results) |
 | `results/paper/table_second_plan.csv` | second test, plan E (stored results) |
 | `results/paper/table_last_plan.csv` | `src/study/report_final.py`, plan G |
+| `results/paper/case_prompt.csv` | `src/agent/make_prompts.py` |
+| `results/paper/table_agent.csv` | `src/agent/` |
 | `results/paper/opened_ratio.csv` | `src/study/run_final.py --parts kind` |
 | `results/figures/allcurves.data.csv` | `src/study/run_final.py --parts curve` |
+| `results/paper/table_read.csv` | rows in `results/paper/rows_read.csv`; `src/tables/second_count.py` |
 | `results/paper/opened_rates.csv` | `src/study/run_final.py` |
 | `results/systems` | `src/study/run_final.py --parts kind` |
 | `results/paper/table_all_fixed.csv` | `src/study/run_final.py --parts kind` |
 | `results/paper/table_order.csv` | `src/study/run_final.py`; rows in `results/paper/opened_order.csv` |
 | `results/paper/table_parts.csv` | `src/study/run_final.py`; last block: `results/development/ablation.csv` |
+| `results/paper/table_division.csv` | `src/study/split_rival.py`, `read_split.py` |
 | `results/paper/table_learners.csv` | `src/rivals/rivals_g.py`; rows in `results/rivals/` |
 
 ## Runs, machine and time
@@ -78,13 +83,17 @@ Machine of all runs but the last test: Google Colab, high-memory runtime without
 | DC-58d | last test: RCA100 and Sock Shop | `cd src/extraction; python3 scores_too.py --jobs 8 --half all --sets sock23,rca100 --history 300,1200` | 13.0 | beside other jobs | data/alarms |
 | DC-G1 | last test: logistic regression, the rival named beforehand | `cd src/rivals; python3 rivals_g.py ...` | 17.2 | alone | results/rivals/DC-G1 |
 | DC-G2 | last test: LambdaMART, alone and with our weights | `cd src/rivals; python3 rivals_g.py ...` | 24.6 | alone | results/rivals/DC-G2 |
+| DC-S4 | learned rivals on the same facts and examples | `cd src/rivals; python3 rivals_g.py ...` | 10.8 | alone | results/rivals/DC-S4 |
 | DC-S5 | learned rivals on the same facts and examples | `cd src/rivals; python3 rivals_g.py ...` | 31.4 | beside other jobs | results/rivals/DC-S5 |
+| DC-S6 | learned rivals on the same facts and examples | `cd src/rivals; python3 rivals_g.py ...` | 23.1 | beside other jobs | results/rivals/DC-S6 |
+| DC-S7 | learned rivals on the same facts and examples | `cd src/rivals; python3 rivals_g.py ...` | 3.2 | beside other jobs | results/rivals/DC-S7 |
+| DC-S3 | a small language model reads three extracts of 85 pages | `src/agent` | 26.1 | alone | results/agent |
 | last test | last test, AIOps 2026: every kind once new, order of time | `cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts kind,time --draws 10 --jobs 1` | 29 | one process on a machine with two processors (Intel Xeon, 2.1 GHz), beside other programs | results/systems |
 | last test | last test, AIOps 2026: causes left out, wrong causes | `cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts left,noise --draws 10 --jobs 1` | 58 | one process on a machine with two processors (Intel Xeon, 2.1 GHz), beside other programs | results/systems |
 | last test | last test, AIOps 2026: growing records | `cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts curve --draws 10 --jobs 1` | 115 | one process on a machine with two processors (Intel Xeon, 2.1 GHz), beside other programs | results/systems |
 | last test | last test, RCA100 and Sock Shop 2023: all parts | `cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts kind,time,curve,left,noise --draws 10 --jobs 1` | 5 | one process on a machine with two processors (Intel Xeon, 2.1 GHz), beside other programs | results/systems |
 
-Together about 7.4 hours, most of it for reading about 45 GB of public recordings. The last test, on three systems that were kept closed until the method was fixed, is in this archive: `results/last_test/verdicts.json` holds the outcome of every hypothesis, those that failed included. Making the list of one page, learning included, takes 0.03 processor seconds in the median and at most 2.1 (1,881 pages).
+Together about 8.5 hours, most of it for reading about 45 GB of public recordings. The last test, on three systems that were kept closed until the method was fixed, is in this archive: `results/last_test/verdicts.json` holds the outcome of every hypothesis, those that failed included. Making the list of one page, learning included, takes 0.03 processor seconds in the median and at most 2.1 (1,881 pages).
 
 ## Data
 All recordings are public. Addresses, versions, licences and what may be passed on stand in `DATA_SOURCES.md`. The programs fetch what they need and compare checksums.
@@ -98,6 +107,8 @@ A=data/alarms; S() { sha256sum $1 | cut -c1-64; }
 python3 src/study/run_final.py --files $A/bank.bin,$A/market2.bin --shas $(S $A/bank.bin),$(S $A/market2.bin) --raw data/scores/second_test.bin --parts kind,time --jobs 2 --out out
 python3 src/study/read_final.py out out/csv                                  # tables
 python3 src/tables/recount.py                                                # main numbers, PASS or FAIL
+python3 src/tables/second_count.py                                           # numbers of the later analyses, equal or DIFFER
+python3 src/study/split_rival.py results/rivals/first17.npz results/systems out_split  # the divided record, about a minute; the growing records only of the systems whose stored file holds curves; then python3 src/study/read_split.py out_split
 python3 src/second_program/compare_stored.py "ops hs"                        # lists of the second program against the stored ones (needs g++)
 python3 theory/exact_worlds.py                                               # the statements in exact fractions
 ```

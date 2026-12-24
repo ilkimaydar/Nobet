@@ -1,0 +1,13 @@
+form,group,systems,ratio,low,high,longer,missed,ours_missed
+two halves,five,5,1.6863,1.5312,1.9136,5,0.0399,0.08
+two halves,dev,12,1.6277,1.5486,1.7122,11,0.0607,0.0827
+two halves,all,17,1.6447,1.5713,1.7395,16,0.0545,0.0819
+size by rule,five,5,1.0266,0.9731,1.1004,3,0.1006,0.08
+size by rule,dev,12,1.1204,1.0789,1.1649,9,0.1005,0.0827
+size by rule,all,17,1.0919,1.0582,1.1278,12,0.1006,0.0819
+best size in hindsight,five,5,0.9909,0.9389,1.0623,3,0.0998,0.08
+best size in hindsight,dev,12,1.047,1.0137,1.0879,8,0.1002,0.0827
+best size in hindsight,all,17,1.0302,1.0024,1.0641,11,0.1001,0.0819
+9 for the cut,five,5,1.0367,0.9826,1.1115,3,0.1009,0.08
+9 for the cut,dev,12,1.1768,1.1323,1.2243,9,0.1006,0.0827
+9 for the cut,all,17,1.1337,1.0975,1.1721,12,0.1007,0.0819

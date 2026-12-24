@@ -1,0 +1,11 @@
+# PLAN F3: what the reading list does for an agent (replaces plans F and F2, which never ran)
+the design step, 2026-12-24T08:07Z. Hash in PLAN_HASH.txt, before any answer of a model to these prompts exists. Shortened on the order of the steering step (one job of at most 30 minutes on a CPU machine); it does not depend on plan G and uses only systems opened before.
+**Lists.** Final form (PLAN_G_method.md): 27 facts, list A, promise 0.90, all other kinds closed, the page's own kind left out.
+**Pages.** 85 pages, five from each of the seventeen opened systems, one page per kind, only faults at one place, drawn with a fixed seed (`study_final/agent/make_prompts.py`, seed 12). Only pages whose faulty source has raised an alarm.
+**Model.** Qwen3 1.7B, 8-bit weights, llama.cpp on a CPU, no thinking, greedy, at most 24 tokens, one answer per prompt. It is small on purpose: anybody can repeat it.
+**Prompt.** System, names of all sources in random order, the page, the alarm text, the question "Which part is broken?". One line per source with all its signals and the time of its first alarm, in the order of time. Only the sources shown differ (mean number, share that holds the cause): everything (21.1, 1.00); reading list (4.4, 0.91; an empty list shows its first line); as many sources by largest deviation (4.4, 0.58).
+**Right** = the first source named in the answer is the faulty one.
+**Hypotheses** (differences over the same pages, 95 percent interval by drawing kinds):
+F1 The reading list is not worse than everything: lower end above -0.10. F2 It is better than as many sources by largest deviation: at least +0.10, lower end above 0. F3 Its alarm text has at most 0.35 of the characters of everything (known from the prompts: 0.30).
+**What it cannot show.** 85 pages find a difference of about 0.14; F1 passes only if the list is at least about 0.04 better than everything on these pages. A free agent with tools and a large model are not tested; the manuscript says so.
+**Stop rule.** One run of at most 28 minutes. Pages are answered in a fixed random order, always all three prompts of a page; the test is read if at least 60 pages are complete. If fewer are, or if the job cannot run today, the test is left out of the manuscript and stands as one sentence in the outlook.

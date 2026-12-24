@@ -1,0 +1,31 @@
+{
+ "plan": "PLAN_R1.md",
+ "orders": 60,
+ "divisions": 5,
+ "alpha": 0.1,
+ "pull": 3.0,
+ "same_as_stored": {
+  "market1": [
+   13,
+   13
+  ],
+  "market2": [
+   17,
+   17
+  ],
+  "ops_hs": [
+   15,
+   15
+  ],
+  "ops_otel-demo": [
+   13,
+   13
+  ],
+  "re3_ob": [
+   10,
+   10
+  ]
+ },
+ "seconds": 62.3,
+ "ended": "2026-12-24T16:04:13Z"
+}

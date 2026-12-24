@@ -71,7 +71,7 @@ print([(line.service, line.read) for line in todo.read(page)])
 |---|---|---|
 | package, verification, tables, figures | any computer with two processors | minutes |
 | lists of the opened systems from the stored alarms | the same | hours |
-| all runs but the last test | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 10.9 hours together, most of it for reading public recordings |
+| all runs but the last test | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 11.9 hours together, most of it for reading public recordings |
 | last test | two processors, one process | 207 minutes in four pieces |
 
 No graphics processor was used.
@@ -113,7 +113,11 @@ python verify_nobet_harness.py      # modules, stored lists, unit tests, recount
 | DC-58d | last test: RCA100 and Sock Shop | 13.0 |
 | DC-G1 | last test: logistic regression, the rival named beforehand (its command needs the files that the other programs make; see study/README.md) | 17.2 |
 | DC-G2 | last test: LambdaMART, alone and with our weights (its command needs the files that the other programs make; see study/README.md) | 24.6 |
+| DC-S4 | learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md) | 10.8 |
 | DC-S5 | learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md) | 31.4 |
+| DC-S6 | learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md) | 23.1 |
+| DC-S7 | learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md) | 3.2 |
+| DC-S3 | a small language model reads three extracts of 85 pages | 26.1 |
 | last-kind-time | last test, AIOps 2026: every kind once new, order of time (its command needs the alarm files of AIOps 2026, which src/extraction/scores_too.py makes from the public address) | 29.0 |
 | last-left-noise | last test, AIOps 2026: causes left out, wrong causes (its command needs the alarm files of AIOps 2026, which src/extraction/scores_too.py makes from the public address) | 58.0 |
 | last-curve | last test, AIOps 2026: growing records (its command needs the alarm files of AIOps 2026, which src/extraction/scores_too.py makes from the public address) | 115.0 |
@@ -136,6 +140,10 @@ Three systems stayed closed until the method, its settings, one main statement a
 | RCA100, a shop | 18.3 | 13.6 | **10.6** | 13.2 |
 | Sock Shop 2023 | 13.8 | 5.8 | 7.3 | **1.8** |
 
+**What an agent reads in the order of time.** Both lists together have 49 percent of the lines that the fixed rule needs over the three systems (95 percent interval 42 to 56) and 71 percent on AIOps 2026. Ours missed 16 of 301 causes, the fixed rule 8.
+
+**A small language model as the reader.** On 69 pages of the opened systems it named the right service 41 times in a hundred when it saw our list, 9 times with everything near the page, and 17 times with the same number of services chosen by the size of their alarms. Without any model, the top line of our list alone names the right one 61 times in a hundred. Larger models were not tested.
+
 In the order of time, the first list held the cause of 113 of 123 new kinds. The main statement and twelve of the others held; the one on the forecast of the length failed (see below). The outcomes stand in `study/results/last_test/verdicts.json`, the comparison with logistic regression in `study/results/rivals/last_test/`.
 
 ## Results in this repository
@@ -155,7 +163,8 @@ In the order of time, the first list held the cause of 113 of 123 new kinds. The
 ## Where it does not help
 
 * **Learning can cost more than it brings.** On RCA100 the learned list is longer than the one with equal weights (table above).
-* **The forecast of the length is an upper estimate.** `reading.py` says beforehand how long the lists will be. We had declared that between 0.90 and 1.10 of the forecast lines would come; 0.83 came.
+* **Between twelve and eighteen closed kinds a plain division is enough.** Nine closed kinds set the cut and the others teach: this simple way was as short as ours or shorter there. Over all seventeen opened systems it needs 9 percent more lines (`study/src/study/split_rival.py`).
+* **The forecast of the length is too long on average.** `reading.py` says beforehand how long the lists will be. We had declared that between 0.90 and 1.10 of the forecast lines would come; 0.83 came.
 * **Weights of other systems.** They helped between shops. On the network they led to 52.5 lines, more than the fixed rule.
 * **Neither alarms nor rankers set the causes apart.** In the telecommunication system of the second test the list holds 14.2 services per page, nearly all of them, and every other method reads as much.
 * **Very few closed kinds.** In the second market the ranker BARO alone needs 5.5 services per page and our list 7.0. Before the ninth kind is closed, a list at a miss rate of 0.10 leaves nothing off.

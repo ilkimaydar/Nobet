@@ -336,6 +336,49 @@
   }
  },
  {
+  "name": "case prompt",
+  "source": "case_prompt.csv",
+  "columns": [
+   {
+    "field": "part",
+    "head": "Part",
+    "merge": true
+   },
+   {
+    "field": "words",
+    "head": "Words",
+    "format": "text"
+   }
+  ]
+ },
+ {
+  "name": "table agent",
+  "source": "table_agent.csv",
+  "columns": [
+   {
+    "field": "extract",
+    "head": "Extract"
+   },
+   {
+    "field": "services",
+    "head": "Services",
+    "format": ".1f"
+   },
+   {
+    "field": "holds",
+    "head": "Hold the cause",
+    "format": ".0f",
+    "suffix": "%"
+   },
+   {
+    "field": "right",
+    "head": "Right",
+    "format": ".0f",
+    "suffix": "%"
+   }
+  ]
+ },
+ {
   "name": "table all systems",
   "source": "table_all_systems.csv",
   "columns": [
@@ -412,6 +455,81 @@
   "rules_after": {
    "field": "part"
   }
+ },
+ {
+  "name": "table read",
+  "source": "table_read.csv",
+  "columns": [
+   {
+    "field": "system",
+    "head": "System"
+   },
+   {
+    "field": "pages",
+    "head": "Pages",
+    "format": "d"
+   },
+   {
+    "field": "page",
+    "head": "Page",
+    "format": ".1f"
+   },
+   {
+    "field": "ours_first",
+    "head": "First list",
+    "format": ".1f"
+   },
+   {
+    "field": "ours",
+    "head": "Both lists",
+    "format": ".1f"
+   },
+   {
+    "field": "rule",
+    "head": "Rule, both",
+    "format": ".1f"
+   },
+   {
+    "field": "ratio",
+    "head": "Ratio",
+    "format": ".2f",
+    "interval": [
+     "ratio_low",
+     "ratio_high"
+    ]
+   },
+   {
+    "field": "missed",
+    "head": "Ours",
+    "format": "d"
+   },
+   {
+    "field": "missed_rule",
+    "head": "Rule",
+    "format": "d"
+   }
+  ],
+  "rules_after": {
+   "field": "role"
+  },
+  "groups": [
+   {
+    "head": "Lines per page",
+    "columns": [
+     "page",
+     "ours_first",
+     "ours",
+     "rule"
+    ]
+   },
+   {
+    "head": "Causes missed",
+    "columns": [
+     "missed",
+     "missed_rule"
+    ]
+   }
+  ]
  },
  {
   "name": "opened rates",
@@ -663,6 +781,37 @@
   "rules_after": {
    "field": "part"
   }
+ },
+ {
+  "name": "table division",
+  "source": "table_division.csv",
+  "columns": [
+   {
+    "field": "closed_kinds",
+    "head": "Closed kinds",
+    "format": "d"
+   },
+   {
+    "field": "to_learn",
+    "head": "To learn",
+    "format": "d"
+   },
+   {
+    "field": "systems",
+    "head": "Systems",
+    "format": "d"
+   },
+   {
+    "field": "ratio",
+    "head": "Lines",
+    "format": ".2f"
+   },
+   {
+    "field": "longer",
+    "head": "Longer",
+    "format": "d"
+   }
+  ]
  },
  {
   "name": "table learners",

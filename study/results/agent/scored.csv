@@ -1,0 +1,208 @@
+id,system,question,kind,condition,services,offered,holds_cause,answer,characters,log,said,right,page,kind_id
+re1-ob-003-everything,re1 ob,3,1,everything,12,12,True,adservice,1284,743,frontend,0.0,re1 ob 3,re1 ob 1
+re1-ob-003-reading list,re1 ob,3,1,reading list,2,12,False,adservice,757,216,currencyservice,0.0,re1 ob 3,re1 ob 1
+re1-ob-003-as many by deviation,re1 ob,3,1,as many by deviation,2,12,True,adservice,718,177,checkoutservice,0.0,re1 ob 3,re1 ob 1
+re1-ob-015-everything,re1 ob,15,5,everything,8,8,True,cartservice,1057,516,frontend,0.0,re1 ob 15,re1 ob 5
+re1-ob-015-reading list,re1 ob,15,5,reading list,1,8,True,cartservice,684,143,cartservice,1.0,re1 ob 15,re1 ob 5
+re1-ob-015-as many by deviation,re1 ob,15,5,as many by deviation,1,8,True,cartservice,684,143,cartservice,1.0,re1 ob 15,re1 ob 5
+re1-ob-045-everything,re1 ob,45,13,everything,10,10,True,checkoutservice,1380,830,frontend-external,0.0,re1 ob 45,re1 ob 13
+re1-ob-045-reading list,re1 ob,45,13,reading list,1,10,True,checkoutservice,716,166,checkoutservice,1.0,re1 ob 45,re1 ob 13
+re1-ob-045-as many by deviation,re1 ob,45,13,as many by deviation,1,10,False,checkoutservice,707,157,frontend-external,0.0,re1 ob 45,re1 ob 13
+re1-ss-019-everything,re1 ss,19,4,everything,9,9,True,catalogue,1067,539,front-end,0.0,re1 ss 19,re1 ss 4
+re1-ss-019-reading list,re1 ss,19,4,reading list,1,9,True,catalogue,676,148,catalogue,1.0,re1 ss 19,re1 ss 4
+re1-ss-019-as many by deviation,re1 ss,19,4,as many by deviation,1,9,True,catalogue,676,148,catalogue,1.0,re1 ss 19,re1 ss 4
+re1-ss-023-everything,re1 ss,23,5,everything,16,16,True,catalogue,1752,1224,front-end,0.0,re1 ss 23,re1 ss 5
+re1-ss-023-reading list,re1 ss,23,5,reading list,1,16,True,catalogue,725,197,catalogue,1.0,re1 ss 23,re1 ss 5
+re1-ss-023-as many by deviation,re1 ss,23,5,as many by deviation,1,16,False,catalogue,700,172,user-db,0.0,re1 ss 23,re1 ss 5
+re1-ss-039-everything,re1 ss,39,9,everything,9,9,True,orders,1078,550,orders,1.0,re1 ss 39,re1 ss 9
+re1-ss-039-reading list,re1 ss,39,9,reading list,1,9,True,orders,724,196,orders,1.0,re1 ss 39,re1 ss 9
+re1-ss-039-as many by deviation,re1 ss,39,9,as many by deviation,1,9,True,orders,724,196,orders,1.0,re1 ss 39,re1 ss 9
+re1-tt-016-everything,re1 tt,16,3,everything,50,50,True,ts-auth-service,4908,3247,ts-ui-dashboard,0.0,re1 tt 16,re1 tt 3
+re1-tt-016-reading list,re1 tt,16,3,reading list,1,50,True,ts-auth-service,1808,147,ts-ui-dashboard,0.0,re1 tt 16,re1 tt 3
+re1-tt-016-as many by deviation,re1 tt,16,3,as many by deviation,1,50,False,ts-auth-service,1840,179,ts-assurance-service,0.0,re1 tt 16,re1 tt 3
+re1-tt-058-everything,re1 tt,58,13,everything,45,45,True,ts-train-service,4601,2940,ts-ui-dashboard,0.0,re1 tt 58,re1 tt 13
+re1-tt-058-reading list,re1 tt,58,13,reading list,2,45,True,ts-train-service,1931,270,ts-train-service,1.0,re1 tt 58,re1 tt 13
+re1-tt-058-as many by deviation,re1 tt,58,13,as many by deviation,2,45,False,ts-train-service,1940,279,ts-consign-service,0.0,re1 tt 58,re1 tt 13
+re1-tt-024-everything,re1 tt,24,5,everything,56,56,True,ts-order-service,5191,3530,ts-ui-dashboard,0.0,re1 tt 24,re1 tt 5
+re1-tt-024-reading list,re1 tt,24,5,reading list,2,56,True,ts-order-service,1941,280,ts-order-service,1.0,re1 tt 24,re1 tt 5
+re1-tt-024-as many by deviation,re1 tt,24,5,as many by deviation,2,56,True,ts-order-service,1941,280,ts-order-service,1.0,re1 tt 24,re1 tt 5
+re1-tt-023-everything,re1 tt,23,4,everything,48,48,True,ts-auth-service,4715,3054,ts-ui-dashboard,0.0,re1 tt 23,re1 tt 4
+re1-tt-023-reading list,re1 tt,23,4,reading list,1,48,True,ts-auth-service,1824,163,ts-auth-service,1.0,re1 tt 23,re1 tt 4
+re1-tt-023-as many by deviation,re1 tt,23,4,as many by deviation,1,48,False,ts-auth-service,1823,162,ts-assurance-service,0.0,re1 tt 23,re1 tt 4
+re1-tt-059-everything,re1 tt,59,14,everything,59,59,True,ts-train-service,5523,3862,ts-ui-dashboard,0.0,re1 tt 59,re1 tt 14
+re1-tt-059-reading list,re1 tt,59,14,reading list,3,59,True,ts-train-service,1965,304,ts-train-service,1.0,re1 tt 59,re1 tt 14
+re1-tt-059-as many by deviation,re1 tt,59,14,as many by deviation,3,59,False,ts-train-service,2027,366,ts-inside-payment-service,0.0,re1 tt 59,re1 tt 14
+re2-ob-048-everything,re2 ob,48,21,everything,11,11,True,recommendationservice,1320,785,frontend,0.0,re2 ob 48,re2 ob 21
+re2-ob-048-reading list,re2 ob,48,21,reading list,1,11,True,recommendationservice,747,212,recommendationservice,1.0,re2 ob 48,re2 ob 21
+re2-ob-048-as many by deviation,re2 ob,48,21,as many by deviation,1,11,True,recommendationservice,747,212,recommendationservice,1.0,re2 ob 48,re2 ob 21
+re2-ob-002-everything,re2 ob,2,1,everything,11,11,True,checkoutservice,1245,710,frontend,0.0,re2 ob 2,re2 ob 1
+re2-ob-002-reading list,re2 ob,2,1,reading list,1,11,False,checkoutservice,687,152,emailservice,0.0,re2 ob 2,re2 ob 1
+re2-ob-002-as many by deviation,re2 ob,2,1,as many by deviation,1,11,False,checkoutservice,679,144,redis,0.0,re2 ob 2,re2 ob 1
+re2-ob-004-everything,re2 ob,4,3,everything,9,9,True,checkoutservice,1164,629,frontend,0.0,re2 ob 4,re2 ob 3
+re2-ob-004-reading list,re2 ob,4,3,reading list,1,9,True,checkoutservice,716,181,checkoutservice,1.0,re2 ob 4,re2 ob 3
+re2-ob-004-as many by deviation,re2 ob,4,3,as many by deviation,1,9,False,checkoutservice,678,143,redis,0.0,re2 ob 4,re2 ob 3
+re2-ob-009-everything,re2 ob,9,5,everything,11,11,True,currencyservice,1266,731,frontend-external,0.0,re2 ob 9,re2 ob 5
+re2-ob-009-reading list,re2 ob,9,5,reading list,2,11,True,currencyservice,746,211,frontend,0.0,re2 ob 9,re2 ob 5
+re2-ob-009-as many by deviation,re2 ob,9,5,as many by deviation,2,11,False,currencyservice,736,201,frontend-external,0.0,re2 ob 9,re2 ob 5
+re2-ob-027-everything,re2 ob,27,13,everything,9,9,True,productcatalogservice,1188,653,frontend,0.0,re2 ob 27,re2 ob 13
+re2-ob-027-reading list,re2 ob,27,13,reading list,1,9,True,productcatalogservice,721,186,productcatalogservice,1.0,re2 ob 27,re2 ob 13
+re2-ob-027-as many by deviation,re2 ob,27,13,as many by deviation,1,9,False,productcatalogservice,678,143,redis,0.0,re2 ob 27,re2 ob 13
+re2-ss-029-everything,re2 ss,29,13,everything,14,14,True,orders,1492,976,orders,1.0,re2 ss 29,re2 ss 13
+re2-ss-029-reading list,re2 ss,29,13,reading list,1,14,True,orders,710,194,orders,1.0,re2 ss 29,re2 ss 13
+re2-ss-029-as many by deviation,re2 ss,29,13,as many by deviation,1,14,False,orders,678,162,front-end,0.0,re2 ss 29,re2 ss 13
+re2-ss-013-everything,re2 ss,13,5,everything,13,13,True,carts,1387,871,front-end,0.0,re2 ss 13,re2 ss 5
+re2-ss-013-reading list,re2 ss,13,5,reading list,1,13,True,carts,672,156,carts,1.0,re2 ss 13,re2 ss 5
+re2-ss-013-as many by deviation,re2 ss,13,5,as many by deviation,1,13,False,carts,695,179,session-db,0.0,re2 ss 13,re2 ss 5
+re2-ss-010-everything,re2 ss,10,4,everything,13,13,True,carts,1297,781,,0.0,re2 ss 10,re2 ss 4
+re2-ss-010-reading list,re2 ss,10,4,reading list,1,13,True,carts,687,171,,0.0,re2 ss 10,re2 ss 4
+re2-ss-010-as many by deviation,re2 ss,10,4,as many by deviation,1,13,False,carts,664,148,session-db,0.0,re2 ss 10,re2 ss 4
+re2-ss-030-everything,re2 ss,30,14,everything,14,14,True,payment,1312,796,front-end,0.0,re2 ss 30,re2 ss 14
+re2-ss-030-reading list,re2 ss,30,14,reading list,2,14,True,payment,716,200,payment,1.0,re2 ss 30,re2 ss 14
+re2-ss-030-as many by deviation,re2 ss,30,14,as many by deviation,2,14,True,payment,726,210,session-db,0.0,re2 ss 30,re2 ss 14
+re2-tt-060-everything,re2 tt,60,26,everything,66,66,True,ts-travel-service,6212,4469,ts-travel-service,1.0,re2 tt 60,re2 tt 26
+re2-tt-060-reading list,re2 tt,60,26,reading list,1,66,True,ts-travel-service,1929,186,ts-travel-service,1.0,re2 tt 60,re2 tt 26
+re2-tt-060-as many by deviation,re2 tt,60,26,as many by deviation,1,66,True,ts-travel-service,1929,186,ts-travel-service,1.0,re2 tt 60,re2 tt 26
+re2-tt-005-everything,re2 tt,5,1,everything,62,62,True,ts-auth-service,5761,4018,ts-travel2-service,0.0,re2 tt 5,re2 tt 1
+re2-tt-005-reading list,re2 tt,5,1,reading list,18,62,True,ts-auth-service,3087,1344,ts-ui-dashboard,0.0,re2 tt 5,re2 tt 1
+re2-tt-005-as many by deviation,re2 tt,5,1,as many by deviation,18,62,True,ts-auth-service,3000,1257,ts-ui-dashboard,0.0,re2 tt 5,re2 tt 1
+re2-tt-009-everything,re2 tt,9,3,everything,62,62,True,ts-auth-service,5880,4137,ts-security-mongo,0.0,re2 tt 9,re2 tt 3
+re2-tt-009-reading list,re2 tt,9,3,reading list,9,62,False,ts-auth-service,2546,803,ts-user-service,0.0,re2 tt 9,re2 tt 3
+re2-tt-009-as many by deviation,re2 tt,9,3,as many by deviation,9,62,False,ts-auth-service,2491,748,ts-ui-dashboard,0.0,re2 tt 9,re2 tt 3
+re2-tt-014-everything,re2 tt,14,5,everything,66,66,True,ts-auth-service,6160,4417,ts-ui-dashboard,0.0,re2 tt 14,re2 tt 5
+re2-tt-014-reading list,re2 tt,14,5,reading list,1,66,True,ts-auth-service,1926,183,ts-auth-service,1.0,re2 tt 14,re2 tt 5
+re2-tt-014-as many by deviation,re2 tt,14,5,as many by deviation,1,66,False,ts-auth-service,1875,132,ts-order-service,0.0,re2 tt 14,re2 tt 5
+re2-tt-030-everything,re2 tt,30,14,everything,64,64,True,ts-route-service,6615,4872,ts-seat-service,0.0,re2 tt 30,re2 tt 14
+re2-tt-030-reading list,re2 tt,30,14,reading list,2,64,True,ts-route-service,2087,344,ts-route-service,1.0,re2 tt 30,re2 tt 14
+re2-tt-030-as many by deviation,re2 tt,30,14,as many by deviation,2,64,False,ts-route-service,2051,308,ts-ui-dashboard,0.0,re2 tt 30,re2 tt 14
+re3-ob-002-everything,re3 ob,2,1,everything,12,12,True,adservice,1465,930,frontend-external,0.0,re3 ob 2,re3 ob 1
+re3-ob-002-reading list,re3 ob,2,1,reading list,1,12,True,adservice,753,218,adservice,1.0,re3 ob 2,re3 ob 1
+re3-ob-002-as many by deviation,re3 ob,2,1,as many by deviation,1,12,True,adservice,753,218,adservice,1.0,re3 ob 2,re3 ob 1
+re3-ob-015-everything,re3 ob,15,5,everything,10,10,True,emailservice,1345,810,frontend,0.0,re3 ob 15,re3 ob 5
+re3-ob-015-reading list,re3 ob,15,5,reading list,1,10,True,emailservice,747,212,emailservice,1.0,re3 ob 15,re3 ob 5
+re3-ob-015-as many by deviation,re3 ob,15,5,as many by deviation,1,10,False,emailservice,700,165,frontend,0.0,re3 ob 15,re3 ob 5
+re3-ob-001-everything,re3 ob,1,0,everything,11,11,True,adservice,1380,845,frontend,0.0,re3 ob 1,re3 ob 0
+re3-ob-001-reading list,re3 ob,1,0,reading list,1,11,True,adservice,751,216,adservice,1.0,re3 ob 1,re3 ob 0
+re3-ob-001-as many by deviation,re3 ob,1,0,as many by deviation,1,11,False,adservice,697,162,frontend,0.0,re3 ob 1,re3 ob 0
+re3-ob-009-everything,re3 ob,9,3,everything,10,10,True,cartservice,1269,734,cartservice,1.0,re3 ob 9,re3 ob 3
+re3-ob-009-reading list,re3 ob,9,3,reading list,1,10,True,cartservice,712,177,cartservice,1.0,re3 ob 9,re3 ob 3
+re3-ob-009-as many by deviation,re3 ob,9,3,as many by deviation,1,10,False,cartservice,679,144,frontend,0.0,re3 ob 9,re3 ob 3
+inesc-ob-037-everything,inesc ob,37,13,everything,8,8,True,emailservice,1074,565,paymentservice,0.0,inesc ob 37,inesc ob 13
+inesc-ob-037-reading list,inesc ob,37,13,reading list,1,8,True,emailservice,643,134,emailservice,1.0,inesc ob 37,inesc ob 13
+inesc-ob-037-as many by deviation,inesc ob,37,13,as many by deviation,1,8,False,emailservice,671,162,frontend,0.0,inesc ob 37,inesc ob 13
+inesc-ob-145-everything,inesc ob,145,3,everything,8,8,True,checkoutservice,1060,551,frontend,0.0,inesc ob 145,inesc ob 3
+inesc-ob-145-reading list,inesc ob,145,3,reading list,5,8,True,checkoutservice,874,365,paymentservice,0.0,inesc ob 145,inesc ob 3
+inesc-ob-145-as many by deviation,inesc ob,145,3,as many by deviation,5,8,True,checkoutservice,905,396,frontend,0.0,inesc ob 145,inesc ob 3
+inesc-ob-093-everything,inesc ob,93,2,everything,10,10,True,checkoutservice,1359,850,,0.0,inesc ob 93,inesc ob 2
+inesc-ob-093-reading list,inesc ob,93,2,reading list,2,10,True,checkoutservice,780,271,checkoutservice,1.0,inesc ob 93,inesc ob 2
+inesc-ob-093-as many by deviation,inesc ob,93,2,as many by deviation,2,10,True,checkoutservice,747,238,frontend,0.0,inesc ob 93,inesc ob 2
+inesc-ob-032-everything,inesc ob,32,11,everything,10,10,True,currencyservice,1422,913,frontend,0.0,inesc ob 32,inesc ob 11
+inesc-ob-032-reading list,inesc ob,32,11,reading list,7,10,True,currencyservice,1199,690,frontend,0.0,inesc ob 32,inesc ob 11
+inesc-ob-032-as many by deviation,inesc ob,32,11,as many by deviation,7,10,True,currencyservice,1200,691,frontend,0.0,inesc ob 32,inesc ob 11
+inesc-ss-057-everything,inesc ss,57,3,everything,7,7,True,carts,1092,661,front-end,0.0,inesc ss 57,inesc ss 3
+inesc-ss-057-reading list,inesc ss,57,3,reading list,1,7,True,carts,637,206,carts,1.0,inesc ss 57,inesc ss 3
+inesc-ss-057-as many by deviation,inesc ss,57,3,as many by deviation,1,7,True,carts,637,206,carts,1.0,inesc ss 57,inesc ss 3
+inesc-ss-021-everything,inesc ss,21,5,everything,5,5,True,catalogue,779,348,payment,0.0,inesc ss 21,inesc ss 5
+inesc-ss-021-reading list,inesc ss,21,5,reading list,1,5,True,catalogue,575,144,catalogue,1.0,inesc ss 21,inesc ss 5
+inesc-ss-021-as many by deviation,inesc ss,21,5,as many by deviation,1,5,True,catalogue,575,144,catalogue,1.0,inesc ss 21,inesc ss 5
+inesc-ss-068-everything,inesc ss,68,13,everything,5,5,True,orders,735,304,front-end,0.0,inesc ss 68,inesc ss 13
+inesc-ss-068-reading list,inesc ss,68,13,reading list,2,5,True,orders,609,178,shipping,0.0,inesc ss 68,inesc ss 13
+inesc-ss-068-as many by deviation,inesc ss,68,13,as many by deviation,2,5,False,orders,613,182,front-end,0.0,inesc ss 68,inesc ss 13
+ops-hs-056-everything,ops hs,56,6,everything,16,16,True,recommendation,1681,1030,frontend,0.0,ops hs 56,ops hs 6
+ops-hs-056-reading list,ops hs,56,6,reading list,4,16,True,recommendation,1060,409,rate,0.0,ops hs 56,ops hs 6
+ops-hs-056-as many by deviation,ops hs,56,6,as many by deviation,4,16,True,recommendation,1060,409,rate,0.0,ops hs 56,ops hs 6
+ops-hs-058-everything,ops hs,58,1,everything,19,19,True,frontend,1835,1184,mongodb-user,0.0,ops hs 58,ops hs 1
+ops-hs-058-reading list,ops hs,58,1,reading list,9,19,True,frontend,1250,599,memcached-rate-1,0.0,ops hs 58,ops hs 1
+ops-hs-058-as many by deviation,ops hs,58,1,as many by deviation,9,19,True,frontend,1269,618,rate,0.0,ops hs 58,ops hs 1
+ops-hs-108-everything,ops hs,108,10,everything,18,18,True,search,1803,1152,mongodb-attractions,0.0,ops hs 108,ops hs 10
+ops-hs-108-reading list,ops hs,108,10,reading list,2,18,True,search,879,228,rate,0.0,ops hs 108,ops hs 10
+ops-hs-108-as many by deviation,ops hs,108,10,as many by deviation,2,18,False,search,862,211,mongodb-attractions,0.0,ops hs 108,ops hs 10
+ops-otel-demo-014-everything,ops otel-demo,14,6,everything,20,20,True,payment,2654,2045,frontend-proxy,0.0,ops otel-demo 14,ops otel-demo 6
+ops-otel-demo-014-reading list,ops otel-demo,14,6,reading list,14,20,True,payment,2142,1533,frontend,0.0,ops otel-demo 14,ops otel-demo 6
+ops-otel-demo-014-as many by deviation,ops otel-demo,14,6,as many by deviation,14,20,True,payment,2156,1547,frontend-proxy,0.0,ops otel-demo 14,ops otel-demo 6
+ops-otel-demo-005-everything,ops otel-demo,5,1,everything,18,18,True,checkout,2336,1727,frontend-proxy,0.0,ops otel-demo 5,ops otel-demo 1
+ops-otel-demo-005-reading list,ops otel-demo,5,1,reading list,6,18,False,checkout,1367,758,frontend-proxy,0.0,ops otel-demo 5,ops otel-demo 1
+ops-otel-demo-005-as many by deviation,ops otel-demo,5,1,as many by deviation,6,18,False,checkout,1214,605,cart,0.0,ops otel-demo 5,ops otel-demo 1
+ops-otel-demo-009-everything,ops otel-demo,9,4,everything,21,21,True,checkout,2441,1832,frontend-proxy,0.0,ops otel-demo 9,ops otel-demo 4
+ops-otel-demo-009-reading list,ops otel-demo,9,4,reading list,2,21,False,checkout,948,339,accounting,0.0,ops otel-demo 9,ops otel-demo 4
+ops-otel-demo-009-as many by deviation,ops otel-demo,9,4,as many by deviation,2,21,False,checkout,943,334,frontend-proxy,0.0,ops otel-demo 9,ops otel-demo 4
+ops-otel-demo-006-everything,ops otel-demo,6,9,everything,21,21,True,product-catalog,2163,1554,cart,0.0,ops otel-demo 6,ops otel-demo 9
+ops-otel-demo-006-reading list,ops otel-demo,6,9,reading list,11,21,True,product-catalog,1594,985,frontend-proxy,0.0,ops otel-demo 6,ops otel-demo 9
+ops-otel-demo-006-as many by deviation,ops otel-demo,6,9,as many by deviation,11,21,True,product-catalog,1559,950,frontend-proxy,0.0,ops otel-demo 6,ops otel-demo 9
+ops-otel-demo-000-everything,ops otel-demo,0,10,everything,18,18,True,quote,1967,1358,frontend-proxy,0.0,ops otel-demo 0,ops otel-demo 10
+ops-otel-demo-000-reading list,ops otel-demo,0,10,reading list,12,18,True,quote,1662,1053,frontend-proxy,0.0,ops otel-demo 0,ops otel-demo 10
+ops-otel-demo-000-as many by deviation,ops otel-demo,0,10,as many by deviation,12,18,True,quote,1663,1054,frontend-proxy,0.0,ops otel-demo 0,ops otel-demo 10
+ops-ts-144-everything,ops ts,144,92,everything,47,47,True,ts-travel-plan-service,5071,3619,ts-ui-dashboard,0.0,ops ts 144,ops ts 92
+ops-ts-144-reading list,ops ts,144,92,reading list,2,47,True,ts-travel-plan-service,1734,282,ts-price-service,0.0,ops ts 144,ops ts 92
+ops-ts-144-as many by deviation,ops ts,144,92,as many by deviation,2,47,True,ts-travel-plan-service,1721,269,ts-travel-plan-service,1.0,ops ts 144,ops ts 92
+ops-ts-030-everything,ops ts,30,36,everything,48,48,True,ts-order-service,5032,3580,ts-payment-service,0.0,ops ts 30,ops ts 36
+ops-ts-030-reading list,ops ts,30,36,reading list,4,48,True,ts-order-service,1869,417,ts-travel-service,0.0,ops ts 30,ops ts 36
+ops-ts-030-as many by deviation,ops ts,30,36,as many by deviation,4,48,False,ts-order-service,1853,401,ts-payment-service,0.0,ops ts 30,ops ts 36
+ops-ts-024-everything,ops ts,24,111,everything,46,46,True,ts-travel-service,5006,3554,ts-ui-dashboard,0.0,ops ts 24,ops ts 111
+ops-ts-024-reading list,ops ts,24,111,reading list,3,46,True,ts-travel-service,1837,385,ts-food-service,0.0,ops ts 24,ops ts 111
+ops-ts-024-as many by deviation,ops ts,24,111,as many by deviation,3,46,False,ts-travel-service,1836,384,ts-ui-dashboard,0.0,ops ts 24,ops ts 111
+ops-ts-163-everything,ops ts,163,20,everything,43,43,True,ts-consign-service,4558,3106,ts-ui-dashboard,0.0,ops ts 163,ops ts 20
+ops-ts-163-reading list,ops ts,163,20,reading list,1,43,True,ts-consign-service,1679,227,ts-consign-service,1.0,ops ts 163,ops ts 20
+ops-ts-163-as many by deviation,ops ts,163,20,as many by deviation,1,43,True,ts-consign-service,1679,227,ts-consign-service,1.0,ops ts 163,ops ts 20
+a25-052-everything,a25,52,4,everything,21,21,True,adservice,2443,1740,frontend,0.0,a25 52,a25 4
+a25-052-reading list,a25,52,4,reading list,6,21,True,adservice,1346,643,frontend,0.0,a25 52,a25 4
+a25-052-as many by deviation,a25,52,4,as many by deviation,6,21,True,adservice,1433,730,frontend,0.0,a25 52,a25 4
+a25-010-everything,a25,10,21,everything,22,22,True,cartservice,2785,2082,frontend,0.0,a25 10,a25 21
+a25-010-reading list,a25,10,21,reading list,6,22,True,cartservice,1433,730,frontend,0.0,a25 10,a25 21
+a25-010-as many by deviation,a25,10,21,as many by deviation,6,22,True,cartservice,1576,873,frontend,0.0,a25 10,a25 21
+a25-134-everything,a25,134,42,everything,23,23,True,currencyservice,2520,1817,frontend,0.0,a25 134,a25 42
+a25-134-reading list,a25,134,42,reading list,10,23,True,currencyservice,1777,1074,frontend,0.0,a25 134,a25 42
+a25-134-as many by deviation,a25,134,42,as many by deviation,10,23,True,currencyservice,1799,1096,frontend,0.0,a25 134,a25 42
+a25-094-everything,a25,94,6,everything,21,21,True,adservice,2401,1698,frontend,0.0,a25 94,a25 6
+a25-094-reading list,a25,94,6,reading list,13,21,False,adservice,1896,1193,aiops-k8s-05,0.0,a25 94,a25 6
+a25-094-as many by deviation,a25,94,6,as many by deviation,13,21,True,adservice,1972,1269,redis-cart,0.0,a25 94,a25 6
+bank-055-everything,bank,55,26,everything,18,18,True,Tomcat03,1795,1280,,0.0,bank 55,bank 26
+bank-055-reading list,bank,55,26,reading list,3,18,False,Tomcat03,790,275,,0.0,bank 55,bank 26
+bank-055-as many by deviation,bank,55,26,as many by deviation,3,18,False,Tomcat03,858,343,,0.0,bank 55,bank 26
+bank-022-everything,bank,22,3,everything,18,18,True,IG02,1929,1414,,0.0,bank 22,bank 3
+bank-022-reading list,bank,22,3,reading list,2,18,True,IG02,773,258,,0.0,bank 22,bank 3
+bank-022-as many by deviation,bank,22,3,as many by deviation,2,18,False,IG02,814,299,,0.0,bank 22,bank 3
+bank-006-everything,bank,6,2,everything,18,18,True,IG01,1939,1424,IG01,1.0,bank 6,bank 2
+bank-006-reading list,bank,6,2,reading list,1,18,True,IG01,717,202,IG01,1.0,bank 6,bank 2
+bank-006-as many by deviation,bank,6,2,as many by deviation,1,18,False,IG01,661,146,,0.0,bank 6,bank 2
+bank-051-everything,bank,51,21,everything,17,17,True,Tomcat01,1756,1241,,0.0,bank 51,bank 21
+bank-051-reading list,bank,51,21,reading list,13,17,True,Tomcat01,1541,1026,,0.0,bank 51,bank 21
+bank-051-as many by deviation,bank,51,21,as many by deviation,13,17,True,Tomcat01,1564,1049,,0.0,bank 51,bank 21
+isp-060-everything,isp,60,26,everything,17,17,True,docker_008,1994,1458,,0.0,isp 60,isp 26
+isp-060-reading list,isp,60,26,reading list,16,17,True,docker_008,1906,1370,,0.0,isp 60,isp 26
+isp-060-as many by deviation,isp,60,26,as many by deviation,16,17,False,docker_008,1943,1407,,0.0,isp 60,isp 26
+isp-028-everything,isp,28,14,everything,15,15,True,docker_003,1441,905,,0.0,isp 28,isp 14
+isp-028-reading list,isp,28,14,reading list,15,15,True,docker_003,1441,905,,0.0,isp 28,isp 14
+isp-028-as many by deviation,isp,28,14,as many by deviation,15,15,True,docker_003,1441,905,,0.0,isp 28,isp 14
+isp-057-everything,isp,57,5,everything,16,16,True,db_007,1857,1321,,0.0,isp 57,isp 5
+isp-057-reading list,isp,57,5,reading list,7,16,True,db_007,1234,698,,0.0,isp 57,isp 5
+isp-057-as many by deviation,isp,57,5,as many by deviation,7,16,True,db_007,1247,711,,0.0,isp 57,isp 5
+isp-058-everything,isp,58,35,everything,17,17,True,os_021,2094,1558,os_021,1.0,isp 58,isp 35
+isp-058-reading list,isp,58,35,reading list,16,17,True,os_021,1985,1449,,0.0,isp 58,isp 35
+isp-058-as many by deviation,isp,58,35,as many by deviation,16,17,True,os_021,2027,1491,os_021,1.0,isp 58,isp 35
+market1-014-everything,market1,14,6,everything,17,17,True,node-2,1924,1355,frontend,0.0,market1 14,market1 6
+market1-014-reading list,market1,14,6,reading list,11,17,True,node-2,1524,955,frontend,0.0,market1 14,market1 6
+market1-014-as many by deviation,market1,14,6,as many by deviation,11,17,True,node-2,1505,936,frontend,0.0,market1 14,market1 6
+market1-013-everything,market1,13,1,everything,17,17,True,cartservice,2087,1518,frontend,0.0,market1 13,market1 1
+market1-013-reading list,market1,13,1,reading list,2,17,True,cartservice,918,349,frontend,0.0,market1 13,market1 1
+market1-013-as many by deviation,market1,13,1,as many by deviation,2,17,False,cartservice,892,323,frontend,0.0,market1 13,market1 1
+market1-001-everything,market1,1,4,everything,16,16,True,emailservice,1971,1402,frontend,0.0,market1 1,market1 4
+market1-001-reading list,market1,1,4,reading list,8,16,True,emailservice,1270,701,checkoutservice,0.0,market1 1,market1 4
+market1-001-as many by deviation,market1,1,4,as many by deviation,8,16,True,emailservice,1367,798,frontend,0.0,market1 1,market1 4
+market1-006-everything,market1,6,9,everything,17,17,True,node-6,1862,1293,frontend,0.0,market1 6,market1 9
+market1-006-reading list,market1,6,9,reading list,15,17,True,node-6,1755,1186,frontend,0.0,market1 6,market1 9
+market1-006-as many by deviation,market1,6,9,as many by deviation,15,17,False,node-6,1747,1178,frontend,0.0,market1 6,market1 9
+market1-011-everything,market1,11,10,everything,17,17,True,productcatalogservice,2105,1536,redis-cart,0.0,market1 11,market1 10
+market1-011-reading list,market1,11,10,reading list,8,17,True,productcatalogservice,1497,928,node-1,0.0,market1 11,market1 10
+market1-011-as many by deviation,market1,11,10,as many by deviation,8,17,True,productcatalogservice,1389,820,node-1,0.0,market1 11,market1 10
+market2-017-everything,market2,17,11,everything,17,17,True,productcatalogservice,1957,1388,frontend,0.0,market2 17,market2 11
+market2-017-reading list,market2,17,11,reading list,6,17,True,productcatalogservice,1284,715,frontend,0.0,market2 17,market2 11
+market2-017-as many by deviation,market2,17,11,as many by deviation,6,17,True,productcatalogservice,1116,547,node-3,0.0,market2 17,market2 11
+market2-000-everything,market2,0,13,everything,17,17,True,recommendationservice,1953,1384,node-4,0.0,market2 0,market2 13
+market2-000-reading list,market2,0,13,reading list,1,17,True,recommendationservice,786,217,frontend,0.0,market2 0,market2 13
+market2-000-as many by deviation,market2,0,13,as many by deviation,1,17,False,recommendationservice,730,161,node-6,0.0,market2 0,market2 13
+market2-008-everything,market2,8,4,everything,16,16,True,cartservice,1835,1266,frontend,0.0,market2 8,market2 4
+market2-008-reading list,market2,8,4,reading list,6,16,True,cartservice,1166,597,currencyservice,0.0,market2 8,market2 4
+market2-008-as many by deviation,market2,8,4,as many by deviation,6,16,True,cartservice,1102,533,frontend,0.0,market2 8,market2 4
+market2-018-everything,market2,18,5,everything,16,16,True,checkoutservice,1962,1393,frontend,0.0,market2 18,market2 5
+market2-018-reading list,market2,18,5,reading list,5,16,True,checkoutservice,1152,583,node-4,0.0,market2 18,market2 5
+market2-018-as many by deviation,market2,18,5,as many by deviation,5,16,True,checkoutservice,1087,518,,0.0,market2 18,market2 5

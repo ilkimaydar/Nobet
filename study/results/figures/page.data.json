@@ -1,6 +1,7 @@
 {
  "alarms": 369,
  "lines": 4,
+ "services": 65,
  "written_as_larger_than": 1000,
  "points": [
   {

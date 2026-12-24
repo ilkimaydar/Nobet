@@ -1,9 +1,10 @@
 file	sha256 of the file as it was used	difference
 DATA_SOURCES.md	ebad281da7809347d85d51836f964d5bc36d634064fbf2f551b85dd2c4d49395	words replaced in comments and texts, the program is the same
-README.md	85ed3d6577f21d72a7455af94adac184d5898c913cf8a8d567eed61670ac690f	front page of the experiments, written for the public repository
+README.md	92ec8c036b1452513e62ddca78fdcabb94e4a8a13ccfddfd5daa0dca828fe35f	front page of the experiments, written for the public repository
 plans/PLAN_D1_addendum.md	b3a135db39ed21ae5d2d8eb942fe82085efd9f84b7bd6200b7385f93e18ebfa6	words replaced in comments and texts, the program is the same
 plans/PLAN_D_sealed_systems.md	2643342678e42b0c884a6df53afc88b92891eca9cd3e94fd81a3bcc422087c71	words replaced in comments and texts, the program is the same
 plans/PLAN_E.md	5c2224285ba39aa597cd3eceaf70bd57d53db3a8810db4fa5e075cadcfac3045	words replaced in comments and texts, the program is the same
+plans/PLAN_F3_agent.md	bf3af015bcd96a4cb7d88aba93d453fc046de8094fcace3f8f6f752ab2d589b5	words replaced in comments and texts, the program is the same
 plans/PLAN_G.md	8dbb3b2b0f39e764557f6adb3977eefbb3a7146bd35716e981869430d111df9d	words replaced in comments and texts, the program is the same
 plans/RULE_learner.md	bb319e10e5177f04ec27f4c937306527461b8ef57be74625f6f9371cfd140660	words replaced in comments and texts, the program is the same
 src/extraction/rcaeval.py	31573ee9187602a1faf5c904452693ddde10059e9f3936bef4a23bfb4d60fff2	words replaced in comments and texts, the program is the same

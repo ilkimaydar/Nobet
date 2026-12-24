@@ -135,10 +135,34 @@
    "minutes": 24.6
   },
   {
+   "name": "DC-S4",
+   "what": "learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md)",
+   "command": "cd src/rivals; python3 rivals_g.py ...",
+   "minutes": 10.8
+  },
+  {
    "name": "DC-S5",
    "what": "learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md)",
    "command": "cd src/rivals; python3 rivals_g.py ...",
    "minutes": 31.4
+  },
+  {
+   "name": "DC-S6",
+   "what": "learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md)",
+   "command": "cd src/rivals; python3 rivals_g.py ...",
+   "minutes": 23.1
+  },
+  {
+   "name": "DC-S7",
+   "what": "learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md)",
+   "command": "cd src/rivals; python3 rivals_g.py ...",
+   "minutes": 3.2
+  },
+  {
+   "name": "DC-S3",
+   "what": "a small language model reads three extracts of 85 pages",
+   "command": "src/agent",
+   "minutes": 26.1
   },
   {
    "name": "last-kind-time",

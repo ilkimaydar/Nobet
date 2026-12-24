@@ -39,9 +39,16 @@ last.nine_sock23,0.6257959626066929,pct0,fraction,results/opened_curve.csv
 last.lines_9,39.085,.0f,lines,results/opened_curve.csv
 last.lines_100,24.52,.0f,lines,results/opened_curve.csv
 last.rule_floor,40,int,lines,results/opened_curve.csv
+last.lines_14,51.935,.0f,lines,results/opened_curve.csv
+last.rule_14,51.835,.0f,lines,results/opened_curve.csv
 last.hidden_ours,0.0722,pct0,fraction,results/opened_hidden.csv
 last.hidden_rule,0.13005,pct0,fraction,results/opened_hidden.csv
 last.ahead_rule,0.9558107750909753,pct0,fraction,results/opened_ahead.csv
+last.rule_places,0.6156877231867997,pct0,fraction,results/table_all_fixed.csv
+last.rate_05,0.9246,pct0,fraction,results/opened_rates.csv
+last.type_ratio,0.08135686707115264,pct0,fraction,results/last_verdicts.json
+last.type_caught,0.9181818181818182,pct0,fraction,results/last_verdicts.json
+last.type_control,0.9030303030303031,pct0,fraction,results/last_verdicts.json
 last.rca_ours_15,8.28,.1f,lines,results/last_rates.csv
 last.rca_start_15,9.84,.1f,lines,results/last_rates.csv
 last.second,0.04520831694522309,pct0,fraction,results/opened_time.csv

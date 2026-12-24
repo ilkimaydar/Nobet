@@ -106,7 +106,7 @@ def page():
     bx.set_ylim(0, box)
     bx.axis("off")
     bx.add_patch(FancyBboxPatch((0.04, 0.03), 3.42, box - 0.08, boxstyle="round,pad=0,rounding_size=0.04", facecolor="#f7f8fe", edgecolor=OURS, linewidth=0.9))
-    bx.text(0.12, box - 0.18, f"The reading list: {len(L)} lines for {len(al)} alarms", fontsize=8.5, fontweight="bold", va="center")
+    bx.text(0.12, box - 0.18, f"The reading list: {len(L)} of {c['services']} lines", fontsize=8.5, fontweight="bold", va="center")
     for i, r in enumerate(L):
         yy, f = box - 0.385 - 0.18 * i, r["faulty"] == "True"
         bx.plot([0.15], [yy], marker="D" if f else "o", ms=4.6 if f else 4.4, color=FAULT if f else OURS, mec="white", mew=0.5)
@@ -117,7 +117,7 @@ def page():
         bx.text(2.52, yy, f"{'>1000' if d > 1000 else format(d, '.0f')} s.d.", ha="right", **kw)
         bx.text(3.38, yy, when(r["seconds_from_page"]), ha="right", **kw)
     fs.save(fig, os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "page"), status="final", label="fig:page",
-            data=dict(alarms=len(al), lines=len(L), written_as_larger_than=1000, points=[dict(seconds_from_page=float(r["seconds_from_page"]), deviations=float(r["deviations"]), on_list=bool(l), faulty=bool(b), service=r["service"], signal=r["signal"]) for r, l, b in zip(al, listed, bad)]),
+            data=dict(alarms=len(al), lines=len(L), services=c["services"], written_as_larger_than=1000, points=[dict(seconds_from_page=float(r["seconds_from_page"]), deviations=float(r["deviations"]), on_list=bool(l), faulty=bool(b), service=r["service"], signal=r["signal"]) for r, l, b in zip(al, listed, bad)]),
             alt="Scatter plot of all alarms from ten minutes before the page to one minute after it, by time and by size of the deviation. Nearly all are grey, and most are older than the beginning of the fault. Four are marked as lines on the list, among them the response time of the route service, which is the faulty one. The two largest are errors of the dashboard and of the travel service, far beyond the axis. Below, the four lines of the list as text.")
 
 

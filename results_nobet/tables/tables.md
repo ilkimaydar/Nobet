@@ -13,7 +13,7 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 
 | Method | Last test: AIOps 2026 | Last test: RCA100 | Last test: Sock Shop | Last test: Ratio | Last test: Of 3 | Second test, now open: Ratio | Second test, now open: Of 5 | Development: Ratio | Development: Of 12 |
 |---|---|---|---|---|---|---|---|---|---|
-| **Our list** | **20.8** | 13.2 | 1.8 | 1.00 [–, –] | – | 1.00 [–, –] | – | 1.00 [–, –] | – |
+| **Our list** | **20.8** | 13.2 | 1.8 | 1.00 | – | 1.00 | – | 1.00 | – |
 | Without the scores of the rankers | 26.1 | 13.6 | 1.8 | 1.09 [1.04, 1.15] | 2 | 1.21 [1.14, 1.31] | 4 | 1.10 [1.04, 1.16] | 6 |
 | Nothing learned | 37.2 | 10.6 | 7.3 | 1.80 [1.57, 2.04] | 2 | 1.44 [1.31, 1.61] | 5 | 1.55 [1.45, 1.66] | 11 |
 | Learned elsewhere | 52.5 | **10.2** | 3.7 | 1.60 [1.42, 1.80] | 2 | 1.16 [1.06, 1.28] | 4 | 1.55 [1.44, 1.67] | 9 |
@@ -170,6 +170,28 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | 12 | Lines of a rival that learns from the same incidents, divided by ours | at least 0.95 | 0.98 [0.90, 1.07] | yes |
 | 13 | Lines divided by those of the best rule in hindsight | below 1 | 0.64 | yes |
 
+**case prompt** (`case_prompt.csv`)
+
+| Part | Words |
+|---|---|
+| Task | You are the on-call engineer of a train ticket service. It is made of these parts: (all services, in a random order). |
+|  | At 12:00:00 you were paged, because users see slow or failing requests at ts-ui-dashboard. |
+|  | Exactly one part is broken and causes this. Parts that depend on it can raise alarms too. |
+| Alarms | Alarms (by how many standard deviations each signal is off its normal value): |
+|  | ts-route-service, since 11:50:19: request rate 5 up, processor use 57, response time 192, open sockets 4 |
+|  | ts-travel-service, since 11:50:28: response time 36, processor use 5, request rate 4 up, open sockets 5, error rate over 1000 |
+|  | ts-order-service, since 11:53:14: response time 136, processor use 18 |
+|  | ts-security-service, since 11:54:05: response time 48, open sockets 4, processor use 16 |
+| Question | Which part is broken? Answer with the exact name of one part from the list above and nothing else. |
+
+**table agent** (`table_agent.csv`)
+
+| Extract | Services | Hold the cause | Right |
+|---|---|---|---|
+| Everything near the page | 22.5 | 100% | 9% |
+| Our list | 4.7 | 90% | 41% |
+| As many services, largest deviation first | 4.7 | 52% | 17% |
+
 **table all systems** (`table_all_systems.csv`)
 
 | System | Page | Our list | No rankers | Elsewhere | Nothing learned | Largest | Best rule | Alerting | BARO | N-Sigma | CIE | Fusion | Best ranker |
@@ -194,6 +216,26 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | Hotel Reservation | 16.1 | 6.3 | 10.9 | 7.2 | 7.3 | 7.3 | 7.2 | 7.4 | – | – | – | – | 9.7 |
 | OpenTelemetry shop | 18.6 | 11.2 | 9.5 | 10.2 | 12.4 | 13.0 | 10.9 | 13.0 | – | – | – | – | 14.5 |
 | Train Ticket, OpenRCA 2.0 | 45.6 | 3.9 | 4.4 | 19.7 | 22.2 | 31.9 | 26.1 | 31.9 | – | – | – | – | 20.8 |
+
+**table read** (`table_read.csv`)
+
+| System | Pages | Lines per page: Page | Lines per page: First list | Lines per page: Both lists | Lines per page: Rule, both | Ratio | Causes missed: Ours | Causes missed: Rule |
+|---|---|---|---|---|---|---|---|---|
+| AIOps 2026 | 222 | 71.7 | 32.4 | 34.0 | 48.1 | 0.71 [0.66, 0.76] | 13 | 8 |
+| RCA100 | 39 | 18.3 | 9.7 | 9.9 | 15.5 | 0.64 [0.50, 0.76] | 2 | 0 |
+| Sock Shop, 2023 | 40 | 14.2 | 1.9 | 1.9 | 7.2 | 0.26 [0.18, 0.37] | 1 | 0 |
+| The three together | 301 | – | – | – | – | 0.49 [0.42, 0.56] | 16 | 8 |
+| Online Boutique, INESC | 246 | 9.6 | 2.4 | 2.5 | 8.4 | 0.29 [0.25, 0.35] | 13 | 2 |
+| Sock Shop, INESC | 76 | 6.5 | 1.2 | 1.2 | 4.9 | 0.25 [0.21, 0.31] | 0 | 1 |
+| Hotel Reservation | 107 | 16.2 | 3.9 | 4.6 | 7.0 | 0.66 [0.57, 0.84] | 11 | 5 |
+| OpenTelemetry shop | 13 | 19.0 | 8.2 | 9.7 | 12.0 | 0.81 [0.57, 1.10] | 2 | 0 |
+| Train Ticket, OpenRCA 2.0 | 195 | 45.3 | 5.1 | 5.2 | 31.8 | 0.16 [0.14, 0.19] | 13 | 12 |
+| AIOps 2025 | 190 | 21.9 | 9.4 | 10.0 | 11.6 | 0.86 [0.80, 0.91] | 18 | 19 |
+| Bank | 54 | 17.7 | 6.6 | 6.9 | 11.4 | 0.61 [0.50, 0.71] | 2 | 7 |
+| Telecom | 95 | 16.2 | 13.5 | 14.4 | 14.5 | 0.99 [0.95, 1.04] | 5 | 12 |
+| Market 1 | 4 | 17.0 | 5.2 | 5.2 | 16.2 | 0.32 [0.16, 0.56] | 0 | 0 |
+| Market 2 | 10 | 16.4 | 6.0 | 7.3 | 12.4 | 0.59 [0.42, 0.82] | 0 | 0 |
+| The ten opened systems | 990 | – | – | – | – | 0.48 [0.43, 0.52] | 64 | 58 |
 
 **opened rates** (`opened_rates.csv`)
 
@@ -274,12 +316,26 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | Form | Second test | Development |
 |---|---|---|
 | List of the second test | 1.21 | 1.13 |
+| Nine, 19 or 29 kinds for the cut, the others to learn | 1.03 | 1.12 |
+| One half to learn, the other for the cut | 1.69 | 1.63 |
 | Without the facts on time | 1.02 | 1.03 |
 | Strengths alone | 1.06 | 1.19 |
 | Points in place of shares | 1.13 | 2.08 |
 | Pull ten times as strong | 1.00 | 1.13 |
 | Almost no pull | 0.98 | 1.21 |
 | Pull towards zero in place of the start | 0.95 | 1.10 |
+
+**table division** (`table_division.csv`)
+
+| Closed kinds | To learn | Systems | Lines | Longer |
+|---|---|---|---|---|
+| 9 | 0 | 16 | 1.23 | 12 |
+| 12 | 3 | 14 | 1.01 | 7 |
+| 14 | 5 | 13 | 0.90 | 2 |
+| 18 | 9 | 11 | 0.81 | 0 |
+| 20 | 11 | 9 | 1.29 | 9 |
+| 25 | 16 | 5 | 1.08 | 3 |
+| 30 | 21 | 5 | 1.27 | 5 |
 
 **table learners** (`table_learners.csv`)
 

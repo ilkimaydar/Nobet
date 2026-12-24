@@ -1,0 +1,7 @@
+key,value,rounding,unit,source
+agent.first_ours,0.6086956521739131,pct0,fraction,results/agent_orders.csv
+agent.first_start,0.4251207729468599,pct0,fraction,results/agent_orders.csv
+agent.first_largest,0.1956521739130435,pct0,fraction,results/agent_orders.csv
+agent.first_baro,0.2463768115942029,pct0,fraction,results/agent_orders.csv
+agent.first_nsigma,0.43478260869565216,pct0,fraction,results/agent_orders.csv
+agent.first_cie,0.4057971014492754,pct0,fraction,results/agent_orders.csv

@@ -1,0 +1,2396 @@
+key,group,form,for_the_cut,kind,lines,caught,ours,ours_caught
+a25,five,two halves,41,adservice|cpu-stress,10.016666666666667,1.0,8.0,1
+a25,five,two halves,41,adservice|jvm-cpu,12.566666666666666,1.0,12.0,1
+a25,five,two halves,41,adservice|jvm-exception,12.15,0.9833333333333333,10.0,1
+a25,five,two halves,41,adservice|jvm-gc,13.933333333333334,1.0,12.0,1
+a25,five,two halves,41,adservice|jvm-latency,7.65,1.0,6.0,1
+a25,five,two halves,41,adservice|memory-stress,11.8,1.0,12.0,1
+a25,five,two halves,41,adservice|pod-failure,15.233333333333333,0.7,13.0,0
+a25,five,two halves,41,adservice|target-port-misconfig,10.65,1.0,11.0,1
+a25,five,two halves,41,aiops-k8s-01|node-memory-stress,9.833333333333334,0.5333333333333333,9.0,1
+a25,five,two halves,41,aiops-k8s-03|node-disk-fill,14.766666666666667,0.6333333333333333,14.0,0
+a25,five,two halves,41,aiops-k8s-03|node-memory-stress,6.75,1.0,5.0,1
+a25,five,two halves,41,aiops-k8s-04|node-memory-stress,8.133333333333333,0.03333333333333333,9.0,0
+a25,five,two halves,41,aiops-k8s-05|node-cpu-stress,14.9,1.0,15.0,1
+a25,five,two halves,41,aiops-k8s-05|node-memory-stress,14.166666666666666,1.0,12.0,1
+a25,five,two halves,41,aiops-k8s-06|node-memory-stress,8.783333333333333,0.9166666666666666,9.0,1
+a25,five,two halves,41,aiops-k8s-07|node-cpu-stress,10.75,0.8833333333333333,8.0,1
+a25,five,two halves,41,aiops-k8s-07|node-memory-stress,12.866666666666667,1.0,12.0,1
+a25,five,two halves,41,aiops-k8s-08|node-memory-stress,13.366666666666667,0.5666666666666667,11.0,1
+a25,five,two halves,41,cartservice|code-error,6.783333333333333,1.0,6.0,1
+a25,five,two halves,41,cartservice|cpu-stress,12.866666666666667,1.0,10.0,1
+a25,five,two halves,41,cartservice|pod-failure,8.366666666666667,0.9333333333333333,8.0,1
+a25,five,two halves,41,cartservice|pod-kill,8.533333333333333,0.9833333333333333,6.0,1
+a25,five,two halves,41,cartservice|redis-cart|network-corrupt,8.1,1.0,9.0,1
+a25,five,two halves,41,cartservice|redis-cart|network-delay,8.533333333333333,1.0,7.0,1
+a25,five,two halves,41,cartservice|redis-cart|network-loss,9.033333333333333,1.0,8.0,1
+a25,five,two halves,41,checkoutservice|cartservice|network-corrupt,7.6,1.0,8.0,1
+a25,five,two halves,41,checkoutservice|code-error,11.1,1.0,11.0,1
+a25,five,two halves,41,checkoutservice|dns-error,11.666666666666666,1.0,12.0,1
+a25,five,two halves,41,checkoutservice|emailservice|network-corrupt,11.233333333333333,1.0,10.0,1
+a25,five,two halves,41,checkoutservice|emailservice|network-delay,13.6,1.0,12.0,1
+a25,five,two halves,41,checkoutservice|memory-stress,13.266666666666667,1.0,13.0,1
+a25,five,two halves,41,checkoutservice|paymentservice|network-corrupt,7.0,1.0,7.0,1
+a25,five,two halves,41,checkoutservice|paymentservice|network-loss,5.766666666666667,1.0,4.0,1
+a25,five,two halves,41,checkoutservice|pod-failure,13.9,0.9333333333333333,12.0,1
+a25,five,two halves,41,checkoutservice|productcatalogservice|network-corrupt,6.383333333333334,1.0,5.0,1
+a25,five,two halves,41,checkoutservice|shippingservice|network-corrupt,8.95,1.0,9.0,1
+a25,five,two halves,41,checkoutservice|shippingservice|network-loss,9.05,1.0,9.0,1
+a25,five,two halves,41,checkoutservice|target-port-misconfig,8.616666666666667,1.0,6.0,1
+a25,five,two halves,41,currencyservice|code-error,11.35,1.0,8.0,1
+a25,five,two halves,41,currencyservice|cpu-stress,11.066666666666666,1.0,11.0,1
+a25,five,two halves,41,currencyservice|memory-stress,11.25,0.9666666666666667,10.0,1
+a25,five,two halves,41,currencyservice|pod-kill,12.1,0.95,11.0,1
+a25,five,two halves,41,currencyservice|target-port-misconfig,12.183333333333334,1.0,10.0,1
+a25,five,two halves,41,emailservice|cpu-stress,13.866666666666667,1.0,10.0,1
+a25,five,two halves,41,emailservice|memory-stress,10.133333333333333,0.13333333333333333,8.0,0
+a25,five,two halves,41,emailservice|target-port-misconfig,13.216666666666667,0.55,9.0,0
+a25,five,two halves,41,frontend|adservice|network-corrupt,13.7,1.0,10.0,1
+a25,five,two halves,41,frontend|adservice|network-delay,7.416666666666667,1.0,7.0,1
+a25,five,two halves,41,frontend|adservice|network-loss,12.333333333333334,1.0,12.0,1
+a25,five,two halves,41,frontend|cartservice|network-corrupt,8.0,1.0,7.0,1
+a25,five,two halves,41,frontend|cartservice|network-delay,12.6,1.0,12.0,1
+a25,five,two halves,41,frontend|cartservice|network-loss,11.216666666666667,1.0,11.0,1
+a25,five,two halves,41,frontend|checkoutservice|network-loss,13.733333333333333,1.0,13.0,1
+a25,five,two halves,41,frontend|code-error,14.5,0.95,11.0,1
+a25,five,two halves,41,frontend|currencyservice|network-delay,5.0,0.6833333333333333,4.0,1
+a25,five,two halves,41,frontend|currencyservice|network-loss,7.933333333333334,1.0,7.0,1
+a25,five,two halves,41,frontend|productcatalogservice|network-corrupt,6.583333333333333,1.0,7.0,1
+a25,five,two halves,41,frontend|productcatalogservice|network-delay,9.25,0.95,8.0,1
+a25,five,two halves,41,frontend|recommendationservice|network-corrupt,7.433333333333334,1.0,6.0,1
+a25,five,two halves,41,frontend|recommendationservice|network-delay,16.35,1.0,15.0,1
+a25,five,two halves,41,frontend|recommendationservice|network-loss,7.8,1.0,7.0,1
+a25,five,two halves,41,paymentservice|memory-stress,10.95,0.9833333333333333,10.0,1
+a25,five,two halves,41,paymentservice|pod-kill,13.45,0.9666666666666667,12.0,1
+a25,five,two halves,41,paymentservice|target-port-misconfig,10.25,0.9833333333333333,9.0,1
+a25,five,two halves,41,productcatalogservice|code-error,6.283333333333333,1.0,6.0,1
+a25,five,two halves,41,productcatalogservice|cpu-stress,10.6,0.85,9.0,1
+a25,five,two halves,41,productcatalogservice|memory-stress,14.166666666666666,0.8166666666666667,12.0,1
+a25,five,two halves,41,productcatalogservice|pod-failure,9.566666666666666,1.0,9.0,1
+a25,five,two halves,41,productcatalogservice|pod-kill,6.816666666666666,0.8666666666666667,6.0,1
+a25,five,two halves,41,productcatalogservice|target-port-misconfig,8.55,0.9666666666666667,7.0,1
+a25,five,two halves,41,recommendationservice|cpu-stress,12.366666666666667,1.0,11.0,1
+a25,five,two halves,41,recommendationservice|memory-stress,18.65,0.9,15.0,1
+a25,five,two halves,41,recommendationservice|pod-failure,14.766666666666667,1.0,16.0,1
+a25,five,two halves,41,recommendationservice|pod-kill,9.566666666666666,1.0,10.0,1
+a25,five,two halves,41,recommendationservice|productcatalogservice|network-corrupt,8.533333333333333,0.9833333333333333,8.0,1
+a25,five,two halves,41,recommendationservice|productcatalogservice|network-delay,7.5,1.0,6.0,1
+a25,five,two halves,41,recommendationservice|productcatalogservice|network-loss,6.7,0.85,5.0,1
+a25,five,two halves,41,shippingservice|pod-failure,13.883333333333333,0.9833333333333333,10.0,1
+a25,five,two halves,41,shippingservice|target-port-misconfig,9.45,0.5833333333333334,7.0,0
+a25,five,two halves,41,tidb-tidb|pod-failure,4.666666666666667,0.23333333333333334,4.0,0
+a25,five,two halves,41,tidb-tikv|io-fault,6.616666666666666,0.95,6.0,1
+a25,five,two halves,41,tidb-tikv|pod-failure,4.4,0.06666666666666667,4.0,0
+a25,five,size by rule,29,adservice|cpu-stress,8.666666666666666,1.0,8.0,1
+a25,five,size by rule,29,adservice|jvm-cpu,12.433333333333334,1.0,12.0,1
+a25,five,size by rule,29,adservice|jvm-exception,11.6,1.0,10.0,1
+a25,five,size by rule,29,adservice|jvm-gc,13.733333333333333,1.0,12.0,1
+a25,five,size by rule,29,adservice|jvm-latency,7.05,1.0,6.0,1
+a25,five,size by rule,29,adservice|memory-stress,12.016666666666667,1.0,12.0,1
+a25,five,size by rule,29,adservice|pod-failure,13.966666666666667,0.5666666666666667,13.0,0
+a25,five,size by rule,29,adservice|target-port-misconfig,10.883333333333333,1.0,11.0,1
+a25,five,size by rule,29,aiops-k8s-01|node-memory-stress,10.1,0.6166666666666667,9.0,1
+a25,five,size by rule,29,aiops-k8s-03|node-disk-fill,13.666666666666666,0.5333333333333333,14.0,0
+a25,five,size by rule,29,aiops-k8s-03|node-memory-stress,6.716666666666667,1.0,5.0,1
+a25,five,size by rule,29,aiops-k8s-04|node-memory-stress,8.2,0.016666666666666666,9.0,0
+a25,five,size by rule,29,aiops-k8s-05|node-cpu-stress,14.216666666666667,1.0,15.0,1
+a25,five,size by rule,29,aiops-k8s-05|node-memory-stress,13.25,0.9833333333333333,12.0,1
+a25,five,size by rule,29,aiops-k8s-06|node-memory-stress,9.266666666666667,0.9166666666666666,9.0,1
+a25,five,size by rule,29,aiops-k8s-07|node-cpu-stress,9.733333333333333,0.7666666666666667,8.0,1
+a25,five,size by rule,29,aiops-k8s-07|node-memory-stress,11.816666666666666,1.0,12.0,1
+a25,five,size by rule,29,aiops-k8s-08|node-memory-stress,12.333333333333334,0.6,11.0,1
+a25,five,size by rule,29,cartservice|code-error,6.35,1.0,6.0,1
+a25,five,size by rule,29,cartservice|cpu-stress,11.7,1.0,10.0,1
+a25,five,size by rule,29,cartservice|pod-failure,8.35,0.9666666666666667,8.0,1
+a25,five,size by rule,29,cartservice|pod-kill,7.816666666666666,1.0,6.0,1
+a25,five,size by rule,29,cartservice|redis-cart|network-corrupt,8.166666666666666,1.0,9.0,1
+a25,five,size by rule,29,cartservice|redis-cart|network-delay,7.683333333333334,1.0,7.0,1
+a25,five,size by rule,29,cartservice|redis-cart|network-loss,8.95,1.0,8.0,1
+a25,five,size by rule,29,checkoutservice|cartservice|network-corrupt,6.95,1.0,8.0,1
+a25,five,size by rule,29,checkoutservice|code-error,11.25,1.0,11.0,1
+a25,five,size by rule,29,checkoutservice|dns-error,11.4,1.0,12.0,1
+a25,five,size by rule,29,checkoutservice|emailservice|network-corrupt,10.666666666666666,1.0,10.0,1
+a25,five,size by rule,29,checkoutservice|emailservice|network-delay,12.566666666666666,1.0,12.0,1
+a25,five,size by rule,29,checkoutservice|memory-stress,13.233333333333333,1.0,13.0,1
+a25,five,size by rule,29,checkoutservice|paymentservice|network-corrupt,7.316666666666666,1.0,7.0,1
+a25,five,size by rule,29,checkoutservice|paymentservice|network-loss,5.1,1.0,4.0,1
+a25,five,size by rule,29,checkoutservice|pod-failure,13.566666666666666,0.9666666666666667,12.0,1
+a25,five,size by rule,29,checkoutservice|productcatalogservice|network-corrupt,6.433333333333334,1.0,5.0,1
+a25,five,size by rule,29,checkoutservice|shippingservice|network-corrupt,8.833333333333334,1.0,9.0,1
+a25,five,size by rule,29,checkoutservice|shippingservice|network-loss,9.066666666666666,1.0,9.0,1
+a25,five,size by rule,29,checkoutservice|target-port-misconfig,7.883333333333334,1.0,6.0,1
+a25,five,size by rule,29,currencyservice|code-error,10.6,1.0,8.0,1
+a25,five,size by rule,29,currencyservice|cpu-stress,10.333333333333334,1.0,11.0,1
+a25,five,size by rule,29,currencyservice|memory-stress,11.483333333333333,0.9833333333333333,10.0,1
+a25,five,size by rule,29,currencyservice|pod-kill,12.016666666666667,0.9666666666666667,11.0,1
+a25,five,size by rule,29,currencyservice|target-port-misconfig,11.516666666666667,1.0,10.0,1
+a25,five,size by rule,29,emailservice|cpu-stress,12.683333333333334,1.0,10.0,1
+a25,five,size by rule,29,emailservice|memory-stress,9.216666666666667,0.05,8.0,0
+a25,five,size by rule,29,emailservice|target-port-misconfig,12.066666666666666,0.5166666666666667,9.0,0
+a25,five,size by rule,29,frontend|adservice|network-corrupt,12.633333333333333,1.0,10.0,1
+a25,five,size by rule,29,frontend|adservice|network-delay,7.383333333333334,1.0,7.0,1
+a25,five,size by rule,29,frontend|adservice|network-loss,12.35,1.0,12.0,1
+a25,five,size by rule,29,frontend|cartservice|network-corrupt,8.033333333333333,1.0,7.0,1
+a25,five,size by rule,29,frontend|cartservice|network-delay,12.016666666666667,1.0,12.0,1
+a25,five,size by rule,29,frontend|cartservice|network-loss,10.933333333333334,1.0,11.0,1
+a25,five,size by rule,29,frontend|checkoutservice|network-loss,13.95,1.0,13.0,1
+a25,five,size by rule,29,frontend|code-error,13.866666666666667,1.0,11.0,1
+a25,five,size by rule,29,frontend|currencyservice|network-delay,4.083333333333333,0.6333333333333333,4.0,1
+a25,five,size by rule,29,frontend|currencyservice|network-loss,7.933333333333334,1.0,7.0,1
+a25,five,size by rule,29,frontend|productcatalogservice|network-corrupt,6.6,1.0,7.0,1
+a25,five,size by rule,29,frontend|productcatalogservice|network-delay,8.916666666666666,0.9833333333333333,8.0,1
+a25,five,size by rule,29,frontend|recommendationservice|network-corrupt,7.216666666666667,1.0,6.0,1
+a25,five,size by rule,29,frontend|recommendationservice|network-delay,15.983333333333333,1.0,15.0,1
+a25,five,size by rule,29,frontend|recommendationservice|network-loss,7.466666666666667,1.0,7.0,1
+a25,five,size by rule,29,paymentservice|memory-stress,10.6,1.0,10.0,1
+a25,five,size by rule,29,paymentservice|pod-kill,11.333333333333334,0.9833333333333333,12.0,1
+a25,five,size by rule,29,paymentservice|target-port-misconfig,9.883333333333333,0.9833333333333333,9.0,1
+a25,five,size by rule,29,productcatalogservice|code-error,6.383333333333334,1.0,6.0,1
+a25,five,size by rule,29,productcatalogservice|cpu-stress,10.85,0.9,9.0,1
+a25,five,size by rule,29,productcatalogservice|memory-stress,13.183333333333334,0.8166666666666667,12.0,1
+a25,five,size by rule,29,productcatalogservice|pod-failure,9.35,1.0,9.0,1
+a25,five,size by rule,29,productcatalogservice|pod-kill,6.483333333333333,0.7666666666666667,6.0,1
+a25,five,size by rule,29,productcatalogservice|target-port-misconfig,8.3,0.9833333333333333,7.0,1
+a25,five,size by rule,29,recommendationservice|cpu-stress,12.0,1.0,11.0,1
+a25,five,size by rule,29,recommendationservice|memory-stress,17.3,0.85,15.0,1
+a25,five,size by rule,29,recommendationservice|pod-failure,14.65,1.0,16.0,1
+a25,five,size by rule,29,recommendationservice|pod-kill,9.533333333333333,1.0,10.0,1
+a25,five,size by rule,29,recommendationservice|productcatalogservice|network-corrupt,8.216666666666667,0.9666666666666667,8.0,1
+a25,five,size by rule,29,recommendationservice|productcatalogservice|network-delay,6.866666666666666,1.0,6.0,1
+a25,five,size by rule,29,recommendationservice|productcatalogservice|network-loss,5.9,0.8833333333333333,5.0,1
+a25,five,size by rule,29,shippingservice|pod-failure,12.1,0.95,10.0,1
+a25,five,size by rule,29,shippingservice|target-port-misconfig,9.016666666666667,0.5666666666666667,7.0,0
+a25,five,size by rule,29,tidb-tidb|pod-failure,4.45,0.18333333333333332,4.0,0
+a25,five,size by rule,29,tidb-tikv|io-fault,6.35,0.9666666666666667,6.0,1
+a25,five,size by rule,29,tidb-tikv|pod-failure,4.166666666666667,0.06666666666666667,4.0,0
+a25,five,9 for the cut,9,adservice|cpu-stress,8.95,1.0,8.0,1
+a25,five,9 for the cut,9,adservice|jvm-cpu,12.1,1.0,12.0,1
+a25,five,9 for the cut,9,adservice|jvm-exception,11.733333333333333,1.0,10.0,1
+a25,five,9 for the cut,9,adservice|jvm-gc,13.516666666666667,1.0,12.0,1
+a25,five,9 for the cut,9,adservice|jvm-latency,8.066666666666666,1.0,6.0,1
+a25,five,9 for the cut,9,adservice|memory-stress,13.85,1.0,12.0,1
+a25,five,9 for the cut,9,adservice|pod-failure,14.566666666666666,0.5333333333333333,13.0,0
+a25,five,9 for the cut,9,adservice|target-port-misconfig,10.933333333333334,1.0,11.0,1
+a25,five,9 for the cut,9,aiops-k8s-01|node-memory-stress,11.583333333333334,0.8,9.0,1
+a25,five,9 for the cut,9,aiops-k8s-03|node-disk-fill,14.7,0.6333333333333333,14.0,0
+a25,five,9 for the cut,9,aiops-k8s-03|node-memory-stress,8.3,1.0,5.0,1
+a25,five,9 for the cut,9,aiops-k8s-04|node-memory-stress,8.583333333333334,0.15,9.0,0
+a25,five,9 for the cut,9,aiops-k8s-05|node-cpu-stress,14.45,0.9666666666666667,15.0,1
+a25,five,9 for the cut,9,aiops-k8s-05|node-memory-stress,12.983333333333333,0.9833333333333333,12.0,1
+a25,five,9 for the cut,9,aiops-k8s-06|node-memory-stress,9.033333333333333,0.9333333333333333,9.0,1
+a25,five,9 for the cut,9,aiops-k8s-07|node-cpu-stress,10.85,0.8333333333333334,8.0,1
+a25,five,9 for the cut,9,aiops-k8s-07|node-memory-stress,10.866666666666667,1.0,12.0,1
+a25,five,9 for the cut,9,aiops-k8s-08|node-memory-stress,12.466666666666667,0.5333333333333333,11.0,1
+a25,five,9 for the cut,9,cartservice|code-error,8.283333333333333,1.0,6.0,1
+a25,five,9 for the cut,9,cartservice|cpu-stress,12.883333333333333,1.0,10.0,1
+a25,five,9 for the cut,9,cartservice|pod-failure,8.55,0.8833333333333333,8.0,1
+a25,five,9 for the cut,9,cartservice|pod-kill,8.8,0.95,6.0,1
+a25,five,9 for the cut,9,cartservice|redis-cart|network-corrupt,7.9,1.0,9.0,1
+a25,five,9 for the cut,9,cartservice|redis-cart|network-delay,8.2,1.0,7.0,1
+a25,five,9 for the cut,9,cartservice|redis-cart|network-loss,9.133333333333333,1.0,8.0,1
+a25,five,9 for the cut,9,checkoutservice|cartservice|network-corrupt,7.516666666666667,1.0,8.0,1
+a25,five,9 for the cut,9,checkoutservice|code-error,12.816666666666666,1.0,11.0,1
+a25,five,9 for the cut,9,checkoutservice|dns-error,12.533333333333333,1.0,12.0,1
+a25,five,9 for the cut,9,checkoutservice|emailservice|network-corrupt,11.55,1.0,10.0,1
+a25,five,9 for the cut,9,checkoutservice|emailservice|network-delay,12.766666666666667,1.0,12.0,1
+a25,five,9 for the cut,9,checkoutservice|memory-stress,13.566666666666666,1.0,13.0,1
+a25,five,9 for the cut,9,checkoutservice|paymentservice|network-corrupt,7.95,1.0,7.0,1
+a25,five,9 for the cut,9,checkoutservice|paymentservice|network-loss,5.033333333333333,1.0,4.0,1
+a25,five,9 for the cut,9,checkoutservice|pod-failure,13.683333333333334,0.95,12.0,1
+a25,five,9 for the cut,9,checkoutservice|productcatalogservice|network-corrupt,6.766666666666667,1.0,5.0,1
+a25,five,9 for the cut,9,checkoutservice|shippingservice|network-corrupt,9.066666666666666,1.0,9.0,1
+a25,five,9 for the cut,9,checkoutservice|shippingservice|network-loss,9.9,1.0,9.0,1
+a25,five,9 for the cut,9,checkoutservice|target-port-misconfig,8.183333333333334,1.0,6.0,1
+a25,five,9 for the cut,9,currencyservice|code-error,10.416666666666666,1.0,8.0,1
+a25,five,9 for the cut,9,currencyservice|cpu-stress,11.566666666666666,1.0,11.0,1
+a25,five,9 for the cut,9,currencyservice|memory-stress,12.05,0.9833333333333333,10.0,1
+a25,five,9 for the cut,9,currencyservice|pod-kill,12.516666666666667,0.9833333333333333,11.0,1
+a25,five,9 for the cut,9,currencyservice|target-port-misconfig,12.816666666666666,1.0,10.0,1
+a25,five,9 for the cut,9,emailservice|cpu-stress,13.633333333333333,1.0,10.0,1
+a25,five,9 for the cut,9,emailservice|memory-stress,10.516666666666667,0.11666666666666667,8.0,0
+a25,five,9 for the cut,9,emailservice|target-port-misconfig,12.95,0.4666666666666667,9.0,0
+a25,five,9 for the cut,9,frontend|adservice|network-corrupt,13.516666666666667,1.0,10.0,1
+a25,five,9 for the cut,9,frontend|adservice|network-delay,8.983333333333333,1.0,7.0,1
+a25,five,9 for the cut,9,frontend|adservice|network-loss,12.383333333333333,1.0,12.0,1
+a25,five,9 for the cut,9,frontend|cartservice|network-corrupt,8.15,1.0,7.0,1
+a25,five,9 for the cut,9,frontend|cartservice|network-delay,11.316666666666666,0.95,12.0,1
+a25,five,9 for the cut,9,frontend|cartservice|network-loss,11.216666666666667,1.0,11.0,1
+a25,five,9 for the cut,9,frontend|checkoutservice|network-loss,13.633333333333333,0.9833333333333333,13.0,1
+a25,five,9 for the cut,9,frontend|code-error,14.35,0.9666666666666667,11.0,1
+a25,five,9 for the cut,9,frontend|currencyservice|network-delay,4.066666666666666,0.6166666666666667,4.0,1
+a25,five,9 for the cut,9,frontend|currencyservice|network-loss,8.216666666666667,1.0,7.0,1
+a25,five,9 for the cut,9,frontend|productcatalogservice|network-corrupt,6.55,1.0,7.0,1
+a25,five,9 for the cut,9,frontend|productcatalogservice|network-delay,9.533333333333333,1.0,8.0,1
+a25,five,9 for the cut,9,frontend|recommendationservice|network-corrupt,7.85,1.0,6.0,1
+a25,five,9 for the cut,9,frontend|recommendationservice|network-delay,16.416666666666668,1.0,15.0,1
+a25,five,9 for the cut,9,frontend|recommendationservice|network-loss,8.116666666666667,1.0,7.0,1
+a25,five,9 for the cut,9,paymentservice|memory-stress,10.916666666666666,1.0,10.0,1
+a25,five,9 for the cut,9,paymentservice|pod-kill,11.716666666666667,0.9,12.0,1
+a25,five,9 for the cut,9,paymentservice|target-port-misconfig,10.2,0.95,9.0,1
+a25,five,9 for the cut,9,productcatalogservice|code-error,6.733333333333333,1.0,6.0,1
+a25,five,9 for the cut,9,productcatalogservice|cpu-stress,12.116666666666667,0.8333333333333334,9.0,1
+a25,five,9 for the cut,9,productcatalogservice|memory-stress,13.116666666666667,0.7666666666666667,12.0,1
+a25,five,9 for the cut,9,productcatalogservice|pod-failure,9.866666666666667,1.0,9.0,1
+a25,five,9 for the cut,9,productcatalogservice|pod-kill,6.766666666666667,0.7333333333333333,6.0,1
+a25,five,9 for the cut,9,productcatalogservice|target-port-misconfig,8.4,0.9166666666666666,7.0,1
+a25,five,9 for the cut,9,recommendationservice|cpu-stress,13.0,1.0,11.0,1
+a25,five,9 for the cut,9,recommendationservice|memory-stress,18.15,0.8666666666666667,15.0,1
+a25,five,9 for the cut,9,recommendationservice|pod-failure,14.5,1.0,16.0,1
+a25,five,9 for the cut,9,recommendationservice|pod-kill,9.9,1.0,10.0,1
+a25,five,9 for the cut,9,recommendationservice|productcatalogservice|network-corrupt,8.466666666666667,0.9,8.0,1
+a25,five,9 for the cut,9,recommendationservice|productcatalogservice|network-delay,7.483333333333333,1.0,6.0,1
+a25,five,9 for the cut,9,recommendationservice|productcatalogservice|network-loss,7.183333333333334,0.8333333333333334,5.0,1
+a25,five,9 for the cut,9,shippingservice|pod-failure,12.616666666666667,0.8833333333333333,10.0,1
+a25,five,9 for the cut,9,shippingservice|target-port-misconfig,9.733333333333333,0.5166666666666667,7.0,0
+a25,five,9 for the cut,9,tidb-tidb|pod-failure,5.283333333333333,0.3333333333333333,4.0,0
+a25,five,9 for the cut,9,tidb-tikv|io-fault,6.533333333333333,0.9666666666666667,6.0,1
+a25,five,9 for the cut,9,tidb-tikv|pod-failure,4.55,0.2,4.0,0
+a25,five,19 for the cut,19,adservice|cpu-stress,9.0,1.0,8.0,1
+a25,five,19 for the cut,19,adservice|jvm-cpu,11.766666666666667,1.0,12.0,1
+a25,five,19 for the cut,19,adservice|jvm-exception,11.983333333333333,1.0,10.0,1
+a25,five,19 for the cut,19,adservice|jvm-gc,13.183333333333334,1.0,12.0,1
+a25,five,19 for the cut,19,adservice|jvm-latency,7.566666666666666,1.0,6.0,1
+a25,five,19 for the cut,19,adservice|memory-stress,12.8,1.0,12.0,1
+a25,five,19 for the cut,19,adservice|pod-failure,14.45,0.6333333333333333,13.0,0
+a25,five,19 for the cut,19,adservice|target-port-misconfig,11.116666666666667,1.0,11.0,1
+a25,five,19 for the cut,19,aiops-k8s-01|node-memory-stress,10.25,0.65,9.0,1
+a25,five,19 for the cut,19,aiops-k8s-03|node-disk-fill,13.966666666666667,0.5166666666666667,14.0,0
+a25,five,19 for the cut,19,aiops-k8s-03|node-memory-stress,6.65,1.0,5.0,1
+a25,five,19 for the cut,19,aiops-k8s-04|node-memory-stress,7.816666666666666,0.016666666666666666,9.0,0
+a25,five,19 for the cut,19,aiops-k8s-05|node-cpu-stress,15.0,0.9833333333333333,15.0,1
+a25,five,19 for the cut,19,aiops-k8s-05|node-memory-stress,12.766666666666667,1.0,12.0,1
+a25,five,19 for the cut,19,aiops-k8s-06|node-memory-stress,9.416666666666666,0.9833333333333333,9.0,1
+a25,five,19 for the cut,19,aiops-k8s-07|node-cpu-stress,10.05,0.8833333333333333,8.0,1
+a25,five,19 for the cut,19,aiops-k8s-07|node-memory-stress,10.35,1.0,12.0,1
+a25,five,19 for the cut,19,aiops-k8s-08|node-memory-stress,12.833333333333334,0.6166666666666667,11.0,1
+a25,five,19 for the cut,19,cartservice|code-error,7.033333333333333,1.0,6.0,1
+a25,five,19 for the cut,19,cartservice|cpu-stress,12.333333333333334,1.0,10.0,1
+a25,five,19 for the cut,19,cartservice|pod-failure,8.133333333333333,0.95,8.0,1
+a25,five,19 for the cut,19,cartservice|pod-kill,8.75,0.9833333333333333,6.0,1
+a25,five,19 for the cut,19,cartservice|redis-cart|network-corrupt,8.133333333333333,1.0,9.0,1
+a25,five,19 for the cut,19,cartservice|redis-cart|network-delay,7.783333333333333,1.0,7.0,1
+a25,five,19 for the cut,19,cartservice|redis-cart|network-loss,8.333333333333334,1.0,8.0,1
+a25,five,19 for the cut,19,checkoutservice|cartservice|network-corrupt,7.483333333333333,1.0,8.0,1
+a25,five,19 for the cut,19,checkoutservice|code-error,11.7,1.0,11.0,1
+a25,five,19 for the cut,19,checkoutservice|dns-error,11.95,1.0,12.0,1
+a25,five,19 for the cut,19,checkoutservice|emailservice|network-corrupt,10.983333333333333,1.0,10.0,1
+a25,five,19 for the cut,19,checkoutservice|emailservice|network-delay,12.616666666666667,1.0,12.0,1
+a25,five,19 for the cut,19,checkoutservice|memory-stress,13.5,1.0,13.0,1
+a25,five,19 for the cut,19,checkoutservice|paymentservice|network-corrupt,7.25,1.0,7.0,1
+a25,five,19 for the cut,19,checkoutservice|paymentservice|network-loss,5.05,1.0,4.0,1
+a25,five,19 for the cut,19,checkoutservice|pod-failure,12.7,0.9333333333333333,12.0,1
+a25,five,19 for the cut,19,checkoutservice|productcatalogservice|network-corrupt,6.483333333333333,1.0,5.0,1
+a25,five,19 for the cut,19,checkoutservice|shippingservice|network-corrupt,9.033333333333333,1.0,9.0,1
+a25,five,19 for the cut,19,checkoutservice|shippingservice|network-loss,9.8,1.0,9.0,1
+a25,five,19 for the cut,19,checkoutservice|target-port-misconfig,8.733333333333333,1.0,6.0,1
+a25,five,19 for the cut,19,currencyservice|code-error,10.15,1.0,8.0,1
+a25,five,19 for the cut,19,currencyservice|cpu-stress,10.866666666666667,1.0,11.0,1
+a25,five,19 for the cut,19,currencyservice|memory-stress,12.35,1.0,10.0,1
+a25,five,19 for the cut,19,currencyservice|pod-kill,12.283333333333333,0.9833333333333333,11.0,1
+a25,five,19 for the cut,19,currencyservice|target-port-misconfig,11.816666666666666,1.0,10.0,1
+a25,five,19 for the cut,19,emailservice|cpu-stress,13.316666666666666,1.0,10.0,1
+a25,five,19 for the cut,19,emailservice|memory-stress,9.516666666666667,0.016666666666666666,8.0,0
+a25,five,19 for the cut,19,emailservice|target-port-misconfig,12.6,0.4666666666666667,9.0,0
+a25,five,19 for the cut,19,frontend|adservice|network-corrupt,12.5,1.0,10.0,1
+a25,five,19 for the cut,19,frontend|adservice|network-delay,7.233333333333333,1.0,7.0,1
+a25,five,19 for the cut,19,frontend|adservice|network-loss,12.116666666666667,1.0,12.0,1
+a25,five,19 for the cut,19,frontend|cartservice|network-corrupt,7.983333333333333,1.0,7.0,1
+a25,five,19 for the cut,19,frontend|cartservice|network-delay,12.05,1.0,12.0,1
+a25,five,19 for the cut,19,frontend|cartservice|network-loss,10.883333333333333,1.0,11.0,1
+a25,five,19 for the cut,19,frontend|checkoutservice|network-loss,13.75,1.0,13.0,1
+a25,five,19 for the cut,19,frontend|code-error,14.316666666666666,0.9833333333333333,11.0,1
+a25,five,19 for the cut,19,frontend|currencyservice|network-delay,4.05,0.6,4.0,1
+a25,five,19 for the cut,19,frontend|currencyservice|network-loss,7.95,1.0,7.0,1
+a25,five,19 for the cut,19,frontend|productcatalogservice|network-corrupt,6.3,1.0,7.0,1
+a25,five,19 for the cut,19,frontend|productcatalogservice|network-delay,9.3,1.0,8.0,1
+a25,five,19 for the cut,19,frontend|recommendationservice|network-corrupt,7.533333333333333,1.0,6.0,1
+a25,five,19 for the cut,19,frontend|recommendationservice|network-delay,15.966666666666667,1.0,15.0,1
+a25,five,19 for the cut,19,frontend|recommendationservice|network-loss,7.283333333333333,1.0,7.0,1
+a25,five,19 for the cut,19,paymentservice|memory-stress,10.033333333333333,1.0,10.0,1
+a25,five,19 for the cut,19,paymentservice|pod-kill,11.666666666666666,0.95,12.0,1
+a25,five,19 for the cut,19,paymentservice|target-port-misconfig,9.75,1.0,9.0,1
+a25,five,19 for the cut,19,productcatalogservice|code-error,6.6,1.0,6.0,1
+a25,five,19 for the cut,19,productcatalogservice|cpu-stress,10.8,0.8333333333333334,9.0,1
+a25,five,19 for the cut,19,productcatalogservice|memory-stress,13.45,0.7833333333333333,12.0,1
+a25,five,19 for the cut,19,productcatalogservice|pod-failure,9.25,1.0,9.0,1
+a25,five,19 for the cut,19,productcatalogservice|pod-kill,6.25,0.7666666666666667,6.0,1
+a25,five,19 for the cut,19,productcatalogservice|target-port-misconfig,8.483333333333333,1.0,7.0,1
+a25,five,19 for the cut,19,recommendationservice|cpu-stress,12.0,1.0,11.0,1
+a25,five,19 for the cut,19,recommendationservice|memory-stress,16.766666666666666,0.75,15.0,1
+a25,five,19 for the cut,19,recommendationservice|pod-failure,14.383333333333333,1.0,16.0,1
+a25,five,19 for the cut,19,recommendationservice|pod-kill,9.65,1.0,10.0,1
+a25,five,19 for the cut,19,recommendationservice|productcatalogservice|network-corrupt,8.116666666666667,1.0,8.0,1
+a25,five,19 for the cut,19,recommendationservice|productcatalogservice|network-delay,6.95,1.0,6.0,1
+a25,five,19 for the cut,19,recommendationservice|productcatalogservice|network-loss,6.2,0.8833333333333333,5.0,1
+a25,five,19 for the cut,19,shippingservice|pod-failure,12.033333333333333,0.9,10.0,1
+a25,five,19 for the cut,19,shippingservice|target-port-misconfig,8.866666666666667,0.5166666666666667,7.0,0
+a25,five,19 for the cut,19,tidb-tidb|pod-failure,4.366666666666666,0.18333333333333332,4.0,0
+a25,five,19 for the cut,19,tidb-tikv|io-fault,6.016666666666667,0.9833333333333333,6.0,1
+a25,five,19 for the cut,19,tidb-tikv|pod-failure,4.316666666666666,0.11666666666666667,4.0,0
+a25,five,29 for the cut,29,adservice|cpu-stress,8.666666666666666,1.0,8.0,1
+a25,five,29 for the cut,29,adservice|jvm-cpu,12.433333333333334,1.0,12.0,1
+a25,five,29 for the cut,29,adservice|jvm-exception,11.6,1.0,10.0,1
+a25,five,29 for the cut,29,adservice|jvm-gc,13.733333333333333,1.0,12.0,1
+a25,five,29 for the cut,29,adservice|jvm-latency,7.05,1.0,6.0,1
+a25,five,29 for the cut,29,adservice|memory-stress,12.016666666666667,1.0,12.0,1
+a25,five,29 for the cut,29,adservice|pod-failure,13.966666666666667,0.5666666666666667,13.0,0
+a25,five,29 for the cut,29,adservice|target-port-misconfig,10.883333333333333,1.0,11.0,1
+a25,five,29 for the cut,29,aiops-k8s-01|node-memory-stress,10.1,0.6166666666666667,9.0,1
+a25,five,29 for the cut,29,aiops-k8s-03|node-disk-fill,13.666666666666666,0.5333333333333333,14.0,0
+a25,five,29 for the cut,29,aiops-k8s-03|node-memory-stress,6.716666666666667,1.0,5.0,1
+a25,five,29 for the cut,29,aiops-k8s-04|node-memory-stress,8.2,0.016666666666666666,9.0,0
+a25,five,29 for the cut,29,aiops-k8s-05|node-cpu-stress,14.216666666666667,1.0,15.0,1
+a25,five,29 for the cut,29,aiops-k8s-05|node-memory-stress,13.25,0.9833333333333333,12.0,1
+a25,five,29 for the cut,29,aiops-k8s-06|node-memory-stress,9.266666666666667,0.9166666666666666,9.0,1
+a25,five,29 for the cut,29,aiops-k8s-07|node-cpu-stress,9.733333333333333,0.7666666666666667,8.0,1
+a25,five,29 for the cut,29,aiops-k8s-07|node-memory-stress,11.816666666666666,1.0,12.0,1
+a25,five,29 for the cut,29,aiops-k8s-08|node-memory-stress,12.333333333333334,0.6,11.0,1
+a25,five,29 for the cut,29,cartservice|code-error,6.35,1.0,6.0,1
+a25,five,29 for the cut,29,cartservice|cpu-stress,11.7,1.0,10.0,1
+a25,five,29 for the cut,29,cartservice|pod-failure,8.35,0.9666666666666667,8.0,1
+a25,five,29 for the cut,29,cartservice|pod-kill,7.816666666666666,1.0,6.0,1
+a25,five,29 for the cut,29,cartservice|redis-cart|network-corrupt,8.166666666666666,1.0,9.0,1
+a25,five,29 for the cut,29,cartservice|redis-cart|network-delay,7.683333333333334,1.0,7.0,1
+a25,five,29 for the cut,29,cartservice|redis-cart|network-loss,8.95,1.0,8.0,1
+a25,five,29 for the cut,29,checkoutservice|cartservice|network-corrupt,6.95,1.0,8.0,1
+a25,five,29 for the cut,29,checkoutservice|code-error,11.25,1.0,11.0,1
+a25,five,29 for the cut,29,checkoutservice|dns-error,11.4,1.0,12.0,1
+a25,five,29 for the cut,29,checkoutservice|emailservice|network-corrupt,10.666666666666666,1.0,10.0,1
+a25,five,29 for the cut,29,checkoutservice|emailservice|network-delay,12.566666666666666,1.0,12.0,1
+a25,five,29 for the cut,29,checkoutservice|memory-stress,13.233333333333333,1.0,13.0,1
+a25,five,29 for the cut,29,checkoutservice|paymentservice|network-corrupt,7.316666666666666,1.0,7.0,1
+a25,five,29 for the cut,29,checkoutservice|paymentservice|network-loss,5.1,1.0,4.0,1
+a25,five,29 for the cut,29,checkoutservice|pod-failure,13.566666666666666,0.9666666666666667,12.0,1
+a25,five,29 for the cut,29,checkoutservice|productcatalogservice|network-corrupt,6.433333333333334,1.0,5.0,1
+a25,five,29 for the cut,29,checkoutservice|shippingservice|network-corrupt,8.833333333333334,1.0,9.0,1
+a25,five,29 for the cut,29,checkoutservice|shippingservice|network-loss,9.066666666666666,1.0,9.0,1
+a25,five,29 for the cut,29,checkoutservice|target-port-misconfig,7.883333333333334,1.0,6.0,1
+a25,five,29 for the cut,29,currencyservice|code-error,10.6,1.0,8.0,1
+a25,five,29 for the cut,29,currencyservice|cpu-stress,10.333333333333334,1.0,11.0,1
+a25,five,29 for the cut,29,currencyservice|memory-stress,11.483333333333333,0.9833333333333333,10.0,1
+a25,five,29 for the cut,29,currencyservice|pod-kill,12.016666666666667,0.9666666666666667,11.0,1
+a25,five,29 for the cut,29,currencyservice|target-port-misconfig,11.516666666666667,1.0,10.0,1
+a25,five,29 for the cut,29,emailservice|cpu-stress,12.683333333333334,1.0,10.0,1
+a25,five,29 for the cut,29,emailservice|memory-stress,9.216666666666667,0.05,8.0,0
+a25,five,29 for the cut,29,emailservice|target-port-misconfig,12.066666666666666,0.5166666666666667,9.0,0
+a25,five,29 for the cut,29,frontend|adservice|network-corrupt,12.633333333333333,1.0,10.0,1
+a25,five,29 for the cut,29,frontend|adservice|network-delay,7.383333333333334,1.0,7.0,1
+a25,five,29 for the cut,29,frontend|adservice|network-loss,12.35,1.0,12.0,1
+a25,five,29 for the cut,29,frontend|cartservice|network-corrupt,8.033333333333333,1.0,7.0,1
+a25,five,29 for the cut,29,frontend|cartservice|network-delay,12.016666666666667,1.0,12.0,1
+a25,five,29 for the cut,29,frontend|cartservice|network-loss,10.933333333333334,1.0,11.0,1
+a25,five,29 for the cut,29,frontend|checkoutservice|network-loss,13.95,1.0,13.0,1
+a25,five,29 for the cut,29,frontend|code-error,13.866666666666667,1.0,11.0,1
+a25,five,29 for the cut,29,frontend|currencyservice|network-delay,4.083333333333333,0.6333333333333333,4.0,1
+a25,five,29 for the cut,29,frontend|currencyservice|network-loss,7.933333333333334,1.0,7.0,1
+a25,five,29 for the cut,29,frontend|productcatalogservice|network-corrupt,6.6,1.0,7.0,1
+a25,five,29 for the cut,29,frontend|productcatalogservice|network-delay,8.916666666666666,0.9833333333333333,8.0,1
+a25,five,29 for the cut,29,frontend|recommendationservice|network-corrupt,7.216666666666667,1.0,6.0,1
+a25,five,29 for the cut,29,frontend|recommendationservice|network-delay,15.983333333333333,1.0,15.0,1
+a25,five,29 for the cut,29,frontend|recommendationservice|network-loss,7.466666666666667,1.0,7.0,1
+a25,five,29 for the cut,29,paymentservice|memory-stress,10.6,1.0,10.0,1
+a25,five,29 for the cut,29,paymentservice|pod-kill,11.333333333333334,0.9833333333333333,12.0,1
+a25,five,29 for the cut,29,paymentservice|target-port-misconfig,9.883333333333333,0.9833333333333333,9.0,1
+a25,five,29 for the cut,29,productcatalogservice|code-error,6.383333333333334,1.0,6.0,1
+a25,five,29 for the cut,29,productcatalogservice|cpu-stress,10.85,0.9,9.0,1
+a25,five,29 for the cut,29,productcatalogservice|memory-stress,13.183333333333334,0.8166666666666667,12.0,1
+a25,five,29 for the cut,29,productcatalogservice|pod-failure,9.35,1.0,9.0,1
+a25,five,29 for the cut,29,productcatalogservice|pod-kill,6.483333333333333,0.7666666666666667,6.0,1
+a25,five,29 for the cut,29,productcatalogservice|target-port-misconfig,8.3,0.9833333333333333,7.0,1
+a25,five,29 for the cut,29,recommendationservice|cpu-stress,12.0,1.0,11.0,1
+a25,five,29 for the cut,29,recommendationservice|memory-stress,17.3,0.85,15.0,1
+a25,five,29 for the cut,29,recommendationservice|pod-failure,14.65,1.0,16.0,1
+a25,five,29 for the cut,29,recommendationservice|pod-kill,9.533333333333333,1.0,10.0,1
+a25,five,29 for the cut,29,recommendationservice|productcatalogservice|network-corrupt,8.216666666666667,0.9666666666666667,8.0,1
+a25,five,29 for the cut,29,recommendationservice|productcatalogservice|network-delay,6.866666666666666,1.0,6.0,1
+a25,five,29 for the cut,29,recommendationservice|productcatalogservice|network-loss,5.9,0.8833333333333333,5.0,1
+a25,five,29 for the cut,29,shippingservice|pod-failure,12.1,0.95,10.0,1
+a25,five,29 for the cut,29,shippingservice|target-port-misconfig,9.016666666666667,0.5666666666666667,7.0,0
+a25,five,29 for the cut,29,tidb-tidb|pod-failure,4.45,0.18333333333333332,4.0,0
+a25,five,29 for the cut,29,tidb-tikv|io-fault,6.35,0.9666666666666667,6.0,1
+a25,five,29 for the cut,29,tidb-tikv|pod-failure,4.166666666666667,0.06666666666666667,4.0,0
+bank,five,two halves,18,IG01|JVM-Out-of-Memory-(OOM)-Heap,4.016666666666667,1.0,1.0,1
+bank,five,two halves,18,IG01|high-CPU-usage,6.716666666666667,1.0,6.0,1
+bank,five,two halves,18,IG01|high-JVM-CPU-load,6.1,1.0,1.0,1
+bank,five,two halves,18,IG02|high-CPU-usage,7.6,1.0,2.0,1
+bank,five,two halves,18,IG02|high-disk-space-usage,12.65,1.0,11.0,1
+bank,five,two halves,18,MG01|high-CPU-usage,4.716666666666667,1.0,1.0,1
+bank,five,two halves,18,MG01|high-disk-I/O-read-usage,11.85,1.0,9.0,1
+bank,five,two halves,18,MG01|network-latency,5.266666666666667,1.0,1.0,1
+bank,five,two halves,18,MG01|network-packet-loss,4.816666666666666,1.0,2.0,1
+bank,five,two halves,18,MG02|high-JVM-CPU-load,3.283333333333333,1.0,1.0,1
+bank,five,two halves,18,MG02|network-latency,1.9166666666666667,1.0,1.0,1
+bank,five,two halves,18,MG02|network-packet-loss,10.733333333333333,1.0,6.0,1
+bank,five,two halves,18,Mysql01|high-CPU-usage,12.083333333333334,1.0,6.0,1
+bank,five,two halves,18,Mysql01|high-memory-usage,14.516666666666667,1.0,9.0,1
+bank,five,two halves,18,Redis01|high-CPU-usage,13.8,1.0,6.0,1
+bank,five,two halves,18,Redis02|high-CPU-usage,8.233333333333333,1.0,1.0,1
+bank,five,two halves,18,Redis02|high-memory-usage,6.75,0.18333333333333332,3.0,0
+bank,five,two halves,18,Tomcat01|high-CPU-usage,10.216666666666667,1.0,3.0,1
+bank,five,two halves,18,Tomcat01|high-disk-I/O-read-usage,9.45,1.0,6.0,1
+bank,five,two halves,18,Tomcat01|high-memory-usage,10.15,1.0,6.0,1
+bank,five,two halves,18,Tomcat01|network-latency,10.783333333333333,0.9833333333333333,8.0,1
+bank,five,two halves,18,Tomcat01|network-packet-loss,11.883333333333333,1.0,9.0,1
+bank,five,two halves,18,Tomcat02|JVM-Out-of-Memory-(OOM)-Heap,9.75,1.0,7.0,1
+bank,five,two halves,18,Tomcat02|network-latency,12.433333333333334,0.9666666666666667,9.0,1
+bank,five,two halves,18,Tomcat03|high-CPU-usage,3.15,1.0,1.0,1
+bank,five,two halves,18,Tomcat03|network-latency,9.066666666666666,0.75,5.0,1
+bank,five,two halves,18,Tomcat03|network-packet-loss,10.866666666666667,0.8333333333333334,3.0,0
+bank,five,two halves,18,Tomcat04|high-CPU-usage,5.433333333333334,1.0,1.0,1
+bank,five,two halves,18,Tomcat04|high-disk-space-usage,7.166666666666667,0.9833333333333333,4.0,1
+bank,five,two halves,18,Tomcat04|high-memory-usage,13.833333333333334,1.0,9.0,1
+bank,five,two halves,18,Tomcat04|network-latency,13.366666666666667,1.0,11.0,1
+bank,five,two halves,18,apache01|high-CPU-usage,9.766666666666667,1.0,1.0,1
+bank,five,two halves,18,apache01|high-disk-I/O-read-usage,10.216666666666667,0.8833333333333333,7.0,1
+bank,five,two halves,18,apache01|network-latency,14.766666666666667,1.0,12.0,1
+bank,five,two halves,18,apache02|network-latency,10.366666666666667,0.5333333333333333,5.0,0
+bank,five,two halves,18,apache02|network-packet-loss,13.833333333333334,1.0,11.0,1
+bank,five,size by rule,9,IG01|JVM-Out-of-Memory-(OOM)-Heap,1.8166666666666667,1.0,1.0,1
+bank,five,size by rule,9,IG01|high-CPU-usage,5.95,1.0,6.0,1
+bank,five,size by rule,9,IG01|high-JVM-CPU-load,4.683333333333334,1.0,1.0,1
+bank,five,size by rule,9,IG02|high-CPU-usage,5.883333333333334,1.0,2.0,1
+bank,five,size by rule,9,IG02|high-disk-space-usage,9.3,1.0,11.0,1
+bank,five,size by rule,9,MG01|high-CPU-usage,3.466666666666667,1.0,1.0,1
+bank,five,size by rule,9,MG01|high-disk-I/O-read-usage,9.866666666666667,1.0,9.0,1
+bank,five,size by rule,9,MG01|network-latency,2.6,1.0,1.0,1
+bank,five,size by rule,9,MG01|network-packet-loss,3.283333333333333,1.0,2.0,1
+bank,five,size by rule,9,MG02|high-JVM-CPU-load,1.4333333333333333,1.0,1.0,1
+bank,five,size by rule,9,MG02|network-latency,1.2333333333333334,1.0,1.0,1
+bank,five,size by rule,9,MG02|network-packet-loss,9.15,0.9833333333333333,6.0,1
+bank,five,size by rule,9,Mysql01|high-CPU-usage,7.066666666666666,1.0,6.0,1
+bank,five,size by rule,9,Mysql01|high-memory-usage,11.933333333333334,0.9833333333333333,9.0,1
+bank,five,size by rule,9,Redis01|high-CPU-usage,10.233333333333333,1.0,6.0,1
+bank,five,size by rule,9,Redis02|high-CPU-usage,4.35,1.0,1.0,1
+bank,five,size by rule,9,Redis02|high-memory-usage,4.583333333333333,0.03333333333333333,3.0,0
+bank,five,size by rule,9,Tomcat01|high-CPU-usage,7.566666666666666,1.0,3.0,1
+bank,five,size by rule,9,Tomcat01|high-disk-I/O-read-usage,7.4,0.9666666666666667,6.0,1
+bank,five,size by rule,9,Tomcat01|high-memory-usage,7.966666666666667,1.0,6.0,1
+bank,five,size by rule,9,Tomcat01|network-latency,9.25,0.9,8.0,1
+bank,five,size by rule,9,Tomcat01|network-packet-loss,8.833333333333334,1.0,9.0,1
+bank,five,size by rule,9,Tomcat02|JVM-Out-of-Memory-(OOM)-Heap,7.8,1.0,7.0,1
+bank,five,size by rule,9,Tomcat02|network-latency,9.966666666666667,0.7333333333333333,9.0,1
+bank,five,size by rule,9,Tomcat03|high-CPU-usage,1.85,1.0,1.0,1
+bank,five,size by rule,9,Tomcat03|network-latency,6.416666666666667,0.5333333333333333,5.0,1
+bank,five,size by rule,9,Tomcat03|network-packet-loss,6.4,0.45,3.0,0
+bank,five,size by rule,9,Tomcat04|high-CPU-usage,3.816666666666667,1.0,1.0,1
+bank,five,size by rule,9,Tomcat04|high-disk-space-usage,4.8,0.9833333333333333,4.0,1
+bank,five,size by rule,9,Tomcat04|high-memory-usage,11.5,1.0,9.0,1
+bank,five,size by rule,9,Tomcat04|network-latency,10.566666666666666,0.9666666666666667,11.0,1
+bank,five,size by rule,9,apache01|high-CPU-usage,5.65,1.0,1.0,1
+bank,five,size by rule,9,apache01|high-disk-I/O-read-usage,7.633333333333334,0.7333333333333333,7.0,1
+bank,five,size by rule,9,apache01|network-latency,11.966666666666667,0.8666666666666667,12.0,1
+bank,five,size by rule,9,apache02|network-latency,6.983333333333333,0.26666666666666666,5.0,0
+bank,five,size by rule,9,apache02|network-packet-loss,10.616666666666667,1.0,11.0,1
+bank,five,9 for the cut,9,IG01|JVM-Out-of-Memory-(OOM)-Heap,1.8166666666666667,1.0,1.0,1
+bank,five,9 for the cut,9,IG01|high-CPU-usage,5.95,1.0,6.0,1
+bank,five,9 for the cut,9,IG01|high-JVM-CPU-load,4.683333333333334,1.0,1.0,1
+bank,five,9 for the cut,9,IG02|high-CPU-usage,5.883333333333334,1.0,2.0,1
+bank,five,9 for the cut,9,IG02|high-disk-space-usage,9.3,1.0,11.0,1
+bank,five,9 for the cut,9,MG01|high-CPU-usage,3.466666666666667,1.0,1.0,1
+bank,five,9 for the cut,9,MG01|high-disk-I/O-read-usage,9.866666666666667,1.0,9.0,1
+bank,five,9 for the cut,9,MG01|network-latency,2.6,1.0,1.0,1
+bank,five,9 for the cut,9,MG01|network-packet-loss,3.283333333333333,1.0,2.0,1
+bank,five,9 for the cut,9,MG02|high-JVM-CPU-load,1.4333333333333333,1.0,1.0,1
+bank,five,9 for the cut,9,MG02|network-latency,1.2333333333333334,1.0,1.0,1
+bank,five,9 for the cut,9,MG02|network-packet-loss,9.15,0.9833333333333333,6.0,1
+bank,five,9 for the cut,9,Mysql01|high-CPU-usage,7.066666666666666,1.0,6.0,1
+bank,five,9 for the cut,9,Mysql01|high-memory-usage,11.933333333333334,0.9833333333333333,9.0,1
+bank,five,9 for the cut,9,Redis01|high-CPU-usage,10.233333333333333,1.0,6.0,1
+bank,five,9 for the cut,9,Redis02|high-CPU-usage,4.35,1.0,1.0,1
+bank,five,9 for the cut,9,Redis02|high-memory-usage,4.583333333333333,0.03333333333333333,3.0,0
+bank,five,9 for the cut,9,Tomcat01|high-CPU-usage,7.566666666666666,1.0,3.0,1
+bank,five,9 for the cut,9,Tomcat01|high-disk-I/O-read-usage,7.4,0.9666666666666667,6.0,1
+bank,five,9 for the cut,9,Tomcat01|high-memory-usage,7.966666666666667,1.0,6.0,1
+bank,five,9 for the cut,9,Tomcat01|network-latency,9.25,0.9,8.0,1
+bank,five,9 for the cut,9,Tomcat01|network-packet-loss,8.833333333333334,1.0,9.0,1
+bank,five,9 for the cut,9,Tomcat02|JVM-Out-of-Memory-(OOM)-Heap,7.8,1.0,7.0,1
+bank,five,9 for the cut,9,Tomcat02|network-latency,9.966666666666667,0.7333333333333333,9.0,1
+bank,five,9 for the cut,9,Tomcat03|high-CPU-usage,1.85,1.0,1.0,1
+bank,five,9 for the cut,9,Tomcat03|network-latency,6.416666666666667,0.5333333333333333,5.0,1
+bank,five,9 for the cut,9,Tomcat03|network-packet-loss,6.4,0.45,3.0,0
+bank,five,9 for the cut,9,Tomcat04|high-CPU-usage,3.816666666666667,1.0,1.0,1
+bank,five,9 for the cut,9,Tomcat04|high-disk-space-usage,4.8,0.9833333333333333,4.0,1
+bank,five,9 for the cut,9,Tomcat04|high-memory-usage,11.5,1.0,9.0,1
+bank,five,9 for the cut,9,Tomcat04|network-latency,10.566666666666666,0.9666666666666667,11.0,1
+bank,five,9 for the cut,9,apache01|high-CPU-usage,5.65,1.0,1.0,1
+bank,five,9 for the cut,9,apache01|high-disk-I/O-read-usage,7.633333333333334,0.7333333333333333,7.0,1
+bank,five,9 for the cut,9,apache01|network-latency,11.966666666666667,0.8666666666666667,12.0,1
+bank,five,9 for the cut,9,apache02|network-latency,6.983333333333333,0.26666666666666666,5.0,0
+bank,five,9 for the cut,9,apache02|network-packet-loss,10.616666666666667,1.0,11.0,1
+bank,five,19 for the cut,19,IG01|JVM-Out-of-Memory-(OOM)-Heap,1.7166666666666666,1.0,1.0,1
+bank,five,19 for the cut,19,IG01|high-CPU-usage,4.183333333333334,1.0,6.0,1
+bank,five,19 for the cut,19,IG01|high-JVM-CPU-load,3.533333333333333,1.0,1.0,1
+bank,five,19 for the cut,19,IG02|high-CPU-usage,4.0,1.0,2.0,1
+bank,five,19 for the cut,19,IG02|high-disk-space-usage,9.216666666666667,1.0,11.0,1
+bank,five,19 for the cut,19,MG01|high-CPU-usage,1.4833333333333334,1.0,1.0,1
+bank,five,19 for the cut,19,MG01|high-disk-I/O-read-usage,7.166666666666667,1.0,9.0,1
+bank,five,19 for the cut,19,MG01|network-latency,2.15,1.0,1.0,1
+bank,five,19 for the cut,19,MG01|network-packet-loss,1.85,1.0,2.0,1
+bank,five,19 for the cut,19,MG02|high-JVM-CPU-load,1.4166666666666667,1.0,1.0,1
+bank,five,19 for the cut,19,MG02|network-latency,1.1833333333333333,1.0,1.0,1
+bank,five,19 for the cut,19,MG02|network-packet-loss,6.633333333333334,1.0,6.0,1
+bank,five,19 for the cut,19,Mysql01|high-CPU-usage,7.2,1.0,6.0,1
+bank,five,19 for the cut,19,Mysql01|high-memory-usage,11.8,1.0,9.0,1
+bank,five,19 for the cut,19,Redis01|high-CPU-usage,9.216666666666667,1.0,6.0,1
+bank,five,19 for the cut,19,Redis02|high-CPU-usage,3.816666666666667,1.0,1.0,1
+bank,five,19 for the cut,19,Redis02|high-memory-usage,4.716666666666667,0.13333333333333333,3.0,0
+bank,five,19 for the cut,19,Tomcat01|high-CPU-usage,5.166666666666667,1.0,3.0,1
+bank,five,19 for the cut,19,Tomcat01|high-disk-I/O-read-usage,7.216666666666667,1.0,6.0,1
+bank,five,19 for the cut,19,Tomcat01|high-memory-usage,7.166666666666667,1.0,6.0,1
+bank,five,19 for the cut,19,Tomcat01|network-latency,7.7,0.95,8.0,1
+bank,five,19 for the cut,19,Tomcat01|network-packet-loss,7.316666666666666,1.0,9.0,1
+bank,five,19 for the cut,19,Tomcat02|JVM-Out-of-Memory-(OOM)-Heap,6.516666666666667,1.0,7.0,1
+bank,five,19 for the cut,19,Tomcat02|network-latency,8.016666666666667,0.7666666666666667,9.0,1
+bank,five,19 for the cut,19,Tomcat03|high-CPU-usage,1.15,1.0,1.0,1
+bank,five,19 for the cut,19,Tomcat03|network-latency,5.933333333333334,0.5,5.0,1
+bank,five,19 for the cut,19,Tomcat03|network-packet-loss,6.566666666666666,0.7333333333333333,3.0,0
+bank,five,19 for the cut,19,Tomcat04|high-CPU-usage,2.05,1.0,1.0,1
+bank,five,19 for the cut,19,Tomcat04|high-disk-space-usage,4.6,0.9166666666666666,4.0,1
+bank,five,19 for the cut,19,Tomcat04|high-memory-usage,10.133333333333333,1.0,9.0,1
+bank,five,19 for the cut,19,Tomcat04|network-latency,8.966666666666667,0.9666666666666667,11.0,1
+bank,five,19 for the cut,19,apache01|high-CPU-usage,5.316666666666666,1.0,1.0,1
+bank,five,19 for the cut,19,apache01|high-disk-I/O-read-usage,6.483333333333333,0.6666666666666666,7.0,1
+bank,five,19 for the cut,19,apache01|network-latency,10.333333333333334,0.8166666666666667,12.0,1
+bank,five,19 for the cut,19,apache02|network-latency,5.033333333333333,0.06666666666666667,5.0,0
+bank,five,19 for the cut,19,apache02|network-packet-loss,9.683333333333334,1.0,11.0,1
+bank,five,29 for the cut,29,IG01|JVM-Out-of-Memory-(OOM)-Heap,3.9166666666666665,1.0,1.0,1
+bank,five,29 for the cut,29,IG01|high-CPU-usage,4.966666666666667,1.0,6.0,1
+bank,five,29 for the cut,29,IG01|high-JVM-CPU-load,4.883333333333334,1.0,1.0,1
+bank,five,29 for the cut,29,IG02|high-CPU-usage,5.916666666666667,1.0,2.0,1
+bank,five,29 for the cut,29,IG02|high-disk-space-usage,10.05,0.9666666666666667,11.0,1
+bank,five,29 for the cut,29,MG01|high-CPU-usage,3.1,1.0,1.0,1
+bank,five,29 for the cut,29,MG01|high-disk-I/O-read-usage,7.416666666666667,1.0,9.0,1
+bank,five,29 for the cut,29,MG01|network-latency,2.85,1.0,1.0,1
+bank,five,29 for the cut,29,MG01|network-packet-loss,3.1166666666666667,1.0,2.0,1
+bank,five,29 for the cut,29,MG02|high-JVM-CPU-load,1.8666666666666667,1.0,1.0,1
+bank,five,29 for the cut,29,MG02|network-latency,1.5666666666666667,1.0,1.0,1
+bank,five,29 for the cut,29,MG02|network-packet-loss,7.116666666666666,1.0,6.0,1
+bank,five,29 for the cut,29,Mysql01|high-CPU-usage,8.3,1.0,6.0,1
+bank,five,29 for the cut,29,Mysql01|high-memory-usage,12.833333333333334,0.8666666666666667,9.0,1
+bank,five,29 for the cut,29,Redis01|high-CPU-usage,10.483333333333333,1.0,6.0,1
+bank,five,29 for the cut,29,Redis02|high-CPU-usage,6.383333333333334,0.9333333333333333,1.0,1
+bank,five,29 for the cut,29,Redis02|high-memory-usage,5.766666666666667,0.26666666666666666,3.0,0
+bank,five,29 for the cut,29,Tomcat01|high-CPU-usage,6.75,1.0,3.0,1
+bank,five,29 for the cut,29,Tomcat01|high-disk-I/O-read-usage,7.833333333333333,0.9,6.0,1
+bank,five,29 for the cut,29,Tomcat01|high-memory-usage,8.216666666666667,1.0,6.0,1
+bank,five,29 for the cut,29,Tomcat01|network-latency,8.583333333333334,1.0,8.0,1
+bank,five,29 for the cut,29,Tomcat01|network-packet-loss,8.433333333333334,1.0,9.0,1
+bank,five,29 for the cut,29,Tomcat02|JVM-Out-of-Memory-(OOM)-Heap,7.416666666666667,1.0,7.0,1
+bank,five,29 for the cut,29,Tomcat02|network-latency,9.3,0.9833333333333333,9.0,1
+bank,five,29 for the cut,29,Tomcat03|high-CPU-usage,1.4833333333333334,1.0,1.0,1
+bank,five,29 for the cut,29,Tomcat03|network-latency,7.5,0.5166666666666667,5.0,1
+bank,five,29 for the cut,29,Tomcat03|network-packet-loss,9.15,0.9833333333333333,3.0,0
+bank,five,29 for the cut,29,Tomcat04|high-CPU-usage,2.45,1.0,1.0,1
+bank,five,29 for the cut,29,Tomcat04|high-disk-space-usage,5.383333333333334,0.8166666666666667,4.0,1
+bank,five,29 for the cut,29,Tomcat04|high-memory-usage,10.566666666666666,1.0,9.0,1
+bank,five,29 for the cut,29,Tomcat04|network-latency,9.1,0.9833333333333333,11.0,1
+bank,five,29 for the cut,29,apache01|high-CPU-usage,8.7,1.0,1.0,1
+bank,five,29 for the cut,29,apache01|high-disk-I/O-read-usage,7.75,0.4666666666666667,7.0,1
+bank,five,29 for the cut,29,apache01|network-latency,10.5,0.5333333333333333,12.0,1
+bank,five,29 for the cut,29,apache02|network-latency,7.116666666666666,0.3,5.0,0
+bank,five,29 for the cut,29,apache02|network-packet-loss,9.733333333333333,0.85,11.0,1
+inesc_ob,dev,two halves,16,checkoutservice|cpu,4.133333333333334,1.0,2.0,1
+inesc_ob,dev,two halves,16,checkoutservice|delay,8.75,1.0,9.0,1
+inesc_ob,dev,two halves,16,checkoutservice|failure,1.2166666666666666,1.0,1.0,1
+inesc_ob,dev,two halves,16,checkoutservice|loss,3.5,1.0,5.0,1
+inesc_ob,dev,two halves,16,checkoutservice|mem,1.6333333333333333,1.0,1.0,1
+inesc_ob,dev,two halves,16,checkoutservice|socket,2.8666666666666667,1.0,2.0,1
+inesc_ob,dev,two halves,16,currencyservice|cpu,1.0,1.0,1.0,1
+inesc_ob,dev,two halves,16,currencyservice|delay,2.3333333333333335,1.0,1.0,1
+inesc_ob,dev,two halves,16,currencyservice|failure,1.9833333333333334,1.0,2.0,1
+inesc_ob,dev,two halves,16,currencyservice|loss,1.9833333333333334,1.0,2.0,1
+inesc_ob,dev,two halves,16,currencyservice|mem,5.816666666666666,1.0,2.0,1
+inesc_ob,dev,two halves,16,currencyservice|socket,5.416666666666667,0.9833333333333333,5.0,1
+inesc_ob,dev,two halves,16,emailservice|cpu,1.5333333333333334,1.0,1.0,1
+inesc_ob,dev,two halves,16,emailservice|delay,1.2166666666666666,1.0,1.0,1
+inesc_ob,dev,two halves,16,emailservice|disk,3.466666666666667,1.0,1.0,1
+inesc_ob,dev,two halves,16,emailservice|failure,1.0166666666666666,1.0,1.0,1
+inesc_ob,dev,two halves,16,emailservice|loss,5.466666666666667,0.8,5.0,1
+inesc_ob,dev,two halves,16,emailservice|mem,1.0333333333333334,1.0,1.0,1
+inesc_ob,dev,two halves,16,emailservice|socket,7.1,0.8833333333333333,6.0,1
+inesc_ob,dev,two halves,16,productcatalogservice|cpu,3.05,1.0,2.0,1
+inesc_ob,dev,two halves,16,productcatalogservice|delay,2.8,1.0,2.0,1
+inesc_ob,dev,two halves,16,productcatalogservice|disk,5.15,0.11666666666666667,5.0,0
+inesc_ob,dev,two halves,16,productcatalogservice|failure,2.35,0.9833333333333333,2.0,1
+inesc_ob,dev,two halves,16,productcatalogservice|loss,5.516666666666667,0.7,2.0,0
+inesc_ob,dev,two halves,16,productcatalogservice|mem,1.5833333333333333,1.0,1.0,1
+inesc_ob,dev,two halves,16,productcatalogservice|socket,2.216666666666667,1.0,2.0,1
+inesc_ob,dev,two halves,16,recommendationservice|cpu,1.0,1.0,1.0,1
+inesc_ob,dev,two halves,16,recommendationservice|delay,5.7,1.0,5.0,1
+inesc_ob,dev,two halves,16,recommendationservice|disk,6.433333333333334,0.6,4.0,0
+inesc_ob,dev,two halves,16,recommendationservice|failure,1.0,1.0,1.0,1
+inesc_ob,dev,two halves,16,recommendationservice|loss,1.0,1.0,1.0,1
+inesc_ob,dev,two halves,16,recommendationservice|mem,4.183333333333334,1.0,3.0,1
+inesc_ob,dev,two halves,16,recommendationservice|socket,2.183333333333333,1.0,2.0,1
+inesc_ob,dev,size by rule,9,checkoutservice|cpu,3.433333333333333,1.0,2.0,1
+inesc_ob,dev,size by rule,9,checkoutservice|delay,6.583333333333333,0.9166666666666666,9.0,1
+inesc_ob,dev,size by rule,9,checkoutservice|failure,1.0333333333333334,1.0,1.0,1
+inesc_ob,dev,size by rule,9,checkoutservice|loss,2.316666666666667,1.0,5.0,1
+inesc_ob,dev,size by rule,9,checkoutservice|mem,1.2833333333333334,1.0,1.0,1
+inesc_ob,dev,size by rule,9,checkoutservice|socket,2.1166666666666667,1.0,2.0,1
+inesc_ob,dev,size by rule,9,currencyservice|cpu,1.0,1.0,1.0,1
+inesc_ob,dev,size by rule,9,currencyservice|delay,1.6666666666666667,1.0,1.0,1
+inesc_ob,dev,size by rule,9,currencyservice|failure,1.6333333333333333,1.0,2.0,1
+inesc_ob,dev,size by rule,9,currencyservice|loss,1.7833333333333334,1.0,2.0,1
+inesc_ob,dev,size by rule,9,currencyservice|mem,4.166666666666667,0.9666666666666667,2.0,1
+inesc_ob,dev,size by rule,9,currencyservice|socket,4.416666666666667,0.9666666666666667,5.0,1
+inesc_ob,dev,size by rule,9,emailservice|cpu,1.2333333333333334,1.0,1.0,1
+inesc_ob,dev,size by rule,9,emailservice|delay,1.0666666666666667,1.0,1.0,1
+inesc_ob,dev,size by rule,9,emailservice|disk,2.0,1.0,1.0,1
+inesc_ob,dev,size by rule,9,emailservice|failure,1.0166666666666666,1.0,1.0,1
+inesc_ob,dev,size by rule,9,emailservice|loss,4.066666666666666,0.55,5.0,1
+inesc_ob,dev,size by rule,9,emailservice|mem,1.0166666666666666,1.0,1.0,1
+inesc_ob,dev,size by rule,9,emailservice|socket,5.833333333333333,0.8,6.0,1
+inesc_ob,dev,size by rule,9,productcatalogservice|cpu,2.5,1.0,2.0,1
+inesc_ob,dev,size by rule,9,productcatalogservice|delay,2.5,1.0,2.0,1
+inesc_ob,dev,size by rule,9,productcatalogservice|disk,4.316666666666666,0.05,5.0,0
+inesc_ob,dev,size by rule,9,productcatalogservice|failure,2.0,0.85,2.0,1
+inesc_ob,dev,size by rule,9,productcatalogservice|loss,4.25,0.55,2.0,0
+inesc_ob,dev,size by rule,9,productcatalogservice|mem,1.0166666666666666,1.0,1.0,1
+inesc_ob,dev,size by rule,9,productcatalogservice|socket,1.8833333333333333,0.85,2.0,1
+inesc_ob,dev,size by rule,9,recommendationservice|cpu,1.0,1.0,1.0,1
+inesc_ob,dev,size by rule,9,recommendationservice|delay,4.45,0.8333333333333334,5.0,1
+inesc_ob,dev,size by rule,9,recommendationservice|disk,5.566666666666666,0.4166666666666667,4.0,0
+inesc_ob,dev,size by rule,9,recommendationservice|failure,1.0,1.0,1.0,1
+inesc_ob,dev,size by rule,9,recommendationservice|loss,1.0,1.0,1.0,1
+inesc_ob,dev,size by rule,9,recommendationservice|mem,3.1166666666666667,1.0,3.0,1
+inesc_ob,dev,size by rule,9,recommendationservice|socket,1.8166666666666667,1.0,2.0,1
+inesc_ob,dev,9 for the cut,9,checkoutservice|cpu,3.433333333333333,1.0,2.0,1
+inesc_ob,dev,9 for the cut,9,checkoutservice|delay,6.583333333333333,0.9166666666666666,9.0,1
+inesc_ob,dev,9 for the cut,9,checkoutservice|failure,1.0333333333333334,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,checkoutservice|loss,2.316666666666667,1.0,5.0,1
+inesc_ob,dev,9 for the cut,9,checkoutservice|mem,1.2833333333333334,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,checkoutservice|socket,2.1166666666666667,1.0,2.0,1
+inesc_ob,dev,9 for the cut,9,currencyservice|cpu,1.0,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,currencyservice|delay,1.6666666666666667,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,currencyservice|failure,1.6333333333333333,1.0,2.0,1
+inesc_ob,dev,9 for the cut,9,currencyservice|loss,1.7833333333333334,1.0,2.0,1
+inesc_ob,dev,9 for the cut,9,currencyservice|mem,4.166666666666667,0.9666666666666667,2.0,1
+inesc_ob,dev,9 for the cut,9,currencyservice|socket,4.416666666666667,0.9666666666666667,5.0,1
+inesc_ob,dev,9 for the cut,9,emailservice|cpu,1.2333333333333334,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,emailservice|delay,1.0666666666666667,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,emailservice|disk,2.0,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,emailservice|failure,1.0166666666666666,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,emailservice|loss,4.066666666666666,0.55,5.0,1
+inesc_ob,dev,9 for the cut,9,emailservice|mem,1.0166666666666666,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,emailservice|socket,5.833333333333333,0.8,6.0,1
+inesc_ob,dev,9 for the cut,9,productcatalogservice|cpu,2.5,1.0,2.0,1
+inesc_ob,dev,9 for the cut,9,productcatalogservice|delay,2.5,1.0,2.0,1
+inesc_ob,dev,9 for the cut,9,productcatalogservice|disk,4.316666666666666,0.05,5.0,0
+inesc_ob,dev,9 for the cut,9,productcatalogservice|failure,2.0,0.85,2.0,1
+inesc_ob,dev,9 for the cut,9,productcatalogservice|loss,4.25,0.55,2.0,0
+inesc_ob,dev,9 for the cut,9,productcatalogservice|mem,1.0166666666666666,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,productcatalogservice|socket,1.8833333333333333,0.85,2.0,1
+inesc_ob,dev,9 for the cut,9,recommendationservice|cpu,1.0,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,recommendationservice|delay,4.45,0.8333333333333334,5.0,1
+inesc_ob,dev,9 for the cut,9,recommendationservice|disk,5.566666666666666,0.4166666666666667,4.0,0
+inesc_ob,dev,9 for the cut,9,recommendationservice|failure,1.0,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,recommendationservice|loss,1.0,1.0,1.0,1
+inesc_ob,dev,9 for the cut,9,recommendationservice|mem,3.1166666666666667,1.0,3.0,1
+inesc_ob,dev,9 for the cut,9,recommendationservice|socket,1.8166666666666667,1.0,2.0,1
+inesc_ob,dev,19 for the cut,19,checkoutservice|cpu,2.683333333333333,1.0,2.0,1
+inesc_ob,dev,19 for the cut,19,checkoutservice|delay,6.3,0.95,9.0,1
+inesc_ob,dev,19 for the cut,19,checkoutservice|failure,1.0,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,checkoutservice|loss,2.3333333333333335,1.0,5.0,1
+inesc_ob,dev,19 for the cut,19,checkoutservice|mem,1.35,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,checkoutservice|socket,2.033333333333333,1.0,2.0,1
+inesc_ob,dev,19 for the cut,19,currencyservice|cpu,1.0,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,currencyservice|delay,2.05,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,currencyservice|failure,1.8166666666666667,1.0,2.0,1
+inesc_ob,dev,19 for the cut,19,currencyservice|loss,1.95,1.0,2.0,1
+inesc_ob,dev,19 for the cut,19,currencyservice|mem,4.15,1.0,2.0,1
+inesc_ob,dev,19 for the cut,19,currencyservice|socket,3.533333333333333,0.9833333333333333,5.0,1
+inesc_ob,dev,19 for the cut,19,emailservice|cpu,1.2333333333333334,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,emailservice|delay,1.1833333333333333,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,emailservice|disk,2.7,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,emailservice|failure,1.0166666666666666,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,emailservice|loss,4.7,0.5333333333333333,5.0,1
+inesc_ob,dev,19 for the cut,19,emailservice|mem,1.05,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,emailservice|socket,5.083333333333333,0.7666666666666667,6.0,1
+inesc_ob,dev,19 for the cut,19,productcatalogservice|cpu,2.7333333333333334,1.0,2.0,1
+inesc_ob,dev,19 for the cut,19,productcatalogservice|delay,2.8333333333333335,1.0,2.0,1
+inesc_ob,dev,19 for the cut,19,productcatalogservice|disk,4.033333333333333,0.0,5.0,0
+inesc_ob,dev,19 for the cut,19,productcatalogservice|failure,2.3833333333333333,0.9833333333333333,2.0,1
+inesc_ob,dev,19 for the cut,19,productcatalogservice|loss,4.633333333333334,0.5666666666666667,2.0,0
+inesc_ob,dev,19 for the cut,19,productcatalogservice|mem,1.2,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,productcatalogservice|socket,2.1666666666666665,0.95,2.0,1
+inesc_ob,dev,19 for the cut,19,recommendationservice|cpu,1.0,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,recommendationservice|delay,5.033333333333333,0.9833333333333333,5.0,1
+inesc_ob,dev,19 for the cut,19,recommendationservice|disk,4.266666666666667,0.15,4.0,0
+inesc_ob,dev,19 for the cut,19,recommendationservice|failure,1.0,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,recommendationservice|loss,1.0,1.0,1.0,1
+inesc_ob,dev,19 for the cut,19,recommendationservice|mem,3.3333333333333335,1.0,3.0,1
+inesc_ob,dev,19 for the cut,19,recommendationservice|socket,2.05,1.0,2.0,1
+inesc_ob,dev,29 for the cut,29,checkoutservice|cpu,2.25,1.0,2.0,1
+inesc_ob,dev,29 for the cut,29,checkoutservice|delay,6.8,1.0,9.0,1
+inesc_ob,dev,29 for the cut,29,checkoutservice|failure,2.7333333333333334,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,checkoutservice|loss,4.066666666666666,1.0,5.0,1
+inesc_ob,dev,29 for the cut,29,checkoutservice|mem,1.85,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,checkoutservice|socket,3.816666666666667,1.0,2.0,1
+inesc_ob,dev,29 for the cut,29,currencyservice|cpu,1.2666666666666666,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,currencyservice|delay,3.8,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,currencyservice|failure,2.3666666666666667,1.0,2.0,1
+inesc_ob,dev,29 for the cut,29,currencyservice|loss,2.033333333333333,0.9833333333333333,2.0,1
+inesc_ob,dev,29 for the cut,29,currencyservice|mem,4.3,1.0,2.0,1
+inesc_ob,dev,29 for the cut,29,currencyservice|socket,3.2333333333333334,1.0,5.0,1
+inesc_ob,dev,29 for the cut,29,emailservice|cpu,1.8333333333333333,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,emailservice|delay,3.183333333333333,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,emailservice|disk,5.966666666666667,0.9833333333333333,1.0,1
+inesc_ob,dev,29 for the cut,29,emailservice|failure,1.2166666666666666,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,emailservice|loss,4.633333333333334,0.2,5.0,1
+inesc_ob,dev,29 for the cut,29,emailservice|mem,1.0333333333333334,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,emailservice|socket,6.016666666666667,0.9333333333333333,6.0,1
+inesc_ob,dev,29 for the cut,29,productcatalogservice|cpu,2.8666666666666667,1.0,2.0,1
+inesc_ob,dev,29 for the cut,29,productcatalogservice|delay,3.7333333333333334,1.0,2.0,1
+inesc_ob,dev,29 for the cut,29,productcatalogservice|disk,3.8833333333333333,0.0,5.0,0
+inesc_ob,dev,29 for the cut,29,productcatalogservice|failure,2.966666666666667,1.0,2.0,1
+inesc_ob,dev,29 for the cut,29,productcatalogservice|loss,6.1,0.6666666666666666,2.0,0
+inesc_ob,dev,29 for the cut,29,productcatalogservice|mem,2.1,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,productcatalogservice|socket,3.3333333333333335,1.0,2.0,1
+inesc_ob,dev,29 for the cut,29,recommendationservice|cpu,1.4166666666666667,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,recommendationservice|delay,5.683333333333334,1.0,5.0,1
+inesc_ob,dev,29 for the cut,29,recommendationservice|disk,4.1,0.05,4.0,0
+inesc_ob,dev,29 for the cut,29,recommendationservice|failure,1.3166666666666667,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,recommendationservice|loss,1.15,1.0,1.0,1
+inesc_ob,dev,29 for the cut,29,recommendationservice|mem,4.9,1.0,3.0,1
+inesc_ob,dev,29 for the cut,29,recommendationservice|socket,2.75,0.9666666666666667,2.0,1
+inesc_ss,dev,two halves,12,carts|cpu,1.4666666666666666,0.9666666666666667,1.0,1
+inesc_ss,dev,two halves,12,carts|delay,1.4833333333333334,1.0,1.0,1
+inesc_ss,dev,two halves,12,carts|failure,1.5,1.0,1.0,1
+inesc_ss,dev,two halves,12,carts|loss,1.55,1.0,1.0,1
+inesc_ss,dev,two halves,12,carts|socket,1.2666666666666666,1.0,1.0,1
+inesc_ss,dev,two halves,12,catalogue|cpu,1.0,1.0,1.0,1
+inesc_ss,dev,two halves,12,catalogue|delay,1.1166666666666667,1.0,1.0,1
+inesc_ss,dev,two halves,12,catalogue|failure,1.0333333333333334,1.0,1.0,1
+inesc_ss,dev,two halves,12,catalogue|loss,1.3333333333333333,0.03333333333333333,1.0,0
+inesc_ss,dev,two halves,12,catalogue|mem,2.7,1.0,1.0,1
+inesc_ss,dev,two halves,12,catalogue|socket,1.0,1.0,1.0,1
+inesc_ss,dev,two halves,12,orders|delay,2.2666666666666666,0.48333333333333334,0.0,0
+inesc_ss,dev,two halves,12,orders|failure,1.0,1.0,1.0,1
+inesc_ss,dev,two halves,12,orders|mem,2.65,0.9,1.0,1
+inesc_ss,dev,two halves,12,orders|socket,2.183333333333333,0.85,2.0,1
+inesc_ss,dev,two halves,12,payment|failure,1.0,1.0,1.0,1
+inesc_ss,dev,two halves,12,payment|loss,1.0,1.0,1.0,1
+inesc_ss,dev,two halves,12,payment|mem,1.25,1.0,1.0,1
+inesc_ss,dev,two halves,12,payment|socket,1.0,1.0,1.0,1
+inesc_ss,dev,two halves,12,user|delay,1.1833333333333333,1.0,1.0,1
+inesc_ss,dev,two halves,12,user|failure,1.0,1.0,1.0,1
+inesc_ss,dev,two halves,12,user|loss,1.05,1.0,1.0,1
+inesc_ss,dev,two halves,12,user|mem,1.8833333333333333,0.8833333333333333,1.0,1
+inesc_ss,dev,two halves,12,user|socket,1.0,1.0,1.0,1
+inesc_ss,dev,size by rule,9,carts|cpu,1.3833333333333333,0.9,1.0,1
+inesc_ss,dev,size by rule,9,carts|delay,1.2833333333333334,1.0,1.0,1
+inesc_ss,dev,size by rule,9,carts|failure,1.45,1.0,1.0,1
+inesc_ss,dev,size by rule,9,carts|loss,1.4833333333333334,1.0,1.0,1
+inesc_ss,dev,size by rule,9,carts|socket,1.2,0.9833333333333333,1.0,1
+inesc_ss,dev,size by rule,9,catalogue|cpu,1.0,1.0,1.0,1
+inesc_ss,dev,size by rule,9,catalogue|delay,1.05,1.0,1.0,1
+inesc_ss,dev,size by rule,9,catalogue|failure,1.0,1.0,1.0,1
+inesc_ss,dev,size by rule,9,catalogue|loss,1.15,0.0,1.0,0
+inesc_ss,dev,size by rule,9,catalogue|mem,1.9666666666666666,0.9833333333333333,1.0,1
+inesc_ss,dev,size by rule,9,catalogue|socket,1.0,1.0,1.0,1
+inesc_ss,dev,size by rule,9,orders|delay,1.9333333333333333,0.43333333333333335,0.0,0
+inesc_ss,dev,size by rule,9,orders|failure,1.0,1.0,1.0,1
+inesc_ss,dev,size by rule,9,orders|mem,2.0166666666666666,0.7833333333333333,1.0,1
+inesc_ss,dev,size by rule,9,orders|socket,1.8166666666666667,0.75,2.0,1
+inesc_ss,dev,size by rule,9,payment|failure,1.0,1.0,1.0,1
+inesc_ss,dev,size by rule,9,payment|loss,1.0,1.0,1.0,1
+inesc_ss,dev,size by rule,9,payment|mem,1.3666666666666667,1.0,1.0,1
+inesc_ss,dev,size by rule,9,payment|socket,1.0,1.0,1.0,1
+inesc_ss,dev,size by rule,9,user|delay,1.0333333333333334,1.0,1.0,1
+inesc_ss,dev,size by rule,9,user|failure,1.0,1.0,1.0,1
+inesc_ss,dev,size by rule,9,user|loss,1.0333333333333334,1.0,1.0,1
+inesc_ss,dev,size by rule,9,user|mem,1.4833333333333334,0.75,1.0,1
+inesc_ss,dev,size by rule,9,user|socket,1.0166666666666666,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,carts|cpu,1.3833333333333333,0.9,1.0,1
+inesc_ss,dev,9 for the cut,9,carts|delay,1.2833333333333334,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,carts|failure,1.45,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,carts|loss,1.4833333333333334,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,carts|socket,1.2,0.9833333333333333,1.0,1
+inesc_ss,dev,9 for the cut,9,catalogue|cpu,1.0,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,catalogue|delay,1.05,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,catalogue|failure,1.0,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,catalogue|loss,1.15,0.0,1.0,0
+inesc_ss,dev,9 for the cut,9,catalogue|mem,1.9666666666666666,0.9833333333333333,1.0,1
+inesc_ss,dev,9 for the cut,9,catalogue|socket,1.0,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,orders|delay,1.9333333333333333,0.43333333333333335,0.0,0
+inesc_ss,dev,9 for the cut,9,orders|failure,1.0,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,orders|mem,2.0166666666666666,0.7833333333333333,1.0,1
+inesc_ss,dev,9 for the cut,9,orders|socket,1.8166666666666667,0.75,2.0,1
+inesc_ss,dev,9 for the cut,9,payment|failure,1.0,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,payment|loss,1.0,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,payment|mem,1.3666666666666667,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,payment|socket,1.0,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,user|delay,1.0333333333333334,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,user|failure,1.0,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,user|loss,1.0333333333333334,1.0,1.0,1
+inesc_ss,dev,9 for the cut,9,user|mem,1.4833333333333334,0.75,1.0,1
+inesc_ss,dev,9 for the cut,9,user|socket,1.0166666666666666,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,carts|cpu,1.5166666666666666,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,carts|delay,1.6833333333333333,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,carts|failure,1.7833333333333334,0.9833333333333333,1.0,1
+inesc_ss,dev,19 for the cut,19,carts|loss,1.7,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,carts|socket,1.1333333333333333,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,catalogue|cpu,1.0,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,catalogue|delay,1.2833333333333334,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,catalogue|failure,1.05,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,catalogue|loss,1.25,0.0,1.0,0
+inesc_ss,dev,19 for the cut,19,catalogue|mem,2.5166666666666666,0.95,1.0,1
+inesc_ss,dev,19 for the cut,19,catalogue|socket,1.0333333333333334,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,orders|delay,2.216666666666667,0.2,0.0,0
+inesc_ss,dev,19 for the cut,19,orders|failure,1.0,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,orders|mem,3.2666666666666666,0.9,1.0,1
+inesc_ss,dev,19 for the cut,19,orders|socket,1.9,0.85,2.0,1
+inesc_ss,dev,19 for the cut,19,payment|failure,1.0,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,payment|loss,1.0,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,payment|mem,1.95,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,payment|socket,1.0,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,user|delay,1.45,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,user|failure,1.0,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,user|loss,1.1,1.0,1.0,1
+inesc_ss,dev,19 for the cut,19,user|mem,2.1,0.7,1.0,1
+inesc_ss,dev,19 for the cut,19,user|socket,1.0666666666666667,1.0,1.0,1
+isp,five,two halves,18,db_003|db-close,16.1,1.0,17.0,1
+isp,five,two halves,18,db_003|db-connection-limit,13.716666666666667,1.0,13.0,1
+isp,five,two halves,18,db_003|db_007|db-close,12.566666666666666,0.65,11.0,0
+isp,five,two halves,18,db_003|db_007|db-connection-limit,14.216666666666667,1.0,14.0,1
+isp,five,two halves,18,db_007|db-close,13.633333333333333,0.9666666666666667,12.0,1
+isp,five,two halves,18,db_007|db-connection-limit,13.25,0.9833333333333333,7.0,1
+isp,five,two halves,18,docker_001|CPU-fault,14.75,0.8833333333333333,14.0,1
+isp,five,two halves,18,docker_001|docker_004|network-delay,12.65,0.9833333333333333,13.0,1
+isp,five,two halves,18,docker_001|network-delay,15.716666666666667,0.9,15.0,1
+isp,five,two halves,18,docker_002|CPU-fault,15.05,1.0,12.0,1
+isp,five,two halves,18,docker_002|network-delay,14.2,1.0,15.0,1
+isp,five,two halves,18,docker_002|network-loss,16.066666666666666,1.0,14.0,1
+isp,five,two halves,18,docker_003|CPU-fault,16.433333333333334,1.0,16.0,1
+isp,five,two halves,18,docker_003|network-delay,11.783333333333333,1.0,12.0,1
+isp,five,two halves,18,docker_003|network-loss,12.166666666666666,1.0,13.0,1
+isp,five,two halves,18,docker_004|CPU-fault,16.4,1.0,17.0,1
+isp,five,two halves,18,docker_004|network-delay,15.616666666666667,0.9833333333333333,15.0,1
+isp,five,two halves,18,docker_004|network-loss,15.95,1.0,16.0,1
+isp,five,two halves,18,docker_005|CPU-fault,14.883333333333333,1.0,14.0,1
+isp,five,two halves,18,docker_005|network-delay,13.633333333333333,1.0,14.0,1
+isp,five,two halves,18,docker_006|CPU-fault,15.066666666666666,1.0,14.0,1
+isp,five,two halves,18,docker_006|docker_007|network-loss,14.55,1.0,14.0,1
+isp,five,two halves,18,docker_006|network-delay,14.8,0.8,16.0,1
+isp,five,two halves,18,docker_007|network-delay,15.133333333333333,1.0,14.0,1
+isp,five,two halves,18,docker_007|network-loss,13.2,0.55,11.0,0
+isp,five,two halves,18,docker_008|CPU-fault,15.683333333333334,1.0,16.0,1
+isp,five,two halves,18,docker_008|network-delay,16.483333333333334,0.9,16.0,1
+isp,five,two halves,18,docker_008|network-loss,15.55,0.85,11.0,0
+isp,five,two halves,18,os_017|network-delay,16.733333333333334,0.9333333333333333,17.0,1
+isp,five,two halves,18,os_017|network-loss,16.05,1.0,16.0,1
+isp,five,two halves,18,os_018|network-delay,15.65,0.9166666666666666,16.0,1
+isp,five,two halves,18,os_018|network-loss,15.333333333333334,0.9833333333333333,15.0,1
+isp,five,two halves,18,os_019|network-loss,15.1,1.0,13.0,1
+isp,five,two halves,18,os_020|network-delay,14.883333333333333,0.9666666666666667,14.0,1
+isp,five,two halves,18,os_021|network-delay,16.716666666666665,0.9833333333333333,17.0,1
+isp,five,two halves,18,os_021|network-loss,16.116666666666667,0.8666666666666667,16.0,1
+isp,five,size by rule,9,db_003|db-close,15.883333333333333,1.0,17.0,1
+isp,five,size by rule,9,db_003|db-connection-limit,12.983333333333333,1.0,13.0,1
+isp,five,size by rule,9,db_003|db_007|db-close,10.55,0.15,11.0,0
+isp,five,size by rule,9,db_003|db_007|db-connection-limit,12.966666666666667,1.0,14.0,1
+isp,five,size by rule,9,db_007|db-close,12.466666666666667,1.0,12.0,1
+isp,five,size by rule,9,db_007|db-connection-limit,10.333333333333334,1.0,7.0,1
+isp,five,size by rule,9,docker_001|CPU-fault,13.3,0.8166666666666667,14.0,1
+isp,five,size by rule,9,docker_001|docker_004|network-delay,12.316666666666666,0.9833333333333333,13.0,1
+isp,five,size by rule,9,docker_001|network-delay,13.55,0.6833333333333333,15.0,1
+isp,five,size by rule,9,docker_002|CPU-fault,13.766666666666667,1.0,12.0,1
+isp,five,size by rule,9,docker_002|network-delay,14.066666666666666,1.0,15.0,1
+isp,five,size by rule,9,docker_002|network-loss,14.683333333333334,1.0,14.0,1
+isp,five,size by rule,9,docker_003|CPU-fault,16.133333333333333,1.0,16.0,1
+isp,five,size by rule,9,docker_003|network-delay,11.316666666666666,1.0,12.0,1
+isp,five,size by rule,9,docker_003|network-loss,11.9,1.0,13.0,1
+isp,five,size by rule,9,docker_004|CPU-fault,15.233333333333333,1.0,17.0,1
+isp,five,size by rule,9,docker_004|network-delay,14.6,0.95,15.0,1
+isp,five,size by rule,9,docker_004|network-loss,15.0,1.0,16.0,1
+isp,five,size by rule,9,docker_005|CPU-fault,13.8,1.0,14.0,1
+isp,five,size by rule,9,docker_005|network-delay,13.35,1.0,14.0,1
+isp,five,size by rule,9,docker_006|CPU-fault,13.716666666666667,0.9833333333333333,14.0,1
+isp,five,size by rule,9,docker_006|docker_007|network-loss,13.8,1.0,14.0,1
+isp,five,size by rule,9,docker_006|network-delay,13.5,0.6,16.0,1
+isp,five,size by rule,9,docker_007|network-delay,14.3,1.0,14.0,1
+isp,five,size by rule,9,docker_007|network-loss,10.716666666666667,0.35,11.0,0
+isp,five,size by rule,9,docker_008|CPU-fault,14.883333333333333,1.0,16.0,1
+isp,five,size by rule,9,docker_008|network-delay,15.2,0.7833333333333333,16.0,1
+isp,five,size by rule,9,docker_008|network-loss,12.3,0.4666666666666667,11.0,0
+isp,five,size by rule,9,os_017|network-delay,16.566666666666666,0.9166666666666666,17.0,1
+isp,five,size by rule,9,os_017|network-loss,15.083333333333334,1.0,16.0,1
+isp,five,size by rule,9,os_018|network-delay,14.466666666666667,0.8833333333333333,16.0,1
+isp,five,size by rule,9,os_018|network-loss,14.416666666666666,0.9666666666666667,15.0,1
+isp,five,size by rule,9,os_019|network-loss,12.733333333333333,0.9833333333333333,13.0,1
+isp,five,size by rule,9,os_020|network-delay,14.0,0.9666666666666667,14.0,1
+isp,five,size by rule,9,os_021|network-delay,16.25,0.9833333333333333,17.0,1
+isp,five,size by rule,9,os_021|network-loss,15.8,0.9333333333333333,16.0,1
+isp,five,9 for the cut,9,db_003|db-close,15.883333333333333,1.0,17.0,1
+isp,five,9 for the cut,9,db_003|db-connection-limit,12.983333333333333,1.0,13.0,1
+isp,five,9 for the cut,9,db_003|db_007|db-close,10.55,0.15,11.0,0
+isp,five,9 for the cut,9,db_003|db_007|db-connection-limit,12.966666666666667,1.0,14.0,1
+isp,five,9 for the cut,9,db_007|db-close,12.466666666666667,1.0,12.0,1
+isp,five,9 for the cut,9,db_007|db-connection-limit,10.333333333333334,1.0,7.0,1
+isp,five,9 for the cut,9,docker_001|CPU-fault,13.3,0.8166666666666667,14.0,1
+isp,five,9 for the cut,9,docker_001|docker_004|network-delay,12.316666666666666,0.9833333333333333,13.0,1
+isp,five,9 for the cut,9,docker_001|network-delay,13.55,0.6833333333333333,15.0,1
+isp,five,9 for the cut,9,docker_002|CPU-fault,13.766666666666667,1.0,12.0,1
+isp,five,9 for the cut,9,docker_002|network-delay,14.066666666666666,1.0,15.0,1
+isp,five,9 for the cut,9,docker_002|network-loss,14.683333333333334,1.0,14.0,1
+isp,five,9 for the cut,9,docker_003|CPU-fault,16.133333333333333,1.0,16.0,1
+isp,five,9 for the cut,9,docker_003|network-delay,11.316666666666666,1.0,12.0,1
+isp,five,9 for the cut,9,docker_003|network-loss,11.9,1.0,13.0,1
+isp,five,9 for the cut,9,docker_004|CPU-fault,15.233333333333333,1.0,17.0,1
+isp,five,9 for the cut,9,docker_004|network-delay,14.6,0.95,15.0,1
+isp,five,9 for the cut,9,docker_004|network-loss,15.0,1.0,16.0,1
+isp,five,9 for the cut,9,docker_005|CPU-fault,13.8,1.0,14.0,1
+isp,five,9 for the cut,9,docker_005|network-delay,13.35,1.0,14.0,1
+isp,five,9 for the cut,9,docker_006|CPU-fault,13.716666666666667,0.9833333333333333,14.0,1
+isp,five,9 for the cut,9,docker_006|docker_007|network-loss,13.8,1.0,14.0,1
+isp,five,9 for the cut,9,docker_006|network-delay,13.5,0.6,16.0,1
+isp,five,9 for the cut,9,docker_007|network-delay,14.3,1.0,14.0,1
+isp,five,9 for the cut,9,docker_007|network-loss,10.716666666666667,0.35,11.0,0
+isp,five,9 for the cut,9,docker_008|CPU-fault,14.883333333333333,1.0,16.0,1
+isp,five,9 for the cut,9,docker_008|network-delay,15.2,0.7833333333333333,16.0,1
+isp,five,9 for the cut,9,docker_008|network-loss,12.3,0.4666666666666667,11.0,0
+isp,five,9 for the cut,9,os_017|network-delay,16.566666666666666,0.9166666666666666,17.0,1
+isp,five,9 for the cut,9,os_017|network-loss,15.083333333333334,1.0,16.0,1
+isp,five,9 for the cut,9,os_018|network-delay,14.466666666666667,0.8833333333333333,16.0,1
+isp,five,9 for the cut,9,os_018|network-loss,14.416666666666666,0.9666666666666667,15.0,1
+isp,five,9 for the cut,9,os_019|network-loss,12.733333333333333,0.9833333333333333,13.0,1
+isp,five,9 for the cut,9,os_020|network-delay,14.0,0.9666666666666667,14.0,1
+isp,five,9 for the cut,9,os_021|network-delay,16.25,0.9833333333333333,17.0,1
+isp,five,9 for the cut,9,os_021|network-loss,15.8,0.9333333333333333,16.0,1
+isp,five,19 for the cut,19,db_003|db-close,15.383333333333333,1.0,17.0,1
+isp,five,19 for the cut,19,db_003|db-connection-limit,12.533333333333333,1.0,13.0,1
+isp,five,19 for the cut,19,db_003|db_007|db-close,11.583333333333334,0.5833333333333334,11.0,0
+isp,five,19 for the cut,19,db_003|db_007|db-connection-limit,13.266666666666667,1.0,14.0,1
+isp,five,19 for the cut,19,db_007|db-close,12.333333333333334,0.9333333333333333,12.0,1
+isp,five,19 for the cut,19,db_007|db-connection-limit,11.1,0.9833333333333333,7.0,1
+isp,five,19 for the cut,19,docker_001|CPU-fault,13.416666666666666,0.8333333333333334,14.0,1
+isp,five,19 for the cut,19,docker_001|docker_004|network-delay,12.0,0.9166666666666666,13.0,1
+isp,five,19 for the cut,19,docker_001|network-delay,14.016666666666667,0.8166666666666667,15.0,1
+isp,five,19 for the cut,19,docker_002|CPU-fault,13.05,1.0,12.0,1
+isp,five,19 for the cut,19,docker_002|network-delay,13.383333333333333,1.0,15.0,1
+isp,five,19 for the cut,19,docker_002|network-loss,14.95,1.0,14.0,1
+isp,five,19 for the cut,19,docker_003|CPU-fault,15.7,1.0,16.0,1
+isp,five,19 for the cut,19,docker_003|network-delay,11.266666666666667,1.0,12.0,1
+isp,five,19 for the cut,19,docker_003|network-loss,11.533333333333333,1.0,13.0,1
+isp,five,19 for the cut,19,docker_004|CPU-fault,15.166666666666666,0.9833333333333333,17.0,1
+isp,five,19 for the cut,19,docker_004|network-delay,13.983333333333333,0.8833333333333333,15.0,1
+isp,five,19 for the cut,19,docker_004|network-loss,14.883333333333333,1.0,16.0,1
+isp,five,19 for the cut,19,docker_005|CPU-fault,13.633333333333333,1.0,14.0,1
+isp,five,19 for the cut,19,docker_005|network-delay,13.4,1.0,14.0,1
+isp,five,19 for the cut,19,docker_006|CPU-fault,13.05,0.9666666666666667,14.0,1
+isp,five,19 for the cut,19,docker_006|docker_007|network-loss,12.95,1.0,14.0,1
+isp,five,19 for the cut,19,docker_006|network-delay,13.416666666666666,0.6,16.0,1
+isp,five,19 for the cut,19,docker_007|network-delay,14.466666666666667,0.9833333333333333,14.0,1
+isp,five,19 for the cut,19,docker_007|network-loss,11.05,0.35,11.0,0
+isp,five,19 for the cut,19,docker_008|CPU-fault,14.133333333333333,0.9833333333333333,16.0,1
+isp,five,19 for the cut,19,docker_008|network-delay,14.75,0.7166666666666667,16.0,1
+isp,five,19 for the cut,19,docker_008|network-loss,13.516666666666667,0.6666666666666666,11.0,0
+isp,five,19 for the cut,19,os_017|network-delay,15.85,0.8833333333333333,17.0,1
+isp,five,19 for the cut,19,os_017|network-loss,14.833333333333334,0.9333333333333333,16.0,1
+isp,five,19 for the cut,19,os_018|network-delay,13.933333333333334,0.8833333333333333,16.0,1
+isp,five,19 for the cut,19,os_018|network-loss,14.083333333333334,0.9333333333333333,15.0,1
+isp,five,19 for the cut,19,os_019|network-loss,12.933333333333334,1.0,13.0,1
+isp,five,19 for the cut,19,os_020|network-delay,13.2,0.8666666666666667,14.0,1
+isp,five,19 for the cut,19,os_021|network-delay,15.85,0.9333333333333333,17.0,1
+isp,five,19 for the cut,19,os_021|network-loss,15.7,0.8,16.0,1
+isp,five,29 for the cut,29,db_003|db-close,14.983333333333333,0.9666666666666667,17.0,1
+isp,five,29 for the cut,29,db_003|db-connection-limit,12.483333333333333,1.0,13.0,1
+isp,five,29 for the cut,29,db_003|db_007|db-close,13.75,0.9166666666666666,11.0,0
+isp,five,29 for the cut,29,db_003|db_007|db-connection-limit,13.95,1.0,14.0,1
+isp,five,29 for the cut,29,db_007|db-close,13.316666666666666,0.9,12.0,1
+isp,five,29 for the cut,29,db_007|db-connection-limit,12.416666666666666,0.8833333333333333,7.0,1
+isp,five,29 for the cut,29,docker_001|CPU-fault,13.566666666666666,0.7166666666666667,14.0,1
+isp,five,29 for the cut,29,docker_001|docker_004|network-delay,12.016666666666667,0.9333333333333333,13.0,1
+isp,five,29 for the cut,29,docker_001|network-delay,16.183333333333334,0.9166666666666666,15.0,1
+isp,five,29 for the cut,29,docker_002|CPU-fault,15.383333333333333,1.0,12.0,1
+isp,five,29 for the cut,29,docker_002|network-delay,13.8,0.9666666666666667,15.0,1
+isp,five,29 for the cut,29,docker_002|network-loss,15.766666666666667,0.9666666666666667,14.0,1
+isp,five,29 for the cut,29,docker_003|CPU-fault,15.95,1.0,16.0,1
+isp,five,29 for the cut,29,docker_003|network-delay,11.65,1.0,12.0,1
+isp,five,29 for the cut,29,docker_003|network-loss,11.516666666666667,1.0,13.0,1
+isp,five,29 for the cut,29,docker_004|CPU-fault,16.05,0.9666666666666667,17.0,1
+isp,five,29 for the cut,29,docker_004|network-delay,15.5,1.0,15.0,1
+isp,five,29 for the cut,29,docker_004|network-loss,15.416666666666666,1.0,16.0,1
+isp,five,29 for the cut,29,docker_005|CPU-fault,15.016666666666667,0.9833333333333333,14.0,1
+isp,five,29 for the cut,29,docker_005|network-delay,13.3,0.95,14.0,1
+isp,five,29 for the cut,29,docker_006|CPU-fault,14.833333333333334,0.8333333333333334,14.0,1
+isp,five,29 for the cut,29,docker_006|docker_007|network-loss,14.466666666666667,1.0,14.0,1
+isp,five,29 for the cut,29,docker_006|network-delay,14.933333333333334,0.8333333333333334,16.0,1
+isp,five,29 for the cut,29,docker_007|network-delay,14.816666666666666,0.8333333333333334,14.0,1
+isp,five,29 for the cut,29,docker_007|network-loss,13.416666666666666,0.5333333333333333,11.0,0
+isp,five,29 for the cut,29,docker_008|CPU-fault,15.483333333333333,0.9166666666666666,16.0,1
+isp,five,29 for the cut,29,docker_008|network-delay,14.516666666666667,0.6166666666666667,16.0,1
+isp,five,29 for the cut,29,docker_008|network-loss,15.283333333333333,0.9,11.0,0
+isp,five,29 for the cut,29,os_017|network-delay,14.433333333333334,0.7,17.0,1
+isp,five,29 for the cut,29,os_017|network-loss,14.966666666666667,0.9333333333333333,16.0,1
+isp,five,29 for the cut,29,os_018|network-delay,13.3,0.8333333333333334,16.0,1
+isp,five,29 for the cut,29,os_018|network-loss,13.966666666666667,0.85,15.0,1
+isp,five,29 for the cut,29,os_019|network-loss,15.733333333333333,0.9833333333333333,13.0,1
+isp,five,29 for the cut,29,os_020|network-delay,12.533333333333333,0.75,14.0,1
+isp,five,29 for the cut,29,os_021|network-delay,15.8,0.9666666666666667,17.0,1
+isp,five,29 for the cut,29,os_021|network-loss,15.916666666666666,0.9,16.0,1
+market1,five,two halves,6,cartservice|container-network-packet-retransmission,17.0,1.0,3.0,0
+market1,five,two halves,6,cartservice|container-packet-loss,17.0,1.0,2.0,1
+market1,five,two halves,6,checkoutservice|container-network-packet-corruption,17.0,1.0,2.0,1
+market1,five,two halves,6,currencyservice|container-memory-load,17.0,1.0,4.0,1
+market1,five,two halves,6,emailservice|container-packet-loss,16.0,1.0,8.0,1
+market1,five,two halves,6,frontend|container-memory-load,16.0,1.0,4.0,1
+market1,five,two halves,6,node-2|node-memory-consumption,17.0,1.0,11.0,1
+market1,five,two halves,6,node-3|node-disk-read-I/O-consumption,17.0,1.0,3.0,1
+market1,five,two halves,6,node-5|node-disk-write-I/O-consumption,16.0,1.0,15.0,1
+market1,five,two halves,6,node-6|node-disk-write-I/O-consumption,17.0,1.0,15.0,1
+market1,five,two halves,6,productcatalogservice|container-network-latency,17.0,1.0,8.0,1
+market1,five,two halves,6,shippingservice|container-CPU-load,17.0,1.0,1.0,1
+market1,five,two halves,6,shippingservice|container-read-I/O-load,17.0,1.0,3.0,1
+market1,five,size by rule,9,cartservice|container-network-packet-retransmission,5.733333333333333,0.48333333333333334,3.0,0
+market1,five,size by rule,9,cartservice|container-packet-loss,2.5166666666666666,0.9,2.0,1
+market1,five,size by rule,9,checkoutservice|container-network-packet-corruption,1.2333333333333334,1.0,2.0,1
+market1,five,size by rule,9,currencyservice|container-memory-load,3.2666666666666666,1.0,4.0,1
+market1,five,size by rule,9,emailservice|container-packet-loss,6.45,0.9666666666666667,8.0,1
+market1,five,size by rule,9,frontend|container-memory-load,2.1333333333333333,1.0,4.0,1
+market1,five,size by rule,9,node-2|node-memory-consumption,9.683333333333334,0.6,11.0,1
+market1,five,size by rule,9,node-3|node-disk-read-I/O-consumption,11.35,1.0,3.0,1
+market1,five,size by rule,9,node-5|node-disk-write-I/O-consumption,14.416666666666666,1.0,15.0,1
+market1,five,size by rule,9,node-6|node-disk-write-I/O-consumption,13.35,0.7,15.0,1
+market1,five,size by rule,9,productcatalogservice|container-network-latency,7.3,1.0,8.0,1
+market1,five,size by rule,9,shippingservice|container-CPU-load,2.0,1.0,1.0,1
+market1,five,size by rule,9,shippingservice|container-read-I/O-load,2.2666666666666666,1.0,3.0,1
+market1,five,9 for the cut,9,cartservice|container-network-packet-retransmission,5.733333333333333,0.48333333333333334,3.0,0
+market1,five,9 for the cut,9,cartservice|container-packet-loss,2.5166666666666666,0.9,2.0,1
+market1,five,9 for the cut,9,checkoutservice|container-network-packet-corruption,1.2333333333333334,1.0,2.0,1
+market1,five,9 for the cut,9,currencyservice|container-memory-load,3.2666666666666666,1.0,4.0,1
+market1,five,9 for the cut,9,emailservice|container-packet-loss,6.45,0.9666666666666667,8.0,1
+market1,five,9 for the cut,9,frontend|container-memory-load,2.1333333333333333,1.0,4.0,1
+market1,five,9 for the cut,9,node-2|node-memory-consumption,9.683333333333334,0.6,11.0,1
+market1,five,9 for the cut,9,node-3|node-disk-read-I/O-consumption,11.35,1.0,3.0,1
+market1,five,9 for the cut,9,node-5|node-disk-write-I/O-consumption,14.416666666666666,1.0,15.0,1
+market1,five,9 for the cut,9,node-6|node-disk-write-I/O-consumption,13.35,0.7,15.0,1
+market1,five,9 for the cut,9,productcatalogservice|container-network-latency,7.3,1.0,8.0,1
+market1,five,9 for the cut,9,shippingservice|container-CPU-load,2.0,1.0,1.0,1
+market1,five,9 for the cut,9,shippingservice|container-read-I/O-load,2.2666666666666666,1.0,3.0,1
+market2,five,two halves,8,adservice|container-network-latency,16.0,1.0,1.0,0
+market2,five,two halves,8,adservice|container-read-I/O-load,17.0,1.0,6.0,1
+market2,five,two halves,8,cartservice|container-memory-load,17.0,1.0,6.0,1
+market2,five,two halves,8,cartservice|container-network-latency,16.0,1.0,13.0,1
+market2,five,two halves,8,cartservice|container-network-packet-corruption,16.0,1.0,6.0,1
+market2,five,two halves,8,checkoutservice|container-network-packet-corruption,16.0,1.0,5.0,1
+market2,five,two halves,8,frontend|container-memory-load,16.0,1.0,4.0,1
+market2,five,two halves,8,frontend|container-network-latency,15.0,1.0,15.0,1
+market2,five,two halves,8,frontend|container-network-packet-corruption,17.0,1.0,6.0,1
+market2,five,two halves,8,node-6|node-CPU-load,15.0,1.0,10.0,1
+market2,five,two halves,8,node-6|node-disk-write-I/O-consumption,17.0,1.0,16.0,1
+market2,five,two halves,8,productcatalogservice|container-packet-loss,16.0,1.0,2.0,1
+market2,five,two halves,8,recommendationservice|container-network-latency,16.0,1.0,3.0,1
+market2,five,two halves,8,recommendationservice|container-write-I/O-load,17.0,1.0,1.0,1
+market2,five,two halves,8,shippingservice|container-memory-load,16.0,1.0,1.0,1
+market2,five,two halves,8,shippingservice|container-network-packet-corruption,17.0,1.0,8.0,1
+market2,five,two halves,8,shippingservice|container-network-packet-retransmission,16.0,1.0,16.0,1
+market2,five,size by rule,9,adservice|container-network-latency,1.0333333333333334,0.0,1.0,0
+market2,five,size by rule,9,adservice|container-read-I/O-load,5.983333333333333,0.7,6.0,1
+market2,five,size by rule,9,cartservice|container-memory-load,3.183333333333333,1.0,6.0,1
+market2,five,size by rule,9,cartservice|container-network-latency,8.866666666666667,1.0,13.0,1
+market2,five,size by rule,9,cartservice|container-network-packet-corruption,6.783333333333333,1.0,6.0,1
+market2,five,size by rule,9,checkoutservice|container-network-packet-corruption,6.316666666666666,1.0,5.0,1
+market2,five,size by rule,9,frontend|container-memory-load,2.2,1.0,4.0,1
+market2,five,size by rule,9,frontend|container-network-latency,8.433333333333334,1.0,15.0,1
+market2,five,size by rule,9,frontend|container-network-packet-corruption,4.25,1.0,6.0,1
+market2,five,size by rule,9,node-6|node-CPU-load,8.9,1.0,10.0,1
+market2,five,size by rule,9,node-6|node-disk-write-I/O-consumption,10.45,0.6333333333333333,16.0,1
+market2,five,size by rule,9,productcatalogservice|container-packet-loss,2.566666666666667,1.0,2.0,1
+market2,five,size by rule,9,recommendationservice|container-network-latency,4.1,1.0,3.0,1
+market2,five,size by rule,9,recommendationservice|container-write-I/O-load,1.2166666666666666,1.0,1.0,1
+market2,five,size by rule,9,shippingservice|container-memory-load,1.15,1.0,1.0,1
+market2,five,size by rule,9,shippingservice|container-network-packet-corruption,7.383333333333334,0.95,8.0,1
+market2,five,size by rule,9,shippingservice|container-network-packet-retransmission,11.65,1.0,16.0,1
+market2,five,9 for the cut,9,adservice|container-network-latency,1.0333333333333334,0.0,1.0,0
+market2,five,9 for the cut,9,adservice|container-read-I/O-load,5.983333333333333,0.7,6.0,1
+market2,five,9 for the cut,9,cartservice|container-memory-load,3.183333333333333,1.0,6.0,1
+market2,five,9 for the cut,9,cartservice|container-network-latency,8.866666666666667,1.0,13.0,1
+market2,five,9 for the cut,9,cartservice|container-network-packet-corruption,6.783333333333333,1.0,6.0,1
+market2,five,9 for the cut,9,checkoutservice|container-network-packet-corruption,6.316666666666666,1.0,5.0,1
+market2,five,9 for the cut,9,frontend|container-memory-load,2.2,1.0,4.0,1
+market2,five,9 for the cut,9,frontend|container-network-latency,8.433333333333334,1.0,15.0,1
+market2,five,9 for the cut,9,frontend|container-network-packet-corruption,4.25,1.0,6.0,1
+market2,five,9 for the cut,9,node-6|node-CPU-load,8.9,1.0,10.0,1
+market2,five,9 for the cut,9,node-6|node-disk-write-I/O-consumption,10.45,0.6333333333333333,16.0,1
+market2,five,9 for the cut,9,productcatalogservice|container-packet-loss,2.566666666666667,1.0,2.0,1
+market2,five,9 for the cut,9,recommendationservice|container-network-latency,4.1,1.0,3.0,1
+market2,five,9 for the cut,9,recommendationservice|container-write-I/O-load,1.2166666666666666,1.0,1.0,1
+market2,five,9 for the cut,9,shippingservice|container-memory-load,1.15,1.0,1.0,1
+market2,five,9 for the cut,9,shippingservice|container-network-packet-corruption,7.383333333333334,0.95,8.0,1
+market2,five,9 for the cut,9,shippingservice|container-network-packet-retransmission,11.65,1.0,16.0,1
+ops_hs,dev,two halves,7,attractions|PodFailure,19.0,1.0,5.0,0
+ops_hs,dev,two halves,7,frontend|NetworkDelay,17.0,1.0,3.0,1
+ops_hs,dev,two halves,7,frontend|NetworkPartition,15.0,1.0,9.0,1
+ops_hs,dev,two halves,7,geo|PodFailure,16.0,1.0,4.0,1
+ops_hs,dev,two halves,7,profile|PodFailure,15.0,1.0,6.0,1
+ops_hs,dev,two halves,7,rate|PodFailure,12.0,1.0,7.0,1
+ops_hs,dev,two halves,7,recommendation|PodFailure,14.0,1.0,6.0,1
+ops_hs,dev,two halves,7,reservation|CPUStress,20.0,1.0,3.0,1
+ops_hs,dev,two halves,7,reservation|MemoryStress,16.0,1.0,10.0,1
+ops_hs,dev,two halves,7,reservation|PodFailure,16.0,1.0,8.0,1
+ops_hs,dev,two halves,7,search|CPUStress,18.0,1.0,2.0,1
+ops_hs,dev,two halves,7,search|NetworkDelay,18.0,1.0,7.0,1
+ops_hs,dev,two halves,7,search|NetworkPartition,17.0,1.0,3.0,1
+ops_hs,dev,two halves,7,search|PodFailure,15.0,1.0,9.0,1
+ops_hs,dev,two halves,7,user|PodFailure,14.0,1.0,13.0,1
+ops_hs,dev,size by rule,9,attractions|PodFailure,6.25,0.48333333333333334,5.0,0
+ops_hs,dev,size by rule,9,frontend|NetworkDelay,6.233333333333333,1.0,3.0,1
+ops_hs,dev,size by rule,9,frontend|NetworkPartition,8.7,0.9833333333333333,9.0,1
+ops_hs,dev,size by rule,9,geo|PodFailure,4.066666666666666,0.9833333333333333,4.0,1
+ops_hs,dev,size by rule,9,profile|PodFailure,8.766666666666667,1.0,6.0,1
+ops_hs,dev,size by rule,9,rate|PodFailure,7.116666666666666,0.95,7.0,1
+ops_hs,dev,size by rule,9,recommendation|PodFailure,6.516666666666667,1.0,6.0,1
+ops_hs,dev,size by rule,9,reservation|CPUStress,5.983333333333333,1.0,3.0,1
+ops_hs,dev,size by rule,9,reservation|MemoryStress,8.433333333333334,0.7166666666666667,10.0,1
+ops_hs,dev,size by rule,9,reservation|PodFailure,6.5,1.0,8.0,1
+ops_hs,dev,size by rule,9,search|CPUStress,5.383333333333334,1.0,2.0,1
+ops_hs,dev,size by rule,9,search|NetworkDelay,7.2,1.0,7.0,1
+ops_hs,dev,size by rule,9,search|NetworkPartition,2.4166666666666665,0.5,3.0,1
+ops_hs,dev,size by rule,9,search|PodFailure,9.083333333333334,0.9166666666666666,9.0,1
+ops_hs,dev,size by rule,9,user|PodFailure,10.766666666666667,1.0,13.0,1
+ops_hs,dev,9 for the cut,9,attractions|PodFailure,6.25,0.48333333333333334,5.0,0
+ops_hs,dev,9 for the cut,9,frontend|NetworkDelay,6.233333333333333,1.0,3.0,1
+ops_hs,dev,9 for the cut,9,frontend|NetworkPartition,8.7,0.9833333333333333,9.0,1
+ops_hs,dev,9 for the cut,9,geo|PodFailure,4.066666666666666,0.9833333333333333,4.0,1
+ops_hs,dev,9 for the cut,9,profile|PodFailure,8.766666666666667,1.0,6.0,1
+ops_hs,dev,9 for the cut,9,rate|PodFailure,7.116666666666666,0.95,7.0,1
+ops_hs,dev,9 for the cut,9,recommendation|PodFailure,6.516666666666667,1.0,6.0,1
+ops_hs,dev,9 for the cut,9,reservation|CPUStress,5.983333333333333,1.0,3.0,1
+ops_hs,dev,9 for the cut,9,reservation|MemoryStress,8.433333333333334,0.7166666666666667,10.0,1
+ops_hs,dev,9 for the cut,9,reservation|PodFailure,6.5,1.0,8.0,1
+ops_hs,dev,9 for the cut,9,search|CPUStress,5.383333333333334,1.0,2.0,1
+ops_hs,dev,9 for the cut,9,search|NetworkDelay,7.2,1.0,7.0,1
+ops_hs,dev,9 for the cut,9,search|NetworkPartition,2.4166666666666665,0.5,3.0,1
+ops_hs,dev,9 for the cut,9,search|PodFailure,9.083333333333334,0.9166666666666666,9.0,1
+ops_hs,dev,9 for the cut,9,user|PodFailure,10.766666666666667,1.0,13.0,1
+ops_otel-demo,dev,two halves,6,cart|NetworkPartition,14.0,1.0,14.0,1
+ops_otel-demo,dev,two halves,6,checkout|NetworkCorrupt,18.0,1.0,6.0,0
+ops_otel-demo,dev,two halves,6,checkout|NetworkDelay,19.0,1.0,9.0,1
+ops_otel-demo,dev,two halves,6,checkout|NetworkLoss,19.0,1.0,11.0,1
+ops_otel-demo,dev,two halves,6,checkout|NetworkPartition,19.0,1.0,10.0,1
+ops_otel-demo,dev,two halves,6,currency|PodFailure,20.0,1.0,20.0,1
+ops_otel-demo,dev,two halves,6,payment|PodFailure,20.0,1.0,14.0,1
+ops_otel-demo,dev,two halves,6,payment|PodKill,19.0,1.0,4.0,1
+ops_otel-demo,dev,two halves,6,product-catalog|PodFailure,19.0,1.0,18.0,1
+ops_otel-demo,dev,two halves,6,product-catalog|PodKill,21.0,1.0,11.0,1
+ops_otel-demo,dev,two halves,6,quote|PodFailure,18.0,1.0,12.0,1
+ops_otel-demo,dev,two halves,6,recommendation|NetworkDelay,18.0,1.0,2.0,1
+ops_otel-demo,dev,two halves,6,shipping|NetworkDelay,18.0,1.0,15.0,1
+ops_otel-demo,dev,size by rule,9,cart|NetworkPartition,10.983333333333333,0.9166666666666666,14.0,1
+ops_otel-demo,dev,size by rule,9,checkout|NetworkCorrupt,11.033333333333333,0.7166666666666667,6.0,0
+ops_otel-demo,dev,size by rule,9,checkout|NetworkDelay,10.45,0.9166666666666666,9.0,1
+ops_otel-demo,dev,size by rule,9,checkout|NetworkLoss,12.766666666666667,1.0,11.0,1
+ops_otel-demo,dev,size by rule,9,checkout|NetworkPartition,13.0,1.0,10.0,1
+ops_otel-demo,dev,size by rule,9,currency|PodFailure,18.6,1.0,20.0,1
+ops_otel-demo,dev,size by rule,9,payment|PodFailure,7.633333333333334,0.6,14.0,1
+ops_otel-demo,dev,size by rule,9,payment|PodKill,3.5166666666666666,1.0,4.0,1
+ops_otel-demo,dev,size by rule,9,product-catalog|PodFailure,15.033333333333333,1.0,18.0,1
+ops_otel-demo,dev,size by rule,9,product-catalog|PodKill,12.216666666666667,0.8833333333333333,11.0,1
+ops_otel-demo,dev,size by rule,9,quote|PodFailure,14.45,1.0,12.0,1
+ops_otel-demo,dev,size by rule,9,recommendation|NetworkDelay,2.283333333333333,0.6166666666666667,2.0,1
+ops_otel-demo,dev,size by rule,9,shipping|NetworkDelay,13.433333333333334,1.0,15.0,1
+ops_otel-demo,dev,9 for the cut,9,cart|NetworkPartition,10.983333333333333,0.9166666666666666,14.0,1
+ops_otel-demo,dev,9 for the cut,9,checkout|NetworkCorrupt,11.033333333333333,0.7166666666666667,6.0,0
+ops_otel-demo,dev,9 for the cut,9,checkout|NetworkDelay,10.45,0.9166666666666666,9.0,1
+ops_otel-demo,dev,9 for the cut,9,checkout|NetworkLoss,12.766666666666667,1.0,11.0,1
+ops_otel-demo,dev,9 for the cut,9,checkout|NetworkPartition,13.0,1.0,10.0,1
+ops_otel-demo,dev,9 for the cut,9,currency|PodFailure,18.6,1.0,20.0,1
+ops_otel-demo,dev,9 for the cut,9,payment|PodFailure,7.633333333333334,0.6,14.0,1
+ops_otel-demo,dev,9 for the cut,9,payment|PodKill,3.5166666666666666,1.0,4.0,1
+ops_otel-demo,dev,9 for the cut,9,product-catalog|PodFailure,15.033333333333333,1.0,18.0,1
+ops_otel-demo,dev,9 for the cut,9,product-catalog|PodKill,12.216666666666667,0.8833333333333333,11.0,1
+ops_otel-demo,dev,9 for the cut,9,quote|PodFailure,14.45,1.0,12.0,1
+ops_otel-demo,dev,9 for the cut,9,recommendation|NetworkDelay,2.283333333333333,0.6166666666666667,2.0,1
+ops_otel-demo,dev,9 for the cut,9,shipping|NetworkDelay,13.433333333333334,1.0,15.0,1
+ops_ts,dev,two halves,63,mysql|NetworkBandwidth,1.0,0.0,1.0,0
+ops_ts,dev,two halves,63,mysql|NetworkDelay,1.55,0.0,1.0,0
+ops_ts,dev,two halves,63,mysql|NetworkLoss,3.8833333333333333,0.0,4.0,0
+ops_ts,dev,two halves,63,ts-auth-service|HTTPRequestReplaceMethod,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-auth-service|HTTPResponseReplaceBody,1.0833333333333333,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-auth-service|HTTPResponseReplaceCode,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-basic-service|ContainerKill,3.683333333333333,1.0,3.0,1
+ops_ts,dev,two halves,63,ts-basic-service|HTTPRequestDelay,13.533333333333333,0.95,17.0,1
+ops_ts,dev,two halves,63,ts-basic-service|HTTPResponseDelay,5.983333333333333,1.0,6.0,1
+ops_ts,dev,two halves,63,ts-basic-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-basic-service|NetworkBandwidth,18.433333333333334,0.6333333333333333,13.0,1
+ops_ts,dev,two halves,63,ts-basic-service|NetworkCorrupt,12.8,1.0,11.0,1
+ops_ts,dev,two halves,63,ts-basic-service|NetworkPartition,18.85,0.7333333333333333,17.0,1
+ops_ts,dev,two halves,63,ts-config-service|ContainerKill,4.066666666666666,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-config-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-config-service|NetworkCorrupt,5.883333333333334,1.0,6.0,1
+ops_ts,dev,two halves,63,ts-config-service|NetworkDelay,11.116666666666667,1.0,10.0,1
+ops_ts,dev,two halves,63,ts-config-service|NetworkPartition,5.733333333333333,1.0,6.0,1
+ops_ts,dev,two halves,63,ts-consign-price-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-consign-service|ContainerKill,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-consign-service|JVMException,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-consign-service|NetworkBandwidth,4.516666666666667,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-consign-service|NetworkDelay,5.783333333333333,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-contacts-service|NetworkCorrupt,14.666666666666666,0.4,8.0,0
+ops_ts,dev,two halves,63,ts-contacts-service|NetworkPartition,1.0166666666666666,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-food-service|HTTPResponseAbort,1.1166666666666667,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-inside-payment-service|ContainerKill,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-inside-payment-service|JVMReturn,2.0,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-order-other-service|ContainerKill,4.583333333333333,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-order-other-service|JVMException,2.0166666666666666,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-order-other-service|NetworkCorrupt,11.783333333333333,1.0,7.0,1
+ops_ts,dev,two halves,63,ts-order-other-service|NetworkDelay,8.616666666666667,1.0,6.0,1
+ops_ts,dev,two halves,63,ts-order-other-service|NetworkLoss,6.9,0.8166666666666667,4.0,1
+ops_ts,dev,two halves,63,ts-order-other-service|NetworkPartition,15.083333333333334,0.6833333333333333,8.0,0
+ops_ts,dev,two halves,63,ts-order-service|ContainerKill,3.0,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-order-service|NetworkCorrupt,5.283333333333333,0.05,5.0,0
+ops_ts,dev,two halves,63,ts-order-service|NetworkDelay,11.616666666666667,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-order-service|NetworkPartition,17.3,0.9,15.0,1
+ops_ts,dev,two halves,63,ts-order-service|PodFailure,2.0833333333333335,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-payment-service|JVMMemoryStress,1.0166666666666666,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-preserve-service|ContainerKill,1.1,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-preserve-service|HTTPRequestAbort,1.1333333333333333,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-preserve-service|HTTPRequestReplaceMethod,2.0166666666666666,0.9833333333333333,2.0,1
+ops_ts,dev,two halves,63,ts-preserve-service|HTTPRequestReplacePath,2.0,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-preserve-service|HTTPResponseAbort,1.0333333333333334,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-preserve-service|HTTPResponseReplaceBody,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-preserve-service|HTTPResponseReplaceCode,6.833333333333333,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-preserve-service|JVMException,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-preserve-service|NetworkLoss,13.333333333333334,0.5833333333333334,10.0,0
+ops_ts,dev,two halves,63,ts-preserve-service|NetworkPartition,14.433333333333334,0.1,13.0,0
+ops_ts,dev,two halves,63,ts-price-service|ContainerKill,3.55,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-price-service|JVMException,3.1,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-price-service|NetworkCorrupt,8.8,1.0,8.0,1
+ops_ts,dev,two halves,63,ts-price-service|NetworkLoss,10.55,0.7666666666666667,9.0,1
+ops_ts,dev,two halves,63,ts-route-plan-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-route-plan-service|NetworkLoss,5.966666666666667,1.0,5.0,1
+ops_ts,dev,two halves,63,ts-route-service|JVMException,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-route-service|JVMLatency,1.8833333333333333,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-route-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-route-service|NetworkCorrupt,4.433333333333334,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-route-service|NetworkDelay,6.183333333333334,1.0,5.0,1
+ops_ts,dev,two halves,63,ts-route-service|NetworkLoss,5.566666666666666,1.0,5.0,1
+ops_ts,dev,two halves,63,ts-route-service|NetworkPartition,17.05,0.4666666666666667,13.0,1
+ops_ts,dev,two halves,63,ts-route-service|PodFailure,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-seat-service|ContainerKill,5.8,1.0,6.0,1
+ops_ts,dev,two halves,63,ts-seat-service|HTTPRequestDelay,3.033333333333333,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-seat-service|HTTPRequestReplacePath,4.166666666666667,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-seat-service|HTTPResponseAbort,5.183333333333334,1.0,5.0,1
+ops_ts,dev,two halves,63,ts-seat-service|HTTPResponseDelay,5.333333333333333,1.0,5.0,1
+ops_ts,dev,two halves,63,ts-seat-service|JVMMemoryStress,1.05,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-seat-service|NetworkCorrupt,8.183333333333334,1.0,8.0,1
+ops_ts,dev,two halves,63,ts-seat-service|NetworkDelay,15.966666666666667,0.5,6.0,0
+ops_ts,dev,two halves,63,ts-seat-service|NetworkLoss,2.183333333333333,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-seat-service|NetworkPartition,3.85,0.7,4.0,1
+ops_ts,dev,two halves,63,ts-seat-service|PodFailure,4.283333333333333,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-station-food-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-station-service|ContainerKill,1.1666666666666667,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-station-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-station-service|NetworkBandwidth,10.766666666666667,0.016666666666666666,9.0,0
+ops_ts,dev,two halves,63,ts-station-service|NetworkDelay,8.35,1.0,8.0,1
+ops_ts,dev,two halves,63,ts-station-service|NetworkPartition,3.55,1.0,3.0,1
+ops_ts,dev,two halves,63,ts-station-service|PodKill,1.7333333333333334,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-train-food-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-train-food-service|PodKill,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-train-service|ContainerKill,3.3,1.0,3.0,1
+ops_ts,dev,two halves,63,ts-train-service|JVMException,1.7166666666666666,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-train-service|JVMLatency,1.35,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-train-service|NetworkPartition,4.283333333333333,1.0,3.0,1
+ops_ts,dev,two halves,63,ts-train-service|PodFailure,1.2,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-travel-plan-service|HTTPRequestAbort,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-travel-plan-service|HTTPRequestDelay,4.333333333333333,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-travel-plan-service|HTTPRequestReplaceMethod,1.15,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-travel-plan-service|HTTPRequestReplacePath,1.35,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-travel-plan-service|HTTPResponseAbort,1.0166666666666666,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-travel-plan-service|HTTPResponseDelay,1.45,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-travel-plan-service|HTTPResponseReplaceBody,1.0333333333333334,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-travel-plan-service|HTTPResponseReplaceCode,1.8833333333333333,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-travel-plan-service|JVMException,1.05,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-travel-plan-service|JVMReturn,1.0,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-travel-plan-service|NetworkDelay,13.65,0.9666666666666667,14.0,1
+ops_ts,dev,two halves,63,ts-travel-service|ContainerKill,2.6333333333333333,1.0,3.0,1
+ops_ts,dev,two halves,63,ts-travel-service|HTTPRequestAbort,2.0,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-travel-service|HTTPRequestDelay,5.3,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-travel-service|HTTPResponseDelay,6.0,1.0,5.0,1
+ops_ts,dev,two halves,63,ts-travel-service|HTTPResponseReplaceCode,2.4166666666666665,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-travel-service|JVMException,4.266666666666667,1.0,4.0,1
+ops_ts,dev,two halves,63,ts-travel-service|JVMReturn,3.0,1.0,3.0,1
+ops_ts,dev,two halves,63,ts-travel-service|NetworkBandwidth,3.5833333333333335,0.9166666666666666,4.0,1
+ops_ts,dev,two halves,63,ts-travel-service|NetworkDelay,11.116666666666667,1.0,8.0,1
+ops_ts,dev,two halves,63,ts-travel-service|NetworkLoss,10.5,0.3,9.0,0
+ops_ts,dev,two halves,63,ts-travel-service|NetworkPartition,2.966666666666667,1.0,3.0,1
+ops_ts,dev,two halves,63,ts-travel-service|PodFailure,3.2,1.0,3.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|ContainerKill,1.9333333333333333,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|HTTPRequestAbort,1.5333333333333334,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|HTTPRequestDelay,7.333333333333333,1.0,6.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|HTTPRequestReplaceMethod,6.266666666666667,0.9166666666666666,6.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|HTTPResponseAbort,2.316666666666667,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|HTTPResponseDelay,2.4166666666666665,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|HTTPResponseReplaceCode,2.533333333333333,1.0,2.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|JVMException,2.966666666666667,1.0,3.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|JVMLatency,9.1,1.0,8.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|NetworkDelay,10.116666666666667,1.0,6.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|NetworkLoss,9.966666666666667,0.8,11.0,1
+ops_ts,dev,two halves,63,ts-travel2-service|NetworkPartition,2.1666666666666665,0.0,2.0,0
+ops_ts,dev,two halves,63,ts-travel2-service|PodFailure,1.1833333333333333,1.0,1.0,1
+ops_ts,dev,two halves,63,ts-verification-code-service|ContainerKill,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,mysql|NetworkBandwidth,2.4,0.03333333333333333,1.0,0
+ops_ts,dev,size by rule,29,mysql|NetworkDelay,1.7666666666666666,0.0,1.0,0
+ops_ts,dev,size by rule,29,mysql|NetworkLoss,3.6666666666666665,0.0,4.0,0
+ops_ts,dev,size by rule,29,ts-auth-service|HTTPRequestReplaceMethod,1.05,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-auth-service|HTTPResponseReplaceBody,1.55,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-auth-service|HTTPResponseReplaceCode,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-basic-service|ContainerKill,3.85,1.0,3.0,1
+ops_ts,dev,size by rule,29,ts-basic-service|HTTPRequestDelay,17.016666666666666,0.95,17.0,1
+ops_ts,dev,size by rule,29,ts-basic-service|HTTPResponseDelay,6.466666666666667,1.0,6.0,1
+ops_ts,dev,size by rule,29,ts-basic-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-basic-service|NetworkBandwidth,16.4,0.6666666666666666,13.0,1
+ops_ts,dev,size by rule,29,ts-basic-service|NetworkCorrupt,13.55,0.9833333333333333,11.0,1
+ops_ts,dev,size by rule,29,ts-basic-service|NetworkPartition,20.2,0.8166666666666667,17.0,1
+ops_ts,dev,size by rule,29,ts-config-service|ContainerKill,4.316666666666666,0.9666666666666667,4.0,1
+ops_ts,dev,size by rule,29,ts-config-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-config-service|NetworkCorrupt,5.266666666666667,0.9833333333333333,6.0,1
+ops_ts,dev,size by rule,29,ts-config-service|NetworkDelay,13.433333333333334,0.9833333333333333,10.0,1
+ops_ts,dev,size by rule,29,ts-config-service|NetworkPartition,5.533333333333333,1.0,6.0,1
+ops_ts,dev,size by rule,29,ts-consign-price-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-consign-service|ContainerKill,1.4166666666666667,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-consign-service|JVMException,1.0166666666666666,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-consign-service|NetworkBandwidth,8.3,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-consign-service|NetworkDelay,9.5,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-contacts-service|NetworkCorrupt,16.35,0.4166666666666667,8.0,0
+ops_ts,dev,size by rule,29,ts-contacts-service|NetworkPartition,1.5666666666666667,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-food-service|HTTPResponseAbort,1.3,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-inside-payment-service|ContainerKill,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-inside-payment-service|JVMReturn,1.9166666666666667,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-order-other-service|ContainerKill,4.3,1.0,4.0,1
+ops_ts,dev,size by rule,29,ts-order-other-service|JVMException,2.25,0.95,2.0,1
+ops_ts,dev,size by rule,29,ts-order-other-service|NetworkCorrupt,12.55,1.0,7.0,1
+ops_ts,dev,size by rule,29,ts-order-other-service|NetworkDelay,9.533333333333333,1.0,6.0,1
+ops_ts,dev,size by rule,29,ts-order-other-service|NetworkLoss,9.766666666666667,0.9166666666666666,4.0,1
+ops_ts,dev,size by rule,29,ts-order-other-service|NetworkPartition,14.85,0.5333333333333333,8.0,0
+ops_ts,dev,size by rule,29,ts-order-service|ContainerKill,3.3333333333333335,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-order-service|NetworkCorrupt,7.783333333333333,0.11666666666666667,5.0,0
+ops_ts,dev,size by rule,29,ts-order-service|NetworkDelay,10.666666666666666,1.0,4.0,1
+ops_ts,dev,size by rule,29,ts-order-service|NetworkPartition,15.983333333333333,0.8166666666666667,15.0,1
+ops_ts,dev,size by rule,29,ts-order-service|PodFailure,2.15,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-payment-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-preserve-service|ContainerKill,1.65,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-preserve-service|HTTPRequestAbort,3.1666666666666665,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-preserve-service|HTTPRequestReplaceMethod,2.1166666666666667,0.9833333333333333,2.0,1
+ops_ts,dev,size by rule,29,ts-preserve-service|HTTPRequestReplacePath,2.1333333333333333,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-preserve-service|HTTPResponseAbort,1.8333333333333333,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-preserve-service|HTTPResponseReplaceBody,1.1166666666666667,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-preserve-service|HTTPResponseReplaceCode,7.583333333333333,1.0,4.0,1
+ops_ts,dev,size by rule,29,ts-preserve-service|JVMException,1.0666666666666667,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-preserve-service|NetworkLoss,12.766666666666667,0.4166666666666667,10.0,0
+ops_ts,dev,size by rule,29,ts-preserve-service|NetworkPartition,13.666666666666666,0.08333333333333333,13.0,0
+ops_ts,dev,size by rule,29,ts-price-service|ContainerKill,3.6666666666666665,1.0,4.0,1
+ops_ts,dev,size by rule,29,ts-price-service|JVMException,3.533333333333333,1.0,4.0,1
+ops_ts,dev,size by rule,29,ts-price-service|NetworkCorrupt,10.95,1.0,8.0,1
+ops_ts,dev,size by rule,29,ts-price-service|NetworkLoss,10.533333333333333,0.65,9.0,1
+ops_ts,dev,size by rule,29,ts-route-plan-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-route-plan-service|NetworkLoss,5.6,0.9666666666666667,5.0,1
+ops_ts,dev,size by rule,29,ts-route-service|JVMException,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-route-service|JVMLatency,2.25,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-route-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-route-service|NetworkCorrupt,6.533333333333333,1.0,4.0,1
+ops_ts,dev,size by rule,29,ts-route-service|NetworkDelay,8.133333333333333,1.0,5.0,1
+ops_ts,dev,size by rule,29,ts-route-service|NetworkLoss,4.883333333333334,1.0,5.0,1
+ops_ts,dev,size by rule,29,ts-route-service|NetworkPartition,15.9,0.45,13.0,1
+ops_ts,dev,size by rule,29,ts-route-service|PodFailure,1.3166666666666667,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-seat-service|ContainerKill,6.333333333333333,1.0,6.0,1
+ops_ts,dev,size by rule,29,ts-seat-service|HTTPRequestDelay,4.083333333333333,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-seat-service|HTTPRequestReplacePath,5.633333333333334,1.0,4.0,1
+ops_ts,dev,size by rule,29,ts-seat-service|HTTPResponseAbort,5.716666666666667,1.0,5.0,1
+ops_ts,dev,size by rule,29,ts-seat-service|HTTPResponseDelay,5.983333333333333,1.0,5.0,1
+ops_ts,dev,size by rule,29,ts-seat-service|JVMMemoryStress,1.2166666666666666,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-seat-service|NetworkCorrupt,9.216666666666667,1.0,8.0,1
+ops_ts,dev,size by rule,29,ts-seat-service|NetworkDelay,14.583333333333334,0.45,6.0,0
+ops_ts,dev,size by rule,29,ts-seat-service|NetworkLoss,2.3,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-seat-service|NetworkPartition,3.5,0.5833333333333334,4.0,1
+ops_ts,dev,size by rule,29,ts-seat-service|PodFailure,3.95,1.0,4.0,1
+ops_ts,dev,size by rule,29,ts-station-food-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-station-service|ContainerKill,1.1833333333333333,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-station-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-station-service|NetworkBandwidth,11.433333333333334,0.08333333333333333,9.0,0
+ops_ts,dev,size by rule,29,ts-station-service|NetworkDelay,10.383333333333333,1.0,8.0,1
+ops_ts,dev,size by rule,29,ts-station-service|NetworkPartition,3.066666666666667,1.0,3.0,1
+ops_ts,dev,size by rule,29,ts-station-service|PodKill,1.6833333333333333,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-train-food-service|JVMMemoryStress,1.0166666666666666,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-train-food-service|PodKill,1.05,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-train-service|ContainerKill,4.116666666666666,1.0,3.0,1
+ops_ts,dev,size by rule,29,ts-train-service|JVMException,1.6833333333333333,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-train-service|JVMLatency,1.75,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-train-service|NetworkPartition,4.016666666666667,1.0,3.0,1
+ops_ts,dev,size by rule,29,ts-train-service|PodFailure,1.15,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-travel-plan-service|HTTPRequestAbort,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-travel-plan-service|HTTPRequestDelay,5.883333333333334,1.0,4.0,1
+ops_ts,dev,size by rule,29,ts-travel-plan-service|HTTPRequestReplaceMethod,1.8833333333333333,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-travel-plan-service|HTTPRequestReplacePath,2.3333333333333335,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-travel-plan-service|HTTPResponseAbort,1.5833333333333333,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-travel-plan-service|HTTPResponseDelay,2.6666666666666665,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-travel-plan-service|HTTPResponseReplaceBody,1.0833333333333333,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-travel-plan-service|HTTPResponseReplaceCode,2.1666666666666665,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-travel-plan-service|JVMException,1.0333333333333334,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-travel-plan-service|JVMReturn,1.0,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-travel-plan-service|NetworkDelay,15.333333333333334,0.9,14.0,1
+ops_ts,dev,size by rule,29,ts-travel-service|ContainerKill,3.0833333333333335,1.0,3.0,1
+ops_ts,dev,size by rule,29,ts-travel-service|HTTPRequestAbort,1.9666666666666666,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-travel-service|HTTPRequestDelay,7.433333333333334,1.0,4.0,1
+ops_ts,dev,size by rule,29,ts-travel-service|HTTPResponseDelay,9.566666666666666,0.95,5.0,1
+ops_ts,dev,size by rule,29,ts-travel-service|HTTPResponseReplaceCode,4.433333333333334,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-travel-service|JVMException,3.816666666666667,1.0,4.0,1
+ops_ts,dev,size by rule,29,ts-travel-service|JVMReturn,3.0,0.9833333333333333,3.0,1
+ops_ts,dev,size by rule,29,ts-travel-service|NetworkBandwidth,3.6166666666666667,0.9,4.0,1
+ops_ts,dev,size by rule,29,ts-travel-service|NetworkDelay,11.616666666666667,1.0,8.0,1
+ops_ts,dev,size by rule,29,ts-travel-service|NetworkLoss,12.216666666666667,0.31666666666666665,9.0,0
+ops_ts,dev,size by rule,29,ts-travel-service|NetworkPartition,3.566666666666667,1.0,3.0,1
+ops_ts,dev,size by rule,29,ts-travel-service|PodFailure,3.5166666666666666,1.0,3.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|ContainerKill,2.0,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|HTTPRequestAbort,1.5666666666666667,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|HTTPRequestDelay,7.4,1.0,6.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|HTTPRequestReplaceMethod,8.216666666666667,0.7833333333333333,6.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|HTTPResponseAbort,2.85,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|HTTPResponseDelay,2.2666666666666666,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|HTTPResponseReplaceCode,2.716666666666667,1.0,2.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|JVMException,3.0,1.0,3.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|JVMLatency,9.433333333333334,1.0,8.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|NetworkDelay,10.816666666666666,1.0,6.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|NetworkLoss,11.033333333333333,0.8333333333333334,11.0,1
+ops_ts,dev,size by rule,29,ts-travel2-service|NetworkPartition,1.8833333333333333,0.0,2.0,0
+ops_ts,dev,size by rule,29,ts-travel2-service|PodFailure,1.4166666666666667,1.0,1.0,1
+ops_ts,dev,size by rule,29,ts-verification-code-service|ContainerKill,1.1833333333333333,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,mysql|NetworkBandwidth,9.75,0.23333333333333334,1.0,0
+ops_ts,dev,9 for the cut,9,mysql|NetworkDelay,5.183333333333334,0.0,1.0,0
+ops_ts,dev,9 for the cut,9,mysql|NetworkLoss,5.316666666666666,0.13333333333333333,4.0,0
+ops_ts,dev,9 for the cut,9,ts-auth-service|HTTPRequestReplaceMethod,4.266666666666667,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-auth-service|HTTPResponseReplaceBody,8.866666666666667,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-auth-service|HTTPResponseReplaceCode,1.0,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-basic-service|ContainerKill,7.583333333333333,1.0,3.0,1
+ops_ts,dev,9 for the cut,9,ts-basic-service|HTTPRequestDelay,20.433333333333334,0.7666666666666667,17.0,1
+ops_ts,dev,9 for the cut,9,ts-basic-service|HTTPResponseDelay,10.95,0.9833333333333333,6.0,1
+ops_ts,dev,9 for the cut,9,ts-basic-service|JVMMemoryStress,1.7166666666666666,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-basic-service|NetworkBandwidth,21.316666666666666,0.6833333333333333,13.0,1
+ops_ts,dev,9 for the cut,9,ts-basic-service|NetworkCorrupt,21.116666666666667,0.9666666666666667,11.0,1
+ops_ts,dev,9 for the cut,9,ts-basic-service|NetworkPartition,21.4,0.7,17.0,1
+ops_ts,dev,9 for the cut,9,ts-config-service|ContainerKill,7.15,0.95,4.0,1
+ops_ts,dev,9 for the cut,9,ts-config-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-config-service|NetworkCorrupt,7.783333333333333,0.9,6.0,1
+ops_ts,dev,9 for the cut,9,ts-config-service|NetworkDelay,19.816666666666666,0.9333333333333333,10.0,1
+ops_ts,dev,9 for the cut,9,ts-config-service|NetworkPartition,8.95,1.0,6.0,1
+ops_ts,dev,9 for the cut,9,ts-consign-price-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-consign-service|ContainerKill,3.2666666666666666,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-consign-service|JVMException,4.283333333333333,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-consign-service|NetworkBandwidth,15.883333333333333,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-consign-service|NetworkDelay,19.316666666666666,0.9833333333333333,2.0,1
+ops_ts,dev,9 for the cut,9,ts-contacts-service|NetworkCorrupt,22.883333333333333,0.5333333333333333,8.0,0
+ops_ts,dev,9 for the cut,9,ts-contacts-service|NetworkPartition,7.266666666666667,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-food-service|HTTPResponseAbort,4.433333333333334,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-inside-payment-service|ContainerKill,1.0666666666666667,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-inside-payment-service|JVMReturn,1.95,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-order-other-service|ContainerKill,9.45,1.0,4.0,1
+ops_ts,dev,9 for the cut,9,ts-order-other-service|JVMException,8.333333333333334,0.9166666666666666,2.0,1
+ops_ts,dev,9 for the cut,9,ts-order-other-service|NetworkCorrupt,19.216666666666665,0.9833333333333333,7.0,1
+ops_ts,dev,9 for the cut,9,ts-order-other-service|NetworkDelay,16.366666666666667,0.9833333333333333,6.0,1
+ops_ts,dev,9 for the cut,9,ts-order-other-service|NetworkLoss,15.816666666666666,0.95,4.0,1
+ops_ts,dev,9 for the cut,9,ts-order-other-service|NetworkPartition,25.6,0.6333333333333333,8.0,0
+ops_ts,dev,9 for the cut,9,ts-order-service|ContainerKill,6.95,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-order-service|NetworkCorrupt,10.95,0.16666666666666666,5.0,0
+ops_ts,dev,9 for the cut,9,ts-order-service|NetworkDelay,18.966666666666665,0.9333333333333333,4.0,1
+ops_ts,dev,9 for the cut,9,ts-order-service|NetworkPartition,19.666666666666668,0.7166666666666667,15.0,1
+ops_ts,dev,9 for the cut,9,ts-order-service|PodFailure,6.283333333333333,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-payment-service|JVMMemoryStress,1.0166666666666666,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-preserve-service|ContainerKill,5.95,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-preserve-service|HTTPRequestAbort,11.7,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-preserve-service|HTTPRequestReplaceMethod,3.6,0.9166666666666666,2.0,1
+ops_ts,dev,9 for the cut,9,ts-preserve-service|HTTPRequestReplacePath,6.166666666666667,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-preserve-service|HTTPResponseAbort,3.566666666666667,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-preserve-service|HTTPResponseReplaceBody,2.316666666666667,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-preserve-service|HTTPResponseReplaceCode,15.916666666666666,1.0,4.0,1
+ops_ts,dev,9 for the cut,9,ts-preserve-service|JVMException,1.55,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-preserve-service|NetworkLoss,18.55,0.48333333333333334,10.0,0
+ops_ts,dev,9 for the cut,9,ts-preserve-service|NetworkPartition,21.133333333333333,0.3333333333333333,13.0,0
+ops_ts,dev,9 for the cut,9,ts-price-service|ContainerKill,5.85,0.9833333333333333,4.0,1
+ops_ts,dev,9 for the cut,9,ts-price-service|JVMException,4.4,1.0,4.0,1
+ops_ts,dev,9 for the cut,9,ts-price-service|NetworkCorrupt,12.733333333333333,0.95,8.0,1
+ops_ts,dev,9 for the cut,9,ts-price-service|NetworkLoss,15.833333333333334,0.55,9.0,1
+ops_ts,dev,9 for the cut,9,ts-route-plan-service|JVMMemoryStress,1.05,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-route-plan-service|NetworkLoss,7.466666666666667,0.8666666666666667,5.0,1
+ops_ts,dev,9 for the cut,9,ts-route-service|JVMException,1.0,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-route-service|JVMLatency,12.583333333333334,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-route-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-route-service|NetworkCorrupt,11.766666666666667,0.9666666666666667,4.0,1
+ops_ts,dev,9 for the cut,9,ts-route-service|NetworkDelay,19.283333333333335,1.0,5.0,1
+ops_ts,dev,9 for the cut,9,ts-route-service|NetworkLoss,11.583333333333334,0.9833333333333333,5.0,1
+ops_ts,dev,9 for the cut,9,ts-route-service|NetworkPartition,17.983333333333334,0.45,13.0,1
+ops_ts,dev,9 for the cut,9,ts-route-service|PodFailure,6.216666666666667,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-seat-service|ContainerKill,10.816666666666666,0.9833333333333333,6.0,1
+ops_ts,dev,9 for the cut,9,ts-seat-service|HTTPRequestDelay,9.8,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-seat-service|HTTPRequestReplacePath,13.916666666666666,1.0,4.0,1
+ops_ts,dev,9 for the cut,9,ts-seat-service|HTTPResponseAbort,13.916666666666666,1.0,5.0,1
+ops_ts,dev,9 for the cut,9,ts-seat-service|HTTPResponseDelay,9.283333333333333,0.9666666666666667,5.0,1
+ops_ts,dev,9 for the cut,9,ts-seat-service|JVMMemoryStress,2.25,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-seat-service|NetworkCorrupt,13.233333333333333,1.0,8.0,1
+ops_ts,dev,9 for the cut,9,ts-seat-service|NetworkDelay,20.833333333333332,0.5333333333333333,6.0,0
+ops_ts,dev,9 for the cut,9,ts-seat-service|NetworkLoss,6.083333333333333,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-seat-service|NetworkPartition,7.533333333333333,0.7,4.0,1
+ops_ts,dev,9 for the cut,9,ts-seat-service|PodFailure,8.216666666666667,0.9833333333333333,4.0,1
+ops_ts,dev,9 for the cut,9,ts-station-food-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-station-service|ContainerKill,2.0833333333333335,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-station-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-station-service|NetworkBandwidth,18.416666666666668,0.3333333333333333,9.0,0
+ops_ts,dev,9 for the cut,9,ts-station-service|NetworkDelay,15.983333333333333,0.9666666666666667,8.0,1
+ops_ts,dev,9 for the cut,9,ts-station-service|NetworkPartition,3.9166666666666665,1.0,3.0,1
+ops_ts,dev,9 for the cut,9,ts-station-service|PodKill,2.5,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-train-food-service|JVMMemoryStress,1.1333333333333333,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-train-food-service|PodKill,1.2833333333333334,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-train-service|ContainerKill,6.766666666666667,1.0,3.0,1
+ops_ts,dev,9 for the cut,9,ts-train-service|JVMException,2.3833333333333333,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-train-service|JVMLatency,6.35,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-train-service|NetworkPartition,4.533333333333333,1.0,3.0,1
+ops_ts,dev,9 for the cut,9,ts-train-service|PodFailure,2.283333333333333,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-plan-service|HTTPRequestAbort,1.6,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-plan-service|HTTPRequestDelay,13.4,1.0,4.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-plan-service|HTTPRequestReplaceMethod,4.45,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-plan-service|HTTPRequestReplacePath,12.55,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-plan-service|HTTPResponseAbort,5.9,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-plan-service|HTTPResponseDelay,10.266666666666667,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-plan-service|HTTPResponseReplaceBody,4.75,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-plan-service|HTTPResponseReplaceCode,12.9,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-plan-service|JVMException,3.966666666666667,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-plan-service|JVMReturn,1.3666666666666667,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-plan-service|NetworkDelay,20.316666666666666,0.8166666666666667,14.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-service|ContainerKill,7.25,1.0,3.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-service|HTTPRequestAbort,3.6666666666666665,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-service|HTTPRequestDelay,12.266666666666667,1.0,4.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-service|HTTPResponseDelay,21.066666666666666,0.9166666666666666,5.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-service|HTTPResponseReplaceCode,12.95,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-service|JVMException,11.866666666666667,1.0,4.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-service|JVMReturn,4.916666666666667,0.85,3.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-service|NetworkBandwidth,5.3,0.7333333333333333,4.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-service|NetworkDelay,19.566666666666666,0.9666666666666667,8.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-service|NetworkLoss,20.533333333333335,0.5666666666666667,9.0,0
+ops_ts,dev,9 for the cut,9,ts-travel-service|NetworkPartition,9.35,1.0,3.0,1
+ops_ts,dev,9 for the cut,9,ts-travel-service|PodFailure,8.183333333333334,1.0,3.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|ContainerKill,2.5833333333333335,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|HTTPRequestAbort,3.433333333333333,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|HTTPRequestDelay,15.416666666666666,1.0,6.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|HTTPRequestReplaceMethod,13.833333333333334,0.6333333333333333,6.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|HTTPResponseAbort,8.366666666666667,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|HTTPResponseDelay,11.916666666666666,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|HTTPResponseReplaceCode,4.85,1.0,2.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|JVMException,6.2,1.0,3.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|JVMLatency,15.733333333333333,0.95,8.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|NetworkDelay,15.25,1.0,6.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|NetworkLoss,15.9,0.8666666666666667,11.0,1
+ops_ts,dev,9 for the cut,9,ts-travel2-service|NetworkPartition,5.133333333333334,0.1,2.0,0
+ops_ts,dev,9 for the cut,9,ts-travel2-service|PodFailure,4.916666666666667,1.0,1.0,1
+ops_ts,dev,9 for the cut,9,ts-verification-code-service|ContainerKill,4.15,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,mysql|NetworkBandwidth,4.15,0.1,1.0,0
+ops_ts,dev,19 for the cut,19,mysql|NetworkDelay,1.9833333333333334,0.0,1.0,0
+ops_ts,dev,19 for the cut,19,mysql|NetworkLoss,3.8833333333333333,0.016666666666666666,4.0,0
+ops_ts,dev,19 for the cut,19,ts-auth-service|HTTPRequestReplaceMethod,1.7333333333333334,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-auth-service|HTTPResponseReplaceBody,3.8333333333333335,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-auth-service|HTTPResponseReplaceCode,1.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-basic-service|ContainerKill,5.416666666666667,1.0,3.0,1
+ops_ts,dev,19 for the cut,19,ts-basic-service|HTTPRequestDelay,20.366666666666667,0.9166666666666666,17.0,1
+ops_ts,dev,19 for the cut,19,ts-basic-service|HTTPResponseDelay,8.166666666666666,1.0,6.0,1
+ops_ts,dev,19 for the cut,19,ts-basic-service|JVMMemoryStress,1.2,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-basic-service|NetworkBandwidth,17.783333333333335,0.6333333333333333,13.0,1
+ops_ts,dev,19 for the cut,19,ts-basic-service|NetworkCorrupt,16.266666666666666,0.95,11.0,1
+ops_ts,dev,19 for the cut,19,ts-basic-service|NetworkPartition,16.8,0.6166666666666667,17.0,1
+ops_ts,dev,19 for the cut,19,ts-config-service|ContainerKill,5.1,0.9666666666666667,4.0,1
+ops_ts,dev,19 for the cut,19,ts-config-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-config-service|NetworkCorrupt,5.583333333333333,0.9833333333333333,6.0,1
+ops_ts,dev,19 for the cut,19,ts-config-service|NetworkDelay,14.666666666666666,1.0,10.0,1
+ops_ts,dev,19 for the cut,19,ts-config-service|NetworkPartition,6.416666666666667,1.0,6.0,1
+ops_ts,dev,19 for the cut,19,ts-consign-price-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-consign-service|ContainerKill,1.1333333333333333,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-consign-service|JVMException,1.3166666666666667,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-consign-service|NetworkBandwidth,9.8,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-consign-service|NetworkDelay,13.933333333333334,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-contacts-service|NetworkCorrupt,18.483333333333334,0.48333333333333334,8.0,0
+ops_ts,dev,19 for the cut,19,ts-contacts-service|NetworkPartition,3.8333333333333335,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-food-service|HTTPResponseAbort,1.6,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-inside-payment-service|ContainerKill,1.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-inside-payment-service|JVMReturn,1.9333333333333333,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-order-other-service|ContainerKill,5.466666666666667,1.0,4.0,1
+ops_ts,dev,19 for the cut,19,ts-order-other-service|JVMException,3.45,0.9333333333333333,2.0,1
+ops_ts,dev,19 for the cut,19,ts-order-other-service|NetworkCorrupt,15.133333333333333,0.9833333333333333,7.0,1
+ops_ts,dev,19 for the cut,19,ts-order-other-service|NetworkDelay,12.85,1.0,6.0,1
+ops_ts,dev,19 for the cut,19,ts-order-other-service|NetworkLoss,11.016666666666667,0.9333333333333333,4.0,1
+ops_ts,dev,19 for the cut,19,ts-order-other-service|NetworkPartition,20.966666666666665,0.5666666666666667,8.0,0
+ops_ts,dev,19 for the cut,19,ts-order-service|ContainerKill,3.6666666666666665,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-order-service|NetworkCorrupt,10.166666666666666,0.15,5.0,0
+ops_ts,dev,19 for the cut,19,ts-order-service|NetworkDelay,15.85,1.0,4.0,1
+ops_ts,dev,19 for the cut,19,ts-order-service|NetworkPartition,16.866666666666667,0.75,15.0,1
+ops_ts,dev,19 for the cut,19,ts-order-service|PodFailure,3.9166666666666665,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-payment-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-preserve-service|ContainerKill,3.1166666666666667,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-preserve-service|HTTPRequestAbort,3.216666666666667,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-preserve-service|HTTPRequestReplaceMethod,2.433333333333333,0.9666666666666667,2.0,1
+ops_ts,dev,19 for the cut,19,ts-preserve-service|HTTPRequestReplacePath,3.1,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-preserve-service|HTTPResponseAbort,3.75,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-preserve-service|HTTPResponseReplaceBody,1.3833333333333333,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-preserve-service|HTTPResponseReplaceCode,12.066666666666666,1.0,4.0,1
+ops_ts,dev,19 for the cut,19,ts-preserve-service|JVMException,1.1833333333333333,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-preserve-service|NetworkLoss,12.966666666666667,0.36666666666666664,10.0,0
+ops_ts,dev,19 for the cut,19,ts-preserve-service|NetworkPartition,14.983333333333333,0.15,13.0,0
+ops_ts,dev,19 for the cut,19,ts-price-service|ContainerKill,4.4,1.0,4.0,1
+ops_ts,dev,19 for the cut,19,ts-price-service|JVMException,4.066666666666666,1.0,4.0,1
+ops_ts,dev,19 for the cut,19,ts-price-service|NetworkCorrupt,9.95,0.9833333333333333,8.0,1
+ops_ts,dev,19 for the cut,19,ts-price-service|NetworkLoss,11.416666666666666,0.7,9.0,1
+ops_ts,dev,19 for the cut,19,ts-route-plan-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-route-plan-service|NetworkLoss,6.216666666666667,0.9333333333333333,5.0,1
+ops_ts,dev,19 for the cut,19,ts-route-service|JVMException,1.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-route-service|JVMLatency,6.066666666666666,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-route-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-route-service|NetworkCorrupt,8.933333333333334,0.95,4.0,1
+ops_ts,dev,19 for the cut,19,ts-route-service|NetworkDelay,12.116666666666667,1.0,5.0,1
+ops_ts,dev,19 for the cut,19,ts-route-service|NetworkLoss,5.866666666666666,1.0,5.0,1
+ops_ts,dev,19 for the cut,19,ts-route-service|NetworkPartition,16.616666666666667,0.45,13.0,1
+ops_ts,dev,19 for the cut,19,ts-route-service|PodFailure,2.3333333333333335,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-seat-service|ContainerKill,8.333333333333334,1.0,6.0,1
+ops_ts,dev,19 for the cut,19,ts-seat-service|HTTPRequestDelay,6.816666666666666,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-seat-service|HTTPRequestReplacePath,6.816666666666666,1.0,4.0,1
+ops_ts,dev,19 for the cut,19,ts-seat-service|HTTPResponseAbort,8.116666666666667,1.0,5.0,1
+ops_ts,dev,19 for the cut,19,ts-seat-service|HTTPResponseDelay,7.7,1.0,5.0,1
+ops_ts,dev,19 for the cut,19,ts-seat-service|JVMMemoryStress,1.5333333333333334,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-seat-service|NetworkCorrupt,11.366666666666667,1.0,8.0,1
+ops_ts,dev,19 for the cut,19,ts-seat-service|NetworkDelay,15.75,0.43333333333333335,6.0,0
+ops_ts,dev,19 for the cut,19,ts-seat-service|NetworkLoss,3.75,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-seat-service|NetworkPartition,4.216666666666667,0.6333333333333333,4.0,1
+ops_ts,dev,19 for the cut,19,ts-seat-service|PodFailure,5.2,1.0,4.0,1
+ops_ts,dev,19 for the cut,19,ts-station-food-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-station-service|ContainerKill,1.5666666666666667,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-station-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-station-service|NetworkBandwidth,14.15,0.2,9.0,0
+ops_ts,dev,19 for the cut,19,ts-station-service|NetworkDelay,12.6,0.9833333333333333,8.0,1
+ops_ts,dev,19 for the cut,19,ts-station-service|NetworkPartition,3.1666666666666665,1.0,3.0,1
+ops_ts,dev,19 for the cut,19,ts-station-service|PodKill,1.85,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-train-food-service|JVMMemoryStress,1.05,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-train-food-service|PodKill,1.1,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-train-service|ContainerKill,4.85,1.0,3.0,1
+ops_ts,dev,19 for the cut,19,ts-train-service|JVMException,2.066666666666667,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-train-service|JVMLatency,2.8666666666666667,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-train-service|NetworkPartition,3.8333333333333335,1.0,3.0,1
+ops_ts,dev,19 for the cut,19,ts-train-service|PodFailure,1.6666666666666667,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-plan-service|HTTPRequestAbort,1.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-plan-service|HTTPRequestDelay,7.25,1.0,4.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-plan-service|HTTPRequestReplaceMethod,2.4833333333333334,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-plan-service|HTTPRequestReplacePath,4.966666666666667,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-plan-service|HTTPResponseAbort,3.683333333333333,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-plan-service|HTTPResponseDelay,4.266666666666667,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-plan-service|HTTPResponseReplaceBody,2.5166666666666666,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-plan-service|HTTPResponseReplaceCode,6.766666666666667,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-plan-service|JVMException,1.4,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-plan-service|JVMReturn,1.1666666666666667,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-plan-service|NetworkDelay,18.416666666666668,0.8666666666666667,14.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-service|ContainerKill,4.016666666666667,1.0,3.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-service|HTTPRequestAbort,2.6,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-service|HTTPRequestDelay,7.766666666666667,1.0,4.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-service|HTTPResponseDelay,13.433333333333334,0.9166666666666666,5.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-service|HTTPResponseReplaceCode,6.016666666666667,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-service|JVMException,4.716666666666667,1.0,4.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-service|JVMReturn,3.5166666666666666,0.9166666666666666,3.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-service|NetworkBandwidth,3.9166666666666665,0.9,4.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-service|NetworkDelay,15.783333333333333,1.0,8.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-service|NetworkLoss,14.316666666666666,0.48333333333333334,9.0,0
+ops_ts,dev,19 for the cut,19,ts-travel-service|NetworkPartition,3.2666666666666666,1.0,3.0,1
+ops_ts,dev,19 for the cut,19,ts-travel-service|PodFailure,4.433333333333334,1.0,3.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|ContainerKill,2.183333333333333,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|HTTPRequestAbort,2.0,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|HTTPRequestDelay,9.466666666666667,1.0,6.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|HTTPRequestReplaceMethod,12.783333333333333,0.75,6.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|HTTPResponseAbort,4.95,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|HTTPResponseDelay,6.533333333333333,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|HTTPResponseReplaceCode,3.9166666666666665,1.0,2.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|JVMException,3.6,1.0,3.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|JVMLatency,13.2,0.9833333333333333,8.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|NetworkDelay,12.95,1.0,6.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|NetworkLoss,14.383333333333333,0.9166666666666666,11.0,1
+ops_ts,dev,19 for the cut,19,ts-travel2-service|NetworkPartition,2.2,0.0,2.0,0
+ops_ts,dev,19 for the cut,19,ts-travel2-service|PodFailure,2.4833333333333334,1.0,1.0,1
+ops_ts,dev,19 for the cut,19,ts-verification-code-service|ContainerKill,2.3,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,mysql|NetworkBandwidth,2.4,0.03333333333333333,1.0,0
+ops_ts,dev,29 for the cut,29,mysql|NetworkDelay,1.7666666666666666,0.0,1.0,0
+ops_ts,dev,29 for the cut,29,mysql|NetworkLoss,3.6666666666666665,0.0,4.0,0
+ops_ts,dev,29 for the cut,29,ts-auth-service|HTTPRequestReplaceMethod,1.05,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-auth-service|HTTPResponseReplaceBody,1.55,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-auth-service|HTTPResponseReplaceCode,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-basic-service|ContainerKill,3.85,1.0,3.0,1
+ops_ts,dev,29 for the cut,29,ts-basic-service|HTTPRequestDelay,17.016666666666666,0.95,17.0,1
+ops_ts,dev,29 for the cut,29,ts-basic-service|HTTPResponseDelay,6.466666666666667,1.0,6.0,1
+ops_ts,dev,29 for the cut,29,ts-basic-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-basic-service|NetworkBandwidth,16.4,0.6666666666666666,13.0,1
+ops_ts,dev,29 for the cut,29,ts-basic-service|NetworkCorrupt,13.55,0.9833333333333333,11.0,1
+ops_ts,dev,29 for the cut,29,ts-basic-service|NetworkPartition,20.2,0.8166666666666667,17.0,1
+ops_ts,dev,29 for the cut,29,ts-config-service|ContainerKill,4.316666666666666,0.9666666666666667,4.0,1
+ops_ts,dev,29 for the cut,29,ts-config-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-config-service|NetworkCorrupt,5.266666666666667,0.9833333333333333,6.0,1
+ops_ts,dev,29 for the cut,29,ts-config-service|NetworkDelay,13.433333333333334,0.9833333333333333,10.0,1
+ops_ts,dev,29 for the cut,29,ts-config-service|NetworkPartition,5.533333333333333,1.0,6.0,1
+ops_ts,dev,29 for the cut,29,ts-consign-price-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-consign-service|ContainerKill,1.4166666666666667,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-consign-service|JVMException,1.0166666666666666,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-consign-service|NetworkBandwidth,8.3,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-consign-service|NetworkDelay,9.5,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-contacts-service|NetworkCorrupt,16.35,0.4166666666666667,8.0,0
+ops_ts,dev,29 for the cut,29,ts-contacts-service|NetworkPartition,1.5666666666666667,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-food-service|HTTPResponseAbort,1.3,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-inside-payment-service|ContainerKill,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-inside-payment-service|JVMReturn,1.9166666666666667,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-order-other-service|ContainerKill,4.3,1.0,4.0,1
+ops_ts,dev,29 for the cut,29,ts-order-other-service|JVMException,2.25,0.95,2.0,1
+ops_ts,dev,29 for the cut,29,ts-order-other-service|NetworkCorrupt,12.55,1.0,7.0,1
+ops_ts,dev,29 for the cut,29,ts-order-other-service|NetworkDelay,9.533333333333333,1.0,6.0,1
+ops_ts,dev,29 for the cut,29,ts-order-other-service|NetworkLoss,9.766666666666667,0.9166666666666666,4.0,1
+ops_ts,dev,29 for the cut,29,ts-order-other-service|NetworkPartition,14.85,0.5333333333333333,8.0,0
+ops_ts,dev,29 for the cut,29,ts-order-service|ContainerKill,3.3333333333333335,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-order-service|NetworkCorrupt,7.783333333333333,0.11666666666666667,5.0,0
+ops_ts,dev,29 for the cut,29,ts-order-service|NetworkDelay,10.666666666666666,1.0,4.0,1
+ops_ts,dev,29 for the cut,29,ts-order-service|NetworkPartition,15.983333333333333,0.8166666666666667,15.0,1
+ops_ts,dev,29 for the cut,29,ts-order-service|PodFailure,2.15,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-payment-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-preserve-service|ContainerKill,1.65,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-preserve-service|HTTPRequestAbort,3.1666666666666665,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-preserve-service|HTTPRequestReplaceMethod,2.1166666666666667,0.9833333333333333,2.0,1
+ops_ts,dev,29 for the cut,29,ts-preserve-service|HTTPRequestReplacePath,2.1333333333333333,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-preserve-service|HTTPResponseAbort,1.8333333333333333,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-preserve-service|HTTPResponseReplaceBody,1.1166666666666667,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-preserve-service|HTTPResponseReplaceCode,7.583333333333333,1.0,4.0,1
+ops_ts,dev,29 for the cut,29,ts-preserve-service|JVMException,1.0666666666666667,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-preserve-service|NetworkLoss,12.766666666666667,0.4166666666666667,10.0,0
+ops_ts,dev,29 for the cut,29,ts-preserve-service|NetworkPartition,13.666666666666666,0.08333333333333333,13.0,0
+ops_ts,dev,29 for the cut,29,ts-price-service|ContainerKill,3.6666666666666665,1.0,4.0,1
+ops_ts,dev,29 for the cut,29,ts-price-service|JVMException,3.533333333333333,1.0,4.0,1
+ops_ts,dev,29 for the cut,29,ts-price-service|NetworkCorrupt,10.95,1.0,8.0,1
+ops_ts,dev,29 for the cut,29,ts-price-service|NetworkLoss,10.533333333333333,0.65,9.0,1
+ops_ts,dev,29 for the cut,29,ts-route-plan-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-route-plan-service|NetworkLoss,5.6,0.9666666666666667,5.0,1
+ops_ts,dev,29 for the cut,29,ts-route-service|JVMException,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-route-service|JVMLatency,2.25,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-route-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-route-service|NetworkCorrupt,6.533333333333333,1.0,4.0,1
+ops_ts,dev,29 for the cut,29,ts-route-service|NetworkDelay,8.133333333333333,1.0,5.0,1
+ops_ts,dev,29 for the cut,29,ts-route-service|NetworkLoss,4.883333333333334,1.0,5.0,1
+ops_ts,dev,29 for the cut,29,ts-route-service|NetworkPartition,15.9,0.45,13.0,1
+ops_ts,dev,29 for the cut,29,ts-route-service|PodFailure,1.3166666666666667,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-seat-service|ContainerKill,6.333333333333333,1.0,6.0,1
+ops_ts,dev,29 for the cut,29,ts-seat-service|HTTPRequestDelay,4.083333333333333,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-seat-service|HTTPRequestReplacePath,5.633333333333334,1.0,4.0,1
+ops_ts,dev,29 for the cut,29,ts-seat-service|HTTPResponseAbort,5.716666666666667,1.0,5.0,1
+ops_ts,dev,29 for the cut,29,ts-seat-service|HTTPResponseDelay,5.983333333333333,1.0,5.0,1
+ops_ts,dev,29 for the cut,29,ts-seat-service|JVMMemoryStress,1.2166666666666666,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-seat-service|NetworkCorrupt,9.216666666666667,1.0,8.0,1
+ops_ts,dev,29 for the cut,29,ts-seat-service|NetworkDelay,14.583333333333334,0.45,6.0,0
+ops_ts,dev,29 for the cut,29,ts-seat-service|NetworkLoss,2.3,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-seat-service|NetworkPartition,3.5,0.5833333333333334,4.0,1
+ops_ts,dev,29 for the cut,29,ts-seat-service|PodFailure,3.95,1.0,4.0,1
+ops_ts,dev,29 for the cut,29,ts-station-food-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-station-service|ContainerKill,1.1833333333333333,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-station-service|JVMMemoryStress,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-station-service|NetworkBandwidth,11.433333333333334,0.08333333333333333,9.0,0
+ops_ts,dev,29 for the cut,29,ts-station-service|NetworkDelay,10.383333333333333,1.0,8.0,1
+ops_ts,dev,29 for the cut,29,ts-station-service|NetworkPartition,3.066666666666667,1.0,3.0,1
+ops_ts,dev,29 for the cut,29,ts-station-service|PodKill,1.6833333333333333,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-train-food-service|JVMMemoryStress,1.0166666666666666,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-train-food-service|PodKill,1.05,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-train-service|ContainerKill,4.116666666666666,1.0,3.0,1
+ops_ts,dev,29 for the cut,29,ts-train-service|JVMException,1.6833333333333333,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-train-service|JVMLatency,1.75,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-train-service|NetworkPartition,4.016666666666667,1.0,3.0,1
+ops_ts,dev,29 for the cut,29,ts-train-service|PodFailure,1.15,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-plan-service|HTTPRequestAbort,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-plan-service|HTTPRequestDelay,5.883333333333334,1.0,4.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-plan-service|HTTPRequestReplaceMethod,1.8833333333333333,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-plan-service|HTTPRequestReplacePath,2.3333333333333335,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-plan-service|HTTPResponseAbort,1.5833333333333333,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-plan-service|HTTPResponseDelay,2.6666666666666665,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-plan-service|HTTPResponseReplaceBody,1.0833333333333333,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-plan-service|HTTPResponseReplaceCode,2.1666666666666665,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-plan-service|JVMException,1.0333333333333334,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-plan-service|JVMReturn,1.0,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-plan-service|NetworkDelay,15.333333333333334,0.9,14.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-service|ContainerKill,3.0833333333333335,1.0,3.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-service|HTTPRequestAbort,1.9666666666666666,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-service|HTTPRequestDelay,7.433333333333334,1.0,4.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-service|HTTPResponseDelay,9.566666666666666,0.95,5.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-service|HTTPResponseReplaceCode,4.433333333333334,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-service|JVMException,3.816666666666667,1.0,4.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-service|JVMReturn,3.0,0.9833333333333333,3.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-service|NetworkBandwidth,3.6166666666666667,0.9,4.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-service|NetworkDelay,11.616666666666667,1.0,8.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-service|NetworkLoss,12.216666666666667,0.31666666666666665,9.0,0
+ops_ts,dev,29 for the cut,29,ts-travel-service|NetworkPartition,3.566666666666667,1.0,3.0,1
+ops_ts,dev,29 for the cut,29,ts-travel-service|PodFailure,3.5166666666666666,1.0,3.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|ContainerKill,2.0,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|HTTPRequestAbort,1.5666666666666667,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|HTTPRequestDelay,7.4,1.0,6.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|HTTPRequestReplaceMethod,8.216666666666667,0.7833333333333333,6.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|HTTPResponseAbort,2.85,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|HTTPResponseDelay,2.2666666666666666,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|HTTPResponseReplaceCode,2.716666666666667,1.0,2.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|JVMException,3.0,1.0,3.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|JVMLatency,9.433333333333334,1.0,8.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|NetworkDelay,10.816666666666666,1.0,6.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|NetworkLoss,11.033333333333333,0.8333333333333334,11.0,1
+ops_ts,dev,29 for the cut,29,ts-travel2-service|NetworkPartition,1.8833333333333333,0.0,2.0,0
+ops_ts,dev,29 for the cut,29,ts-travel2-service|PodFailure,1.4166666666666667,1.0,1.0,1
+ops_ts,dev,29 for the cut,29,ts-verification-code-service|ContainerKill,1.1833333333333333,1.0,1.0,1
+re1_ob,dev,two halves,12,adservice|cpu,3.216666666666667,1.0,1.0,1
+re1_ob,dev,two halves,12,adservice|delay,4.166666666666667,0.55,2.0,0
+re1_ob,dev,two halves,12,adservice|disk,2.9166666666666665,1.0,1.0,1
+re1_ob,dev,two halves,12,adservice|loss,4.45,0.9333333333333333,1.0,1
+re1_ob,dev,two halves,12,adservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,two halves,12,cartservice|cpu,2.7333333333333334,1.0,1.0,1
+re1_ob,dev,two halves,12,cartservice|delay,1.9,1.0,1.0,1
+re1_ob,dev,two halves,12,cartservice|disk,1.0,1.0,1.0,1
+re1_ob,dev,two halves,12,cartservice|loss,1.0333333333333334,1.0,1.0,1
+re1_ob,dev,two halves,12,cartservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,two halves,12,checkoutservice|cpu,1.0,1.0,1.0,1
+re1_ob,dev,two halves,12,checkoutservice|delay,4.483333333333333,0.9166666666666666,2.0,1
+re1_ob,dev,two halves,12,checkoutservice|disk,1.0,1.0,1.0,1
+re1_ob,dev,two halves,12,checkoutservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,two halves,12,currencyservice|cpu,3.0166666666666666,1.0,1.0,1
+re1_ob,dev,two halves,12,currencyservice|delay,2.3333333333333335,1.0,1.0,1
+re1_ob,dev,two halves,12,currencyservice|disk,2.75,1.0,1.0,1
+re1_ob,dev,two halves,12,currencyservice|loss,4.183333333333334,0.8333333333333334,1.0,1
+re1_ob,dev,two halves,12,currencyservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,two halves,12,productcatalogservice|cpu,1.15,1.0,1.0,1
+re1_ob,dev,two halves,12,productcatalogservice|delay,2.8333333333333335,0.9833333333333333,1.0,1
+re1_ob,dev,two halves,12,productcatalogservice|disk,1.15,1.0,1.0,1
+re1_ob,dev,two halves,12,productcatalogservice|loss,0.6833333333333333,0.0,0.0,0
+re1_ob,dev,two halves,12,productcatalogservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,size by rule,9,adservice|cpu,2.6333333333333333,1.0,1.0,1
+re1_ob,dev,size by rule,9,adservice|delay,3.5,0.45,2.0,0
+re1_ob,dev,size by rule,9,adservice|disk,1.9166666666666667,0.9666666666666667,1.0,1
+re1_ob,dev,size by rule,9,adservice|loss,2.9166666666666665,0.7666666666666667,1.0,1
+re1_ob,dev,size by rule,9,adservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,size by rule,9,cartservice|cpu,2.283333333333333,1.0,1.0,1
+re1_ob,dev,size by rule,9,cartservice|delay,1.6,1.0,1.0,1
+re1_ob,dev,size by rule,9,cartservice|disk,1.0,1.0,1.0,1
+re1_ob,dev,size by rule,9,cartservice|loss,1.0,1.0,1.0,1
+re1_ob,dev,size by rule,9,cartservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,size by rule,9,checkoutservice|cpu,1.0,1.0,1.0,1
+re1_ob,dev,size by rule,9,checkoutservice|delay,3.566666666666667,0.75,2.0,1
+re1_ob,dev,size by rule,9,checkoutservice|disk,1.0,1.0,1.0,1
+re1_ob,dev,size by rule,9,checkoutservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,size by rule,9,currencyservice|cpu,2.683333333333333,1.0,1.0,1
+re1_ob,dev,size by rule,9,currencyservice|delay,1.8166666666666667,1.0,1.0,1
+re1_ob,dev,size by rule,9,currencyservice|disk,2.1166666666666667,1.0,1.0,1
+re1_ob,dev,size by rule,9,currencyservice|loss,3.4833333333333334,0.7333333333333333,1.0,1
+re1_ob,dev,size by rule,9,currencyservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,size by rule,9,productcatalogservice|cpu,1.0666666666666667,1.0,1.0,1
+re1_ob,dev,size by rule,9,productcatalogservice|delay,1.9666666666666666,0.9,1.0,1
+re1_ob,dev,size by rule,9,productcatalogservice|disk,1.0333333333333334,1.0,1.0,1
+re1_ob,dev,size by rule,9,productcatalogservice|loss,0.4,0.0,0.0,0
+re1_ob,dev,size by rule,9,productcatalogservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,adservice|cpu,2.6333333333333333,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,adservice|delay,3.5,0.45,2.0,0
+re1_ob,dev,9 for the cut,9,adservice|disk,1.9166666666666667,0.9666666666666667,1.0,1
+re1_ob,dev,9 for the cut,9,adservice|loss,2.9166666666666665,0.7666666666666667,1.0,1
+re1_ob,dev,9 for the cut,9,adservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,cartservice|cpu,2.283333333333333,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,cartservice|delay,1.6,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,cartservice|disk,1.0,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,cartservice|loss,1.0,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,cartservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,checkoutservice|cpu,1.0,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,checkoutservice|delay,3.566666666666667,0.75,2.0,1
+re1_ob,dev,9 for the cut,9,checkoutservice|disk,1.0,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,checkoutservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,currencyservice|cpu,2.683333333333333,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,currencyservice|delay,1.8166666666666667,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,currencyservice|disk,2.1166666666666667,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,currencyservice|loss,3.4833333333333334,0.7333333333333333,1.0,1
+re1_ob,dev,9 for the cut,9,currencyservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,productcatalogservice|cpu,1.0666666666666667,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,productcatalogservice|delay,1.9666666666666666,0.9,1.0,1
+re1_ob,dev,9 for the cut,9,productcatalogservice|disk,1.0333333333333334,1.0,1.0,1
+re1_ob,dev,9 for the cut,9,productcatalogservice|loss,0.4,0.0,0.0,0
+re1_ob,dev,9 for the cut,9,productcatalogservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,adservice|cpu,1.4666666666666666,0.85,1.0,1
+re1_ob,dev,19 for the cut,19,adservice|delay,0.7166666666666667,0.15,2.0,0
+re1_ob,dev,19 for the cut,19,adservice|disk,1.1666666666666667,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,adservice|loss,1.65,0.9,1.0,1
+re1_ob,dev,19 for the cut,19,adservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,cartservice|cpu,1.0166666666666666,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,cartservice|delay,1.4666666666666666,0.9666666666666667,1.0,1
+re1_ob,dev,19 for the cut,19,cartservice|disk,1.0166666666666666,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,cartservice|loss,1.1833333333333333,0.9166666666666666,1.0,1
+re1_ob,dev,19 for the cut,19,cartservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,checkoutservice|cpu,1.0166666666666666,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,checkoutservice|delay,1.3,0.9,2.0,1
+re1_ob,dev,19 for the cut,19,checkoutservice|disk,1.0,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,checkoutservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,currencyservice|cpu,1.4,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,currencyservice|delay,1.85,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,currencyservice|disk,1.2333333333333334,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,currencyservice|loss,1.4833333333333334,0.9166666666666666,1.0,1
+re1_ob,dev,19 for the cut,19,currencyservice|mem,1.0,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,productcatalogservice|cpu,1.0,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,productcatalogservice|delay,1.65,0.9666666666666667,1.0,1
+re1_ob,dev,19 for the cut,19,productcatalogservice|disk,1.0,1.0,1.0,1
+re1_ob,dev,19 for the cut,19,productcatalogservice|loss,0.95,0.0,0.0,0
+re1_ob,dev,19 for the cut,19,productcatalogservice|mem,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,carts|cpu,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,carts|delay,0.15,0.0,0.0,0
+re1_ss,dev,two halves,9,carts|loss,1.2166666666666666,0.8666666666666667,2.0,1
+re1_ss,dev,two halves,9,carts|mem,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,catalogue|delay,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,catalogue|disk,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,catalogue|mem,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,orders|delay,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,orders|loss,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,orders|mem,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,payment|delay,0.9666666666666667,0.9666666666666667,1.0,1
+re1_ss,dev,two halves,9,payment|disk,0.8666666666666667,0.43333333333333335,2.0,1
+re1_ss,dev,two halves,9,payment|mem,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,user|cpu,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,user|delay,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,user|disk,1.0,1.0,1.0,1
+re1_ss,dev,two halves,9,user|loss,0.9666666666666667,0.9333333333333333,1.0,1
+re1_ss,dev,two halves,9,user|mem,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,carts|cpu,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,carts|delay,0.15,0.0,0.0,0
+re1_ss,dev,size by rule,9,carts|loss,1.2166666666666666,0.8666666666666667,2.0,1
+re1_ss,dev,size by rule,9,carts|mem,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,catalogue|delay,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,catalogue|disk,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,catalogue|mem,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,orders|delay,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,orders|loss,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,orders|mem,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,payment|delay,0.9666666666666667,0.9666666666666667,1.0,1
+re1_ss,dev,size by rule,9,payment|disk,0.8666666666666667,0.43333333333333335,2.0,1
+re1_ss,dev,size by rule,9,payment|mem,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,user|cpu,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,user|delay,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,user|disk,1.0,1.0,1.0,1
+re1_ss,dev,size by rule,9,user|loss,0.9666666666666667,0.9333333333333333,1.0,1
+re1_ss,dev,size by rule,9,user|mem,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,carts|cpu,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,carts|delay,0.15,0.0,0.0,0
+re1_ss,dev,9 for the cut,9,carts|loss,1.2166666666666666,0.8666666666666667,2.0,1
+re1_ss,dev,9 for the cut,9,carts|mem,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,catalogue|delay,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,catalogue|disk,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,catalogue|mem,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,orders|delay,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,orders|loss,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,orders|mem,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,payment|delay,0.9666666666666667,0.9666666666666667,1.0,1
+re1_ss,dev,9 for the cut,9,payment|disk,0.8666666666666667,0.43333333333333335,2.0,1
+re1_ss,dev,9 for the cut,9,payment|mem,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,user|cpu,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,user|delay,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,user|disk,1.0,1.0,1.0,1
+re1_ss,dev,9 for the cut,9,user|loss,0.9666666666666667,0.9333333333333333,1.0,1
+re1_ss,dev,9 for the cut,9,user|mem,1.0,1.0,1.0,1
+re1_tt,dev,two halves,10,ts-auth-service|cpu,2.9,1.0,2.0,1
+re1_tt,dev,two halves,10,ts-auth-service|delay,3.033333333333333,0.48333333333333334,2.0,0
+re1_tt,dev,two halves,10,ts-auth-service|disk,2.25,1.0,2.0,1
+re1_tt,dev,two halves,10,ts-auth-service|loss,2.3666666666666667,1.0,1.0,1
+re1_tt,dev,two halves,10,ts-auth-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,two halves,10,ts-order-service|cpu,3.5166666666666666,0.9833333333333333,2.0,1
+re1_tt,dev,two halves,10,ts-order-service|delay,2.816666666666667,0.7,2.0,1
+re1_tt,dev,two halves,10,ts-order-service|loss,3.5166666666666666,1.0,3.0,1
+re1_tt,dev,two halves,10,ts-order-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,two halves,10,ts-route-service|cpu,1.0333333333333334,1.0,1.0,1
+re1_tt,dev,two halves,10,ts-route-service|delay,3.966666666666667,0.95,4.0,1
+re1_tt,dev,two halves,10,ts-route-service|loss,4.4,0.9333333333333333,4.0,1
+re1_tt,dev,two halves,10,ts-route-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,two halves,10,ts-train-service|cpu,1.0,1.0,1.0,1
+re1_tt,dev,two halves,10,ts-train-service|delay,2.6333333333333333,1.0,2.0,1
+re1_tt,dev,two halves,10,ts-train-service|loss,2.033333333333333,0.06666666666666667,2.0,0
+re1_tt,dev,two halves,10,ts-train-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,two halves,10,ts-travel-service|cpu,1.8833333333333333,1.0,2.0,1
+re1_tt,dev,two halves,10,ts-travel-service|delay,2.2333333333333334,1.0,2.0,1
+re1_tt,dev,two halves,10,ts-travel-service|loss,3.75,0.9833333333333333,3.0,1
+re1_tt,dev,two halves,10,ts-travel-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,size by rule,9,ts-auth-service|cpu,2.5,1.0,2.0,1
+re1_tt,dev,size by rule,9,ts-auth-service|delay,2.8666666666666667,0.45,2.0,0
+re1_tt,dev,size by rule,9,ts-auth-service|disk,2.216666666666667,1.0,2.0,1
+re1_tt,dev,size by rule,9,ts-auth-service|loss,2.05,1.0,1.0,1
+re1_tt,dev,size by rule,9,ts-auth-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,size by rule,9,ts-order-service|cpu,3.2333333333333334,0.95,2.0,1
+re1_tt,dev,size by rule,9,ts-order-service|delay,2.6,0.6,2.0,1
+re1_tt,dev,size by rule,9,ts-order-service|loss,3.5,1.0,3.0,1
+re1_tt,dev,size by rule,9,ts-order-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,size by rule,9,ts-route-service|cpu,1.05,1.0,1.0,1
+re1_tt,dev,size by rule,9,ts-route-service|delay,3.933333333333333,0.95,4.0,1
+re1_tt,dev,size by rule,9,ts-route-service|loss,4.1,0.9166666666666666,4.0,1
+re1_tt,dev,size by rule,9,ts-route-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,size by rule,9,ts-train-service|cpu,1.0,1.0,1.0,1
+re1_tt,dev,size by rule,9,ts-train-service|delay,2.35,1.0,2.0,1
+re1_tt,dev,size by rule,9,ts-train-service|loss,2.033333333333333,0.06666666666666667,2.0,0
+re1_tt,dev,size by rule,9,ts-train-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,size by rule,9,ts-travel-service|cpu,1.7666666666666666,1.0,2.0,1
+re1_tt,dev,size by rule,9,ts-travel-service|delay,2.25,1.0,2.0,1
+re1_tt,dev,size by rule,9,ts-travel-service|loss,3.466666666666667,0.9833333333333333,3.0,1
+re1_tt,dev,size by rule,9,ts-travel-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,9 for the cut,9,ts-auth-service|cpu,2.5,1.0,2.0,1
+re1_tt,dev,9 for the cut,9,ts-auth-service|delay,2.8666666666666667,0.45,2.0,0
+re1_tt,dev,9 for the cut,9,ts-auth-service|disk,2.216666666666667,1.0,2.0,1
+re1_tt,dev,9 for the cut,9,ts-auth-service|loss,2.05,1.0,1.0,1
+re1_tt,dev,9 for the cut,9,ts-auth-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,9 for the cut,9,ts-order-service|cpu,3.2333333333333334,0.95,2.0,1
+re1_tt,dev,9 for the cut,9,ts-order-service|delay,2.6,0.6,2.0,1
+re1_tt,dev,9 for the cut,9,ts-order-service|loss,3.5,1.0,3.0,1
+re1_tt,dev,9 for the cut,9,ts-order-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,9 for the cut,9,ts-route-service|cpu,1.05,1.0,1.0,1
+re1_tt,dev,9 for the cut,9,ts-route-service|delay,3.933333333333333,0.95,4.0,1
+re1_tt,dev,9 for the cut,9,ts-route-service|loss,4.1,0.9166666666666666,4.0,1
+re1_tt,dev,9 for the cut,9,ts-route-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,9 for the cut,9,ts-train-service|cpu,1.0,1.0,1.0,1
+re1_tt,dev,9 for the cut,9,ts-train-service|delay,2.35,1.0,2.0,1
+re1_tt,dev,9 for the cut,9,ts-train-service|loss,2.033333333333333,0.06666666666666667,2.0,0
+re1_tt,dev,9 for the cut,9,ts-train-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,9 for the cut,9,ts-travel-service|cpu,1.7666666666666666,1.0,2.0,1
+re1_tt,dev,9 for the cut,9,ts-travel-service|delay,2.25,1.0,2.0,1
+re1_tt,dev,9 for the cut,9,ts-travel-service|loss,3.466666666666667,0.9833333333333333,3.0,1
+re1_tt,dev,9 for the cut,9,ts-travel-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,19 for the cut,19,ts-auth-service|cpu,2.8,1.0,2.0,1
+re1_tt,dev,19 for the cut,19,ts-auth-service|delay,1.8833333333333333,0.2,2.0,0
+re1_tt,dev,19 for the cut,19,ts-auth-service|disk,2.8666666666666667,0.85,2.0,1
+re1_tt,dev,19 for the cut,19,ts-auth-service|loss,2.3333333333333335,1.0,1.0,1
+re1_tt,dev,19 for the cut,19,ts-auth-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,19 for the cut,19,ts-order-service|cpu,2.6333333333333333,1.0,2.0,1
+re1_tt,dev,19 for the cut,19,ts-order-service|delay,4.05,0.8833333333333333,2.0,1
+re1_tt,dev,19 for the cut,19,ts-order-service|loss,3.7333333333333334,1.0,3.0,1
+re1_tt,dev,19 for the cut,19,ts-order-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,19 for the cut,19,ts-route-service|cpu,1.5,1.0,1.0,1
+re1_tt,dev,19 for the cut,19,ts-route-service|delay,4.2,1.0,4.0,1
+re1_tt,dev,19 for the cut,19,ts-route-service|loss,5.533333333333333,1.0,4.0,1
+re1_tt,dev,19 for the cut,19,ts-route-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,19 for the cut,19,ts-train-service|cpu,1.0333333333333334,1.0,1.0,1
+re1_tt,dev,19 for the cut,19,ts-train-service|delay,4.183333333333334,1.0,2.0,1
+re1_tt,dev,19 for the cut,19,ts-train-service|loss,2.35,0.0,2.0,0
+re1_tt,dev,19 for the cut,19,ts-train-service|mem,1.0,1.0,1.0,1
+re1_tt,dev,19 for the cut,19,ts-travel-service|cpu,1.2666666666666666,1.0,2.0,1
+re1_tt,dev,19 for the cut,19,ts-travel-service|delay,1.85,1.0,2.0,1
+re1_tt,dev,19 for the cut,19,ts-travel-service|loss,4.083333333333333,1.0,3.0,1
+re1_tt,dev,19 for the cut,19,ts-travel-service|mem,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,checkoutservice|cpu,2.0,0.9666666666666667,1.0,1
+re2_ob,dev,two halves,12,checkoutservice|loss,2.8833333333333333,0.7,3.0,1
+re2_ob,dev,two halves,12,checkoutservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,checkoutservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,currencyservice|cpu,1.5833333333333333,1.0,1.0,1
+re2_ob,dev,two halves,12,currencyservice|delay,2.8333333333333335,0.8166666666666667,3.0,1
+re2_ob,dev,two halves,12,currencyservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,currencyservice|loss,2.45,0.55,2.0,0
+re2_ob,dev,two halves,12,currencyservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,currencyservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,emailservice|cpu,1.0333333333333334,1.0,1.0,1
+re2_ob,dev,two halves,12,emailservice|delay,2.8333333333333335,0.85,3.0,1
+re2_ob,dev,two halves,12,emailservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,productcatalogservice|cpu,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,productcatalogservice|delay,2.433333333333333,0.9833333333333333,2.0,1
+re2_ob,dev,two halves,12,productcatalogservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,productcatalogservice|loss,1.45,0.21666666666666667,1.0,0
+re2_ob,dev,two halves,12,productcatalogservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,productcatalogservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,recommendationservice|cpu,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,recommendationservice|delay,1.0833333333333333,1.0,1.0,1
+re2_ob,dev,two halves,12,recommendationservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,recommendationservice|loss,1.6333333333333333,1.0,1.0,1
+re2_ob,dev,two halves,12,recommendationservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,two halves,12,recommendationservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,checkoutservice|cpu,1.2666666666666666,0.95,1.0,1
+re2_ob,dev,size by rule,9,checkoutservice|loss,1.9666666666666666,0.5833333333333334,3.0,1
+re2_ob,dev,size by rule,9,checkoutservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,checkoutservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,currencyservice|cpu,1.3833333333333333,0.9833333333333333,1.0,1
+re2_ob,dev,size by rule,9,currencyservice|delay,2.2333333333333334,0.6666666666666666,3.0,1
+re2_ob,dev,size by rule,9,currencyservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,currencyservice|loss,2.15,0.5166666666666667,2.0,0
+re2_ob,dev,size by rule,9,currencyservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,currencyservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,emailservice|cpu,0.9833333333333333,0.9666666666666667,1.0,1
+re2_ob,dev,size by rule,9,emailservice|delay,2.4,0.7333333333333333,3.0,1
+re2_ob,dev,size by rule,9,emailservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,productcatalogservice|cpu,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,productcatalogservice|delay,1.9333333333333333,0.9333333333333333,2.0,1
+re2_ob,dev,size by rule,9,productcatalogservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,productcatalogservice|loss,1.1,0.11666666666666667,1.0,0
+re2_ob,dev,size by rule,9,productcatalogservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,productcatalogservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,recommendationservice|cpu,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,recommendationservice|delay,1.0166666666666666,1.0,1.0,1
+re2_ob,dev,size by rule,9,recommendationservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,recommendationservice|loss,1.1833333333333333,0.9666666666666667,1.0,1
+re2_ob,dev,size by rule,9,recommendationservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,size by rule,9,recommendationservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,checkoutservice|cpu,1.2666666666666666,0.95,1.0,1
+re2_ob,dev,9 for the cut,9,checkoutservice|loss,1.9666666666666666,0.5833333333333334,3.0,1
+re2_ob,dev,9 for the cut,9,checkoutservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,checkoutservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,currencyservice|cpu,1.3833333333333333,0.9833333333333333,1.0,1
+re2_ob,dev,9 for the cut,9,currencyservice|delay,2.2333333333333334,0.6666666666666666,3.0,1
+re2_ob,dev,9 for the cut,9,currencyservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,currencyservice|loss,2.15,0.5166666666666667,2.0,0
+re2_ob,dev,9 for the cut,9,currencyservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,currencyservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,emailservice|cpu,0.9833333333333333,0.9666666666666667,1.0,1
+re2_ob,dev,9 for the cut,9,emailservice|delay,2.4,0.7333333333333333,3.0,1
+re2_ob,dev,9 for the cut,9,emailservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,productcatalogservice|cpu,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,productcatalogservice|delay,1.9333333333333333,0.9333333333333333,2.0,1
+re2_ob,dev,9 for the cut,9,productcatalogservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,productcatalogservice|loss,1.1,0.11666666666666667,1.0,0
+re2_ob,dev,9 for the cut,9,productcatalogservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,productcatalogservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,recommendationservice|cpu,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,recommendationservice|delay,1.0166666666666666,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,recommendationservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,recommendationservice|loss,1.1833333333333333,0.9666666666666667,1.0,1
+re2_ob,dev,9 for the cut,9,recommendationservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,9 for the cut,9,recommendationservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,checkoutservice|cpu,2.0833333333333335,0.9833333333333333,1.0,1
+re2_ob,dev,19 for the cut,19,checkoutservice|loss,2.95,0.6333333333333333,3.0,1
+re2_ob,dev,19 for the cut,19,checkoutservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,checkoutservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,currencyservice|cpu,1.6166666666666667,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,currencyservice|delay,3.1666666666666665,0.9333333333333333,3.0,1
+re2_ob,dev,19 for the cut,19,currencyservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,currencyservice|loss,1.55,0.05,2.0,0
+re2_ob,dev,19 for the cut,19,currencyservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,currencyservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,emailservice|cpu,1.1,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,emailservice|delay,2.5,0.8,3.0,1
+re2_ob,dev,19 for the cut,19,emailservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,productcatalogservice|cpu,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,productcatalogservice|delay,2.9,1.0,2.0,1
+re2_ob,dev,19 for the cut,19,productcatalogservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,productcatalogservice|loss,1.3333333333333333,0.0,1.0,0
+re2_ob,dev,19 for the cut,19,productcatalogservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,productcatalogservice|socket,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,recommendationservice|cpu,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,recommendationservice|delay,1.1333333333333333,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,recommendationservice|disk,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,recommendationservice|loss,1.9166666666666667,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,recommendationservice|mem,1.0,1.0,1.0,1
+re2_ob,dev,19 for the cut,19,recommendationservice|socket,1.0,1.0,1.0,1
+re2_ss,dev,two halves,11,carts|cpu,1.0166666666666666,1.0,1.0,1
+re2_ss,dev,two halves,11,carts|delay,1.6333333333333333,0.6333333333333333,1.0,0
+re2_ss,dev,two halves,11,carts|disk,1.0,1.0,1.0,1
+re2_ss,dev,two halves,11,carts|loss,2.15,0.8833333333333333,2.0,1
+re2_ss,dev,two halves,11,carts|mem,1.0,1.0,1.0,1
+re2_ss,dev,two halves,11,carts|socket,1.25,1.0,1.0,1
+re2_ss,dev,two halves,11,catalogue|delay,1.2,1.0,1.0,1
+re2_ss,dev,two halves,11,catalogue|disk,1.0166666666666666,1.0,1.0,1
+re2_ss,dev,two halves,11,catalogue|loss,1.6666666666666667,0.8,2.0,1
+re2_ss,dev,two halves,11,catalogue|mem,1.0,1.0,1.0,1
+re2_ss,dev,two halves,11,orders|delay,3.7333333333333334,0.2,2.0,0
+re2_ss,dev,two halves,11,orders|disk,1.0,1.0,1.0,1
+re2_ss,dev,two halves,11,orders|loss,1.0,1.0,1.0,1
+re2_ss,dev,two halves,11,orders|mem,1.0,1.0,1.0,1
+re2_ss,dev,two halves,11,payment|delay,2.3333333333333335,0.9833333333333333,2.0,1
+re2_ss,dev,two halves,11,payment|loss,1.0,1.0,1.0,1
+re2_ss,dev,two halves,11,payment|mem,1.35,1.0,1.0,1
+re2_ss,dev,two halves,11,user|cpu,1.3333333333333333,1.0,1.0,1
+re2_ss,dev,two halves,11,user|delay,1.9666666666666666,0.7833333333333333,2.0,1
+re2_ss,dev,two halves,11,user|loss,2.3833333333333333,0.8833333333333333,2.0,1
+re2_ss,dev,two halves,11,user|mem,1.0,1.0,1.0,1
+re2_ss,dev,two halves,11,user|socket,1.0,1.0,1.0,1
+re2_ss,dev,size by rule,9,carts|cpu,1.0333333333333334,1.0,1.0,1
+re2_ss,dev,size by rule,9,carts|delay,1.35,0.4,1.0,0
+re2_ss,dev,size by rule,9,carts|disk,1.0,1.0,1.0,1
+re2_ss,dev,size by rule,9,carts|loss,2.0166666666666666,0.8833333333333333,2.0,1
+re2_ss,dev,size by rule,9,carts|mem,1.0,1.0,1.0,1
+re2_ss,dev,size by rule,9,carts|socket,1.0833333333333333,1.0,1.0,1
+re2_ss,dev,size by rule,9,catalogue|delay,1.1166666666666667,1.0,1.0,1
+re2_ss,dev,size by rule,9,catalogue|disk,1.0,1.0,1.0,1
+re2_ss,dev,size by rule,9,catalogue|loss,1.6333333333333333,0.85,2.0,1
+re2_ss,dev,size by rule,9,catalogue|mem,1.0,1.0,1.0,1
+re2_ss,dev,size by rule,9,orders|delay,3.1333333333333333,0.16666666666666666,2.0,0
+re2_ss,dev,size by rule,9,orders|disk,1.0166666666666666,1.0,1.0,1
+re2_ss,dev,size by rule,9,orders|loss,1.0,1.0,1.0,1
+re2_ss,dev,size by rule,9,orders|mem,1.0,1.0,1.0,1
+re2_ss,dev,size by rule,9,payment|delay,2.066666666666667,0.9166666666666666,2.0,1
+re2_ss,dev,size by rule,9,payment|loss,1.0,1.0,1.0,1
+re2_ss,dev,size by rule,9,payment|mem,1.3,0.9833333333333333,1.0,1
+re2_ss,dev,size by rule,9,user|cpu,1.2,1.0,1.0,1
+re2_ss,dev,size by rule,9,user|delay,1.8166666666666667,0.7,2.0,1
+re2_ss,dev,size by rule,9,user|loss,2.316666666666667,0.9166666666666666,2.0,1
+re2_ss,dev,size by rule,9,user|mem,1.0,1.0,1.0,1
+re2_ss,dev,size by rule,9,user|socket,1.0,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,carts|cpu,1.0333333333333334,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,carts|delay,1.35,0.4,1.0,0
+re2_ss,dev,9 for the cut,9,carts|disk,1.0,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,carts|loss,2.0166666666666666,0.8833333333333333,2.0,1
+re2_ss,dev,9 for the cut,9,carts|mem,1.0,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,carts|socket,1.0833333333333333,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,catalogue|delay,1.1166666666666667,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,catalogue|disk,1.0,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,catalogue|loss,1.6333333333333333,0.85,2.0,1
+re2_ss,dev,9 for the cut,9,catalogue|mem,1.0,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,orders|delay,3.1333333333333333,0.16666666666666666,2.0,0
+re2_ss,dev,9 for the cut,9,orders|disk,1.0166666666666666,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,orders|loss,1.0,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,orders|mem,1.0,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,payment|delay,2.066666666666667,0.9166666666666666,2.0,1
+re2_ss,dev,9 for the cut,9,payment|loss,1.0,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,payment|mem,1.3,0.9833333333333333,1.0,1
+re2_ss,dev,9 for the cut,9,user|cpu,1.2,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,user|delay,1.8166666666666667,0.7,2.0,1
+re2_ss,dev,9 for the cut,9,user|loss,2.316666666666667,0.9166666666666666,2.0,1
+re2_ss,dev,9 for the cut,9,user|mem,1.0,1.0,1.0,1
+re2_ss,dev,9 for the cut,9,user|socket,1.0,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,carts|cpu,1.2333333333333334,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,carts|delay,2.4166666666666665,0.95,1.0,0
+re2_ss,dev,19 for the cut,19,carts|disk,1.0,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,carts|loss,2.15,0.38333333333333336,2.0,1
+re2_ss,dev,19 for the cut,19,carts|mem,1.0,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,carts|socket,2.75,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,catalogue|delay,2.5833333333333335,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,catalogue|disk,1.0166666666666666,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,catalogue|loss,1.3,0.3,2.0,1
+re2_ss,dev,19 for the cut,19,catalogue|mem,1.0,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,orders|delay,5.0,0.5166666666666667,2.0,0
+re2_ss,dev,19 for the cut,19,orders|disk,1.1166666666666667,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,orders|loss,1.0,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,orders|mem,1.0,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,payment|delay,3.3,1.0,2.0,1
+re2_ss,dev,19 for the cut,19,payment|loss,1.3333333333333333,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,payment|mem,1.8666666666666667,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,user|cpu,2.433333333333333,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,user|delay,2.95,0.8833333333333333,2.0,1
+re2_ss,dev,19 for the cut,19,user|loss,2.1666666666666665,0.7166666666666667,2.0,1
+re2_ss,dev,19 for the cut,19,user|mem,1.0,1.0,1.0,1
+re2_ss,dev,19 for the cut,19,user|socket,1.0,1.0,1.0,1
+re2_tt,dev,two halves,13,ts-auth-service|cpu,18.5,1.0,8.0,1
+re2_tt,dev,two halves,13,ts-auth-service|delay,3.533333333333333,1.0,1.0,1
+re2_tt,dev,two halves,13,ts-auth-service|disk,1.0,1.0,1.0,1
+re2_tt,dev,two halves,13,ts-auth-service|loss,7.083333333333333,0.0,9.0,0
+re2_tt,dev,two halves,13,ts-auth-service|mem,1.1666666666666667,1.0,1.0,1
+re2_tt,dev,two halves,13,ts-auth-service|socket,1.0333333333333334,1.0,1.0,1
+re2_tt,dev,two halves,13,ts-order-service|delay,6.366666666666666,0.7,7.0,1
+re2_tt,dev,two halves,13,ts-order-service|disk,1.5833333333333333,1.0,1.0,1
+re2_tt,dev,two halves,13,ts-order-service|loss,5.866666666666666,1.0,3.0,1
+re2_tt,dev,two halves,13,ts-order-service|socket,1.0333333333333334,1.0,1.0,1
+re2_tt,dev,two halves,13,ts-route-service|cpu,9.95,1.0,6.0,1
+re2_tt,dev,two halves,13,ts-route-service|delay,7.933333333333334,0.6166666666666667,4.0,0
+re2_tt,dev,two halves,13,ts-route-service|disk,1.0833333333333333,1.0,1.0,1
+re2_tt,dev,two halves,13,ts-route-service|loss,7.116666666666666,1.0,6.0,1
+re2_tt,dev,two halves,13,ts-route-service|mem,2.45,1.0,2.0,1
+re2_tt,dev,two halves,13,ts-route-service|socket,2.783333333333333,1.0,2.0,1
+re2_tt,dev,two halves,13,ts-train-service|cpu,6.083333333333333,1.0,2.0,1
+re2_tt,dev,two halves,13,ts-train-service|delay,8.366666666666667,0.95,7.0,1
+re2_tt,dev,two halves,13,ts-train-service|loss,3.6166666666666667,0.7833333333333333,3.0,1
+re2_tt,dev,two halves,13,ts-train-service|mem,1.0166666666666666,1.0,1.0,1
+re2_tt,dev,two halves,13,ts-train-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,two halves,13,ts-travel-service|cpu,11.866666666666667,1.0,7.0,1
+re2_tt,dev,two halves,13,ts-travel-service|delay,10.266666666666667,1.0,11.0,1
+re2_tt,dev,two halves,13,ts-travel-service|disk,1.2333333333333334,1.0,1.0,1
+re2_tt,dev,two halves,13,ts-travel-service|loss,3.716666666666667,1.0,4.0,1
+re2_tt,dev,two halves,13,ts-travel-service|mem,2.15,1.0,2.0,1
+re2_tt,dev,two halves,13,ts-travel-service|socket,1.0166666666666666,1.0,1.0,1
+re2_tt,dev,size by rule,9,ts-auth-service|cpu,11.55,1.0,8.0,1
+re2_tt,dev,size by rule,9,ts-auth-service|delay,2.066666666666667,1.0,1.0,1
+re2_tt,dev,size by rule,9,ts-auth-service|disk,1.0,1.0,1.0,1
+re2_tt,dev,size by rule,9,ts-auth-service|loss,6.0,0.0,9.0,0
+re2_tt,dev,size by rule,9,ts-auth-service|mem,1.0333333333333334,1.0,1.0,1
+re2_tt,dev,size by rule,9,ts-auth-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,size by rule,9,ts-order-service|delay,5.15,0.48333333333333334,7.0,1
+re2_tt,dev,size by rule,9,ts-order-service|disk,1.3,1.0,1.0,1
+re2_tt,dev,size by rule,9,ts-order-service|loss,4.466666666666667,1.0,3.0,1
+re2_tt,dev,size by rule,9,ts-order-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,size by rule,9,ts-route-service|cpu,6.216666666666667,1.0,6.0,1
+re2_tt,dev,size by rule,9,ts-route-service|delay,6.333333333333333,0.43333333333333335,4.0,0
+re2_tt,dev,size by rule,9,ts-route-service|disk,1.0166666666666666,1.0,1.0,1
+re2_tt,dev,size by rule,9,ts-route-service|loss,4.483333333333333,0.9833333333333333,6.0,1
+re2_tt,dev,size by rule,9,ts-route-service|mem,2.1166666666666667,1.0,2.0,1
+re2_tt,dev,size by rule,9,ts-route-service|socket,2.45,1.0,2.0,1
+re2_tt,dev,size by rule,9,ts-train-service|cpu,4.266666666666667,1.0,2.0,1
+re2_tt,dev,size by rule,9,ts-train-service|delay,6.1,0.7,7.0,1
+re2_tt,dev,size by rule,9,ts-train-service|loss,3.3333333333333335,0.8666666666666667,3.0,1
+re2_tt,dev,size by rule,9,ts-train-service|mem,1.0,1.0,1.0,1
+re2_tt,dev,size by rule,9,ts-train-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,size by rule,9,ts-travel-service|cpu,11.216666666666667,0.95,7.0,1
+re2_tt,dev,size by rule,9,ts-travel-service|delay,8.25,0.85,11.0,1
+re2_tt,dev,size by rule,9,ts-travel-service|disk,1.0833333333333333,1.0,1.0,1
+re2_tt,dev,size by rule,9,ts-travel-service|loss,3.3666666666666667,0.95,4.0,1
+re2_tt,dev,size by rule,9,ts-travel-service|mem,1.7,1.0,2.0,1
+re2_tt,dev,size by rule,9,ts-travel-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,9 for the cut,9,ts-auth-service|cpu,11.55,1.0,8.0,1
+re2_tt,dev,9 for the cut,9,ts-auth-service|delay,2.066666666666667,1.0,1.0,1
+re2_tt,dev,9 for the cut,9,ts-auth-service|disk,1.0,1.0,1.0,1
+re2_tt,dev,9 for the cut,9,ts-auth-service|loss,6.0,0.0,9.0,0
+re2_tt,dev,9 for the cut,9,ts-auth-service|mem,1.0333333333333334,1.0,1.0,1
+re2_tt,dev,9 for the cut,9,ts-auth-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,9 for the cut,9,ts-order-service|delay,5.15,0.48333333333333334,7.0,1
+re2_tt,dev,9 for the cut,9,ts-order-service|disk,1.3,1.0,1.0,1
+re2_tt,dev,9 for the cut,9,ts-order-service|loss,4.466666666666667,1.0,3.0,1
+re2_tt,dev,9 for the cut,9,ts-order-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,9 for the cut,9,ts-route-service|cpu,6.216666666666667,1.0,6.0,1
+re2_tt,dev,9 for the cut,9,ts-route-service|delay,6.333333333333333,0.43333333333333335,4.0,0
+re2_tt,dev,9 for the cut,9,ts-route-service|disk,1.0166666666666666,1.0,1.0,1
+re2_tt,dev,9 for the cut,9,ts-route-service|loss,4.483333333333333,0.9833333333333333,6.0,1
+re2_tt,dev,9 for the cut,9,ts-route-service|mem,2.1166666666666667,1.0,2.0,1
+re2_tt,dev,9 for the cut,9,ts-route-service|socket,2.45,1.0,2.0,1
+re2_tt,dev,9 for the cut,9,ts-train-service|cpu,4.266666666666667,1.0,2.0,1
+re2_tt,dev,9 for the cut,9,ts-train-service|delay,6.1,0.7,7.0,1
+re2_tt,dev,9 for the cut,9,ts-train-service|loss,3.3333333333333335,0.8666666666666667,3.0,1
+re2_tt,dev,9 for the cut,9,ts-train-service|mem,1.0,1.0,1.0,1
+re2_tt,dev,9 for the cut,9,ts-train-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,9 for the cut,9,ts-travel-service|cpu,11.216666666666667,0.95,7.0,1
+re2_tt,dev,9 for the cut,9,ts-travel-service|delay,8.25,0.85,11.0,1
+re2_tt,dev,9 for the cut,9,ts-travel-service|disk,1.0833333333333333,1.0,1.0,1
+re2_tt,dev,9 for the cut,9,ts-travel-service|loss,3.3666666666666667,0.95,4.0,1
+re2_tt,dev,9 for the cut,9,ts-travel-service|mem,1.7,1.0,2.0,1
+re2_tt,dev,9 for the cut,9,ts-travel-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,19 for the cut,19,ts-auth-service|cpu,4.516666666666667,1.0,8.0,1
+re2_tt,dev,19 for the cut,19,ts-auth-service|delay,1.1333333333333333,1.0,1.0,1
+re2_tt,dev,19 for the cut,19,ts-auth-service|disk,1.0,1.0,1.0,1
+re2_tt,dev,19 for the cut,19,ts-auth-service|loss,3.6333333333333333,0.0,9.0,0
+re2_tt,dev,19 for the cut,19,ts-auth-service|mem,1.0166666666666666,1.0,1.0,1
+re2_tt,dev,19 for the cut,19,ts-auth-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,19 for the cut,19,ts-order-service|delay,3.2,0.36666666666666664,7.0,1
+re2_tt,dev,19 for the cut,19,ts-order-service|disk,1.4833333333333334,1.0,1.0,1
+re2_tt,dev,19 for the cut,19,ts-order-service|loss,2.35,1.0,3.0,1
+re2_tt,dev,19 for the cut,19,ts-order-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,19 for the cut,19,ts-route-service|cpu,3.65,1.0,6.0,1
+re2_tt,dev,19 for the cut,19,ts-route-service|delay,4.566666666666666,0.43333333333333335,4.0,0
+re2_tt,dev,19 for the cut,19,ts-route-service|disk,1.0,1.0,1.0,1
+re2_tt,dev,19 for the cut,19,ts-route-service|loss,4.683333333333334,0.9833333333333333,6.0,1
+re2_tt,dev,19 for the cut,19,ts-route-service|mem,2.0166666666666666,1.0,2.0,1
+re2_tt,dev,19 for the cut,19,ts-route-service|socket,1.2,1.0,2.0,1
+re2_tt,dev,19 for the cut,19,ts-train-service|cpu,1.7833333333333334,1.0,2.0,1
+re2_tt,dev,19 for the cut,19,ts-train-service|delay,5.95,0.9166666666666666,7.0,1
+re2_tt,dev,19 for the cut,19,ts-train-service|loss,2.45,0.8166666666666667,3.0,1
+re2_tt,dev,19 for the cut,19,ts-train-service|mem,1.0,1.0,1.0,1
+re2_tt,dev,19 for the cut,19,ts-train-service|socket,1.0,1.0,1.0,1
+re2_tt,dev,19 for the cut,19,ts-travel-service|cpu,3.5166666666666666,0.9833333333333333,7.0,1
+re2_tt,dev,19 for the cut,19,ts-travel-service|delay,5.666666666666667,0.85,11.0,1
+re2_tt,dev,19 for the cut,19,ts-travel-service|disk,1.0333333333333334,1.0,1.0,1
+re2_tt,dev,19 for the cut,19,ts-travel-service|loss,2.783333333333333,0.9833333333333333,4.0,1
+re2_tt,dev,19 for the cut,19,ts-travel-service|mem,1.2166666666666666,1.0,2.0,1
+re2_tt,dev,19 for the cut,19,ts-travel-service|socket,1.0166666666666666,1.0,1.0,1
+re3_ob,dev,two halves,5,adservice|f3,11.0,1.0,1.0,1
+re3_ob,dev,two halves,5,adservice|f4,11.0,1.0,1.0,1
+re3_ob,dev,two halves,5,adservice|f5,10.0,1.0,1.0,1
+re3_ob,dev,two halves,5,cartservice|f1,10.0,1.0,1.0,1
+re3_ob,dev,two halves,5,currencyservice|f1,12.0,1.0,1.0,0
+re3_ob,dev,two halves,5,emailservice|f1,10.0,1.0,1.0,1
+re3_ob,dev,two halves,5,emailservice|f2,11.0,1.0,2.0,1
+re3_ob,dev,two halves,5,emailservice|f3,10.0,1.0,1.0,1
+re3_ob,dev,two halves,5,emailservice|f4,11.0,1.0,1.0,1
+re3_ob,dev,two halves,5,emailservice|f5,11.0,1.0,1.0,1
+re3_ob,dev,size by rule,9,adservice|f3,1.0,1.0,1.0,1
+re3_ob,dev,size by rule,9,adservice|f4,1.0,1.0,1.0,1
+re3_ob,dev,size by rule,9,adservice|f5,1.0,1.0,1.0,1
+re3_ob,dev,size by rule,9,cartservice|f1,1.0,1.0,1.0,1
+re3_ob,dev,size by rule,9,currencyservice|f1,2.0,1.0,1.0,0
+re3_ob,dev,size by rule,9,emailservice|f1,1.0,1.0,1.0,1
+re3_ob,dev,size by rule,9,emailservice|f2,2.0,0.0,2.0,1
+re3_ob,dev,size by rule,9,emailservice|f3,1.0,1.0,1.0,1
+re3_ob,dev,size by rule,9,emailservice|f4,1.0,1.0,1.0,1
+re3_ob,dev,size by rule,9,emailservice|f5,1.0,1.0,1.0,1
+re3_ob,dev,9 for the cut,9,adservice|f3,1.0,1.0,1.0,1
+re3_ob,dev,9 for the cut,9,adservice|f4,1.0,1.0,1.0,1
+re3_ob,dev,9 for the cut,9,adservice|f5,1.0,1.0,1.0,1
+re3_ob,dev,9 for the cut,9,cartservice|f1,1.0,1.0,1.0,1
+re3_ob,dev,9 for the cut,9,currencyservice|f1,2.0,1.0,1.0,0
+re3_ob,dev,9 for the cut,9,emailservice|f1,1.0,1.0,1.0,1
+re3_ob,dev,9 for the cut,9,emailservice|f2,2.0,0.0,2.0,1
+re3_ob,dev,9 for the cut,9,emailservice|f3,1.0,1.0,1.0,1
+re3_ob,dev,9 for the cut,9,emailservice|f4,1.0,1.0,1.0,1
+re3_ob,dev,9 for the cut,9,emailservice|f5,1.0,1.0,1.0,1
