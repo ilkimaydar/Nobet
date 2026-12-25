@@ -17,8 +17,8 @@ The notebook `Nobet_Benchmarks.ipynb` at the top of the repository repeats the m
 | `src/rivals/` | learned rivals (logistic regression, LambdaMART and others) on the same facts and examples; the folder holds the form of the package at that time |
 | `src/second_program/` | the method once more, written from the text alone by a separate session of the AI system, which had not seen the first program (`twin_g.py`, `kernel_g.cpp`), with every choice that the text had left open (`CHOICES.md`); `compare_stored.py` compares its lists with the stored ones, page by page |
 | `theory/` | a program that tests the statements behind the method on small worlds in exact fractions (`exact_worlds.py`) |
-| `src/tables/` | `recount.py` counts the main numbers again from the result files, with code of its own; `second_count.py` does so for the numbers of the later analyses and of the agent test; `agent_table.py` makes the table of the agent test |
-| `data/` | alarm files and scores of the opened systems, made by the programs in `src/extraction/`; licences in `data/alarm_files.csv` |
+| `src/tables/` | `recount.py` counts the main numbers again from the result files, with code of its own; `second_count.py` does so for the numbers of the later analyses and of the agent test, `second_count_late.py` for those that were added on 25 December; `fixed_misses.py` shows which methods miss as many causes as the protocol lets them, and that the others have equal values at the cut; `agent_table.py` makes the table of the agent test |
+| `data/` | alarm files and scores of the systems that we had seen, made by the programs in `src/extraction/`; licences in `data/alarm_files.csv` |
 | `results/` | `systems/`: one result file per system; `paper/`: the numbers behind every table and figure, `printed_numbers.csv` lists every number of the text with its file; `agent/` prompts, answers and scores; `split_rival/` the rows of the divided record; `development/`: trials that shaped the method |
 | `plans/` | hypotheses, limits and programs that were fixed before each test, with all amendments |
 | `tests/` | unit tests, and a test that repeats known results |
@@ -111,6 +111,8 @@ python3 src/study/run_final.py --files $A/bank.bin,$A/market2.bin --shas $(S $A/
 python3 src/study/read_final.py out out/csv                                  # tables
 python3 src/tables/recount.py                                                # main numbers, PASS or FAIL
 python3 src/tables/second_count.py                                           # numbers of the later analyses, equal or DIFFER
+python3 src/tables/second_count_late.py                                      # those that were added last, equal or DIFFER
+python3 src/tables/fixed_misses.py                                           # with all other kinds closed: who misses fewer causes than allowed, and why
 python3 src/study/split_rival.py results/rivals/first17.npz results/systems out_split  # the divided record, about a minute; the growing records only of the systems whose stored file holds curves; then python3 src/study/read_split.py out_split
 python3 src/second_program/compare_stored.py "ops hs"                        # lists of the second program against the stored ones (needs g++)
 python3 theory/exact_worlds.py                                               # the statements in exact fractions

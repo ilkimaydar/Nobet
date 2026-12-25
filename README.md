@@ -12,7 +12,7 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Nobet-demo)
 <!-- end -->
 
-**Nobet** (from Turkish *nöbet*, duty on call) does the first step of root cause analysis for microservices. When one part of a system fails, many healthy ones raise alarms with it: in a network of 72 machines nearly every machine has an alarm near the page (the call that wakes the engineer or the agent). A fixed rule, the largest deviation first, has to inspect 43 of them if it may miss at most one new kind of incident in ten, and Nobet 21.
+**Nobet** (from Turkish *nöbet*, duty on call) does the first step of root cause analysis for microservices. When one part of a system fails, many healthy ones raise alarms with it: in a network of 72 machines nearly every machine has an alarm near the page (the call that wakes the engineer or the agent). The loudest-first rule, which takes the largest deviation first, has to inspect 43 of them if it may miss at most one new kind of incident in ten, and Nobet 21.
 
 <p align="center"><img src="results_nobet/figures/page.png" width="520" alt="Hundreds of alarms in the ten minutes before a call, and below them the reading list: 4 of 65 services, with the faulty one, route, on top."></p>
 
@@ -102,7 +102,7 @@ The signals are `processor`, `memory`, `disk`, `sockets`, `latency`, `errors`, `
 
 Three systems stayed closed until the method, its settings and fourteen expectations with their limits were fixed ([`study/plans/PLAN_G.md`](study/plans/PLAN_G.md)). Services that have to be inspected on the first page of a new kind of incident, on average, if at most one kind in ten may be missed:
 
-| system | with alarms near the page | largest deviation first | equal weights, nothing learned | logistic regression, same facts | Nobet |
+| system | with alarms near the page | loudest first (largest deviation) | equal weights, nothing learned | logistic regression, same facts | Nobet |
 |---|---|---|---|---|---|
 | AIOps 2026, a network | 71.7 | 43.3 | 37.2 | 22.8* | **20.8** |
 | RCA100, a shop | 18.6 | 13.6 | **10.6** | 12.4 | 13.2 |
@@ -111,8 +111,8 @@ Three systems stayed closed until the method, its settings and fourteen expectat
 \* on 60 of the 110 first pages, where Nobet needs 21.2.
 
 * **Learning from closed incidents is what helps; our learner is not the best one.** Over the three systems logistic regression on the same facts needs 0.98 times our services (95 percent interval 0.90 to 1.07), no clear difference. The mean of boosted trees and our weights needs 0.89 times (0.80 to 0.98), and on the seventeen opened systems 0.96 times.
-* **What an agent reads in the order of time.** Here the method makes two lists, one for kinds of incident that were never closed and one for the next incident of any kind, and the agent reads both. Together they have 49 percent of the services that the fixed rule needs over the three systems (95 percent interval 42 to 56) and 71 percent on AIOps 2026. They missed 16 of 301 causes, the fixed rule 8. If the rule may miss more, 22 causes, it still has the longer lists.
-* **A small language model as the reader.** On 69 pages of the opened systems it named the right service 41 times in a hundred when it saw our list, 9 times with everything near the page, and 17 times with the same number of services chosen by the size of their alarms. Without any model, the top line of our list alone names the right one 61 times in a hundred. Larger models were not tested.
+* **What an agent reads in the order of time.** Here the method makes two lists, one for kinds of incident that were never closed and one for the next incident of any kind, and the agent reads both. Together they have 49 percent of the services that the loudest-first rule needs over the three systems (95 percent interval 42 to 56) and 71 percent on AIOps 2026. They missed 16 of 301 causes, that rule 8. If the rule may miss more, 22 causes, it still has the longer lists.
+* **A small language model as the reader.** On 69 pages of systems that we had seen before it named the right service 41 times in a hundred when it saw our list, 9 times with everything near the page, and 17 times with the same number of services chosen by the size of their alarms. Without any model, the top line of our list alone names the right one 61 times in a hundred. Larger models were not tested.
 
 Before the last test we wrote down fourteen expectations with their limits. Thirteen held; the forecast of the length of the lists did not (see below). All outcomes: [`study/results/last_test/verdicts.json`](study/results/last_test/verdicts.json). All tables: [`results_nobet/tables/tables.md`](results_nobet/tables/tables.md).
 
@@ -120,7 +120,7 @@ Before the last test we wrote down fourteen expectations with their limits. Thir
 
 * **Learning can cost more than it brings.** On RCA100 the learned list is longer than the one with equal weights (table above), and with weights of other systems the network needed 52.5 services, more than the fixed rule.
 * **Very few closed kinds.** Before the ninth kind is closed, a list at a miss rate of 0.10 leaves nothing off. In the second market the ranker BARO alone needs 5.5 services per page and our list 7.0.
-* **Between twelve and eighteen closed kinds a plain division is enough.** Nine closed kinds set the cut and the others teach: this simple way was as short as ours or shorter there. Over all seventeen opened systems it needs 9 percent more services.
+* **Between twelve and eighteen closed kinds a plain division is enough.** Nine closed kinds set the cut and the others teach: this simple way was as short as ours or shorter there. Over all seventeen systems that we had seen it needs 9 percent more services.
 * **Neither alarms nor rankers set the causes apart.** In the telecommunication system of the second test the list holds 14.2 services per page, nearly all of them, and every other method reads as much.
 * **The forecast of the length is too long on average.** `reading.py` says beforehand how long the lists will be. We had declared that between 0.90 and 1.10 of the forecast would come; 0.83 came.
 * **A service that never failed before.** We took all incidents of one service out of the record and asked for its page. On the two shops of the last test the list then held 35 of 40 causes; with a random record of the same size it held 37.

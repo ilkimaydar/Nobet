@@ -1,7 +1,7 @@
 file	sha256 of the file as it was used	difference
 CHANGELOG.md	74806a676c9d46b06d67422a75f12ef36c047c42b0957c4a01eaf6d7810921c8	changed: version of the repository
 DATA_SOURCES.md	42f68edb4503e0bf6810f463dc300816fae58d9ff0edfc4f126d857783a96316	words replaced in comments and texts, the program is the same
-README.md	30bb640377a68bb2edfeb7369fdadb7a28744aaeed7283ff99cf9ea470add817	front page of the experiments, written for the public repository
+README.md	d9da383d12fb2562a2a17cb0b23a20d062a929e565788db68400aabfc0f380c7	front page of the experiments, written for the public repository
 plans/AMENDMENT_G1.md	26668e2e78d1c6d6bfa1ca26b722a7f3236be9866105d1ff7408ae6049f6b929	words replaced in comments and texts, the program is the same
 plans/PLAN_D1_addendum.md	b3a135db39ed21ae5d2d8eb942fe82085efd9f84b7bd6200b7385f93e18ebfa6	words replaced in comments and texts, the program is the same
 plans/PLAN_D_sealed_systems.md	2643342678e42b0c884a6df53afc88b92891eca9cd3e94fd81a3bcc422087c71	words replaced in comments and texts, the program is the same
@@ -14,5 +14,7 @@ plans/RULE_learner.md	bb319e10e5177f04ec27f4c937306527461b8ef57be74625f6f9371cfd
 src/extraction/rcaeval.py	31573ee9187602a1faf5c904452693ddde10059e9f3936bef4a23bfb4d60fff2	words replaced in comments and texts, the program is the same
 src/extraction/run.py	8b332f791978df7464875647fcbf6ec141d9879c21297c388410380d8449237d	words replaced in comments and texts, the program is the same
 src/rivals/rivals_e.py	118a716f1bccd055ea6ad1171ef6b8731bf9e6accc8c78418dd80b949ea12890	words replaced in comments and texts, the program is the same
+src/tables/fixed_misses.py	72bc4ac651f17b198b74ff71e57147fcf186f0bd1206e8820d13ea8a47df36a6	words replaced in comments and texts, the program is the same
 src/tables/recount.py	d4246c58af4844a633b55d0b5ee89f10de9e154ae3a0952e46672e3c37628328	words replaced in comments and texts, the program is the same
+src/tables/second_count_late.py	62fb6baf4864899b1eff04f6184358b97e40ca3e04dd8b59a14fa9a9f15f3880	words replaced in comments and texts, the program is the same
 tests/test_known_result.py	d0af9ba254ad55d1e0c05674a02114c1f29a1ee431ac714d1409f9075aab0038	words replaced in comments and texts, the program is the same

@@ -254,9 +254,9 @@ def main():
     t = lambda x, v, z, **k: side.text(x, v, z, **(dict(fontsize=8, va="center_baseline", ha="right", color=fs.INK) | k))      # noqa: E731
     for v, z in heads:
         t(0.05, v, z, ha="left", fontweight="bold")
-    t(1.60, H - 0.09, "kinds", color=fs.SOFT)
-    t(2.30, H - 0.09, "ours / rule", color=fs.SOFT)
-    t(x1, H - 0.09, "(a) Our lines divided by those of the fixed rule", ha="left", fontsize=8.5)
+    t(1.64, H - 0.09, "kinds", color=fs.SOFT)
+    t(2.33, H - 0.09, "ours / rule", color=fs.SOFT)
+    t(x1, H - 0.09, "(a) Our lines divided by the loudest-first rule\u2019s", ha="left", fontsize=8.5)
     t(x3, H - 0.09, "(b) Lead of the cause", ha="left", fontsize=8.5)
     for i, k in enumerate(three):
         bx.text(i + 0.5, heads[0][0], k, fontsize=8, ha="center", va="center_baseline", color=fs.SOFT)
@@ -264,9 +264,9 @@ def main():
     for i, k in enumerate(three):
         cells[k].column = i + 1
     for v, r, name in ys:
-        t(0.05, v, r["system"].replace("OpenRCA 2.0", "OpenRCA"), ha="left")
-        t(1.60, v, r["kinds"])
-        t(2.30, v, f"{float(r['ours']):.1f} / {float(r['other']):.1f}")
+        t(0.05, v, r["system"], ha="left")
+        t(1.64, v, r["kinds"])
+        t(2.33, v, f"{float(r['ours']):.1f} / {float(r['other']):.1f}")
         a, b, c = float(r["ratio"]), float(r["low"]), float(r["high"])
         f = a / float(fusion[r["key"]]["ratio"]) if r["key"] in fusion else None                 # lines of the fusion divided by those of the rule; none where the recording begins too late for the rankers
         if f:
@@ -302,7 +302,7 @@ def main():
     hand = [fs.plt.Line2D([], [], marker="o", color=OURS, lw=1.3, ms=4.8, mec="white", label="our list"), fs.plt.Line2D([], [], marker="|", color="#8f8f8f", lw=0, ms=6.5, mew=1.4, label="the three rankers fused")]
     fig.add_artist(fs.mpl.legend.Legend(fig, hand, [h.get_label() for h in hand], loc="lower left", bbox_to_anchor=(0.03 / fs.PAGE, 0.06 / H), ncols=2, columnspacing=1.0, handletextpad=0.4, handlelength=1.4, borderaxespad=0))
     fs.save(fig, os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "main"), data=data, status=STATUS, label="fig:main",
-            alt="One row per system in three groups: last test, second test, development. The first part gives the number of kinds and the lines per page of our list and of the fixed rule. The second part shows the ratio of the two with its interval on a logarithmic axis; the ratios of the opened systems lie below one, most between 0.1 and 0.6. The third part gives in tinted cells by how many points the scores of BARO, N-Sigma and CIE put the cause above the healthy services; which ranker leads differs from system to system, and in the telecom system none of them does.")
+            alt="One row per system in three groups: last test, second test, development. The first part gives the number of kinds and the lines per page of our list and of the loudest-first rule. The second part shows the ratio of the two with its interval on a logarithmic axis; the ratios of the seen systems lie below one, most between 0.1 and 0.6. The third part gives in tinted cells by how many points the scores of BARO, N-Sigma and CIE put the cause above the healthy services; which ranker leads differs from system to system, and in the telecom system none of them does.")
 
 
 def steps(ax, right):
@@ -362,7 +362,7 @@ def curve():
     ax[1].set_ylabel("Lines per page")
     t(ax[1], 9, 3.4, "fewer is better", fs.SOFT)
     look = lambda m: fs.look(m)                                                                                            # noqa: E731
-    keys = [fs.plt.Line2D([], [], color=look(m)["color"], ls=look(m)["ls"], marker=look(m)["marker"], ms=4.4, mec="white", mew=0.6, lw=1.8 if m == own else 1.3, label=s) for m, s in ((rule, "fixed rule"), (start, "nothing learned"), (own, "our list"))]
+    keys = [fs.plt.Line2D([], [], color=look(m)["color"], ls=look(m)["ls"], marker=look(m)["marker"], ms=4.4, mec="white", mew=0.6, lw=1.8 if m == own else 1.3, label=s) for m, s in ((rule, "loudest first"), (start, "nothing learned"), (own, "our list"))]
     ax[2].legend(handles=keys, loc="lower left", bbox_to_anchor=(0.0, 0.0), borderaxespad=0.3, handletextpad=0.5, labelspacing=0.25, handlelength=2.0, framealpha=0.9)
     for b in ax[:3]:
         right = 100 if b is not ax[2] else 60
@@ -398,7 +398,7 @@ def curve():
         t(d, 0.13, 0.935 - 0.105 * q, w, transform=d.transAxes, bbox=dict(facecolor="white", edgecolor="none", pad=0.2, alpha=0.8))
     fs.panel(d, "d", "Forecast")
     fs.save(fig, os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "curve"), data=out, status=STATUS, label="fig:curve",
-            alt="Four panels in a row. The first shows the lines of our list divided by those of the fixed rule against the number of closed kinds, one line per system and the mean of the opened systems in blue. The next two show lines per page on AIOps 2026 and AIOps 2025 for our list, the start without learning and the fixed rule, with pale vertical lines at 19 and 29 closed kinds, where the lists become shorter in a step. The last compares forecast and actual lengths on logarithmic axes; with twenty and more closed kinds the points lie at or a little below the diagonal, with fewer kinds clearly below it.")
+            alt="Four panels in a row. The first shows the lines of our list divided by those of the loudest-first rule against the number of closed kinds, one line per system and the mean of nine seen systems in blue. The next two show lines per page on AIOps 2026 and AIOps 2025 for our list, the start without learning and the loudest-first rule, with pale vertical lines at 19 and 29 closed kinds, where the lists become shorter in a step. The last compares forecast and actual lengths on logarithmic axes; with twenty and more closed kinds the points lie at or a little below the diagonal, with fewer kinds clearly below it.")
     print("panels 4")
 
 
@@ -418,7 +418,7 @@ def intime():
     top, y, ys, data = H - 0.22, H - 0.29, [], []
     t = lambda x, v, z, **k: side.text(x, v, z, **(dict(fontsize=8, va="center_baseline", ha="right", color=fs.INK) | k))      # noqa: E731
     both = [r for r in R if r["role"] != "last test"]
-    total = dict(system=f"{len(both)} opened systems", **{c: sum(int(r[c]) for r in both) for c in ("new", "A_new", "pages", "both")})
+    total = dict(system=f"{len(both)} seen systems", **{c: sum(int(r[c]) for r in both) for c in ("new", "A_new", "pages", "both")})
     for name, g in groups:
         t(0.03, y, name, ha="left", fontweight="bold")
         y -= 0.134
@@ -433,7 +433,7 @@ def intime():
     ax = fig.add_axes((x1 / fs.COLUMN, lo / H, (fs.COLUMN - x1 - 0.06) / fs.COLUMN, (top - lo) / H))
     t(1.55, H - 0.10, "first", color=fs.SOFT)
     t(1.94, H - 0.10, "all", color=fs.SOFT)
-    t(x1, H - 0.10, "Share caught (%)", ha="left", fontsize=8.5)
+    t(x1, H - 0.10, "Causes caught (%)", ha="left", fontsize=8.5)
     drawn = {"D": Marks(ax, "first incidents, first list"), "o": Marks(ax, "all pages, both lists")}
     for v, r in ys:
         big = r is total
@@ -456,7 +456,7 @@ def intime():
     hand = [fs.plt.Line2D([], [], marker="D", color="#8f8f8f", lw=1.3, ms=4.0, mec="white", label="first incidents of a kind"), fs.plt.Line2D([], [], marker="o", color=OURS, lw=1.3, ms=4.6, mec="white", label="all pages, both lists")]
     fig.legend(handles=hand, loc="lower center", bbox_to_anchor=(0.5, 0.0), ncols=2, columnspacing=1.2, handletextpad=0.4, handlelength=1.6, borderaxespad=0)
     fs.save(fig, os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "intime"), data=data, status=STATUS, label="fig:time",
-            alt="One row per system whose recordings have a clock, in three groups, with the number of first incidents of a kind and of all pages. Two marks per row show the share of faulty services on the list with exact 95 percent intervals on an axis from 20 to 100 percent, beside a dashed line at 90 percent. Nearly all intervals contain the line; those of systems with four to eight pages reach far to the left. Over all opened systems together the share is 89.8 percent for the first incidents and 93.5 percent for all pages.")
+            alt="One row per system whose recordings have a clock, in three groups, with the number of first incidents of a kind and of all pages. Two marks per row show how many percent of the faulty services were on the list, with exact 95 percent intervals on an axis from 20 to 100 percent, beside a dashed line at 90 percent. Nearly all intervals contain the line; those of systems with four to eight pages reach far to the left. Over the ten seen systems together it is 89.8 percent for the first incidents and 93.5 percent for all pages.")
 
 
 def signals():
@@ -513,7 +513,7 @@ def allcurves():
     long = [k for k in keys if max(v[k, own]) > 30]
     rest = [k for k in keys if k not in long]
     assert len(long) == 3 and max(max(v[k, own]) for k in rest) <= 30
-    short = lambda s: s.replace("Online Boutique", "Boutique").replace("OpenRCA 2.0", "OpenRCA").replace("Hotel Reservation", "Hotel")             # noqa: E731
+    short = lambda s: s.replace("Online Boutique", "Boutique").replace("Hotel Reservation", "Hotel")             # noqa: E731
     n, m = 5, -(-(len(rest) + 1) // 5)
     fs.use()
     fig = fs.plt.figure(figsize=(fs.PAGE, 0.45 + 1.38 + 1.2 * m), layout="constrained")
@@ -539,12 +539,12 @@ def allcurves():
         steps(a, 118 if k in long else 33)
     for a in ax[len(keys):]:
         a.axis("off")
-    hand = [fs.plt.Line2D([], [], color=fs.look(s)["color"], ls=fs.look(s)["ls"], marker=fs.look(s)["marker"], ms=4.4, mec="white", mew=0.6, lw=1.8 if s == own else 1.3, label=t) for s, t in ((rule, "fixed rule"), (other, "learned elsewhere"), (own, "our list"))]
+    hand = [fs.plt.Line2D([], [], color=fs.look(s)["color"], ls=fs.look(s)["ls"], marker=fs.look(s)["marker"], ms=4.4, mec="white", mew=0.6, lw=1.8 if s == own else 1.3, label=t) for s, t in ((rule, "loudest first"), (other, "learned elsewhere"), (own, "our list"))]
     ax[len(keys)].legend(handles=hand, loc="center left", bbox_to_anchor=(-0.1, 0.5), handletextpad=0.5, borderaxespad=0)
     fig.supxlabel("Closed kinds", fontsize=8.5)
     fig.supylabel("Lines per page (fewer is better)", fontsize=8.5)
     fs.save(fig, os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "allcurves"), data=out, status=STATUS, label="fig:allcurves",
-            alt="One small panel per system with the lines per page against the number of closed kinds, for our list, for weights learned elsewhere and for the fixed rule. The first row shows the three systems with more than thirty closed kinds up to one hundred, the rows below the fourteen others up to thirty. On most systems our list lies lowest from nine closed kinds on; on AIOps 2025 it starts highest and falls below the rule at about twenty-nine kinds, and on Telecom all three stay together.")
+            alt="One small panel per system with the lines per page against the number of closed kinds, for our list, for weights learned elsewhere and for the loudest-first rule. The first row shows the three systems with more than thirty closed kinds up to one hundred, the rows below the fourteen others up to thirty. On most systems our list lies lowest from nine closed kinds on; on AIOps 2025 it starts highest and falls below the rule at about twenty-nine kinds, and on Telecom all three stay together.")
     print(len(keys), "panels")
 
 

@@ -6,20 +6,20 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | Test | Primary hypothesis | Ours / rule | Holds |
 |---|---|---|---|
 | First | at most 0.80 of the lines of the best rule in hindsight | 0.90 [0.84, 0.96] | no |
-| Second | fewer lines than the fixed rule with nine closed kinds, | 1.22 [1.20, 1.25] | no |
+| Second | fewer lines than loudest first with nine closed kinds, | 1.22 [1.20, 1.25] | no |
 | – | and at most 0.75 of its lines with all others closed | 0.88 [0.85, 0.91] | no |
-| Last | fewer lines than the fixed rule with all other kinds closed | 0.48 [0.43, 0.52] | yes |
+| Last | fewer lines than loudest first with all other kinds closed | 0.48 [0.43, 0.52] | yes |
 
 **lines per page at a miss rate of 0.10 on the last test, and our lines divided by those of every other method (below 1: ours is shorter)** (`opened_main.csv`)
 
-| Method | Last test: AIOps 2026 | Last test: RCA100 | Last test: Sock Shop | Last test: Ours / theirs | Last test: Of 3 | Second test, now open: Ours / theirs | Second test, now open: Of 5 | Development: Ours / theirs | Development: Of 12 |
+| Method | Last test: AIOps 2026 | Last test: RCA100 | Last test: Sock Shop | Last test: Ours / theirs | Last test: Of 3 | Second test, now seen: Ours / theirs | Second test, now seen: Of 5 | Development: Ours / theirs | Development: Of 12 |
 |---|---|---|---|---|---|---|---|---|---|
 | Our list | **20.8** | 13.2 | 1.8 | 1.00 | – | 1.00 | – | **1.00** | – |
 | Without the scores of the rankers | 26.1 | 13.6 | 1.8 | 0.92 [0.87, 0.96] | 2 | 0.82 [0.76, 0.88] | 4 | 0.91 [0.86, 0.96] | 6 |
 | Nothing learned | 37.2 | 10.6 | 7.3 | 0.55 [0.49, 0.64] | 2 | 0.70 [0.62, 0.77] | 5 | 0.64 [0.60, 0.69] | 11 |
 | Learned elsewhere | 52.5 | **10.2** | 3.7 | 0.63 [0.56, 0.70] | 2 | 0.86 [0.78, 0.94] | 4 | 0.64 [0.60, 0.70] | 9 |
 | Logistic regression† | 22.8 | 12.4 | **1.7** | **1.02 [0.94, 1.11]** | 1 | **1.04 [0.94, 1.13]** | 2 | 0.92 [0.86, 0.99] | 6 |
-| Largest deviation first | 43.3 | 13.6 | 5.8 | 0.52 [0.44, 0.62] | 3 | 0.60 [0.52, 0.67] | 5 | 0.36 [0.33, 0.39] | 12 |
+| Loudest-first rule | 43.3 | 13.6 | 5.8 | 0.52 [0.44, 0.62] | 3 | 0.60 [0.52, 0.67] | 5 | 0.36 [0.33, 0.39] | 12 |
 | Best rule in hindsight | 41.1 | 12.7 | 3.6 | 0.64 [0.56, 0.72] | 2 | 0.69 [0.60, 0.77] | 4 | 0.44 [0.41, 0.47] | 11 |
 | Alerting service first | 43.4 | 13.7 | 6.3 | 0.51 [0.44, 0.59] | 3 | 0.60 [0.52, 0.67] | 5 | 0.33 [0.31, 0.35] | 12 |
 | BARO | 52.6 | 12.1 | 6.3 | 0.50 [0.43, 0.57] | 2 | 0.72 [0.64, 0.80] | 3 | 0.22 [0.21, 0.24] | 9 |
@@ -114,13 +114,13 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | Weights learned elsewhere, look again | 8.6 | **8.1** | 17.3 | 7.1 | 4.0 | 0.94 |
 | All weights one | 12.7 | 15.0 | 25.0 | 4.4 | 1.8 | 0.95 |
 | Weights learned elsewhere, no share | 9.3 | 9.0 | 22.0 | 6.4 | 3.6 | 0.99 |
-| Largest deviation first | **7.6** | 12.2 | 31.0 | 7.2 | 4.8 | 1.17 |
-| Largest deviation first, capped at 100 | **7.6** | 12.2 | 31.0 | 7.2 | 4.8 | 1.17 |
+| Loudest-first rule | **7.6** | 12.2 | 31.0 | 7.2 | 4.8 | 1.17 |
+| Loudest first, deviations capped at 100 | **7.6** | 12.2 | 31.0 | 7.2 | 4.8 | 1.17 |
 | Most severe first | 9.2 | 12.4 | 30.9 | 7.3 | 4.8 | 1.22 |
 | Severity times recency, half-life 300 s | 8.8 | 11.4 | 30.6 | 7.3 | 5.6 | 1.22 |
 | Window per signal and severity | 8.8 | 11.9 | 29.8 | 8.1 | 5.2 | 1.24 |
 | Look-back among severity 1 or more | 10.8 | 11.5 | 29.1 | 7.8 | 4.8 | 1.24 |
-| First services by largest deviation | 12.7 | 13.6 | 34.1 | 4.9 | 4.8 | 1.24 |
+| First services, loudest first | 12.7 | 13.6 | 34.1 | 4.9 | 4.8 | 1.24 |
 | First services by number of alarms | 13.0 | 14.2 | 31.0 | 6.3 | 3.9 | 1.25 |
 | Severity times recency, half-life 120 s | 9.6 | 11.6 | 29.3 | 7.5 | 6.0 | 1.26 |
 | Look-back among severity 2 or more | 11.2 | 11.2 | 28.7 | 7.5 | 6.2 | 1.29 |
@@ -138,7 +138,7 @@ Written by `export_nobet_tables.py` from the files in this folder.
 
 | No. | Statement | Limit fixed in advance | Result | Holds |
 |---|---|---|---|---|
-| a | Lines divided by those of the fixed rule, nine closed kinds | below 1, upper end below 1 | 1.22 [1.20, 1.25] | no |
+| a | Lines divided by those of the loudest-first rule, nine closed kinds | below 1, upper end below 1 | 1.22 [1.20, 1.25] | no |
 | b | The same with all other kinds closed | at most 0.75, upper end below 0.90 | 0.88 [0.85, 0.91] | no |
 | 1 | First incidents of new kinds caught in the order of time | not below 0.90 by an exact test | 67 of 73 | yes |
 | 2 | All incidents caught in the order of time, both lists | upper end at least 0.90 | 0.93 [0.89, 0.97] | yes |
@@ -147,8 +147,8 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | 5 | Lines of the best rival that learns from the same incidents, divided by ours | at least 0.90 | 0.898 [0.869, 0.927] | no |
 | 6 | Lines divided by those of the best rule in hindsight | below 1 | 0.96 [0.92, 1.00] | yes |
 | 7 | Statement (b), geometric mean of the four other systems | at most 0.85, and below 1 in three | 0.89, and in 3 | no |
-| 8 | Lines and share caught if the service has no closed incident | at most 1.15 times, at least 0.85 | 1.03 times, 0.87 | yes |
-| 9 | Share caught, rare against frequent kinds | less than 0.10 apart | 0.89 and 0.97 | yes |
+| 8 | Lines and part caught if the service has no closed incident | at most 1.15 times, at least 0.85 | 1.03 times, 0.87 | yes |
+| 9 | Part caught, rare against frequent kinds | less than 0.10 apart | 0.89 and 0.97 | yes |
 | 10 | Hidden causes tell long lists from short ones | in 0.85 of the cases | 0.87 | yes |
 | 11 | The number of closed kinds tells when lists get short | in 0.80 of the cases | 0.92 | yes |
 
@@ -156,7 +156,7 @@ Written by `export_nobet_tables.py` from the files in this folder.
 
 | No. | Statement | Limit fixed in advance | Result | Holds |
 |---|---|---|---|---|
-| P | Lines divided by those of the fixed rule, AIOps 2026, all other kinds closed | upper end below 1 | 0.48 [0.43, 0.52] | yes |
+| P | Lines divided by those of the loudest-first rule, AIOps 2026, all other kinds closed | upper end below 1 | 0.48 [0.43, 0.52] | yes |
 | 1 | First incidents of new kinds caught in the order of time, first list | not below 0.90 by an exact test | 113 of 123 | yes |
 | 2 | All incidents caught in the order of time: second list; both lists | not below 0.90 by an exact test; at least 0.90 | 274 and 285 of 301 | yes |
 | 3 | Statement P over the three systems | at most 0.85, and below 1 in two | 0.52 [0.44, 0.62] | yes |
@@ -165,8 +165,8 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | 6 | Lines divided by those of the fusion of the rankers | at most 0.90, upper end below 1 | 0.51 [0.45, 0.56] | yes |
 | 7 | Lines divided by those without the scores of the rankers | below 1 | 0.92 [0.87, 0.96] | yes |
 | 8 | Statement P with nine closed kinds | below 1, upper end below 1 | 0.90 [0.86, 0.95] | yes |
-| 9 | Lines that came divided by the forecast, twenty and more closed kinds, AIOps 2026 | mean 0.90 to 1.10; nine in ten records 0.70 to 1.45 | 0.83; 0.59 to 1.12 | no |
-| 10 | Lines and share caught if the service has no closed incident, AIOps 2026 | at most 1.15 times, at least 0.85 | 1.01 times, 0.91 | yes |
+| 9 | Lines that came divided by the forecast, twenty and more closed kinds, AIOps 2026 | mean 0.90 to 1.10; nine in ten draws 0.70 to 1.45 | 0.83; 0.59 to 1.12 | no |
+| 10 | Lines and part caught if the service has no closed incident, AIOps 2026 | at most 1.15 times, at least 0.85 | 1.01 times, 0.91 | yes |
 | 11 | Lines divided by those of alerting service first, AIOps 2026 | below 1 | 0.48 [0.43, 0.52] | yes |
 | 12 | Lines of a rival that learns from the same incidents, divided by ours | at least 0.95 | 0.98 [0.90, 1.07] | yes |
 | 13 | Lines divided by those of the best rule in hindsight | below 1 | 0.64 | yes |
@@ -191,11 +191,11 @@ Written by `export_nobet_tables.py` from the files in this folder.
 |---|---|---|---|
 | Everything near the page | 22.5 | 100 | 9 |
 | Our list | 4.7 | 90 | 41 |
-| As many services, largest deviation first | 4.7 | 52 | 17 |
+| As many services, loudest first | 4.7 | 52 | 17 |
 
 **lines per page system by system, our list beside the other methods** (`table_all_systems.csv`)
 
-| System | Page | Our list | No rankers | Elsewhere | Nothing learned | Largest | Best rule | Alerting | BARO | N-Sigma | CIE | Fusion | Best ranker |
+| System | Page | Our list | No rankers | Elsewhere | Nothing learned | Loudest | Best rule | Alerting | BARO | N-Sigma | CIE | Fusion | Best ranker |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | AIOps 2026 | 71.7 | 20.8 | 26.1 | 52.5 | 37.2 | 43.3 | 41.1 | 43.4 | 52.6 | 59.0 | 53.7 | 53.4 | 47.6 |
 | RCA100 | 18.6 | 13.2 | 13.6 | 10.2 | 10.6 | 13.6 | 12.7 | 13.7 | 12.1 | 13.3 | 13.9 | 12.0 | 12.0 |
@@ -218,7 +218,7 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | OpenTelemetry shop | 18.6 | 11.2 | 9.5 | 10.2 | 12.4 | 13.0 | 10.9 | 13.0 | – | – | – | – | 14.5 |
 | Train Ticket, OpenRCA 2.0 | 45.6 | 3.9 | 4.4 | 19.7 | 22.2 | 31.9 | 26.1 | 31.9 | – | – | – | – | 20.8 |
 
-**first and second list together against a fixed rule, incidents in the order of time** (`table_read.csv`)
+**first and second list together against the loudest-first rule, incidents in the order of time** (`table_read.csv`)
 
 | System | Pages | Lines per page: Page | Lines per page: First list | Lines per page: Both lists | Lines per page: Rule | Lines per page: Rule, 0.15 | Ours / rule | Causes missed: Ours | Causes missed: Rule | Causes missed: Rule, 0.15 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -236,11 +236,11 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | Telecom | 95 | 16.2 | 13.5 | 14.4 | 14.5 | 13.8 | 0.99 [0.95, 1.04] | 5 | 12 | 14 |
 | Market 1 | 4 | 17.0 | 5.2 | 5.2 | 16.2 | 16.2 | 0.32 [0.16, 0.56] | 0 | 0 | 0 |
 | Market 2 | 10 | 16.4 | 6.0 | 7.3 | 12.4 | 12.1 | 0.59 [0.42, 0.82] | 0 | 0 | 0 |
-| The ten opened systems | 990 | – | – | – | – | – | 0.48 [0.43, 0.52] | 64 | 58 | 81 |
+| The ten seen systems | 990 | – | – | – | – | – | 0.48 [0.43, 0.52] | 64 | 58 | 81 |
 
 **our first list at other miss rates** (`opened_rates.csv`)
 
-| Miss rate | Closed kinds needed | Last test: Ours / rule | Last test: Read (%) | Last test: Caught (%) | Second test, now open: Ours / rule | Second test, now open: Read (%) | Second test, now open: Caught (%) | Development: Ours / rule | Development: Read (%) | Development: Caught (%) |
+| Miss rate | Closed kinds needed | Last test: Ours / rule | Last test: Read (%) | Last test: Caught (%) | Second test, now seen: Ours / rule | Second test, now seen: Read (%) | Second test, now seen: Caught (%) | Development: Ours / rule | Development: Read (%) | Development: Caught (%) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 0.05 | 19 | 0.92 | 84 | 97 | 0.93 | 83 | 98 | 0.42 | 46 | 97 |
 | 0.10 | 9 | 0.52 | 38 | 92 | 0.60 | 48 | 92 | 0.36 | 18 | 92 |
@@ -252,9 +252,9 @@ Written by `export_nobet_tables.py` from the files in this folder.
 
 | Rule | Last test | Second test | Development |
 |---|---|---|---|
-| Largest deviation first | 0.52 | 0.60 | **0.36** |
-| Largest deviation first, capped at 100 | 0.52 | 0.60 | **0.36** |
-| First services by largest deviation | **0.62** | 0.58 | 0.34 |
+| Loudest-first rule | 0.52 | 0.60 | **0.36** |
+| Loudest first, deviations capped at 100 | 0.52 | 0.60 | **0.36** |
+| First services, loudest first | **0.62** | 0.58 | 0.34 |
 | Most severe first | 0.47 | 0.58 | 0.33 |
 | Alerting service first | 0.51 | 0.60 | 0.33 |
 | Severity times recency, half-life 300 s | 0.48 | 0.62 | 0.31 |
@@ -306,7 +306,7 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | Our weights | **53** | **73** | 44 | **66** | **77** | **92** |
 | Nothing learned | 30 | 53 | 35 | 50 | 57 | 85 |
 | Learned elsewhere | 42 | 59 | 40 | 61 | 65 | 85 |
-| Largest deviation first | 20 | 46 | 11 | 39 | 32 | 62 |
+| Loudest-first rule | 20 | 46 | 11 | 39 | 32 | 62 |
 | BARO | 23 | 42 | 33 | 59 | 27 | 75 |
 | N-Sigma | 31 | 50 | 48 | 62 | 57 | 81 |
 | CIE | 33 | 51 | 36 | 59 | 50 | 81 |
@@ -340,7 +340,7 @@ Written by `export_nobet_tables.py` from the files in this folder.
 
 **other learners on the same facts: their lines divided by ours** (`table_learners.csv`)
 
-| Learner | Opened systems: Lines / ours | Opened systems: Shorter | Last test: Lines / ours | Last test: Shorter |
+| Learner | Seen systems: Lines / ours | Seen systems: Shorter | Last test: Lines / ours | Last test: Shorter |
 |---|---|---|---|---|
 | Our weights, learned in five parts | 1.01 | 9 of 17 | 1.04 | 0 of 3 |
 | Logistic regression | 1.05 | 7 of 17 | 0.98 | 2 of 3 |

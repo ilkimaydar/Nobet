@@ -8,4 +8,5 @@ data.openrca_release,455,incidents,"card of the data set OpenRCA 2.0 (public rel
 data.net26_machines,72,machines,"repository page of AIOps 2026, read by the writing step, 2026-12-24"
 data.systems,20,systems,"twelve of development, five of the second test, three of the last test (PLAN_G.md, section 2)"
 data.last,3,systems,"PLAN_G.md, section 2"
+last.reader_incidents,32,incidents,"PLAN_G.md, section 2: 29 of AIOps 2026, two of RCA100, one of Sock Shop, opened before the test and left out; counted again by scripts/second_count_fix7.py from the label lists (737, 103, 80) and the extracted incidents (708, 101, 79)"
 rivals.rules,16,rules,"PLAN_G_method.md, 7.7, and homelist/rivals.py: 17 fixed rules, one of them the reference"

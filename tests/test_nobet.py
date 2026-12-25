@@ -117,13 +117,14 @@ def test_the_fixed_rules_equal_brute_force(seed):
     r, waits = rules(t), percentile(t, unit)
     rows = [dict(q=int(t.question[i]), who=int(t.source[i]), kind=int(t.kind[i]), sev=int(t.severity[i]), age=float(t.age[i]), size=float(t.size[i]), bad=bool(t.cause[i])) for i in range(len(t))]
     near_ = lambda a: abs(a["age"])
+    clearly = lambda x, y: x < y if isinstance(x, tuple) else x < y - 1e-9      # an alarm of severity 1 is worth as much as one of severity 3 that is a minute older: rounding must not decide between them
     for i, a in enumerate(rows):
         page = [b for b in rows if b["q"] == a["q"]]
         order = {"look-back window": lambda b: max(b["age"], 0), "window around the question": near_, "most severe first": lambda b: (-b["sev"], near_(b)), "largest deviation first": lambda b: (-b["size"], near_(b)),
                  "severity 2 or more, look-back": lambda b: (b["sev"] < 2, max(b["age"], 0)), "importance x recency, half-life 60 s": lambda b: -(1 + b["sev"]) * 0.5 ** (near_(b) / 60)}
         for name, key in order.items():
             for j, b in enumerate(rows):
-                if b["q"] == a["q"] and key(a) < key(b):
+                if b["q"] == a["q"] and clearly(key(a), key(b)):
                     assert r[name][i] > r[name][j]
         of = {w: [b for b in page if b["who"] == w] for w in {b["who"] for b in page}}
         top, severe = {w: max(b["size"] for b in v) for w, v in of.items()}, {w: max([b["age"] for b in v if b["sev"] >= 2], default=-math.inf) for w, v in of.items()}

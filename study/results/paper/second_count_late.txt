@@ -1,0 +1,20 @@
+       net26: 110 kinds, allowed 11, missed by ours 11, by the rule 11, lines 20.75 and 43.31
+       rca100: 25 kinds, allowed 2, missed by ours 2, by the rule 2, lines 13.16 and 13.64
+       sock23: 15 kinds, allowed 1, missed by ours 1, by the rule 1, lines 1.80 and 5.80
+equal  last.full_missed         first 14.0000  second 14.0000  printed 14 / 14
+equal  last.full_missed         first 14.0000  second 14.0000  printed 14 / 14
+equal  last.full_of             first 150.0000  second 150.0000  printed 150 / 150
+equal  last.later_ours          first 25.0000  second 25.0000  printed 25 / 25
+equal  last.later_rule          first 7.0000  second 7.0000  printed 7 / 7
+equal  last.later_of            first 198.0000  second 198.0000  printed 198 / 198
+equal  last.main                first 0.4792  second 0.4792  printed 48 / 48
+equal  last.rca                 first 0.9648  second 0.9648  printed 96 / 96
+equal  last.sock                first 0.3103  second 0.3103  printed 31 / 31
+equal  last.nine_draws          first 10.0000  second 10.0000  printed 10 / 10
+equal  last.nine_shorter        first 5.0000  second 5.0000  printed 5 / 5
+equal  last.wrong               first 1.1066  second 1.1066  printed 111 / 111
+equal  last.wrong_rule          first 0.2496  second 0.2496  printed 25 / 25
+equal  curve.a25_learns_from    first 50.0000  second 50.0000  printed 50 / 50
+       labelled {'net26': 737, 'rca100': 103, 'sock23': 80}, extracted {'net26': 708, 'rca100': 101, 'sock23': 79}
+equal  last.reader_incidents    first 32.0000  second 32.0000  printed 32 / 32
+15 comparisons, 0 differ

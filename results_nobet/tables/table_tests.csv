@@ -1,5 +1,5 @@
 test,weights,systems,fixed,lines,holds,caught
 First,failures of other systems,"five, 696 pages",at most 0.80 of the lines of the best rule in hindsight,"0.90 [0.84, 0.96]",no,89
-Second,"closed incidents of the system, every kind judged without itself","five, 403 pages; main: AIOps 2025","fewer lines than the fixed rule with nine closed kinds,","1.22 [1.20, 1.25]",no,93
+Second,"closed incidents of the system, every kind judged without itself","five, 403 pages; main: AIOps 2025","fewer lines than loudest first with nine closed kinds,","1.22 [1.20, 1.25]",no,93
 ,,,and at most 0.75 of its lines with all others closed,"0.88 [0.85, 0.91]",no,
-Last,the method of this article,three; main: AIOps 2026,fewer lines than the fixed rule with all other kinds closed,"0.48 [0.43, 0.52]",yes,95
+Last,the method of this article,three; main: AIOps 2026,fewer lines than loudest first with all other kinds closed,"0.48 [0.43, 0.52]",yes,95

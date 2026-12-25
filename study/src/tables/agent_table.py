@@ -13,7 +13,7 @@ if os.path.exists(SCORED):                                                      
     T = T[T.id.isin(set(pd.read_csv(SCORED, keep_default_na=False).id))]
 m = T.groupby("condition").agg(pages=("id", "size"), services=("services", "mean"), holds=("holds_cause", "mean"), log=("log", "mean"))
 right = pd.read_csv(SCORED, keep_default_na=False).groupby("condition").right.mean() if os.path.exists(SCORED) else {}
-NAME = {"everything": ("all", "Everything near the page"), "reading list": ("list", "Our list"), "as many by deviation": ("few", "As many services, largest deviation first")}
+NAME = {"everything": ("all", "Everything near the page"), "reading list": ("list", "Our list"), "as many by deviation": ("few", "As many services, loudest first")}
 with open(f"{H}/table_agent.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
     w.writerow(("extract", "services", "holds", "right"))

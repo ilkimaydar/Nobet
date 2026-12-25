@@ -34,7 +34,8 @@
     "field": "method",
     "head": "Method",
     "rename": {
-     "Logistic regression": "Logistic regression†"
+     "Logistic regression": "Logistic regression†",
+     "Largest deviation first": "Loudest-first rule"
     }
    },
    {
@@ -116,7 +117,7 @@
     ]
    },
    {
-    "head": "Second test, now open",
+    "head": "Second test, now seen",
     "columns": [
      "o_five",
      "five_shorter"
@@ -258,7 +259,12 @@
   "columns": [
    {
     "field": "method",
-    "head": "Method"
+    "head": "Method",
+    "rename": {
+     "Largest deviation first": "Loudest-first rule",
+     "Largest deviation first, capped at 100": "Loudest first, deviations capped at 100",
+     "First services by largest deviation": "First services, loudest first"
+    }
    },
    {
     "field": "hs",
@@ -438,7 +444,7 @@
    },
    {
     "field": "largest",
-    "head": "Largest",
+    "head": "Loudest",
     "format": ".1f"
    },
    {
@@ -568,7 +574,7 @@
     ]
    }
   ],
-  "title": "first and second list together against a fixed rule, incidents in the order of time"
+  "title": "first and second list together against the loudest-first rule, incidents in the order of time"
  },
  {
   "name": "opened rates",
@@ -640,7 +646,7 @@
     ]
    },
    {
-    "head": "Second test, now open",
+    "head": "Second test, now seen",
     "columns": [
      "second_ratio",
      "second_part",
@@ -664,7 +670,12 @@
   "columns": [
    {
     "field": "method",
-    "head": "Rule"
+    "head": "Rule",
+    "rename": {
+     "Largest deviation first": "Loudest-first rule",
+     "Largest deviation first, capped at 100": "Loudest first, deviations capped at 100",
+     "First services by largest deviation": "First services, loudest first"
+    }
    },
    {
     "field": "o_last",
@@ -728,7 +739,10 @@
   "columns": [
    {
     "field": "method",
-    "head": "Order by"
+    "head": "Order by",
+    "rename": {
+     "Largest deviation first": "Loudest-first rule"
+    }
    },
    {
     "field": "last_first",
@@ -888,7 +902,7 @@
   },
   "groups": [
    {
-    "head": "Opened systems",
+    "head": "Seen systems",
     "columns": [
      "ratio",
      "shorter"
