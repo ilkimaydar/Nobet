@@ -20,6 +20,9 @@ last.start,0.8025394656559404,pct0,fraction,results/last_verdicts.json
 last.elsewhere,0.5959577760229411,pct0,fraction,results/last_verdicts.json
 last.rankers_low,1.9720740287448675,.1f,times,results/last_verdicts.json
 last.rankers_high,2.601005919878691,.1f,times,results/last_verdicts.json
+last.ours_to_rankers_low,0.3844666374487296,pct0,fraction,results/last_verdicts.json
+last.ours_to_rankers_high,0.5070803557189245,pct0,fraction,results/last_verdicts.json
+last.start_saves,0.4452271259225372,pct0,fraction,results/last_verdicts.json
 last.missed,0.08130081300813008,pct0,fraction,results/last_verdicts.json
 last.main_closed,109,int,kinds,results/last_verdicts.json
 last.main_ours_lines,20.755,.0f,lines,results/last_verdicts.json
@@ -34,6 +37,7 @@ last.rca,0.9648,pct0,fraction,results/opened_ratio.csv
 last.rca_low,0.7869,pct0,fraction,results/opened_ratio.csv
 last.rca_high,1.1348,pct0,fraction,results/opened_ratio.csv
 last.best_ranker,1.7841,.1f,times,results/opened_main.csv
+last.ours_to_best_ranker,0.5605,pct0,fraction,results/opened_main.csv
 last.nine_rca100,0.7665071770334928,pct0,fraction,results/opened_curve.csv
 last.nine_sock23,0.6257959626066929,pct0,fraction,results/opened_curve.csv
 last.lines_9,39.085,.0f,lines,results/opened_curve.csv
@@ -66,9 +70,10 @@ last.order_cie,33.19,.0f,percent,results/table_order.csv
 last.service_ratio,0.0077188146106135225,pct0,fraction,results/last_verdicts.json
 last.service_caught,0.9090909090909091,pct0,fraction,results/last_verdicts.json
 last.service_control,0.9090909090909091,pct0,fraction,results/last_verdicts.json
-last.shops_caught,35,int,causes,results/last_verdicts.json
-last.shops_of,40,int,causes,results/last_verdicts.json
-last.shops_control,37.0,.0f,causes,results/last_verdicts.json
+last.rca_service_ratio,0.18692660550458728,pct0,fraction,results/last/rca100.npz
+last.shops_caught,35,int,causes,results/last/rca100.npz
+last.shops_of,40,int,causes,results/last/rca100.npz
+last.shops_control,37.0,.0f,causes,results/last/rca100.npz
 last.short,0.6033,pct0,fraction,results/last_history.csv
 last.short_low,0.5634,pct0,fraction,results/last_history.csv
 last.short_high,0.6385,pct0,fraction,results/last_history.csv

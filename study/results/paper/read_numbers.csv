@@ -44,6 +44,17 @@ read.main_late,0.5627764545763865,pct0,fraction,results/rows_read.csv
 read.main_late_pages,67,int,pages,results/rows_read.csv
 read.first_saves,0.02118034135307434,pct0,fraction,results/read_in_time.csv
 read.first_saves_lines,0.043255406925865714,pct0,fraction,results/rows_read.csv
+read.rule15,0.5775,pct0,fraction,results/read_in_time.csv
+read.rule15_low,0.511,pct0,fraction,results/read_in_time.csv
+read.rule15_high,0.6453,pct0,fraction,results/read_in_time.csv
+read.rule15_missed,22,int,pages,results/read_in_time.csv
+read.rule15_longer,3,int,systems,results/read_in_time.csv
+read.rule15_opened_missed,81,int,pages,results/read_in_time.csv
+read.rule15_opened_longer,9,int,systems,results/read_in_time.csv
+read.rule20_missed,29,int,pages,results/read_in_time.csv
+read.rule20_longer,3,int,systems,results/read_in_time.csv
+read.ours05_missed,3,int,pages,results/read_in_time.csv
+read.ours05_longer,2,int,systems,results/read_in_time.csv
 read.only_ours,11,int,pages,results/read_in_time.csv
 read.only_rule,3,int,pages,results/read_in_time.csv
 read.rca_start,13.179487179487179,.1f,lines,results/last/rca100.npz

@@ -1,0 +1,11 @@
+method,caught,pages
+"Our weights, learned in five parts",89,100
+Logistic regression,89,100
+Most similar past services,91,100
+Boosted trees (LambdaMART),90,100
+Mean of LambdaMART and our weights,89,100
+Boosted trees (histograms),91,100
+Random forest,92,100
+Vote of the most similar incidents,87,100
+Most frequent culprits first,88,100
+Our list,89,100

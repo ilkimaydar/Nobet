@@ -2,7 +2,7 @@ key,value,rounding,unit,source
 tests.first_ratio,0.8983398471966161,.2f,ratio,results/first_test.json
 tests.first_low,0.8383008275556101,.2f,ratio,results/first_test.json
 tests.first_high,0.9626557533578417,.2f,ratio,results/first_test.json
-tests.first_caught,0.8906009244992296,.2f,fraction,results/first_test.json
+tests.first_caught,0.8906009244992296,pct0,fraction,results/first_test.json
 tests.first_pages,696,int,pages,results/first_test.json
 tests.nine_ratio,1.2231191599187317,.2f,ratio,results/second_test.json
 tests.nine_low,1.1974556310390718,.2f,ratio,results/second_test.json
@@ -10,9 +10,9 @@ tests.nine_high,1.2511748791196355,.2f,ratio,results/second_test.json
 tests.all_ratio,0.8780172413793104,.2f,ratio,results/second_test.json
 tests.all_low,0.84870582867119,.2f,ratio,results/second_test.json
 tests.all_high,0.9099069620166346,.2f,ratio,results/second_test.json
-tests.second_caught,0.9315789473684211,.2f,fraction,results/second_test.json
+tests.second_caught,0.9315789473684211,pct0,fraction,results/second_test.json
 tests.second_pages,403,int,pages,results/second_test.json
 tests.last_ratio,0.4792191435768262,.2f,ratio,results/last_verdicts.json
 tests.last_low,0.4323543236029653,.2f,ratio,results/last_verdicts.json
 tests.last_high,0.5248287059293918,.2f,ratio,results/last_verdicts.json
-tests.last_caught,0.946843853820598,.2f,fraction,results/last_verdicts.json
+tests.last_caught,0.946843853820598,pct0,fraction,results/last_verdicts.json

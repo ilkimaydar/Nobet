@@ -2,7 +2,7 @@
 | part | source | licence |
 |---|---|---|
 | `nobet/data/online_boutique.csv`, `study/data/alarms/rcaeval.bin` | alarms made from RCAEval (Pham and others), huggingface.co/datasets/phamquiluan/RCAEval and zenodo.org/records/14590730 | MIT (Hugging Face page), CC BY 4.0 (Zenodo page) |
-| `study/data/alarms/openrca2_inesc_*.bin` | OpenRCA 2.0 (ops-lite); telemetry of INESC TEC, zenodo.org/records/22942816 | Apache-2.0 (data card); CC BY 4.0 |
+| `study/data/alarms/openrca2_inesc_*.bin` | OpenRCA 2.0 (ops-lite); telemetry of INESC TEC, zenodo.org/records/22942816 | CC BY-SA 4.0 in the data sheet of its authors' article, Apache-2.0 on the data card: the stricter one holds here; CC BY 4.0 for the second source |
 | `study/data/alarms/a25.bin` | AIOps Challenge 2025 | CC BY-NC 4.0 |
 | `study/data/alarms/bank.bin`, `market1.bin`, `market2.bin` | OpenRCA, github.com/microsoft/OpenRCA | CC BY-NC 4.0 |
 | `study/data/alarms/isp.bin` | DejaVu, data set A, zenodo.org/records/6955909 | CC BY 4.0 |

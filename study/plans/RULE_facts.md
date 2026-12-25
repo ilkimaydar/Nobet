@@ -1,5 +1,5 @@
 # Rule for the facts of a line in plan G
-the design step, 2026-12-24T06:58Z, on the order of the steering step ("decide by a rule written before you look further, and then no more variants").
+the design step, 2026-12-24T06:58Z; a rule written before anybody looked further, and then no more variants.
 **What I know while writing.** the baseline step's sections 12 to 14 (every kind once new, new form, promise 0.90), lines against the 18 facts, geometric means over the twelve development and the five opened fresh systems: 18 + 8 logarithms (26 facts) 0.91 and 0.97; 18 + 9 scores (27) 0.91 and 0.83; 18 + 8 + 9 (35) 0.88 and 0.84; 39 facts 0.93 and 1.02; 39 + 9 0.91 and 0.79. **What I have not seen:** DC-50a and DC-50b (the same sets at 9 to 80 closed kinds and under a second pull) and my local run small_n.py; no number of them has been read by me.
 **The rule.**
 1. All seventeen opened systems are development data for plan G, so all seventeen count, each with the same weight.

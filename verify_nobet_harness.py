@@ -26,6 +26,8 @@ def run(*cmd, cwd=ROOT, path=""):
 def main():
     r = run("-m", "nobet.selftest")
     check("self test", r.returncode == 0, r.stdout.strip().split("\n")[-1])
+    r = run("-m", "pytest", "-q", "-p", "no:cacheprovider", "tests")
+    check("the promise, the alarm rule and the fast form of the list against their definitions, on pages and signals that hypothesis draws", r.returncode == 0, r.stdout.strip().split("\n")[-1] + (r.stdout[-800:] + r.stderr[-400:] if r.returncode else ""))
     r = run("sync_metadata.py", "--check")
     check("name, author, version and addresses are the same in all files", r.returncode == 0, r.stdout.strip())
     import importlib

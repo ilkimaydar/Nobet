@@ -23,6 +23,14 @@ class Alarm:
     age: float                           # seconds between the alarm and the page; negative if it was raised after the page
     size: float                          # largest deviation seen so far, in robust standard deviations (4 or more)
 
+    def __post_init__(self):
+        if self.signal not in SIGNALS:
+            raise ValueError(f"unknown signal {self.signal!r}; choose one of: {', '.join(SIGNALS)}")
+        if not (np.isfinite(self.size) and self.size > 0):
+            raise ValueError(f"size = {self.size}: a positive number of robust standard deviations is needed")
+        if not np.isfinite(self.age):
+            raise ValueError(f"age = {self.age}: the seconds between the alarm and the page are needed")
+
 
 @dataclass(frozen=True)
 class Page:
@@ -65,11 +73,17 @@ class ReadingList:
     could as well have come in another order and the service has raised an alarm. pull: how strongly the weights are held at their start (3 in the manuscript)."""
 
     def __init__(self, alpha: float = 0.1, pull: float = PULL):
+        if not 0 < alpha < 1:
+            raise ValueError(f"alpha = {alpha}: the share of new kinds that may be missed, a number between 0 and 1; write 10 percent as 0.10")
         self.alpha, self.pull = alpha, pull
         self.closed: dict[tuple[str, str], tuple[list[str], np.ndarray, int]] = {}
 
     def close(self, incident: Incident) -> bool:
         """Adds a closed incident. The first one of every kind counts; False if the kind is known or its cause raised no alarm."""
+        if not isinstance(incident, Incident):
+            raise TypeError("close takes an Incident(page, cause, kind)")
+        if not incident.page.alarms:
+            return False
         who, fact = incident.page.lines()
         key = (incident.cause, incident.kind)
         if key in self.closed or incident.cause not in who:
@@ -89,6 +103,10 @@ class ReadingList:
 
     def read(self, page: Page) -> list[Line]:
         """All services of the page, the likeliest cause first; those with read=True are on the list"""
+        if not isinstance(page, Page):
+            raise TypeError("read takes a Page(asked_by, alarms)")
+        if not page.alarms:
+            raise ValueError("the page holds no alarm, so there is nothing to rank")
         who, fact = page.lines()
         start = np.r_[START, np.zeros(fact.shape[1] - len(START))]
         c = chances(self.units(), start, self.pull, fact)

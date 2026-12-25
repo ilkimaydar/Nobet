@@ -1,6 +1,6 @@
 {
- "hours": 8.49,
- "minutes": 509.2,
+ "hours": 8.98,
+ "minutes": 538.9,
  "processor": "AMD EPYC 7B12",
  "threads": 8,
  "memory_GB": 51,
@@ -28,6 +28,9 @@
   "DC-58d_sealed_sock23_rca100",
   "DC-G1_named_rival",
   "DC-G2_lambdamart",
+  "DC-G3_forest27",
+  "DC-G4_trees",
+  "DC-G5_forest18",
   "DC-S4_rivals_fresh",
   "DC-S5_rivals_tt",
   "DC-S6_rivals_ts",

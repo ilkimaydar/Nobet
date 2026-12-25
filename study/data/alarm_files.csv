@@ -1,7 +1,7 @@
 file,bytes,sha256,what,licence of the source,made by
 alarms/rcaeval.bin,242036,90741e1f275a22f81889a6583c4d0fbaedbee900d5ec40c8f6f0d81661340c6b,"RCAEval, nine recordings","MIT (Hugging Face), CC BY 4.0 (Zenodo)",src/extraction/rcaeval.py
-alarms/openrca2_inesc_1.bin,210652,d42c0e0a66f4b3502c30f22adbb90c6ef2fa931a66d2c5e189ef27a2c4de8185,"OpenRCA 2.0 (ops-lite) and INESC TEC, first half","Apache-2.0 (OpenRCA 2.0, card), CC BY 4.0 (INESC TEC)",src/extraction/openrca2_inesc.py --half dev
-alarms/openrca2_inesc_2.bin,168540,aed8e68f7178b8d09c6789da0d106afbc83a515378ee61baaf5735cdedd71448,"the same, second half","Apache-2.0 (OpenRCA 2.0, card), CC BY 4.0 (INESC TEC)",src/extraction/openrca2_inesc.py --half sealed
+alarms/openrca2_inesc_1.bin,210652,d42c0e0a66f4b3502c30f22adbb90c6ef2fa931a66d2c5e189ef27a2c4de8185,"OpenRCA 2.0 (ops-lite) and INESC TEC, first half","CC BY-SA 4.0 (OpenRCA 2.0, data sheet of its authors; the data card says Apache-2.0), CC BY 4.0 (INESC TEC)",src/extraction/openrca2_inesc.py --half dev
+alarms/openrca2_inesc_2.bin,168540,aed8e68f7178b8d09c6789da0d106afbc83a515378ee61baaf5735cdedd71448,"the same, second half","CC BY-SA 4.0 (OpenRCA 2.0, data sheet of its authors; the data card says Apache-2.0), CC BY 4.0 (INESC TEC)",src/extraction/openrca2_inesc.py --half sealed
 alarms/a25.bin,154468,2306fb8369473d9e284e4f46f0774040fae3cae85e64defa4e4c9677184d4771,AIOps Challenge 2025,CC BY-NC 4.0,src/extraction/run.py --sets a25
 alarms/bank.bin,47924,091c3d4f7606aa6581efc0475e4fcda0342670c185e17926b4843de943a97683,"OpenRCA, Bank",CC BY-NC 4.0,src/extraction/run.py --sets bank
 alarms/isp.bin,30448,dcca0dcbc6f23fa7eaff0bb1b517367873fcf9bd5243593a503df7894b41a597,"DejaVu A, telecom",CC BY 4.0,src/extraction/run.py --sets isp

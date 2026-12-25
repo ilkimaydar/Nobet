@@ -1,5 +1,5 @@
 # PLAN F3: what the reading list does for an agent (replaces plans F and F2, which never ran)
-the design step, 2026-12-24T08:07Z. Hash in PLAN_HASH.txt, before any answer of a model to these prompts exists. Shortened on the order of the steering step (one job of at most 30 minutes on a CPU machine); it does not depend on plan G and uses only systems opened before.
+the design step, 2026-12-24T08:07Z. Hash in PLAN_HASH.txt, before any answer of a model to these prompts exists. Shortened to one job of at most 30 minutes on a CPU machine; it does not depend on plan G and uses only systems opened before.
 **Lists.** Final form (PLAN_G_method.md): 27 facts, list A, promise 0.90, all other kinds closed, the page's own kind left out.
 **Pages.** 85 pages, five from each of the seventeen opened systems, one page per kind, only faults at one place, drawn with a fixed seed (`study_final/agent/make_prompts.py`, seed 12). Only pages whose faulty source has raised an alarm.
 **Model.** Qwen3 1.7B, 8-bit weights, llama.cpp on a CPU, no thinking, greedy, at most 24 tokens, one answer per prompt. It is small on purpose: anybody can repeat it.

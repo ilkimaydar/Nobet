@@ -1,33 +1,34 @@
 # Our tables
-Written by `export_nobet_tables.py` from the files in this folder. "open": this run was not finished when the version was made.
+Written by `export_nobet_tables.py` from the files in this folder.
 
-**table tests** (`table_tests.csv`)
+**three tests, the hypothesis of each fixed before its recordings were opened** (`table_tests.csv`)
 
-| Test | Primary hypothesis | Result |
-|---|---|---|
-| First | at most 0.80 of the lines of the best rule in hindsight | 0.90 [0.84, 0.96]: failed; caught 0.89 |
-| Second | fewer lines than the fixed rule with nine closed kinds, at most 0.75 of its lines with all others closed | 1.22 [1.20, 1.25] and 0.88 [0.85, 0.91]: failed; caught 0.93 |
-| Last | fewer lines than the fixed rule with all other kinds closed | 0.48 [0.43, 0.52]: holds; caught 0.95 |
+| Test | Primary hypothesis | Ours / rule | Holds |
+|---|---|---|---|
+| First | at most 0.80 of the lines of the best rule in hindsight | 0.90 [0.84, 0.96] | no |
+| Second | fewer lines than the fixed rule with nine closed kinds, | 1.22 [1.20, 1.25] | no |
+| – | and at most 0.75 of its lines with all others closed | 0.88 [0.85, 0.91] | no |
+| Last | fewer lines than the fixed rule with all other kinds closed | 0.48 [0.43, 0.52] | yes |
 
-**opened main** (`opened_main.csv`)
+**lines per page at a miss rate of 0.10 on the last test, and our lines divided by those of every other method (below 1: ours is shorter)** (`opened_main.csv`)
 
-| Method | Last test: AIOps 2026 | Last test: RCA100 | Last test: Sock Shop | Last test: Ratio | Last test: Of 3 | Second test, now open: Ratio | Second test, now open: Of 5 | Development: Ratio | Development: Of 12 |
+| Method | Last test: AIOps 2026 | Last test: RCA100 | Last test: Sock Shop | Last test: Ours / theirs | Last test: Of 3 | Second test, now open: Ours / theirs | Second test, now open: Of 5 | Development: Ours / theirs | Development: Of 12 |
 |---|---|---|---|---|---|---|---|---|---|
-| **Our list** | **20.8** | 13.2 | 1.8 | 1.00 | – | 1.00 | – | 1.00 | – |
-| Without the scores of the rankers | 26.1 | 13.6 | 1.8 | 1.09 [1.04, 1.15] | 2 | 1.21 [1.14, 1.31] | 4 | 1.10 [1.04, 1.16] | 6 |
-| Nothing learned | 37.2 | 10.6 | 7.3 | 1.80 [1.57, 2.04] | 2 | 1.44 [1.31, 1.61] | 5 | 1.55 [1.45, 1.66] | 11 |
-| Learned elsewhere | 52.5 | **10.2** | 3.7 | 1.60 [1.42, 1.80] | 2 | 1.16 [1.06, 1.28] | 4 | 1.55 [1.44, 1.67] | 9 |
-| Logistic regression | 22.8 | 12.4 | **1.7** | 0.98 [0.90, 1.07] | 1 | 0.97 [0.89, 1.06] | 2 | 1.09 [1.01, 1.16] | 6 |
-| Largest deviation first | 43.3 | 13.6 | 5.8 | 1.91 [1.60, 2.25] | 3 | 1.67 [1.48, 1.92] | 5 | 2.78 [2.57, 3.01] | 12 |
-| Best rule in hindsight | 41.1 | 12.7 | 3.6 | 1.56 [1.40, 1.79] | 2 | 1.45 [1.30, 1.66] | 4 | 2.30 [2.15, 2.46] | 11 |
-| Alerting service first | 43.4 | 13.7 | 6.3 | 1.97 [1.69, 2.30] | 3 | 1.68 [1.49, 1.93] | 5 | 3.03 [2.83, 3.26] | 12 |
-| BARO | 52.6 | 12.1 | 6.3 | 2.01 [1.76, 2.32] | 2 | 1.38 [1.26, 1.57] | 3 | 4.48 [4.10, 4.86] | 9 |
-| N-Sigma | 59.0 | 13.3 | 4.9 | 1.98 [1.76, 2.26] | 3 | 1.49 [1.32, 1.71] | 5 | 4.33 [3.92, 4.77] | 9 |
-| CIE | 53.7 | 13.9 | 5.1 | 1.98 [1.77, 2.25] | 3 | 1.45 [1.29, 1.67] | 5 | 4.10 [3.73, 4.49] | 9 |
-| Fusion of the three | 53.4 | 12.0 | 5.9 | 1.97 [1.77, 2.23] | 2 | 1.34 [1.20, 1.54] | 4 | 3.57 [3.30, 3.87] | 9 |
-| Best ranker in hindsight | 47.6 | 12.0 | 4.9 | 1.78 [1.59, 2.03] | 2 | 1.18 [1.06, 1.36] | 3 | 2.44 [2.28, 2.62] | 12 |
+| Our list | **20.8** | 13.2 | 1.8 | 1.00 | – | 1.00 | – | **1.00** | – |
+| Without the scores of the rankers | 26.1 | 13.6 | 1.8 | 0.92 [0.87, 0.96] | 2 | 0.82 [0.76, 0.88] | 4 | 0.91 [0.86, 0.96] | 6 |
+| Nothing learned | 37.2 | 10.6 | 7.3 | 0.55 [0.49, 0.64] | 2 | 0.70 [0.62, 0.77] | 5 | 0.64 [0.60, 0.69] | 11 |
+| Learned elsewhere | 52.5 | **10.2** | 3.7 | 0.63 [0.56, 0.70] | 2 | 0.86 [0.78, 0.94] | 4 | 0.64 [0.60, 0.70] | 9 |
+| Logistic regression† | 22.8 | 12.4 | **1.7** | **1.02 [0.94, 1.11]** | 1 | **1.04 [0.94, 1.13]** | 2 | 0.92 [0.86, 0.99] | 6 |
+| Largest deviation first | 43.3 | 13.6 | 5.8 | 0.52 [0.44, 0.62] | 3 | 0.60 [0.52, 0.67] | 5 | 0.36 [0.33, 0.39] | 12 |
+| Best rule in hindsight | 41.1 | 12.7 | 3.6 | 0.64 [0.56, 0.72] | 2 | 0.69 [0.60, 0.77] | 4 | 0.44 [0.41, 0.47] | 11 |
+| Alerting service first | 43.4 | 13.7 | 6.3 | 0.51 [0.44, 0.59] | 3 | 0.60 [0.52, 0.67] | 5 | 0.33 [0.31, 0.35] | 12 |
+| BARO | 52.6 | 12.1 | 6.3 | 0.50 [0.43, 0.57] | 2 | 0.72 [0.64, 0.80] | 3 | 0.22 [0.21, 0.24] | 9 |
+| N-Sigma | 59.0 | 13.3 | 4.9 | 0.51 [0.44, 0.57] | 3 | 0.67 [0.59, 0.76] | 5 | 0.23 [0.21, 0.25] | 9 |
+| CIE | 53.7 | 13.9 | 5.1 | 0.50 [0.44, 0.57] | 3 | 0.69 [0.60, 0.77] | 5 | 0.24 [0.22, 0.27] | 9 |
+| Fusion of the three | 53.4 | 12.0 | 5.9 | 0.51 [0.45, 0.56] | 2 | 0.75 [0.65, 0.83] | 4 | 0.28 [0.26, 0.30] | 9 |
+| Best ranker in hindsight | 47.6 | 12.0 | 4.9 | 0.56 [0.49, 0.63] | 2 | 0.85 [0.73, 0.94] | 3 | 0.41 [0.38, 0.44] | 12 |
 
-**table facts** (`table_facts.csv`)
+**the facts about a service that make its score: scale, first weight, and learned weights** (`table_facts.csv`)
 
 | No. | Fact | How it is measured | Scale | Start | Example | Elsewhere |
 |---|---|---|---|---|---|---|
@@ -40,9 +41,9 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | 7 | Rising load | strength of the largest alarm | 0.89 | 0 | -0.13 | -0.10 |
 | 8 | Falling load | strength of the largest alarm | 0.49 | 1 | 0.59 | 0.20 |
 | 9 | Stopped | strength of the largest alarm | 0.61 | 1 | 1.00 | 0.30 |
-| 10 | Nearest alarm | exp(-g/60), g seconds from the page | 0.34 | 0 | 1.77 | 1.23 |
-| 11 | Strongest alarm, short | exp(-h/60), h seconds from the page | 0.36 | 0 | 0.70 | 0.76 |
-| 12 | Strongest alarm, long | exp(-h/240) | 0.29 | 0 | -0.12 | -0.06 |
+| 10 | Nearest alarm | e^{-g/60}, g seconds from the page | 0.34 | 0 | 1.77 | 1.23 |
+| 11 | Strongest alarm, short | e^{-h/60}, h seconds from the page | 0.36 | 0 | 0.70 | 0.76 |
+| 12 | Strongest alarm, long | e^{-h/240} | 0.29 | 0 | -0.12 | -0.06 |
 | 13 | Age of the first alarm | seconds before the page / 100 | 1.77 | 0 | 0.12 | -0.10 |
 | 14 | First alarm is old | 1 if more than 120 s before the page | 0.38 | 0 | -0.32 | -0.02 |
 | 15 | Order of the first alarm | 1/r, r place among all services | 0.21 | 0 | -0.48 | -0.22 |
@@ -59,32 +60,32 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | 26 | N-Sigma | ln(1 + score), quiet phase ends 300 s before the page | 2.06 | 0 | 0.14 | 0.18 |
 | 27 | CIE | ln(1 + score), quiet phase ends 300 s before the page | 2.35 | 0 | 0.01 | -0.02 |
 
-**table data** (`table_data.csv`)
+**the systems, their incidents and their kinds of incident** (`table_data.csv`)
 
-| System | Incidents | Pages | Kinds | No alarm | Services | At fault |
+| System | Incidents | Pages | Kinds | No alarm (%) | Services | At fault |
 |---|---|---|---|---|---|---|
-| Online Boutique, RE1 | 125 | 86 | 24 | 0% | 10 | 5 |
-| Sock Shop, RE1 | 125 | 69 | 18 | 0% | 10 | 5 |
-| Train Ticket, RE1 | 125 | 87 | 21 | 0% | 50 | 5 |
-| Online Boutique, RE2 | 90 | 59 | 25 | 0% | 11 | 5 |
-| Sock Shop, RE2 | 90 | 46 | 22 | 0% | 14 | 5 |
-| Train Ticket, RE2 | 90 | 61 | 27 | 0% | 65 | 5 |
-| Online Boutique, RE3 | 30 | 26 | 10 | 0% | 11 | 4 |
-| Online Boutique, INESC | 400 | 270 | 33 | 5% | 10 | 5 |
-| Sock Shop, INESC | 354 | 96 | 24 | 8% | 6 | 5 |
-| Hotel Reservation | 136 | 133 | 15 | 8% | 16 | 9 |
-| OpenTelemetry shop | 32 | 26 | 13 | 8% | 19 | 8 |
-| Train Ticket, OpenRCA 2.0 | 269 | 228 | 126 | 10% | 45 | 25 |
-| AIOps 2025 | 355 | 238 | 82 | 16% | 22 | 20 |
-| Bank | 120 | 70 | 36 | 7% | 18 | 13 |
-| Telecom | 132 | 119 | 36 | 13% | 16 | 15 |
-| Market 1 | 36 | 15 | 13 | 0% | 17 | 11 |
-| Market 2 | 46 | 20 | 17 | 0% | 16 | 8 |
-| AIOps 2026 | 574 | 237 | 110 | 3% | 72 | 55 |
-| RCA100 | 67 | 64 | 25 | 23% | 18 | 9 |
-| Sock Shop, 2023 | 79 | 68 | 15 | 0% | 14 | 8 |
+| Online Boutique, RE1 | 125 | 86 | 24 | 0 | 10 | 5 |
+| Sock Shop, RE1 | 125 | 69 | 18 | 0 | 10 | 5 |
+| Train Ticket, RE1 | 125 | 87 | 21 | 0 | 50 | 5 |
+| Online Boutique, RE2 | 90 | 59 | 25 | 0 | 11 | 5 |
+| Sock Shop, RE2 | 90 | 46 | 22 | 0 | 14 | 5 |
+| Train Ticket, RE2 | 90 | 61 | 27 | 0 | 65 | 5 |
+| Online Boutique, RE3 | 30 | 26 | 10 | 0 | 11 | 4 |
+| Online Boutique, INESC | 400 | 270 | 33 | 5 | 10 | 5 |
+| Sock Shop, INESC | 354 | 96 | 24 | 8 | 6 | 5 |
+| Hotel Reservation | 136 | 133 | 15 | 8 | 16 | 9 |
+| OpenTelemetry shop | 32 | 26 | 13 | 8 | 19 | 8 |
+| Train Ticket, OpenRCA | 269 | 228 | 126 | 10 | 45 | 25 |
+| AIOps 2025 | 355 | 238 | 82 | 16 | 22 | 20 |
+| Bank | 120 | 70 | 36 | 7 | 18 | 13 |
+| Telecom | 132 | 119 | 36 | 13 | 16 | 15 |
+| Market 1 | 36 | 15 | 13 | 0 | 17 | 11 |
+| Market 2 | 46 | 20 | 17 | 0 | 16 | 8 |
+| AIOps 2026 | 574 | 237 | 110 | 3 | 72 | 55 |
+| RCA100 | 67 | 64 | 25 | 23 | 18 | 9 |
+| Sock Shop, 2023 | 79 | 68 | 15 | 0 | 14 | 8 |
 
-**table first plan** (`table_first_plan.csv`)
+**first test: what we expected, and what came** (`table_first_plan.csv`)
 
 | No. | Statement | Limit fixed in advance | Result | Holds |
 |---|---|---|---|---|
@@ -101,7 +102,7 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | 9 | Lines with all weights one divided by ours | at least 1.05, lower end above 1 | 1.06 [0.99, 1.14] | no |
 | 10 | Lines with the seven strengths alone divided by ours | between 0.9 and 1.1 | 1.03 [1.01, 1.06] | yes |
 
-**table first methods** (`table_first_methods.csv`)
+**first test: lines per page of every method, for kinds of incident that were new, at a miss rate of 0.10** (`table_first_methods.csv`)
 
 | Method | Hotel | OTel | Ticket | Boutique | Socks | Ratio |
 |---|---|---|---|---|---|---|
@@ -133,7 +134,7 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | Look-back among severity 3 or more | 11.8 | 15.9 | 36.2 | 7.8 | 6.2 | 1.48 |
 | Everything in ten minutes | 16.1 | 18.6 | 45.3 | 9.6 | 6.4 | 1.78 |
 
-**table second plan** (`table_second_plan.csv`)
+**second test: what we expected, and what came** (`table_second_plan.csv`)
 
 | No. | Statement | Limit fixed in advance | Result | Holds |
 |---|---|---|---|---|
@@ -151,7 +152,7 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | 10 | Hidden causes tell long lists from short ones | in 0.85 of the cases | 0.87 | yes |
 | 11 | The number of closed kinds tells when lists get short | in 0.80 of the cases | 0.92 | yes |
 
-**table last plan** (`table_last_plan.csv`)
+**last test: what we expected, and what came** (`table_last_plan.csv`)
 
 | No. | Statement | Limit fixed in advance | Result | Holds |
 |---|---|---|---|---|
@@ -170,7 +171,7 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | 12 | Lines of a rival that learns from the same incidents, divided by ours | at least 0.95 | 0.98 [0.90, 1.07] | yes |
 | 13 | Lines divided by those of the best rule in hindsight | below 1 | 0.64 | yes |
 
-**case prompt** (`case_prompt.csv`)
+**what a language model is given for one page, with our list in it** (`case_prompt.csv`)
 
 | Part | Words |
 |---|---|
@@ -184,15 +185,15 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 |  | ts-security-service, since 11:54:05: response time 48, open sockets 4, processor use 16 |
 | Question | Which part is broken? Answer with the exact name of one part from the list above and nothing else. |
 
-**table agent** (`table_agent.csv`)
+**a small language model names the cause: right answers with three extracts of the same alarms** (`table_agent.csv`)
 
-| Extract | Services | Hold the cause | Right |
+| Extract | Services | Holds cause (%) | Right (%) |
 |---|---|---|---|
-| Everything near the page | 22.5 | 100% | 9% |
-| Our list | 4.7 | 90% | 41% |
-| As many services, largest deviation first | 4.7 | 52% | 17% |
+| Everything near the page | 22.5 | 100 | 9 |
+| Our list | 4.7 | 90 | 41 |
+| As many services, largest deviation first | 4.7 | 52 | 17 |
 
-**table all systems** (`table_all_systems.csv`)
+**lines per page system by system, our list beside the other methods** (`table_all_systems.csv`)
 
 | System | Page | Our list | No rankers | Elsewhere | Nothing learned | Largest | Best rule | Alerting | BARO | N-Sigma | CIE | Fusion | Best ranker |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -217,101 +218,101 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | OpenTelemetry shop | 18.6 | 11.2 | 9.5 | 10.2 | 12.4 | 13.0 | 10.9 | 13.0 | – | – | – | – | 14.5 |
 | Train Ticket, OpenRCA 2.0 | 45.6 | 3.9 | 4.4 | 19.7 | 22.2 | 31.9 | 26.1 | 31.9 | – | – | – | – | 20.8 |
 
-**table read** (`table_read.csv`)
+**first and second list together against a fixed rule, incidents in the order of time** (`table_read.csv`)
 
-| System | Pages | Lines per page: Page | Lines per page: First list | Lines per page: Both lists | Lines per page: Rule, both | Ratio | Causes missed: Ours | Causes missed: Rule |
-|---|---|---|---|---|---|---|---|---|
-| AIOps 2026 | 222 | 71.7 | 32.4 | 34.0 | 48.1 | 0.71 [0.66, 0.76] | 13 | 8 |
-| RCA100 | 39 | 18.3 | 9.7 | 9.9 | 15.5 | 0.64 [0.50, 0.76] | 2 | 0 |
-| Sock Shop, 2023 | 40 | 14.2 | 1.9 | 1.9 | 7.2 | 0.26 [0.18, 0.37] | 1 | 0 |
-| The three together | 301 | – | – | – | – | 0.49 [0.42, 0.56] | 16 | 8 |
-| Online Boutique, INESC | 246 | 9.6 | 2.4 | 2.5 | 8.4 | 0.29 [0.25, 0.35] | 13 | 2 |
-| Sock Shop, INESC | 76 | 6.5 | 1.2 | 1.2 | 4.9 | 0.25 [0.21, 0.31] | 0 | 1 |
-| Hotel Reservation | 107 | 16.2 | 3.9 | 4.6 | 7.0 | 0.66 [0.57, 0.84] | 11 | 5 |
-| OpenTelemetry shop | 13 | 19.0 | 8.2 | 9.7 | 12.0 | 0.81 [0.57, 1.10] | 2 | 0 |
-| Train Ticket, OpenRCA 2.0 | 195 | 45.3 | 5.1 | 5.2 | 31.8 | 0.16 [0.14, 0.19] | 13 | 12 |
-| AIOps 2025 | 190 | 21.9 | 9.4 | 10.0 | 11.6 | 0.86 [0.80, 0.91] | 18 | 19 |
-| Bank | 54 | 17.7 | 6.6 | 6.9 | 11.4 | 0.61 [0.50, 0.71] | 2 | 7 |
-| Telecom | 95 | 16.2 | 13.5 | 14.4 | 14.5 | 0.99 [0.95, 1.04] | 5 | 12 |
-| Market 1 | 4 | 17.0 | 5.2 | 5.2 | 16.2 | 0.32 [0.16, 0.56] | 0 | 0 |
-| Market 2 | 10 | 16.4 | 6.0 | 7.3 | 12.4 | 0.59 [0.42, 0.82] | 0 | 0 |
-| The ten opened systems | 990 | – | – | – | – | 0.48 [0.43, 0.52] | 64 | 58 |
-
-**opened rates** (`opened_rates.csv`)
-
-| Miss rate | Closed kinds needed | Last test: Ratio | Last test: Read | Last test: Caught | Second test, now open: Ratio | Second test, now open: Read | Second test, now open: Caught | Development: Ratio | Development: Read | Development: Caught |
+| System | Pages | Lines per page: Page | Lines per page: First list | Lines per page: Both lists | Lines per page: Rule | Lines per page: Rule, 0.15 | Ours / rule | Causes missed: Ours | Causes missed: Rule | Causes missed: Rule, 0.15 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0.05 | 19 | 0.92 | 84% | 97% | 0.93 | 83% | 98% | 0.42 | 46% | 97% |
-| 0.10 | 9 | 0.52 | 38% | 92% | 0.60 | 48% | 92% | 0.36 | 18% | 92% |
-| 0.15 | 6 | 0.51 | 27% | 87% | 0.45 | 37% | 88% | 0.33 | 15% | 88% |
-| 0.20 | 4 | 0.41 | 19% | 80% | 0.43 | 30% | 82% | 0.28 | 11% | 82% |
-| 0.30 | 3 | 0.33 | 12% | 72% | 0.38 | 22% | 73% | 0.27 | 9% | 72% |
+| AIOps 2026 | 222 | 71.7 | 32.4 | 34.0 | 48.1 | 40.7 | 0.71 [0.66, 0.76] | 13 | 8 | 20 |
+| RCA100 | 39 | 18.3 | 9.7 | 9.9 | 15.5 | 14.5 | 0.64 [0.50, 0.76] | 2 | 0 | 2 |
+| Sock Shop, 2023 | 40 | 14.2 | 1.9 | 1.9 | 7.2 | 5.5 | 0.26 [0.18, 0.37] | 1 | 0 | 0 |
+| The three together | 301 | – | – | – | – | – | 0.49 [0.42, 0.56] | 16 | 8 | 22 |
+| Online Boutique, INESC | 246 | 9.6 | 2.4 | 2.5 | 8.4 | 7.0 | 0.29 [0.25, 0.35] | 13 | 2 | 10 |
+| Sock Shop, INESC | 76 | 6.5 | 1.2 | 1.2 | 4.9 | 4.0 | 0.25 [0.21, 0.31] | 0 | 1 | 3 |
+| Hotel Reservation | 107 | 16.2 | 3.9 | 4.6 | 7.0 | 7.0 | 0.66 [0.57, 0.84] | 11 | 5 | 5 |
+| OpenTelemetry shop | 13 | 19.0 | 8.2 | 9.7 | 12.0 | 11.8 | 0.81 [0.57, 1.10] | 2 | 0 | 1 |
+| Train Ticket, OpenRCA 2.0 | 195 | 45.3 | 5.1 | 5.2 | 31.8 | 30.0 | 0.16 [0.14, 0.19] | 13 | 12 | 16 |
+| AIOps 2025 | 190 | 21.9 | 9.4 | 10.0 | 11.6 | 10.9 | 0.86 [0.80, 0.91] | 18 | 19 | 23 |
+| Bank | 54 | 17.7 | 6.6 | 6.9 | 11.4 | 10.5 | 0.61 [0.50, 0.71] | 2 | 7 | 9 |
+| Telecom | 95 | 16.2 | 13.5 | 14.4 | 14.5 | 13.8 | 0.99 [0.95, 1.04] | 5 | 12 | 14 |
+| Market 1 | 4 | 17.0 | 5.2 | 5.2 | 16.2 | 16.2 | 0.32 [0.16, 0.56] | 0 | 0 | 0 |
+| Market 2 | 10 | 16.4 | 6.0 | 7.3 | 12.4 | 12.1 | 0.59 [0.42, 0.82] | 0 | 0 | 0 |
+| The ten opened systems | 990 | – | – | – | – | – | 0.48 [0.43, 0.52] | 64 | 58 | 81 |
 
-**table all fixed** (`table_all_fixed.csv`)
+**our first list at other miss rates** (`opened_rates.csv`)
+
+| Miss rate | Closed kinds needed | Last test: Ours / rule | Last test: Read (%) | Last test: Caught (%) | Second test, now open: Ours / rule | Second test, now open: Read (%) | Second test, now open: Caught (%) | Development: Ours / rule | Development: Read (%) | Development: Caught (%) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 0.05 | 19 | 0.92 | 84 | 97 | 0.93 | 83 | 98 | 0.42 | 46 | 97 |
+| 0.10 | 9 | 0.52 | 38 | 92 | 0.60 | 48 | 92 | 0.36 | 18 | 92 |
+| 0.15 | 6 | 0.51 | 27 | 87 | 0.45 | 37 | 88 | 0.33 | 15 | 88 |
+| 0.20 | 4 | 0.41 | 19 | 80 | 0.43 | 30 | 82 | 0.28 | 11 | 82 |
+| 0.30 | 3 | 0.33 | 12 | 72 | 0.38 | 22 | 73 | 0.27 | 9 | 72 |
+
+**our lines divided by those of every fixed rule** (`table_all_fixed.csv`)
 
 | Rule | Last test | Second test | Development |
 |---|---|---|---|
-| Largest deviation first | 1.91 | 1.67 | 2.78 |
-| Largest deviation first, capped at 100 | 1.91 | 1.66 | 2.82 |
-| First services by largest deviation | 1.62 | 1.73 | 2.93 |
-| Most severe first | 2.14 | 1.71 | 2.99 |
-| Alerting service first | 1.97 | 1.68 | 3.03 |
-| Severity times recency, half-life 300 s | 2.10 | 1.62 | 3.25 |
-| Look-back among severity 2 or more | 2.18 | 1.67 | 3.36 |
-| Look-back among severity 3 or more | 2.63 | 1.75 | 3.40 |
-| Severity times recency, half-life 120 s | 2.11 | 1.55 | 3.90 |
-| First services by number of alarms | 2.24 | 1.72 | 4.03 |
-| Look-back among severity 1 or more | 2.47 | 1.56 | 4.26 |
-| Severity times recency, half-life 60 s | 2.22 | 1.56 | 4.28 |
-| Severity times recency, half-life 30 s | 2.30 | 1.53 | 4.36 |
-| Severity times recency, half-life 15 s | 2.29 | 1.58 | 4.57 |
-| First services by earliest severe alarm | 2.28 | 1.85 | 4.64 |
-| Window around the page | 2.59 | 1.67 | 5.10 |
-| Look-back window | 2.59 | 1.63 | 5.46 |
+| Largest deviation first | 0.52 | 0.60 | **0.36** |
+| Largest deviation first, capped at 100 | 0.52 | 0.60 | **0.36** |
+| First services by largest deviation | **0.62** | 0.58 | 0.34 |
+| Most severe first | 0.47 | 0.58 | 0.33 |
+| Alerting service first | 0.51 | 0.60 | 0.33 |
+| Severity times recency, half-life 300 s | 0.48 | 0.62 | 0.31 |
+| Look-back among severity 2 or more | 0.46 | 0.60 | 0.30 |
+| Look-back among severity 3 or more | 0.38 | 0.57 | 0.29 |
+| Severity times recency, half-life 120 s | 0.47 | **0.65** | 0.26 |
+| First services by number of alarms | 0.45 | 0.58 | 0.25 |
+| Look-back among severity 1 or more | 0.41 | 0.64 | 0.23 |
+| Severity times recency, half-life 60 s | 0.45 | 0.64 | 0.23 |
+| Severity times recency, half-life 30 s | 0.43 | **0.65** | 0.23 |
+| Severity times recency, half-life 15 s | 0.44 | 0.63 | 0.22 |
+| First services by earliest severe alarm | 0.44 | 0.54 | 0.22 |
+| Window around the page | 0.39 | 0.60 | 0.20 |
+| Look-back window | 0.39 | 0.61 | 0.18 |
 
-**table all fixed** (`table_all_fixed.csv`)
+**our lines divided by those of every form of the published rankers** (`table_all_fixed.csv`)
 
 | Ranker | Last test | Second test | Development |
 |---|---|---|---|
-| Fusion, 300 s | 1.97 | 1.34 | 3.57 |
-| Fusion, 300 s, first services | 2.11 | 1.46 | 3.78 |
-| Fusion, 120 s | 2.33 | 1.41 | 3.92 |
-| CIE, 300 s, first services | 2.11 | 1.53 | 3.78 |
-| CIE, 300 s | 1.98 | 1.45 | 4.10 |
-| BARO, 300 s, first services | 2.30 | 1.47 | 4.22 |
-| Fusion, 120 s, first services | 2.32 | 1.46 | 4.31 |
-| BARO, 300 s | 2.01 | 1.38 | 4.48 |
-| N-Sigma, 300 s | 1.98 | 1.49 | 4.33 |
-| CIE, 120 s, first services | 2.58 | 1.52 | 4.31 |
-| N-Sigma, 300 s, first services | 2.20 | 1.60 | 4.38 |
-| N-Sigma, 120 s, first services | 2.60 | 1.55 | 4.55 |
-| CIE, 60 s, first services | 2.37 | 1.53 | 4.73 |
-| Fusion, 60 s | 2.32 | 1.46 | 4.89 |
-| CIE, 120 s | 2.32 | 1.56 | 4.74 |
-| CIE, 60 s | 2.28 | 1.52 | 5.07 |
-| Fusion, 60 s, first services | 2.39 | 1.52 | 5.16 |
-| N-Sigma, 120 s | 2.35 | 1.60 | 5.20 |
-| BARO, 120 s, first services | 2.22 | 1.59 | 5.23 |
-| BARO, 120 s | 2.18 | 1.55 | 5.41 |
-| BARO, 60 s | 2.21 | 1.80 | 5.54 |
-| BARO, 60 s, first services | 2.32 | 1.92 | 5.36 |
-| N-Sigma, 60 s, first services | 2.53 | 1.73 | 5.71 |
-| N-Sigma, 60 s | 2.35 | 1.84 | 6.00 |
+| Fusion, 300 s | **0.51** | **0.75** | **0.28** |
+| Fusion, 300 s, first services | 0.47 | 0.69 | 0.26 |
+| Fusion, 120 s | 0.43 | 0.71 | 0.26 |
+| CIE, 300 s, first services | 0.47 | 0.66 | 0.26 |
+| CIE, 300 s | 0.50 | 0.69 | 0.24 |
+| BARO, 300 s, first services | 0.43 | 0.68 | 0.24 |
+| Fusion, 120 s, first services | 0.43 | 0.69 | 0.23 |
+| BARO, 300 s | 0.50 | 0.72 | 0.22 |
+| N-Sigma, 300 s | **0.51** | 0.67 | 0.23 |
+| CIE, 120 s, first services | 0.39 | 0.66 | 0.23 |
+| N-Sigma, 300 s, first services | 0.45 | 0.63 | 0.23 |
+| N-Sigma, 120 s, first services | 0.38 | 0.64 | 0.22 |
+| CIE, 60 s, first services | 0.42 | 0.65 | 0.21 |
+| Fusion, 60 s | 0.43 | 0.68 | 0.20 |
+| CIE, 120 s | 0.43 | 0.64 | 0.21 |
+| CIE, 60 s | 0.44 | 0.66 | 0.20 |
+| Fusion, 60 s, first services | 0.42 | 0.66 | 0.19 |
+| N-Sigma, 120 s | 0.43 | 0.62 | 0.19 |
+| BARO, 120 s, first services | 0.45 | 0.63 | 0.19 |
+| BARO, 120 s | 0.46 | 0.64 | 0.18 |
+| BARO, 60 s | 0.45 | 0.56 | 0.18 |
+| BARO, 60 s, first services | 0.43 | 0.52 | 0.19 |
+| N-Sigma, 60 s, first services | 0.40 | 0.58 | 0.18 |
+| N-Sigma, 60 s | 0.43 | 0.54 | 0.17 |
 
-**table order** (`table_order.csv`)
+**how often the cause stands first, or among the first three, percent** (`table_order.csv`)
 
 | Order by | Last test: First | Last test: Top 3 | Second test: First | Second test: Top 3 | Development: First | Development: Top 3 |
 |---|---|---|---|---|---|---|
-| Our weights | **53%** | **73%** | 44% | **66%** | **77%** | **92%** |
-| Nothing learned | 30% | 53% | 35% | 50% | 57% | 85% |
-| Learned elsewhere | 42% | 59% | 40% | 61% | 65% | 85% |
-| Largest deviation first | 20% | 46% | 11% | 39% | 32% | 62% |
-| BARO | 23% | 42% | 33% | 59% | 27% | 75% |
-| N-Sigma | 31% | 50% | 48% | 62% | 57% | 81% |
-| CIE | 33% | 51% | 36% | 59% | 50% | 81% |
-| Fusion of the three | 24% | 49% | **49%** | 62% | 62% | 85% |
+| Our weights | **53** | **73** | 44 | **66** | **77** | **92** |
+| Nothing learned | 30 | 53 | 35 | 50 | 57 | 85 |
+| Learned elsewhere | 42 | 59 | 40 | 61 | 65 | 85 |
+| Largest deviation first | 20 | 46 | 11 | 39 | 32 | 62 |
+| BARO | 23 | 42 | 33 | 59 | 27 | 75 |
+| N-Sigma | 31 | 50 | 48 | 62 | 57 | 81 |
+| CIE | 33 | 51 | 36 | 59 | 50 | 81 |
+| Fusion of the three | 24 | 49 | **49** | 62 | 62 | 85 |
 
-**table parts** (`table_parts.csv`)
+**other forms of our method: their lines divided by ours** (`table_parts.csv`)
 
 | Form | Second test | Development |
 |---|---|---|
@@ -325,9 +326,9 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | Almost no pull | 0.98 | 1.21 |
 | Pull towards zero in place of the start | 0.95 | 1.10 |
 
-**table division** (`table_division.csv`)
+**how many closed kinds to learn from and how many to keep for the cut: lines of a simple division, divided by ours** (`table_division.csv`)
 
-| Closed kinds | To learn | Systems | Lines | Longer |
+| Closed kinds | To learn | Systems | Lines / ours | Longer |
 |---|---|---|---|---|
 | 9 | 0 | 16 | 1.23 | 12 |
 | 12 | 3 | 14 | 1.01 | 7 |
@@ -337,14 +338,16 @@ Written by `export_nobet_tables.py` from the files in this folder. "open": this 
 | 25 | 16 | 5 | 1.08 | 3 |
 | 30 | 21 | 5 | 1.27 | 5 |
 
-**table learners** (`table_learners.csv`)
+**other learners on the same facts: their lines divided by ours** (`table_learners.csv`)
 
-| Learner | Opened systems: Ratio | Opened systems: Shorter | Last test: Ratio | Last test: Shorter |
+| Learner | Opened systems: Lines / ours | Opened systems: Shorter | Last test: Lines / ours | Last test: Shorter |
 |---|---|---|---|---|
 | Our weights, learned in five parts | 1.01 | 9 of 17 | 1.04 | 0 of 3 |
 | Logistic regression | 1.05 | 7 of 17 | 0.98 | 2 of 3 |
-| Most similar past services | 1.21 | 5 of 13 | 0.96 | 1 of 3 |
-| Boosted trees (LambdaMART) | 1.26 | 2 of 13 | 1.46 | 0 of 3 |
-| Mean of LambdaMART and our weights | – | – | 0.89 | 2 of 3 |
-| Vote of the most similar incidents | 1.71 | 2 of 13 | 2.15 | 0 of 3 |
-| Most frequent culprits first | 2.25 | 0 of 13 | 2.40 | 0 of 3 |
+| Most similar past services | 1.26 | 5 of 17 | 0.96 | 1 of 3 |
+| Boosted trees (LambdaMART) | 1.26 | 3 of 17 | 1.46 | 0 of 3 |
+| Mean of LambdaMART and ours | **0.96** | 10 of 17 | **0.89** | 2 of 3 |
+| Boosted trees (histograms) | 1.49 | 1 of 17 | 1.60 | 0 of 3 |
+| Random forest | 1.46 | 3 of 17 | 1.33 | 1 of 3 |
+| Vote of similar incidents | 1.75 | 3 of 17 | 2.15 | 0 of 3 |
+| Most frequent culprits first | 2.21 | 0 of 17 | 2.40 | 0 of 3 |

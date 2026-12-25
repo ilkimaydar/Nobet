@@ -1,0 +1,9 @@
+{
+ "minutes": 15.9,
+ "folds": 5,
+ "pages": 60,
+ "rivals": "LambdaMART|18;boosted trees|27",
+ "files": {
+  "first_new.npz": "264a9bf060ae7869df91e76836f5f3e766036d5c874d566ac32e61b70b91affc"
+ }
+}

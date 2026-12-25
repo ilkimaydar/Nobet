@@ -41,30 +41,6 @@ AIOps 2026,own points,50,30.09
 AIOps 2026,own points,60,28.595
 AIOps 2026,own points,80,26.9433
 AIOps 2026,own points,100,24.52
-RCA100,rule: largest deviation first,9,13.0625
-RCA100,rule: largest deviation first,12,14.4154
-RCA100,rule: largest deviation first,14,16.3182
-RCA100,rule: largest deviation first,18,16.3714
-RCA100,rule: largest deviation first,19,13.7167
-RCA100,rule: largest deviation first,20,13.2
-RCA100,points from elsewhere,9,7.8
-RCA100,points from elsewhere,12,11.3308
-RCA100,points from elsewhere,14,12.1545
-RCA100,points from elsewhere,18,11.3714
-RCA100,points from elsewhere,19,8.6833
-RCA100,points from elsewhere,20,10.08
-RCA100,own points,9,10.0125
-RCA100,own points,12,12.1615
-RCA100,own points,14,12.1364
-RCA100,own points,18,10.7714
-RCA100,own points,19,12.3333
-RCA100,own points,20,7.92
-"Sock Shop, 2023",rule: largest deviation first,9,5.1667
-"Sock Shop, 2023",rule: largest deviation first,12,6.9667
-"Sock Shop, 2023",points from elsewhere,9,2.6
-"Sock Shop, 2023",points from elsewhere,12,3.4
-"Sock Shop, 2023",own points,9,3.2333
-"Sock Shop, 2023",own points,12,2.0
 AIOps 2025,rule: largest deviation first,9,13.4313
 AIOps 2025,rule: largest deviation first,12,12.4575
 AIOps 2025,rule: largest deviation first,14,13.5575
@@ -101,6 +77,72 @@ AIOps 2025,own points,30,11.2325
 AIOps 2025,own points,40,10.0212
 AIOps 2025,own points,50,10.0797
 AIOps 2025,own points,60,9.2227
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,9,32.4475
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,12,34.4287
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,14,37.8738
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,18,36.4175
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,19,34.135
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,20,33.1237
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,25,34.9
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,29,32.02
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,30,32.6413
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,40,31.88
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,50,31.9912
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,60,31.8588
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,80,31.8325
+"Train Ticket, OpenRCA 2.0",rule: largest deviation first,100,31.5827
+"Train Ticket, OpenRCA 2.0",points from elsewhere,9,20.7813
+"Train Ticket, OpenRCA 2.0",points from elsewhere,12,24.07
+"Train Ticket, OpenRCA 2.0",points from elsewhere,14,29.76
+"Train Ticket, OpenRCA 2.0",points from elsewhere,18,26.0775
+"Train Ticket, OpenRCA 2.0",points from elsewhere,19,21.2788
+"Train Ticket, OpenRCA 2.0",points from elsewhere,20,21.3075
+"Train Ticket, OpenRCA 2.0",points from elsewhere,25,22.9738
+"Train Ticket, OpenRCA 2.0",points from elsewhere,29,19.78
+"Train Ticket, OpenRCA 2.0",points from elsewhere,30,19.5913
+"Train Ticket, OpenRCA 2.0",points from elsewhere,40,23.1475
+"Train Ticket, OpenRCA 2.0",points from elsewhere,50,20.74
+"Train Ticket, OpenRCA 2.0",points from elsewhere,60,20.1875
+"Train Ticket, OpenRCA 2.0",points from elsewhere,80,20.7538
+"Train Ticket, OpenRCA 2.0",points from elsewhere,100,19.7154
+"Train Ticket, OpenRCA 2.0",own points,9,11.7963
+"Train Ticket, OpenRCA 2.0",own points,12,16.435
+"Train Ticket, OpenRCA 2.0",own points,14,20.1987
+"Train Ticket, OpenRCA 2.0",own points,18,17.015
+"Train Ticket, OpenRCA 2.0",own points,19,10.0125
+"Train Ticket, OpenRCA 2.0",own points,20,9.0788
+"Train Ticket, OpenRCA 2.0",own points,25,11.0712
+"Train Ticket, OpenRCA 2.0",own points,29,7.4787
+"Train Ticket, OpenRCA 2.0",own points,30,7.7262
+"Train Ticket, OpenRCA 2.0",own points,40,6.5475
+"Train Ticket, OpenRCA 2.0",own points,50,5.8312
+"Train Ticket, OpenRCA 2.0",own points,60,4.735
+"Train Ticket, OpenRCA 2.0",own points,80,4.275
+"Train Ticket, OpenRCA 2.0",own points,100,3.6673
+RCA100,rule: largest deviation first,9,13.0625
+RCA100,rule: largest deviation first,12,14.4154
+RCA100,rule: largest deviation first,14,16.3182
+RCA100,rule: largest deviation first,18,16.3714
+RCA100,rule: largest deviation first,19,13.7167
+RCA100,rule: largest deviation first,20,13.2
+RCA100,points from elsewhere,9,7.8
+RCA100,points from elsewhere,12,11.3308
+RCA100,points from elsewhere,14,12.1545
+RCA100,points from elsewhere,18,11.3714
+RCA100,points from elsewhere,19,8.6833
+RCA100,points from elsewhere,20,10.08
+RCA100,own points,9,10.0125
+RCA100,own points,12,12.1615
+RCA100,own points,14,12.1364
+RCA100,own points,18,10.7714
+RCA100,own points,19,12.3333
+RCA100,own points,20,7.92
+"Sock Shop, 2023",rule: largest deviation first,9,5.1667
+"Sock Shop, 2023",rule: largest deviation first,12,6.9667
+"Sock Shop, 2023",points from elsewhere,9,2.6
+"Sock Shop, 2023",points from elsewhere,12,3.4
+"Sock Shop, 2023",own points,9,3.2333
+"Sock Shop, 2023",own points,12,2.0
 Bank,rule: largest deviation first,9,11.7759
 Bank,rule: largest deviation first,12,13.4146
 Bank,rule: largest deviation first,14,12.6773
@@ -164,48 +206,6 @@ Market 2,points from elsewhere,14,5.9
 Market 2,own points,9,6.525
 Market 2,own points,12,6.78
 Market 2,own points,14,5.9
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,9,32.4475
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,12,34.4287
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,14,37.8738
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,18,36.4175
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,19,34.135
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,20,33.1237
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,25,34.9
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,29,32.02
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,30,32.6413
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,40,31.88
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,50,31.9912
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,60,31.8588
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,80,31.8325
-"Train Ticket, OpenRCA 2.0",rule: largest deviation first,100,31.5827
-"Train Ticket, OpenRCA 2.0",points from elsewhere,9,20.7813
-"Train Ticket, OpenRCA 2.0",points from elsewhere,12,24.07
-"Train Ticket, OpenRCA 2.0",points from elsewhere,14,29.76
-"Train Ticket, OpenRCA 2.0",points from elsewhere,18,26.0775
-"Train Ticket, OpenRCA 2.0",points from elsewhere,19,21.2788
-"Train Ticket, OpenRCA 2.0",points from elsewhere,20,21.3075
-"Train Ticket, OpenRCA 2.0",points from elsewhere,25,22.9738
-"Train Ticket, OpenRCA 2.0",points from elsewhere,29,19.78
-"Train Ticket, OpenRCA 2.0",points from elsewhere,30,19.5913
-"Train Ticket, OpenRCA 2.0",points from elsewhere,40,23.1475
-"Train Ticket, OpenRCA 2.0",points from elsewhere,50,20.74
-"Train Ticket, OpenRCA 2.0",points from elsewhere,60,20.1875
-"Train Ticket, OpenRCA 2.0",points from elsewhere,80,20.7538
-"Train Ticket, OpenRCA 2.0",points from elsewhere,100,19.7154
-"Train Ticket, OpenRCA 2.0",own points,9,11.7963
-"Train Ticket, OpenRCA 2.0",own points,12,16.435
-"Train Ticket, OpenRCA 2.0",own points,14,20.1987
-"Train Ticket, OpenRCA 2.0",own points,18,17.015
-"Train Ticket, OpenRCA 2.0",own points,19,10.0125
-"Train Ticket, OpenRCA 2.0",own points,20,9.0788
-"Train Ticket, OpenRCA 2.0",own points,25,11.0712
-"Train Ticket, OpenRCA 2.0",own points,29,7.4787
-"Train Ticket, OpenRCA 2.0",own points,30,7.7262
-"Train Ticket, OpenRCA 2.0",own points,40,6.5475
-"Train Ticket, OpenRCA 2.0",own points,50,5.8312
-"Train Ticket, OpenRCA 2.0",own points,60,4.735
-"Train Ticket, OpenRCA 2.0",own points,80,4.275
-"Train Ticket, OpenRCA 2.0",own points,100,3.6673
 Hotel Reservation,rule: largest deviation first,9,6.9083
 Hotel Reservation,rule: largest deviation first,12,7.7167
 Hotel Reservation,points from elsewhere,9,6.1417

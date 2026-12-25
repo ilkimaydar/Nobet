@@ -1,6 +1,6 @@
 # The experiments behind Nobet: programs, data sources, results
 
-Kept by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation. Contact: ilkim.aydar@udc.edu
+Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation. Contact: ilkim.aydar@udc.edu
 
 **What we asked.** One broken service makes many healthy ones raise alarms, and an agent on call cannot read them all. Which ones may it leave out? Every service becomes one line. From the few incidents that the operator has closed in the same system, the method learns which lines to read, so that at most a chosen share of new kinds of incidents is missed. A line has 18 facts of its alarms and nine scores of three published rankers (BARO, N-Sigma, CIE).
 
@@ -83,17 +83,20 @@ Machine of all runs but the last test: Google Colab, high-memory runtime without
 | DC-58d | last test: RCA100 and Sock Shop | `cd src/extraction; python3 scores_too.py --jobs 8 --half all --sets sock23,rca100 --history 300,1200` | 13.0 | beside other jobs | data/alarms |
 | DC-G1 | last test: logistic regression, the rival named beforehand | `cd src/rivals; python3 rivals_g.py ...` | 17.2 | alone | results/rivals/DC-G1 |
 | DC-G2 | last test: LambdaMART, alone and with our weights | `cd src/rivals; python3 rivals_g.py ...` | 24.6 | alone | results/rivals/DC-G2 |
-| DC-S4 | learned rivals on the same facts and examples | `cd src/rivals; python3 rivals_g.py ...` | 10.8 | alone | results/rivals/DC-S4 |
-| DC-S5 | learned rivals on the same facts and examples | `cd src/rivals; python3 rivals_g.py ...` | 31.4 | beside other jobs | results/rivals/DC-S5 |
-| DC-S6 | learned rivals on the same facts and examples | `cd src/rivals; python3 rivals_g.py ...` | 23.1 | beside other jobs | results/rivals/DC-S6 |
-| DC-S7 | learned rivals on the same facts and examples | `cd src/rivals; python3 rivals_g.py ...` | 3.2 | beside other jobs | results/rivals/DC-S7 |
-| DC-S3 | a small language model reads three extracts of 85 pages | `src/agent` | 26.1 | alone | results/agent |
+| DC-G3 | last test: random forest on 27 facts | `cd src/rivals; python3 rivals_g.py ...` | 9.0 | beside other jobs | results/rivals/DC-G3 |
+| DC-G4 | last test: boosted trees on histograms (27 facts) and LambdaMART on 18 facts | `cd src/rivals; python3 rivals_g.py ...` | 15.9 | beside other jobs | results/rivals/DC-G4 |
+| DC-G5 | last test: random forest on 18 facts | `cd src/rivals; python3 rivals_g.py ...` | 4.8 | beside other jobs | results/rivals/DC-G5 |
+| DC-S4 | learned rivals on the same facts and examples, systems of the second test | `cd src/rivals; python3 rivals_g.py ...` | 10.8 | alone | results/rivals/DC-S4 |
+| DC-S5 | learned rivals on the same facts and examples, the two Train Ticket sets of RCAEval | `cd src/rivals; python3 rivals_g.py ...` | 31.4 | beside other jobs | results/rivals/DC-S5 |
+| DC-S6 | learned rivals on the same facts and examples, Train Ticket of OpenRCA 2.0 | `cd src/rivals; python3 rivals_g.py ...` | 23.1 | beside other jobs | results/rivals/DC-S6 |
+| DC-S7 | learned rivals on the same facts and examples, nine small systems, the slower learners | `cd src/rivals; python3 rivals_g.py ...` | 3.2 | beside other jobs | results/rivals/DC-S7 |
+| DC-S3 | a small language model reads three extracts of 85 pages | `cd src/agent; python3 ask.py OUT.json` | 26.1 | alone | results/agent |
 | last test | last test, AIOps 2026: every kind once new, order of time | `cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts kind,time --draws 10 --jobs 1` | 29 | one process on a machine with two processors (Intel Xeon, 2.1 GHz), beside other programs | results/systems |
 | last test | last test, AIOps 2026: causes left out, wrong causes | `cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts left,noise --draws 10 --jobs 1` | 58 | one process on a machine with two processors (Intel Xeon, 2.1 GHz), beside other programs | results/systems |
 | last test | last test, AIOps 2026: growing records | `cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts curve --draws 10 --jobs 1` | 115 | one process on a machine with two processors (Intel Xeon, 2.1 GHz), beside other programs | results/systems |
 | last test | last test, RCA100 and Sock Shop 2023: all parts | `cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts kind,time,curve,left,noise --draws 10 --jobs 1` | 5 | one process on a machine with two processors (Intel Xeon, 2.1 GHz), beside other programs | results/systems |
 
-Together about 8.5 hours, most of it for reading about 45 GB of public recordings. The last test, on three systems that were kept closed until the method was fixed, is in this archive: `results/last_test/verdicts.json` holds the outcome of every hypothesis, those that failed included. Making the list of one page, learning included, takes 0.03 processor seconds in the median and at most 2.1 (1,881 pages).
+Together about 9.0 hours, most of it for reading about 45 GB of public recordings. The last test, on three systems that were kept closed until the method was fixed, is in this archive: `results/last_test/verdicts.json` holds the outcome of every hypothesis, those that failed included. Making the list of one page, learning included, takes 0.03 processor seconds in the median and at most 2.1 (1,881 pages).
 
 ## Data
 All recordings are public. Addresses, versions, licences and what may be passed on stand in `DATA_SOURCES.md`. The programs fetch what they need and compare checksums.

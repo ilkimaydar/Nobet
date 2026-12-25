@@ -12,13 +12,15 @@
    "name": "DC-09",
    "what": "RCAEval: services that stopped",
    "command": "part of rcaeval.py",
-   "minutes": 1.0
+   "minutes": 1.0,
+   "alone": false
   },
   {
    "name": "DC-12e",
    "what": "RCAEval: scores of three rankers at the page",
    "command": "part of rcaeval.py",
-   "minutes": 4.8
+   "minutes": 4.8,
+   "alone": false
   },
   {
    "name": "DC-D03",
@@ -60,25 +62,29 @@
    "name": "DC-41",
    "what": "second test: all hypotheses of plan E on its five systems",
    "command": "an earlier form of the program, not contained; plan and result are stored",
-   "minutes": 28.0
+   "minutes": 28.0,
+   "alone": false
   },
   {
    "name": "DC-47",
    "what": "choice of the fixed rule and of the points, all systems",
    "command": "an earlier form of the program, not contained",
-   "minutes": 9.6
+   "minutes": 9.6,
+   "alone": false
   },
   {
    "name": "DC-48a",
    "what": "lists by the number of closed kinds, development systems",
    "command": "an earlier form of the program with the same list",
-   "minutes": 10.6
+   "minutes": 10.6,
+   "alone": false
   },
   {
    "name": "DC-48b",
    "what": "the same, systems of the second test",
    "command": "an earlier form of the program with the same list",
-   "minutes": 6.2
+   "minutes": 6.2,
+   "alone": false
   },
   {
    "name": "DC-57c",
@@ -135,33 +141,51 @@
    "minutes": 24.6
   },
   {
+   "name": "DC-G3",
+   "what": "last test: random forest on 27 facts (its command needs the files that the other programs make; see study/README.md)",
+   "command": "cd src/rivals; python3 rivals_g.py ...",
+   "minutes": 9.0
+  },
+  {
+   "name": "DC-G4",
+   "what": "last test: boosted trees on histograms (27 facts) and LambdaMART on 18 facts (its command needs the files that the other programs make; see study/README.md)",
+   "command": "cd src/rivals; python3 rivals_g.py ...",
+   "minutes": 15.9
+  },
+  {
+   "name": "DC-G5",
+   "what": "last test: random forest on 18 facts (its command needs the files that the other programs make; see study/README.md)",
+   "command": "cd src/rivals; python3 rivals_g.py ...",
+   "minutes": 4.8
+  },
+  {
    "name": "DC-S4",
-   "what": "learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md)",
+   "what": "learned rivals on the same facts and examples, systems of the second test (its command needs the files that the other programs make; see study/README.md)",
    "command": "cd src/rivals; python3 rivals_g.py ...",
    "minutes": 10.8
   },
   {
    "name": "DC-S5",
-   "what": "learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md)",
+   "what": "learned rivals on the same facts and examples, the two Train Ticket sets of RCAEval (its command needs the files that the other programs make; see study/README.md)",
    "command": "cd src/rivals; python3 rivals_g.py ...",
    "minutes": 31.4
   },
   {
    "name": "DC-S6",
-   "what": "learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md)",
+   "what": "learned rivals on the same facts and examples, Train Ticket of OpenRCA 2.0 (its command needs the files that the other programs make; see study/README.md)",
    "command": "cd src/rivals; python3 rivals_g.py ...",
    "minutes": 23.1
   },
   {
    "name": "DC-S7",
-   "what": "learned rivals on the same facts and examples (its command needs the files that the other programs make; see study/README.md)",
+   "what": "learned rivals on the same facts and examples, nine small systems, the slower learners (its command needs the files that the other programs make; see study/README.md)",
    "command": "cd src/rivals; python3 rivals_g.py ...",
    "minutes": 3.2
   },
   {
    "name": "DC-S3",
    "what": "a small language model reads three extracts of 85 pages",
-   "command": "src/agent",
+   "command": "cd src/agent; python3 ask.py OUT.json",
    "minutes": 26.1
   },
   {

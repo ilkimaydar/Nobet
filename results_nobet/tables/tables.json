@@ -5,7 +5,8 @@
   "columns": [
    {
     "field": "test",
-    "head": "Test"
+    "head": "Test",
+    "na": ""
    },
    {
     "field": "fixed",
@@ -13,11 +14,17 @@
     "format": "text"
    },
    {
-    "field": "came",
-    "head": "Result",
+    "field": "lines",
+    "head": "Ours / rule",
+    "format": "text"
+   },
+   {
+    "field": "holds",
+    "head": "Holds",
     "format": "text"
    }
-  ]
+  ],
+  "title": "three tests, the hypothesis of each fixed before its recordings were opened"
  },
  {
   "name": "opened main",
@@ -25,7 +32,10 @@
   "columns": [
    {
     "field": "method",
-    "head": "Method"
+    "head": "Method",
+    "rename": {
+     "Logistic regression": "Logistic regression†"
+    }
    },
    {
     "field": "l1",
@@ -46,13 +56,14 @@
     "best": "min"
    },
    {
-    "field": "last",
-    "head": "Ratio",
+    "field": "o_last",
+    "head": "Ours / theirs",
     "format": ".2f",
     "interval": [
-     "last_low",
-     "last_high"
-    ]
+     "o_last_low",
+     "o_last_high"
+    ],
+    "best": "max"
    },
    {
     "field": "last_shorter",
@@ -60,13 +71,14 @@
     "format": "d"
    },
    {
-    "field": "five",
-    "head": "Ratio",
+    "field": "o_five",
+    "head": "Ours / theirs",
     "format": ".2f",
     "interval": [
-     "five_low",
-     "five_high"
-    ]
+     "o_five_low",
+     "o_five_high"
+    ],
+    "best": "max"
    },
    {
     "field": "five_shorter",
@@ -74,13 +86,14 @@
     "format": "d"
    },
    {
-    "field": "dev",
-    "head": "Ratio",
+    "field": "o_dev",
+    "head": "Ours / theirs",
     "format": ".2f",
     "interval": [
-     "dev_low",
-     "dev_high"
-    ]
+     "o_dev_low",
+     "o_dev_high"
+    ],
+    "best": "max"
    },
    {
     "field": "dev_shorter",
@@ -98,28 +111,26 @@
      "l1",
      "l2",
      "l3",
-     "last",
+     "o_last",
      "last_shorter"
     ]
    },
    {
     "head": "Second test, now open",
     "columns": [
-     "five",
+     "o_five",
      "five_shorter"
     ]
    },
    {
     "head": "Development",
     "columns": [
-     "dev",
+     "o_dev",
      "dev_shorter"
     ]
    }
   ],
-  "rename": {
-   "Our list": "**Our list**"
-  }
+  "title": "lines per page at a miss rate of 0.10 on the last test, and our lines divided by those of every other method (below 1: ours is shorter)"
  },
  {
   "name": "table facts",
@@ -136,7 +147,13 @@
    },
    {
     "field": "formula",
-    "head": "How it is measured"
+    "head": "How it is measured",
+    "rename": {
+     "exp(-g/60), g seconds from the page": "e^{-g/60}, g seconds from the page",
+     "exp(-h/60), h seconds from the page": "e^{-h/60}, h seconds from the page",
+     "exp(-h/240)": "e^{-h/240}",
+     "1/r, r place among all services": "1/r, r place among all services"
+    }
    },
    {
     "field": "scale",
@@ -161,7 +178,8 @@
   ],
   "rules_after": {
    "field": "part"
-  }
+  },
+  "title": "the facts about a service that make its score: scale, first weight, and learned weights"
  },
  {
   "name": "table data",
@@ -185,9 +203,8 @@
    },
    {
     "field": "no_alarm",
-    "head": "No alarm",
-    "format": ".0f",
-    "suffix": "%"
+    "head": "No alarm (%)",
+    "format": ".0f"
    },
    {
     "field": "services",
@@ -201,7 +218,11 @@
   ],
   "rules_after": {
    "field": "part"
-  }
+  },
+  "rename": {
+   "Train Ticket, OpenRCA 2.0": "Train Ticket, OpenRCA"
+  },
+  "title": "the systems, their incidents and their kinds of incident"
  },
  {
   "name": "table first plan",
@@ -228,7 +249,8 @@
     "field": "holds",
     "head": "Holds"
    }
-  ]
+  ],
+  "title": "first test: what we expected, and what came"
  },
  {
   "name": "table first methods",
@@ -273,7 +295,8 @@
     "head": "Ratio",
     "format": ".2f"
    }
-  ]
+  ],
+  "title": "first test: lines per page of every method, for kinds of incident that were new, at a miss rate of 0.10"
  },
  {
   "name": "table second plan",
@@ -303,7 +326,8 @@
   ],
   "rules_after": {
    "field": "part"
-  }
+  },
+  "title": "second test: what we expected, and what came"
  },
  {
   "name": "table last plan",
@@ -333,7 +357,8 @@
   ],
   "rules_after": {
    "field": "part"
-  }
+  },
+  "title": "last test: what we expected, and what came"
  },
  {
   "name": "case prompt",
@@ -349,7 +374,8 @@
     "head": "Words",
     "format": "text"
    }
-  ]
+  ],
+  "title": "what a language model is given for one page, with our list in it"
  },
  {
   "name": "table agent",
@@ -366,17 +392,16 @@
    },
    {
     "field": "holds",
-    "head": "Hold the cause",
-    "format": ".0f",
-    "suffix": "%"
+    "head": "Holds cause (%)",
+    "format": ".0f"
    },
    {
     "field": "right",
-    "head": "Right",
-    "format": ".0f",
-    "suffix": "%"
+    "head": "Right (%)",
+    "format": ".0f"
    }
-  ]
+  ],
+  "title": "a small language model names the cause: right answers with three extracts of the same alarms"
  },
  {
   "name": "table all systems",
@@ -454,7 +479,8 @@
   ],
   "rules_after": {
    "field": "part"
-  }
+  },
+  "title": "lines per page system by system, our list beside the other methods"
  },
  {
   "name": "table read",
@@ -486,12 +512,17 @@
    },
    {
     "field": "rule",
-    "head": "Rule, both",
+    "head": "Rule",
+    "format": ".1f"
+   },
+   {
+    "field": "rule15",
+    "head": "Rule, 0.15",
     "format": ".1f"
    },
    {
     "field": "ratio",
-    "head": "Ratio",
+    "head": "Ours / rule",
     "format": ".2f",
     "interval": [
      "ratio_low",
@@ -507,6 +538,11 @@
     "field": "missed_rule",
     "head": "Rule",
     "format": "d"
+   },
+   {
+    "field": "missed_rule15",
+    "head": "Rule, 0.15",
+    "format": "d"
    }
   ],
   "rules_after": {
@@ -519,17 +555,20 @@
      "page",
      "ours_first",
      "ours",
-     "rule"
+     "rule",
+     "rule15"
     ]
    },
    {
     "head": "Causes missed",
     "columns": [
      "missed",
-     "missed_rule"
+     "missed_rule",
+     "missed_rule15"
     ]
    }
-  ]
+  ],
+  "title": "first and second list together against a fixed rule, incidents in the order of time"
  },
  {
   "name": "opened rates",
@@ -547,54 +586,48 @@
    },
    {
     "field": "last_ratio",
-    "head": "Ratio",
+    "head": "Ours / rule",
     "format": ".2f"
    },
    {
     "field": "last_part",
-    "head": "Read",
-    "format": ".0f",
-    "suffix": "%"
+    "head": "Read (%)",
+    "format": ".0f"
    },
    {
     "field": "last_caught",
-    "head": "Caught",
-    "format": ".0f",
-    "suffix": "%"
+    "head": "Caught (%)",
+    "format": ".0f"
    },
    {
     "field": "second_ratio",
-    "head": "Ratio",
+    "head": "Ours / rule",
     "format": ".2f"
    },
    {
     "field": "second_part",
-    "head": "Read",
-    "format": ".0f",
-    "suffix": "%"
+    "head": "Read (%)",
+    "format": ".0f"
    },
    {
     "field": "second_caught",
-    "head": "Caught",
-    "format": ".0f",
-    "suffix": "%"
+    "head": "Caught (%)",
+    "format": ".0f"
    },
    {
     "field": "development_ratio",
-    "head": "Ratio",
+    "head": "Ours / rule",
     "format": ".2f"
    },
    {
     "field": "development_part",
-    "head": "Read",
-    "format": ".0f",
-    "suffix": "%"
+    "head": "Read (%)",
+    "format": ".0f"
    },
    {
     "field": "development_caught",
-    "head": "Caught",
-    "format": ".0f",
-    "suffix": "%"
+    "head": "Caught (%)",
+    "format": ".0f"
    }
   ],
   "groups": [
@@ -622,7 +655,8 @@
      "development_caught"
     ]
    }
-  ]
+  ],
+  "title": "our first list at other miss rates"
  },
  {
   "name": "table all fixed",
@@ -633,24 +667,28 @@
     "head": "Rule"
    },
    {
-    "field": "last",
+    "field": "o_last",
     "head": "Last test",
-    "format": ".2f"
+    "format": ".2f",
+    "best": "max"
    },
    {
-    "field": "second",
+    "field": "o_second",
     "head": "Second test",
-    "format": ".2f"
+    "format": ".2f",
+    "best": "max"
    },
    {
-    "field": "development",
+    "field": "o_development",
     "head": "Development",
-    "format": ".2f"
+    "format": ".2f",
+    "best": "max"
    }
   ],
   "where": {
    "part": "rule"
-  }
+  },
+  "title": "our lines divided by those of every fixed rule"
  },
  {
   "name": "table all fixed",
@@ -661,24 +699,28 @@
     "head": "Ranker"
    },
    {
-    "field": "last",
+    "field": "o_last",
     "head": "Last test",
-    "format": ".2f"
+    "format": ".2f",
+    "best": "max"
    },
    {
-    "field": "second",
+    "field": "o_second",
     "head": "Second test",
-    "format": ".2f"
+    "format": ".2f",
+    "best": "max"
    },
    {
-    "field": "development",
+    "field": "o_development",
     "head": "Development",
-    "format": ".2f"
+    "format": ".2f",
+    "best": "max"
    }
   ],
   "where": {
    "part": "ranker"
-  }
+  },
+  "title": "our lines divided by those of every form of the published rankers"
  },
  {
   "name": "table order",
@@ -692,42 +734,36 @@
     "field": "last_first",
     "head": "First",
     "format": ".0f",
-    "suffix": "%",
     "best": "max"
    },
    {
     "field": "last_three",
     "head": "Top 3",
     "format": ".0f",
-    "suffix": "%",
     "best": "max"
    },
    {
     "field": "second_first",
     "head": "First",
     "format": ".0f",
-    "suffix": "%",
     "best": "max"
    },
    {
     "field": "second_three",
     "head": "Top 3",
     "format": ".0f",
-    "suffix": "%",
     "best": "max"
    },
    {
     "field": "dev_first",
     "head": "First",
     "format": ".0f",
-    "suffix": "%",
     "best": "max"
    },
    {
     "field": "dev_three",
     "head": "Top 3",
     "format": ".0f",
-    "suffix": "%",
     "best": "max"
    }
   ],
@@ -756,7 +792,8 @@
      "dev_three"
     ]
    }
-  ]
+  ],
+  "title": "how often the cause stands first, or among the first three, percent"
  },
  {
   "name": "table parts",
@@ -780,7 +817,8 @@
   ],
   "rules_after": {
    "field": "part"
-  }
+  },
+  "title": "other forms of our method: their lines divided by ours"
  },
  {
   "name": "table division",
@@ -803,7 +841,7 @@
    },
    {
     "field": "ratio",
-    "head": "Lines",
+    "head": "Lines / ours",
     "format": ".2f"
    },
    {
@@ -811,7 +849,8 @@
     "head": "Longer",
     "format": "d"
    }
-  ]
+  ],
+  "title": "how many closed kinds to learn from and how many to keep for the cut: lines of a simple division, divided by ours"
  },
  {
   "name": "table learners",
@@ -823,8 +862,9 @@
    },
    {
     "field": "ratio",
-    "head": "Ratio",
-    "format": ".2f"
+    "head": "Lines / ours",
+    "format": ".2f",
+    "best": "min"
    },
    {
     "field": "shorter",
@@ -833,8 +873,9 @@
    },
    {
     "field": "last",
-    "head": "Ratio",
-    "format": ".2f"
+    "head": "Lines / ours",
+    "format": ".2f",
+    "best": "min"
    },
    {
     "field": "last_shorter",
@@ -860,6 +901,11 @@
      "last_shorter"
     ]
    }
-  ]
+  ],
+  "rename": {
+   "Mean of LambdaMART and our weights": "Mean of LambdaMART and ours",
+   "Vote of the most similar incidents": "Vote of similar incidents"
+  },
+  "title": "other learners on the same facts: their lines divided by ours"
  }
 ]

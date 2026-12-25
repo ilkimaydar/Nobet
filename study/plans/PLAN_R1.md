@@ -14,7 +14,7 @@ the writing step, 2026-12-24, after the blind reader report of 15:54Z and before
 1. At most 1.05: the plain way is as good. The article says so and claims the double use only for records that are too short to be divided.
 2. Above 1.05 and at most 1.25: nearly as good. The article prints the number beside the claim, calls the saving by its size, and says when the plain way is enough.
 3. Above 1.25: the double use pays clearly.
-If the ratio is below 1, the steering step is told at once, because the construction would then not pay on these systems.
+If the ratio is below 1, it is reported at once, because the construction would then not pay on these systems.
 *Enough* is the plain way from the smallest number of closed kinds on from which its ratio in part B stays at or below 1.10 at every size with at least five systems; if there is none, the article says that.
 *Two halves* are reported with the reason: below eighteen closed kinds a half has fewer than nine, and everything is read.
 The two ways do not miss equally often: the division misses exactly one cause in ten by arithmetic, ours floor(K/10) of K. Both shares are printed.

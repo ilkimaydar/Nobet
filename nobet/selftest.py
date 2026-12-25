@@ -3,10 +3,18 @@ import sys
 
 import numpy as np
 
-from . import ReadingList, __version__, alarms, example, least, robust_z
+from . import Alarm, Page, ReadingList, __version__, alarms, example, least, robust_z
 from .alarms import NEVER
 from .points import Units
 from .reading import chances, chances_slow
+
+
+def refused(call):
+    try:
+        call()
+    except (ValueError, TypeError) as e:
+        return len(str(e)) > 20
+    return False
 
 
 def main():
@@ -43,6 +51,8 @@ def main():
         r = L.read(i.page)
         n, caught, lines, all_ = n + 1, caught + any(x.read and x.service == i.cause for x in r), lines + sum(x.read for x in r), all_ + len(r)
     check(f"public example, {len(I)} pages of {len(kinds)} kinds: on {n} new kinds the list holds {lines / n:.1f} of {all_ / n:.1f} services and the faulty one {caught} times", caught >= n - 1 and lines < all_ / 2)
+    wrong = (lambda: ReadingList(10), lambda: ReadingList(0), lambda: Alarm("cart", "cpu", 5, 6), lambda: Alarm("cart", "latency", 5, float("nan")), lambda: ReadingList(0.1).read(Page("cart", [])), lambda: ReadingList(0.1).close(I[0].page))
+    check("percent in place of a share, an unknown signal, a size that is no number, a page without alarms and a page in place of an incident are refused in words", all(map(refused, wrong)))
     print(f"nobet {__version__}: {sum(ok)} of {len(ok)} checks passed")
     return 0 if all(ok) else 1
 
