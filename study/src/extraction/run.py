@@ -2,7 +2,7 @@
 
 Sets, all public, read from Hugging Face or Zenodo without login:
   a25                       AIOps Challenge 2025: HipsterShop with TiDB, 400 injected faults, one per hour (CC BY-NC 4.0)
-  bank, market1, market2, telecom   OpenRCA 1.0: 136, 70, 78 and 51 faults (data CC BY-NC 4.0 after the manuscript); every file is checked
+  bank, market1, market2, telecom   OpenRCA 1.0: 136, 70, 78 and 51 faults (data CC BY-NC 4.0 according to the article of its authors); every file is checked
                             against the CRC-32 in the authors' own archives, those of a25 against the SHA-256 in the authors' repository
   isp                       DejaVu A (Zenodo 6955909, CC BY 4.0): the telecom system with 188 faults, 48 of the 51 among them, one value a minute, no
                             spans. Use telecom or isp, never both in one test.

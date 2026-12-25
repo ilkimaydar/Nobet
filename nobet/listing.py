@@ -70,7 +70,7 @@ class Line:
 
 class ReadingList:
     """alpha: miss rate that you accept for a new kind of incident. The faulty service of the next kind is left off the list with at most this probability, if the kinds
-    could as well have come in another order and the service has raised an alarm. pull: how strongly the weights are held at their start (3 in the manuscript)."""
+    could as well have come in another order and the service has raised an alarm. pull: how strongly the weights are held at their start (3 in our experiments)."""
 
     def __init__(self, alpha: float = 0.1, pull: float = PULL):
         if not 0 < alpha < 1:

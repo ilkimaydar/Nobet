@@ -9,6 +9,7 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![verification](https://github.com/ilkimaydar/Nobet/actions/workflows/ci.yml/badge.svg)](https://github.com/ilkimaydar/Nobet/actions/workflows/ci.yml)
 [![Quickstart in Colab](https://img.shields.io/badge/Colab-Quickstart-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Nobet/blob/main/Nobet_Quickstart.ipynb)
 [![Benchmarks in Colab](https://img.shields.io/badge/Colab-Benchmarks-F9AB00)](https://colab.research.google.com/github/ilkimaydar/Nobet/blob/main/Nobet_Benchmarks.ipynb)
+[![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Nobet-demo)
 <!-- end -->
 
 **Nobet** (from Turkish *nöbet*, duty on call) does the first step of root cause analysis for microservices. When one part of a system fails, many healthy ones raise alarms with it: in a network of 72 machines nearly every machine has an alarm near the page (the call that wakes the engineer or the agent). A fixed rule, the largest deviation first, has to inspect 43 of them if it may miss at most one new kind of incident in ten, and Nobet 21.
@@ -20,24 +21,31 @@ One call in a train ticket system: 65 services have alarms, the list names four,
 1. **Weights from your own closed incidents** (`ReadingList.close`). Every service with an alarm is one line with 18 facts of its alarms; our experiments add nine scores of three published root-cause rankers. The weights are learned from the first incident of every closed kind and from the new page together.
 2. **A list with a chosen miss rate** (`ReadingList.read`, conformal prediction). For every service we ask: if it were the cause, how unusual would this incident be among the closed ones? Services for which it would be more unusual than your miss rate allows are left off. The list keeps to the rate on average, provided that the kinds of incident could as well have come in another order and that the faulty service has raised an alarm.
 
+**Older and neighbouring work.** MULTRIC (Xuan and Monperrus, 2014, [doi 10.1109/ICSME.2014.41](https://doi.org/10.1109/ICSME.2014.41)) learned how far to trust each ranker of suspicious program code, and CAVEAT (Hu et al., 2026, [arXiv 2612.32544](https://arxiv.org/abs/2612.32544)) holds part of its history back to calibrate a set that keeps a fitting cause. Nobet lets every closed kind do both jobs.
+
 ## Installation and quick start
 
 ```bash
-pip install git+https://github.com/ilkimaydar/Nobet      # Python 3.10 or newer, needs numpy, pandas and scipy
+# Python 3.10 or newer, needs numpy, pandas and scipy
+pip install git+https://github.com/ilkimaydar/Nobet
 python -m nobet.selftest  # a few seconds
 ```
 
 ```python
 from nobet import ReadingList, example
 
-incidents = example()                          # 86 pages of a public system, the shop Online Boutique of RCAEval
-new = incidents[-1]                            # the page that has just come in; its cause is known here, so we can look
+# 86 pages of a public system, the shop Online Boutique of RCAEval
+incidents = example()
+# the page that has just come in; its cause is known here, so we can look
+new = incidents[-1]
 
-todo = ReadingList(alpha=0.10)                 # miss at most one new kind of incident in ten
+# miss at most one new kind of incident in ten
+todo = ReadingList(alpha=0.10)
 for old in incidents:
     if (old.cause, old.kind) != (new.cause, new.kind):
-        todo.close(old)                        # the first incident of every kind counts
-print(len(todo.closed), "closed kinds;", todo.needed, "are needed before anything can be left off")
+        todo.close(old)  # the first incident of every kind counts
+print(len(todo.closed), "closed kinds;",
+      todo.needed, "are needed before anything can be left off")
 
 for line in todo.read(new.page)[:4]:
     print(f"{'read' if line.read else '    '}  {line.service:24s} {line.chance:.2f}")
@@ -64,14 +72,20 @@ A page is the set of alarms near it. `robust_z` and `alarms` turn a signal with 
 ```python
 from nobet import Alarm, Incident, Page, ReadingList
 
-page = Page(asked_by="shop-front", alarms=[                       # who woke the agent, and what lies near the page
-    Alarm("shop-front", "latency", age=0, size=12),               # age: seconds before the page; size: robust standard deviations
-    Alarm("payment", "processor", age=40, size=55), Alarm("payment", "latency", age=20, size=30),
+# who woke the agent, and what lies near the page
+page = Page(asked_by="shop-front", alarms=[
+    # age: seconds before the page; size: robust standard deviations
+    Alarm("shop-front", "latency", age=0, size=12),
+    Alarm("payment", "processor", age=40, size=55),
+    Alarm("payment", "latency", age=20, size=30),
     Alarm("cart", "latency", age=5, size=6)])
 
 todo = ReadingList(alpha=0.25)
-for cause, other, size in (("payment", "cart", 60), ("cart", "mail", 45), ("mail", "stock", 30), ("stock", "payment", 20)):      # four closed incidents
-    alarms = [Alarm("shop-front", "latency", 0, 10), Alarm(cause, "processor", 30, size), Alarm(cause, "latency", 15, size / 2), Alarm(other, "latency", 2, 5)]
+# four closed incidents
+for cause, other, size in (("payment", "cart", 60), ("cart", "mail", 45),
+                           ("mail", "stock", 30), ("stock", "payment", 20)):
+    alarms = [Alarm("shop-front", "latency", 0, 10), Alarm(cause, "processor", 30, size),
+              Alarm(cause, "latency", 15, size / 2), Alarm(other, "latency", 2, 5)]
     todo.close(Incident(Page("shop-front", alarms), cause=cause, kind="cpu"))
 print([(line.service, line.read) for line in todo.read(page)])
 ```
@@ -135,8 +149,10 @@ No graphics processor was used.
 ```bash
 git clone https://github.com/ilkimaydar/Nobet && cd Nobet
 pip install ".[dev]"
-python verify_nobet_theory.py       # the statements behind the method on random and hostile pages
-python verify_nobet_harness.py      # modules, stored lists, unit tests, recount of the printed numbers, tables, figures
+# the statements behind the method on random and hostile pages
+python verify_nobet_theory.py
+# modules, stored lists, unit tests, recount of the printed numbers, tables, figures
+python verify_nobet_harness.py
 ```
 
 ### 2. The runs

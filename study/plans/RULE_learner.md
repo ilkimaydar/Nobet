@@ -1,5 +1,5 @@
 # Which learner carries the main table: rule written before DC-24 is opened (the design step, 2026-12-24T02:12:49Z)
-Set when version 4 of the design was approved (about 02:12Z), written down here before the table of DC-24 exists in a file of ours What I know already: the baseline step's local numbers of 01:54Z and 02:02Z for five systems with settings tuned at home (Hotel Reservation 9.6 against 13.4 lines, OTel shop 10.4 against 16.7, three systems level), and nothing of DC-24 with fixed settings.
+Set when version 4 of the design was fixed (about 02:12Z), written down here before the table of DC-24 exists in a file of ours What I know already: the baseline step's local numbers of 01:54Z and 02:02Z for five systems with settings tuned at home (Hotel Reservation 9.6 against 13.4 lines, OTel shop 10.4 against 16.7, three systems level), and nothing of DC-24 with fixed settings.
 Compared: my points (18 facts, equal start, pull 3, share of the page) and the baseline step's random forest with one fixed setting and the same 18 facts, both with the exact bar at 0.90, every kind once new, twelve development systems, entry service asks, lines per question.
 **The points carry the main table unless**
 (a) the forest is shorter by more than 10 percent (geometric mean over the twelve systems), or

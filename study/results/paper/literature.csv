@@ -56,3 +56,6 @@ lit.veyltrace_size,3,services,kumar2026veyltrace,"release page v1.0.0: mean size
 lit.new_category,25,percent,chen2024automatic,Section 5: 163 of 653 incidents in one year of one email service,"arXiv PDF read by the reading step and the citation check (P94), 2026-12-24"
 lit.veyltrace_lost_foreign,61,percent,kumar2026veyltrace,"release page v1.0.0: 0.393 held on Train Ticket with the cut from the two other shops, 100 minus 39","computed by the writing step from the value read by the reading step and the citation check, 2026-12-24"
 lit.dejavu_real,99,failures,li2022actionable,"set C of the data release, Section 5.1 of the paper","the data step (data/DATASETS_DC.md, section on DejaVu) and the citation check (a note of ours, part C), 2026-12-24"
+lit.multric_rankers,25,rankers,xuan2014multric,Section III-B and Table I: 25 existing ranking metrics are the inputs,"authors' copy (core.ac.uk/download/49615798.pdf) read through a page reader by FIX5-DC, 2026-12-25"
+lit.caveat_services,5,services,hu2026beyond,"Table 1 and Appendix E.9: top five services of a retriever, those without a stored signature left out","arXiv PDF read through a page reader by FIX5-DC, all three parts, 2026-12-25"
+lit.caveat_lost,10,percent,hu2026beyond,"Appendix E.11, Table 34: the injected service is not among the five in 12.3 of 120 test incidents, 10.25 percent",same
