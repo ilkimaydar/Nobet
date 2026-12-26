@@ -1,0 +1,26 @@
+divided record: 340 means over random divisions, largest difference between the two programs 0.0000 lines
+equal  split.last               first 0.2347  second 0.2347  printed 23 / 23
+equal  split.last_low           first 0.1296  second 0.1275  printed 13 / 13
+equal  split.last_high          first 0.3552  second 0.3632  printed 36 / 36
+equal  split.last_saves         first 0.1901  second 0.1901  printed 19 / 19
+equal  split.last_net26         first 0.4213  second 0.4213  printed 42 / 42
+equal  split.last_rca100        first 0.1346  second 0.1346  printed 13 / 13
+equal  split.last_sock23        first 0.5302  second 0.5302  printed 53 / 53
+equal  split.last_missed        first 15.1500  second 15.1500  printed 15 / 15
+equal  split.last_longer        first 2.0000  second 2.0000  printed 2 / 2
+equal  growing records, 9 closed kinds, 3 systems: 1.3606  first 1.3606  single 1.045 1.092 2.206
+equal  growing records, 12 closed kinds, 3 systems: 1.1248  first 1.1248  single 0.945 0.860 1.750
+equal  growing records, 14 closed kinds, 2 systems: 0.9086  first 0.9086  single 0.934 0.883
+equal  growing records, 18 closed kinds, 2 systems: 0.8998  first 0.8998  single 0.898 0.901
+equal  growing records, 20 closed kinds, 2 systems: 1.1849  first 1.1849  single 1.196 1.174
+equal  growing records, 25 closed kinds, 1 systems: 0.9652  first 0.9652  single 0.965
+equal  growing records, 30 closed kinds, 1 systems: 1.3100  first 1.3100  single 1.310
+       growing records, 40 closed kinds, 1 systems: 1.3010  single 1.301
+       growing records, 50 closed kinds, 1 systems: 1.2017  single 1.202
+       growing records, 60 closed kinds, 1 systems: 1.2132  single 1.213
+       growing records, 80 closed kinds, 1 systems: 1.0586  single 1.059
+       growing records, 100 closed kinds, 1 systems: 1.3243  single 1.324
+equal  last.nine_rec_low        first 0.7017  second 0.7018  printed 70 / 70
+equal  last.nine_rec_high       first 1.0994  second 1.0987  printed 110 / 110
+       single records, ours / rule: 0.28 0.49 0.56 0.74 0.92 1.00 1.01 1.02 1.22 1.51; exact number of record samples: 92378
+18 comparisons, 0 differ

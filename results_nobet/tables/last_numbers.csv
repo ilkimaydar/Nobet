@@ -45,6 +45,8 @@ last.nine_rca100,0.7665071770334928,pct0,fraction,results/opened_curve.csv
 last.nine_sock23,0.6257959626066929,pct0,fraction,results/opened_curve.csv
 last.nine_draws,10,int,draws,results/rows_curve.csv
 last.nine_shorter,5,int,draws,results/rows_curve.csv
+last.nine_rec_low,0.7017275995611391,pct0,fraction,results/rows_curve.csv
+last.nine_rec_high,1.099359481415383,pct0,fraction,results/rows_curve.csv
 last.lines_9,39.085,.0f,lines,results/opened_curve.csv
 last.lines_100,24.52,.0f,lines,results/opened_curve.csv
 last.rule_floor,40,int,lines,results/opened_curve.csv

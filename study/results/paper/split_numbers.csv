@@ -13,5 +13,15 @@ split.k25,0.081,pct0,fraction,results/table_division.csv
 split.k30,0.2683,pct0,fraction,results/table_division.csv
 split.ours_missed,0.0819,pct0,fraction,results/split_groups.csv
 split.missed,0.1006,pct0,fraction,results/split_groups.csv
+split.saves,0.0842,pct0,fraction,results/split_groups.csv
+split.last,0.2347,pct0,fraction,results/rows_split_last.csv
+split.last_low,0.1296,pct0,fraction,results/rows_split_last.csv
+split.last_high,0.3552,pct0,fraction,results/rows_split_last.csv
+split.last_saves,0.1901,pct0,fraction,results/rows_split_last.csv
+split.last_net26,0.4213,pct0,fraction,results/rows_split_last.csv
+split.last_rca100,0.1346,pct0,fraction,results/rows_split_last.csv
+split.last_sock23,0.5302,pct0,fraction,results/rows_split_last.csv
+split.last_missed,15.15,.0f,causes,results/rows_split_last.csv
+split.last_longer,2,word,systems,results/rows_split_last.csv
 split.orders,60,int,divisions,run.json
 split.longer,12,int,systems,results/split_groups.csv

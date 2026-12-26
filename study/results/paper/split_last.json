@@ -1,0 +1,26 @@
+{
+ "plan": "plans/PLAN_R1.md, applied afterwards to the last test",
+ "facts": "facts of the first pages, not given out",
+ "facts_sha256": "264a9bf060ae7869df91e76836f5f3e766036d5c874d566ac32e61b70b91affc",
+ "program_sha256": "33290f965eeeb2cc17008250480ab2219689bf5bc144de947003ed18eb6e71cc",
+ "orders": 60,
+ "divisions": 5,
+ "alpha": 0.1,
+ "pull": 3.0,
+ "same_as_stored": {
+  "net26": [
+   110,
+   110
+  ],
+  "rca100": [
+   25,
+   25
+  ],
+  "sock23": [
+   15,
+   15
+  ]
+ },
+ "seconds": 63.5,
+ "ended": "2026-12-26T03:11:49Z"
+}

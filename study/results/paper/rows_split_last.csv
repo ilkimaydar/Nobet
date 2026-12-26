@@ -1,0 +1,696 @@
+key,group,form,for_the_cut,kind,lines,caught,ours,ours_caught
+net26,last,two halves,55,kind 0,39.81666666666667,1.0,28.0,1
+net26,last,two halves,55,kind 1,49.06666666666667,1.0,35.0,1
+net26,last,two halves,55,kind 2,34.016666666666666,1.0,19.0,1
+net26,last,two halves,55,kind 3,45.53333333333333,0.7,28.0,0
+net26,last,two halves,55,kind 4,44.833333333333336,0.95,34.0,1
+net26,last,two halves,55,kind 5,31.566666666666666,1.0,14.0,1
+net26,last,two halves,55,kind 6,8.95,1.0,3.0,1
+net26,last,two halves,55,kind 7,25.0,1.0,7.0,1
+net26,last,two halves,55,kind 8,36.81666666666667,1.0,24.0,1
+net26,last,two halves,55,kind 9,46.0,1.0,32.0,1
+net26,last,two halves,55,kind 10,45.53333333333333,0.9833333333333333,31.0,1
+net26,last,two halves,55,kind 11,35.233333333333334,0.0,27.0,0
+net26,last,two halves,55,kind 12,19.85,1.0,2.0,1
+net26,last,two halves,55,kind 13,42.8,1.0,24.0,1
+net26,last,two halves,55,kind 14,40.18333333333333,1.0,31.0,1
+net26,last,two halves,55,kind 15,31.1,0.9333333333333333,25.0,1
+net26,last,two halves,55,kind 16,18.983333333333334,0.7666666666666667,7.0,1
+net26,last,two halves,55,kind 17,39.11666666666667,1.0,29.0,1
+net26,last,two halves,55,kind 18,29.25,0.95,15.0,1
+net26,last,two halves,55,kind 19,14.333333333333334,1.0,4.0,1
+net26,last,two halves,55,kind 20,43.083333333333336,0.06666666666666667,35.0,0
+net26,last,two halves,55,kind 21,41.88333333333333,1.0,26.0,1
+net26,last,two halves,55,kind 22,36.78333333333333,1.0,20.0,1
+net26,last,two halves,55,kind 23,35.983333333333334,1.0,23.0,1
+net26,last,two halves,55,kind 24,12.816666666666666,1.0,6.0,1
+net26,last,two halves,55,kind 25,23.133333333333333,1.0,16.0,1
+net26,last,two halves,55,kind 26,32.86666666666667,0.08333333333333333,20.0,0
+net26,last,two halves,55,kind 27,42.766666666666666,0.9333333333333333,27.0,1
+net26,last,two halves,55,kind 28,27.983333333333334,1.0,12.0,1
+net26,last,two halves,55,kind 29,37.78333333333333,1.0,27.0,1
+net26,last,two halves,55,kind 30,43.56666666666667,1.0,32.0,1
+net26,last,two halves,55,kind 31,41.03333333333333,1.0,32.0,1
+net26,last,two halves,55,kind 32,43.95,1.0,29.0,1
+net26,last,two halves,55,kind 33,25.933333333333334,0.9666666666666667,15.0,1
+net26,last,two halves,55,kind 34,44.1,1.0,32.0,1
+net26,last,two halves,55,kind 35,40.0,1.0,25.0,1
+net26,last,two halves,55,kind 36,42.2,1.0,28.0,1
+net26,last,two halves,55,kind 37,34.96666666666667,0.0,28.0,0
+net26,last,two halves,55,kind 38,32.68333333333333,1.0,21.0,1
+net26,last,two halves,55,kind 39,43.46666666666667,1.0,34.0,1
+net26,last,two halves,55,kind 40,34.81666666666667,0.9833333333333333,27.0,1
+net26,last,two halves,55,kind 41,42.766666666666666,1.0,25.0,1
+net26,last,two halves,55,kind 42,33.21666666666667,1.0,17.0,1
+net26,last,two halves,55,kind 43,54.18333333333333,1.0,38.0,1
+net26,last,two halves,55,kind 44,38.8,1.0,31.0,1
+net26,last,two halves,55,kind 45,27.383333333333333,1.0,11.0,1
+net26,last,two halves,55,kind 46,35.38333333333333,0.7166666666666667,20.0,0
+net26,last,two halves,55,kind 47,4.95,1.0,1.0,1
+net26,last,two halves,55,kind 48,20.383333333333333,1.0,4.0,1
+net26,last,two halves,55,kind 49,24.0,1.0,14.0,1
+net26,last,two halves,55,kind 50,45.68333333333333,1.0,28.0,1
+net26,last,two halves,55,kind 51,46.71666666666667,0.8666666666666667,33.0,1
+net26,last,two halves,55,kind 52,20.9,0.8166666666666667,14.0,1
+net26,last,two halves,55,kind 53,41.13333333333333,0.7833333333333333,28.0,1
+net26,last,two halves,55,kind 54,43.06666666666667,1.0,21.0,1
+net26,last,two halves,55,kind 55,46.833333333333336,1.0,34.0,1
+net26,last,two halves,55,kind 56,32.11666666666667,1.0,16.0,1
+net26,last,two halves,55,kind 57,30.65,0.0,25.0,0
+net26,last,two halves,55,kind 58,32.28333333333333,0.8333333333333334,15.0,0
+net26,last,two halves,55,kind 59,26.916666666666668,1.0,14.0,1
+net26,last,two halves,55,kind 60,33.78333333333333,1.0,20.0,1
+net26,last,two halves,55,kind 61,37.35,1.0,23.0,1
+net26,last,two halves,55,kind 62,22.533333333333335,1.0,12.0,1
+net26,last,two halves,55,kind 63,1.0833333333333333,1.0,1.0,1
+net26,last,two halves,55,kind 64,20.216666666666665,1.0,11.0,1
+net26,last,two halves,55,kind 65,7.366666666666666,0.05,7.0,0
+net26,last,two halves,55,kind 66,35.516666666666666,1.0,27.0,1
+net26,last,two halves,55,kind 67,40.233333333333334,1.0,27.0,1
+net26,last,two halves,55,kind 68,41.86666666666667,1.0,29.0,1
+net26,last,two halves,55,kind 69,22.733333333333334,0.9666666666666667,11.0,1
+net26,last,two halves,55,kind 70,40.65,1.0,28.0,1
+net26,last,two halves,55,kind 71,45.4,1.0,34.0,1
+net26,last,two halves,55,kind 72,42.13333333333333,1.0,29.0,1
+net26,last,two halves,55,kind 73,50.333333333333336,0.8833333333333333,38.0,1
+net26,last,two halves,55,kind 74,43.86666666666667,0.9666666666666667,30.0,1
+net26,last,two halves,55,kind 75,22.816666666666666,1.0,6.0,1
+net26,last,two halves,55,kind 76,9.783333333333333,1.0,1.0,1
+net26,last,two halves,55,kind 77,42.36666666666667,1.0,25.0,1
+net26,last,two halves,55,kind 78,45.416666666666664,1.0,32.0,1
+net26,last,two halves,55,kind 79,49.516666666666666,0.75,35.0,1
+net26,last,two halves,55,kind 80,36.86666666666667,1.0,26.0,1
+net26,last,two halves,55,kind 81,44.233333333333334,0.95,28.0,1
+net26,last,two halves,55,kind 82,35.5,1.0,26.0,1
+net26,last,two halves,55,kind 83,34.43333333333333,1.0,17.0,1
+net26,last,two halves,55,kind 84,45.53333333333333,1.0,30.0,1
+net26,last,two halves,55,kind 85,34.61666666666667,0.9666666666666667,17.0,1
+net26,last,two halves,55,kind 86,24.083333333333332,1.0,11.0,1
+net26,last,two halves,55,kind 87,37.61666666666667,1.0,20.0,1
+net26,last,two halves,55,kind 88,45.083333333333336,1.0,31.0,1
+net26,last,two halves,55,kind 89,14.916666666666666,1.0,2.0,1
+net26,last,two halves,55,kind 90,1.6666666666666667,1.0,1.0,1
+net26,last,two halves,55,kind 91,27.166666666666668,0.95,12.0,1
+net26,last,two halves,55,kind 92,9.183333333333334,1.0,1.0,1
+net26,last,two halves,55,kind 93,1.3333333333333333,1.0,1.0,1
+net26,last,two halves,55,kind 94,34.63333333333333,0.08333333333333333,22.0,0
+net26,last,two halves,55,kind 95,8.55,1.0,5.0,1
+net26,last,two halves,55,kind 96,39.916666666666664,1.0,30.0,1
+net26,last,two halves,55,kind 97,32.55,0.85,25.0,1
+net26,last,two halves,55,kind 98,51.016666666666666,1.0,40.0,1
+net26,last,two halves,55,kind 99,40.3,1.0,25.0,1
+net26,last,two halves,55,kind 100,27.566666666666666,0.35,11.0,0
+net26,last,two halves,55,kind 101,37.983333333333334,1.0,25.0,1
+net26,last,two halves,55,kind 102,22.0,1.0,6.0,1
+net26,last,two halves,55,kind 103,31.866666666666667,1.0,19.0,1
+net26,last,two halves,55,kind 104,14.733333333333333,1.0,6.0,1
+net26,last,two halves,55,kind 105,22.933333333333334,0.9833333333333333,17.0,1
+net26,last,two halves,55,kind 106,41.78333333333333,1.0,29.0,1
+net26,last,two halves,55,kind 107,2.816666666666667,1.0,2.0,1
+net26,last,two halves,55,kind 108,46.083333333333336,0.9666666666666667,40.0,1
+net26,last,two halves,55,kind 109,14.6,1.0,9.0,1
+net26,last,size by rule,29,kind 0,37.68333333333333,1.0,28.0,1
+net26,last,size by rule,29,kind 1,44.81666666666667,1.0,35.0,1
+net26,last,size by rule,29,kind 2,30.55,0.9833333333333333,19.0,1
+net26,last,size by rule,29,kind 3,41.25,0.5833333333333334,28.0,0
+net26,last,size by rule,29,kind 4,39.43333333333333,0.85,34.0,1
+net26,last,size by rule,29,kind 5,25.833333333333332,1.0,14.0,1
+net26,last,size by rule,29,kind 6,7.166666666666667,1.0,3.0,1
+net26,last,size by rule,29,kind 7,15.783333333333333,1.0,7.0,1
+net26,last,size by rule,29,kind 8,35.88333333333333,1.0,24.0,1
+net26,last,size by rule,29,kind 9,42.71666666666667,1.0,32.0,1
+net26,last,size by rule,29,kind 10,42.4,1.0,31.0,1
+net26,last,size by rule,29,kind 11,31.4,0.0,27.0,0
+net26,last,size by rule,29,kind 12,13.916666666666666,1.0,2.0,1
+net26,last,size by rule,29,kind 13,37.31666666666667,1.0,24.0,1
+net26,last,size by rule,29,kind 14,35.3,1.0,31.0,1
+net26,last,size by rule,29,kind 15,29.466666666666665,0.9666666666666667,25.0,1
+net26,last,size by rule,29,kind 16,14.75,0.6333333333333333,7.0,1
+net26,last,size by rule,29,kind 17,38.11666666666667,1.0,29.0,1
+net26,last,size by rule,29,kind 18,25.383333333333333,0.95,15.0,1
+net26,last,size by rule,29,kind 19,9.7,1.0,4.0,1
+net26,last,size by rule,29,kind 20,40.4,0.15,35.0,0
+net26,last,size by rule,29,kind 21,39.13333333333333,1.0,26.0,1
+net26,last,size by rule,29,kind 22,33.53333333333333,1.0,20.0,1
+net26,last,size by rule,29,kind 23,34.6,1.0,23.0,1
+net26,last,size by rule,29,kind 24,14.583333333333334,1.0,6.0,1
+net26,last,size by rule,29,kind 25,24.65,1.0,16.0,1
+net26,last,size by rule,29,kind 26,29.9,0.11666666666666667,20.0,0
+net26,last,size by rule,29,kind 27,40.63333333333333,0.95,27.0,1
+net26,last,size by rule,29,kind 28,25.633333333333333,1.0,12.0,1
+net26,last,size by rule,29,kind 29,35.88333333333333,1.0,27.0,1
+net26,last,size by rule,29,kind 30,40.86666666666667,0.9833333333333333,32.0,1
+net26,last,size by rule,29,kind 31,38.983333333333334,1.0,32.0,1
+net26,last,size by rule,29,kind 32,38.61666666666667,1.0,29.0,1
+net26,last,size by rule,29,kind 33,22.35,0.9333333333333333,15.0,1
+net26,last,size by rule,29,kind 34,37.266666666666666,1.0,32.0,1
+net26,last,size by rule,29,kind 35,38.7,1.0,25.0,1
+net26,last,size by rule,29,kind 36,35.1,1.0,28.0,1
+net26,last,size by rule,29,kind 37,33.36666666666667,0.05,28.0,0
+net26,last,size by rule,29,kind 38,27.683333333333334,1.0,21.0,1
+net26,last,size by rule,29,kind 39,39.38333333333333,1.0,34.0,1
+net26,last,size by rule,29,kind 40,34.85,0.9333333333333333,27.0,1
+net26,last,size by rule,29,kind 41,38.21666666666667,1.0,25.0,1
+net26,last,size by rule,29,kind 42,28.6,1.0,17.0,1
+net26,last,size by rule,29,kind 43,46.96666666666667,1.0,38.0,1
+net26,last,size by rule,29,kind 44,34.36666666666667,1.0,31.0,1
+net26,last,size by rule,29,kind 45,24.066666666666666,1.0,11.0,1
+net26,last,size by rule,29,kind 46,30.65,0.6333333333333333,20.0,0
+net26,last,size by rule,29,kind 47,4.35,1.0,1.0,1
+net26,last,size by rule,29,kind 48,13.283333333333333,1.0,4.0,1
+net26,last,size by rule,29,kind 49,20.0,1.0,14.0,1
+net26,last,size by rule,29,kind 50,39.88333333333333,1.0,28.0,1
+net26,last,size by rule,29,kind 51,44.666666666666664,0.8833333333333333,33.0,1
+net26,last,size by rule,29,kind 52,18.766666666666666,0.8,14.0,1
+net26,last,size by rule,29,kind 53,41.06666666666667,0.6833333333333333,28.0,1
+net26,last,size by rule,29,kind 54,35.083333333333336,1.0,21.0,1
+net26,last,size by rule,29,kind 55,40.6,1.0,34.0,1
+net26,last,size by rule,29,kind 56,25.966666666666665,1.0,16.0,1
+net26,last,size by rule,29,kind 57,30.333333333333332,0.0,25.0,0
+net26,last,size by rule,29,kind 58,28.316666666666666,0.6166666666666667,15.0,0
+net26,last,size by rule,29,kind 59,26.216666666666665,1.0,14.0,1
+net26,last,size by rule,29,kind 60,28.7,1.0,20.0,1
+net26,last,size by rule,29,kind 61,31.316666666666666,1.0,23.0,1
+net26,last,size by rule,29,kind 62,19.45,1.0,12.0,1
+net26,last,size by rule,29,kind 63,1.05,1.0,1.0,1
+net26,last,size by rule,29,kind 64,18.066666666666666,1.0,11.0,1
+net26,last,size by rule,29,kind 65,7.283333333333333,0.016666666666666666,7.0,0
+net26,last,size by rule,29,kind 66,35.083333333333336,1.0,27.0,1
+net26,last,size by rule,29,kind 67,39.516666666666666,1.0,27.0,1
+net26,last,size by rule,29,kind 68,37.9,1.0,29.0,1
+net26,last,size by rule,29,kind 69,22.016666666666666,1.0,11.0,1
+net26,last,size by rule,29,kind 70,36.233333333333334,1.0,28.0,1
+net26,last,size by rule,29,kind 71,42.46666666666667,1.0,34.0,1
+net26,last,size by rule,29,kind 72,37.31666666666667,1.0,29.0,1
+net26,last,size by rule,29,kind 73,45.38333333333333,0.7666666666666667,38.0,1
+net26,last,size by rule,29,kind 74,37.78333333333333,0.7666666666666667,30.0,1
+net26,last,size by rule,29,kind 75,20.516666666666666,1.0,6.0,1
+net26,last,size by rule,29,kind 76,7.566666666666666,1.0,1.0,1
+net26,last,size by rule,29,kind 77,39.233333333333334,1.0,25.0,1
+net26,last,size by rule,29,kind 78,40.55,1.0,32.0,1
+net26,last,size by rule,29,kind 79,44.516666666666666,0.7666666666666667,35.0,1
+net26,last,size by rule,29,kind 80,34.916666666666664,1.0,26.0,1
+net26,last,size by rule,29,kind 81,36.15,0.85,28.0,1
+net26,last,size by rule,29,kind 82,35.266666666666666,1.0,26.0,1
+net26,last,size by rule,29,kind 83,32.266666666666666,1.0,17.0,1
+net26,last,size by rule,29,kind 84,41.43333333333333,1.0,30.0,1
+net26,last,size by rule,29,kind 85,33.266666666666666,0.9666666666666667,17.0,1
+net26,last,size by rule,29,kind 86,18.633333333333333,1.0,11.0,1
+net26,last,size by rule,29,kind 87,34.666666666666664,1.0,20.0,1
+net26,last,size by rule,29,kind 88,40.68333333333333,1.0,31.0,1
+net26,last,size by rule,29,kind 89,10.783333333333333,1.0,2.0,1
+net26,last,size by rule,29,kind 90,1.5333333333333334,1.0,1.0,1
+net26,last,size by rule,29,kind 91,23.133333333333333,0.9833333333333333,12.0,1
+net26,last,size by rule,29,kind 92,6.383333333333334,1.0,1.0,1
+net26,last,size by rule,29,kind 93,1.0833333333333333,1.0,1.0,1
+net26,last,size by rule,29,kind 94,27.85,0.03333333333333333,22.0,0
+net26,last,size by rule,29,kind 95,9.633333333333333,1.0,5.0,1
+net26,last,size by rule,29,kind 96,37.93333333333333,1.0,30.0,1
+net26,last,size by rule,29,kind 97,30.15,0.7666666666666667,25.0,1
+net26,last,size by rule,29,kind 98,49.4,1.0,40.0,1
+net26,last,size by rule,29,kind 99,33.016666666666666,1.0,25.0,1
+net26,last,size by rule,29,kind 100,21.1,0.23333333333333334,11.0,0
+net26,last,size by rule,29,kind 101,35.03333333333333,1.0,25.0,1
+net26,last,size by rule,29,kind 102,16.483333333333334,1.0,6.0,1
+net26,last,size by rule,29,kind 103,29.2,1.0,19.0,1
+net26,last,size by rule,29,kind 104,12.716666666666667,1.0,6.0,1
+net26,last,size by rule,29,kind 105,21.65,1.0,17.0,1
+net26,last,size by rule,29,kind 106,41.983333333333334,1.0,29.0,1
+net26,last,size by rule,29,kind 107,2.7333333333333334,1.0,2.0,1
+net26,last,size by rule,29,kind 108,44.56666666666667,0.9833333333333333,40.0,1
+net26,last,size by rule,29,kind 109,12.833333333333334,1.0,9.0,1
+net26,last,9 for the cut,9,kind 0,40.233333333333334,0.9833333333333333,28.0,1
+net26,last,9 for the cut,9,kind 1,51.166666666666664,0.95,35.0,1
+net26,last,9 for the cut,9,kind 2,48.35,1.0,19.0,1
+net26,last,9 for the cut,9,kind 3,44.63333333333333,0.55,28.0,0
+net26,last,9 for the cut,9,kind 4,43.56666666666667,0.8166666666666667,34.0,1
+net26,last,9 for the cut,9,kind 5,36.46666666666667,1.0,14.0,1
+net26,last,9 for the cut,9,kind 6,13.766666666666667,1.0,3.0,1
+net26,last,9 for the cut,9,kind 7,29.45,1.0,7.0,1
+net26,last,9 for the cut,9,kind 8,39.53333333333333,1.0,24.0,1
+net26,last,9 for the cut,9,kind 9,50.13333333333333,1.0,32.0,1
+net26,last,9 for the cut,9,kind 10,47.61666666666667,1.0,31.0,1
+net26,last,9 for the cut,9,kind 11,40.18333333333333,0.15,27.0,0
+net26,last,9 for the cut,9,kind 12,21.483333333333334,1.0,2.0,1
+net26,last,9 for the cut,9,kind 13,41.61666666666667,1.0,24.0,1
+net26,last,9 for the cut,9,kind 14,41.46666666666667,1.0,31.0,1
+net26,last,9 for the cut,9,kind 15,35.68333333333333,0.9166666666666666,25.0,1
+net26,last,9 for the cut,9,kind 16,24.983333333333334,0.6166666666666667,7.0,1
+net26,last,9 for the cut,9,kind 17,44.4,1.0,29.0,1
+net26,last,9 for the cut,9,kind 18,36.03333333333333,0.9166666666666666,15.0,1
+net26,last,9 for the cut,9,kind 19,19.066666666666666,1.0,4.0,1
+net26,last,9 for the cut,9,kind 20,50.31666666666667,0.45,35.0,0
+net26,last,9 for the cut,9,kind 21,41.083333333333336,1.0,26.0,1
+net26,last,9 for the cut,9,kind 22,42.63333333333333,1.0,20.0,1
+net26,last,9 for the cut,9,kind 23,44.1,1.0,23.0,1
+net26,last,9 for the cut,9,kind 24,26.4,1.0,6.0,1
+net26,last,9 for the cut,9,kind 25,35.6,1.0,16.0,1
+net26,last,9 for the cut,9,kind 26,38.833333333333336,0.4,20.0,0
+net26,last,9 for the cut,9,kind 27,44.766666666666666,0.9,27.0,1
+net26,last,9 for the cut,9,kind 28,35.46666666666667,0.95,12.0,1
+net26,last,9 for the cut,9,kind 29,47.56666666666667,0.95,27.0,1
+net26,last,9 for the cut,9,kind 30,46.88333333333333,1.0,32.0,1
+net26,last,9 for the cut,9,kind 31,45.083333333333336,1.0,32.0,1
+net26,last,9 for the cut,9,kind 32,47.233333333333334,1.0,29.0,1
+net26,last,9 for the cut,9,kind 33,31.866666666666667,0.9166666666666666,15.0,1
+net26,last,9 for the cut,9,kind 34,49.15,0.9666666666666667,32.0,1
+net26,last,9 for the cut,9,kind 35,38.7,0.95,25.0,1
+net26,last,9 for the cut,9,kind 36,35.86666666666667,1.0,28.0,1
+net26,last,9 for the cut,9,kind 37,37.65,0.13333333333333333,28.0,0
+net26,last,9 for the cut,9,kind 38,36.25,1.0,21.0,1
+net26,last,9 for the cut,9,kind 39,46.666666666666664,1.0,34.0,1
+net26,last,9 for the cut,9,kind 40,40.5,0.8666666666666667,27.0,1
+net26,last,9 for the cut,9,kind 41,45.25,1.0,25.0,1
+net26,last,9 for the cut,9,kind 42,43.38333333333333,1.0,17.0,1
+net26,last,9 for the cut,9,kind 43,52.43333333333333,1.0,38.0,1
+net26,last,9 for the cut,9,kind 44,43.05,0.9833333333333333,31.0,1
+net26,last,9 for the cut,9,kind 45,32.71666666666667,1.0,11.0,1
+net26,last,9 for the cut,9,kind 46,38.45,0.6,20.0,0
+net26,last,9 for the cut,9,kind 47,7.983333333333333,1.0,1.0,1
+net26,last,9 for the cut,9,kind 48,18.116666666666667,1.0,4.0,1
+net26,last,9 for the cut,9,kind 49,25.3,1.0,14.0,1
+net26,last,9 for the cut,9,kind 50,42.9,1.0,28.0,1
+net26,last,9 for the cut,9,kind 51,50.03333333333333,0.8,33.0,1
+net26,last,9 for the cut,9,kind 52,28.333333333333332,0.75,14.0,1
+net26,last,9 for the cut,9,kind 53,45.483333333333334,0.6666666666666666,28.0,1
+net26,last,9 for the cut,9,kind 54,41.71666666666667,0.9833333333333333,21.0,1
+net26,last,9 for the cut,9,kind 55,48.766666666666666,1.0,34.0,1
+net26,last,9 for the cut,9,kind 56,36.68333333333333,1.0,16.0,1
+net26,last,9 for the cut,9,kind 57,36.45,0.08333333333333333,25.0,0
+net26,last,9 for the cut,9,kind 58,33.63333333333333,0.5833333333333334,15.0,0
+net26,last,9 for the cut,9,kind 59,34.81666666666667,1.0,14.0,1
+net26,last,9 for the cut,9,kind 60,39.6,1.0,20.0,1
+net26,last,9 for the cut,9,kind 61,38.516666666666666,1.0,23.0,1
+net26,last,9 for the cut,9,kind 62,34.5,1.0,12.0,1
+net26,last,9 for the cut,9,kind 63,1.2,1.0,1.0,1
+net26,last,9 for the cut,9,kind 64,25.083333333333332,1.0,11.0,1
+net26,last,9 for the cut,9,kind 65,8.116666666666667,0.03333333333333333,7.0,0
+net26,last,9 for the cut,9,kind 66,48.9,1.0,27.0,1
+net26,last,9 for the cut,9,kind 67,40.86666666666667,1.0,27.0,1
+net26,last,9 for the cut,9,kind 68,45.583333333333336,1.0,29.0,1
+net26,last,9 for the cut,9,kind 69,25.133333333333333,0.9666666666666667,11.0,1
+net26,last,9 for the cut,9,kind 70,44.11666666666667,1.0,28.0,1
+net26,last,9 for the cut,9,kind 71,43.36666666666667,1.0,34.0,1
+net26,last,9 for the cut,9,kind 72,47.13333333333333,1.0,29.0,1
+net26,last,9 for the cut,9,kind 73,52.25,0.6666666666666666,38.0,1
+net26,last,9 for the cut,9,kind 74,43.766666666666666,0.7666666666666667,30.0,1
+net26,last,9 for the cut,9,kind 75,30.733333333333334,1.0,6.0,1
+net26,last,9 for the cut,9,kind 76,8.916666666666666,1.0,1.0,1
+net26,last,9 for the cut,9,kind 77,45.733333333333334,1.0,25.0,1
+net26,last,9 for the cut,9,kind 78,41.833333333333336,1.0,32.0,1
+net26,last,9 for the cut,9,kind 79,50.96666666666667,0.7666666666666667,35.0,1
+net26,last,9 for the cut,9,kind 80,40.6,0.9333333333333333,26.0,1
+net26,last,9 for the cut,9,kind 81,39.45,0.8,28.0,1
+net26,last,9 for the cut,9,kind 82,39.233333333333334,0.9833333333333333,26.0,1
+net26,last,9 for the cut,9,kind 83,43.06666666666667,0.9833333333333333,17.0,1
+net26,last,9 for the cut,9,kind 84,53.68333333333333,1.0,30.0,1
+net26,last,9 for the cut,9,kind 85,41.78333333333333,0.9,17.0,1
+net26,last,9 for the cut,9,kind 86,32.516666666666666,1.0,11.0,1
+net26,last,9 for the cut,9,kind 87,49.4,1.0,20.0,1
+net26,last,9 for the cut,9,kind 88,46.516666666666666,1.0,31.0,1
+net26,last,9 for the cut,9,kind 89,15.2,1.0,2.0,1
+net26,last,9 for the cut,9,kind 90,3.7333333333333334,1.0,1.0,1
+net26,last,9 for the cut,9,kind 91,37.93333333333333,0.9166666666666666,12.0,1
+net26,last,9 for the cut,9,kind 92,13.283333333333333,1.0,1.0,1
+net26,last,9 for the cut,9,kind 93,1.3666666666666667,1.0,1.0,1
+net26,last,9 for the cut,9,kind 94,33.65,0.2833333333333333,22.0,0
+net26,last,9 for the cut,9,kind 95,11.916666666666666,1.0,5.0,1
+net26,last,9 for the cut,9,kind 96,44.016666666666666,1.0,30.0,1
+net26,last,9 for the cut,9,kind 97,38.65,0.8333333333333334,25.0,1
+net26,last,9 for the cut,9,kind 98,55.1,1.0,40.0,1
+net26,last,9 for the cut,9,kind 99,38.733333333333334,1.0,25.0,1
+net26,last,9 for the cut,9,kind 100,27.883333333333333,0.35,11.0,0
+net26,last,9 for the cut,9,kind 101,40.56666666666667,0.9833333333333333,25.0,1
+net26,last,9 for the cut,9,kind 102,25.466666666666665,1.0,6.0,1
+net26,last,9 for the cut,9,kind 103,33.25,1.0,19.0,1
+net26,last,9 for the cut,9,kind 104,22.416666666666668,1.0,6.0,1
+net26,last,9 for the cut,9,kind 105,35.06666666666667,1.0,17.0,1
+net26,last,9 for the cut,9,kind 106,48.1,1.0,29.0,1
+net26,last,9 for the cut,9,kind 107,5.533333333333333,1.0,2.0,1
+net26,last,9 for the cut,9,kind 108,53.2,1.0,40.0,1
+net26,last,9 for the cut,9,kind 109,19.116666666666667,1.0,9.0,1
+net26,last,19 for the cut,19,kind 0,38.35,1.0,28.0,1
+net26,last,19 for the cut,19,kind 1,47.233333333333334,1.0,35.0,1
+net26,last,19 for the cut,19,kind 2,37.5,1.0,19.0,1
+net26,last,19 for the cut,19,kind 3,43.63333333333333,0.5666666666666667,28.0,0
+net26,last,19 for the cut,19,kind 4,43.95,0.8833333333333333,34.0,1
+net26,last,19 for the cut,19,kind 5,29.666666666666668,1.0,14.0,1
+net26,last,19 for the cut,19,kind 6,10.616666666666667,1.0,3.0,1
+net26,last,19 for the cut,19,kind 7,20.333333333333332,1.0,7.0,1
+net26,last,19 for the cut,19,kind 8,38.21666666666667,1.0,24.0,1
+net26,last,19 for the cut,19,kind 9,42.833333333333336,1.0,32.0,1
+net26,last,19 for the cut,19,kind 10,44.016666666666666,1.0,31.0,1
+net26,last,19 for the cut,19,kind 11,38.6,0.03333333333333333,27.0,0
+net26,last,19 for the cut,19,kind 12,15.883333333333333,1.0,2.0,1
+net26,last,19 for the cut,19,kind 13,38.78333333333333,1.0,24.0,1
+net26,last,19 for the cut,19,kind 14,38.483333333333334,1.0,31.0,1
+net26,last,19 for the cut,19,kind 15,31.883333333333333,0.95,25.0,1
+net26,last,19 for the cut,19,kind 16,19.183333333333334,0.5833333333333334,7.0,1
+net26,last,19 for the cut,19,kind 17,37.11666666666667,1.0,29.0,1
+net26,last,19 for the cut,19,kind 18,29.65,0.8833333333333333,15.0,1
+net26,last,19 for the cut,19,kind 19,12.116666666666667,1.0,4.0,1
+net26,last,19 for the cut,19,kind 20,44.35,0.18333333333333332,35.0,0
+net26,last,19 for the cut,19,kind 21,39.516666666666666,1.0,26.0,1
+net26,last,19 for the cut,19,kind 22,36.46666666666667,1.0,20.0,1
+net26,last,19 for the cut,19,kind 23,38.983333333333334,1.0,23.0,1
+net26,last,19 for the cut,19,kind 24,21.966666666666665,1.0,6.0,1
+net26,last,19 for the cut,19,kind 25,27.433333333333334,1.0,16.0,1
+net26,last,19 for the cut,19,kind 26,33.21666666666667,0.16666666666666666,20.0,0
+net26,last,19 for the cut,19,kind 27,46.55,0.9833333333333333,27.0,1
+net26,last,19 for the cut,19,kind 28,29.3,1.0,12.0,1
+net26,last,19 for the cut,19,kind 29,39.5,0.9666666666666667,27.0,1
+net26,last,19 for the cut,19,kind 30,41.7,1.0,32.0,1
+net26,last,19 for the cut,19,kind 31,40.36666666666667,1.0,32.0,1
+net26,last,19 for the cut,19,kind 32,41.28333333333333,1.0,29.0,1
+net26,last,19 for the cut,19,kind 33,26.733333333333334,1.0,15.0,1
+net26,last,19 for the cut,19,kind 34,45.18333333333333,1.0,32.0,1
+net26,last,19 for the cut,19,kind 35,39.166666666666664,1.0,25.0,1
+net26,last,19 for the cut,19,kind 36,35.78333333333333,1.0,28.0,1
+net26,last,19 for the cut,19,kind 37,35.25,0.1,28.0,0
+net26,last,19 for the cut,19,kind 38,29.75,1.0,21.0,1
+net26,last,19 for the cut,19,kind 39,43.25,1.0,34.0,1
+net26,last,19 for the cut,19,kind 40,39.96666666666667,0.95,27.0,1
+net26,last,19 for the cut,19,kind 41,44.18333333333333,1.0,25.0,1
+net26,last,19 for the cut,19,kind 42,37.166666666666664,1.0,17.0,1
+net26,last,19 for the cut,19,kind 43,48.78333333333333,1.0,38.0,1
+net26,last,19 for the cut,19,kind 44,41.43333333333333,1.0,31.0,1
+net26,last,19 for the cut,19,kind 45,27.066666666666666,1.0,11.0,1
+net26,last,19 for the cut,19,kind 46,34.766666666666666,0.6333333333333333,20.0,0
+net26,last,19 for the cut,19,kind 47,5.2,1.0,1.0,1
+net26,last,19 for the cut,19,kind 48,12.866666666666667,1.0,4.0,1
+net26,last,19 for the cut,19,kind 49,21.733333333333334,1.0,14.0,1
+net26,last,19 for the cut,19,kind 50,41.483333333333334,1.0,28.0,1
+net26,last,19 for the cut,19,kind 51,43.233333333333334,0.8,33.0,1
+net26,last,19 for the cut,19,kind 52,22.616666666666667,0.8,14.0,1
+net26,last,19 for the cut,19,kind 53,44.93333333333333,0.7166666666666667,28.0,1
+net26,last,19 for the cut,19,kind 54,35.96666666666667,1.0,21.0,1
+net26,last,19 for the cut,19,kind 55,43.25,1.0,34.0,1
+net26,last,19 for the cut,19,kind 56,30.45,1.0,16.0,1
+net26,last,19 for the cut,19,kind 57,34.61666666666667,0.0,25.0,0
+net26,last,19 for the cut,19,kind 58,32.56666666666667,0.5833333333333334,15.0,0
+net26,last,19 for the cut,19,kind 59,28.083333333333332,1.0,14.0,1
+net26,last,19 for the cut,19,kind 60,32.71666666666667,1.0,20.0,1
+net26,last,19 for the cut,19,kind 61,33.65,1.0,23.0,1
+net26,last,19 for the cut,19,kind 62,29.05,1.0,12.0,1
+net26,last,19 for the cut,19,kind 63,1.0666666666666667,1.0,1.0,1
+net26,last,19 for the cut,19,kind 64,21.633333333333333,1.0,11.0,1
+net26,last,19 for the cut,19,kind 65,7.716666666666667,0.03333333333333333,7.0,0
+net26,last,19 for the cut,19,kind 66,39.81666666666667,1.0,27.0,1
+net26,last,19 for the cut,19,kind 67,36.88333333333333,1.0,27.0,1
+net26,last,19 for the cut,19,kind 68,43.766666666666666,1.0,29.0,1
+net26,last,19 for the cut,19,kind 69,22.733333333333334,1.0,11.0,1
+net26,last,19 for the cut,19,kind 70,40.78333333333333,1.0,28.0,1
+net26,last,19 for the cut,19,kind 71,42.333333333333336,1.0,34.0,1
+net26,last,19 for the cut,19,kind 72,44.1,1.0,29.0,1
+net26,last,19 for the cut,19,kind 73,49.016666666666666,0.7333333333333333,38.0,1
+net26,last,19 for the cut,19,kind 74,39.56666666666667,0.6833333333333333,30.0,1
+net26,last,19 for the cut,19,kind 75,24.016666666666666,1.0,6.0,1
+net26,last,19 for the cut,19,kind 76,9.383333333333333,1.0,1.0,1
+net26,last,19 for the cut,19,kind 77,43.15,1.0,25.0,1
+net26,last,19 for the cut,19,kind 78,41.68333333333333,1.0,32.0,1
+net26,last,19 for the cut,19,kind 79,47.516666666666666,0.8,35.0,1
+net26,last,19 for the cut,19,kind 80,37.45,0.9833333333333333,26.0,1
+net26,last,19 for the cut,19,kind 81,38.56666666666667,0.8333333333333334,28.0,1
+net26,last,19 for the cut,19,kind 82,35.516666666666666,1.0,26.0,1
+net26,last,19 for the cut,19,kind 83,38.53333333333333,1.0,17.0,1
+net26,last,19 for the cut,19,kind 84,45.13333333333333,1.0,30.0,1
+net26,last,19 for the cut,19,kind 85,36.0,0.95,17.0,1
+net26,last,19 for the cut,19,kind 86,25.633333333333333,1.0,11.0,1
+net26,last,19 for the cut,19,kind 87,40.93333333333333,1.0,20.0,1
+net26,last,19 for the cut,19,kind 88,40.05,1.0,31.0,1
+net26,last,19 for the cut,19,kind 89,11.6,1.0,2.0,1
+net26,last,19 for the cut,19,kind 90,1.8,1.0,1.0,1
+net26,last,19 for the cut,19,kind 91,26.366666666666667,0.95,12.0,1
+net26,last,19 for the cut,19,kind 92,7.4,1.0,1.0,1
+net26,last,19 for the cut,19,kind 93,1.1,1.0,1.0,1
+net26,last,19 for the cut,19,kind 94,27.916666666666668,0.13333333333333333,22.0,0
+net26,last,19 for the cut,19,kind 95,10.35,1.0,5.0,1
+net26,last,19 for the cut,19,kind 96,42.11666666666667,0.9833333333333333,30.0,1
+net26,last,19 for the cut,19,kind 97,35.78333333333333,0.7833333333333333,25.0,1
+net26,last,19 for the cut,19,kind 98,52.21666666666667,1.0,40.0,1
+net26,last,19 for the cut,19,kind 99,39.1,1.0,25.0,1
+net26,last,19 for the cut,19,kind 100,25.883333333333333,0.31666666666666665,11.0,0
+net26,last,19 for the cut,19,kind 101,38.016666666666666,1.0,25.0,1
+net26,last,19 for the cut,19,kind 102,23.916666666666668,1.0,6.0,1
+net26,last,19 for the cut,19,kind 103,32.833333333333336,1.0,19.0,1
+net26,last,19 for the cut,19,kind 104,15.466666666666667,1.0,6.0,1
+net26,last,19 for the cut,19,kind 105,26.333333333333332,1.0,17.0,1
+net26,last,19 for the cut,19,kind 106,41.68333333333333,1.0,29.0,1
+net26,last,19 for the cut,19,kind 107,3.5166666666666666,1.0,2.0,1
+net26,last,19 for the cut,19,kind 108,48.583333333333336,0.9833333333333333,40.0,1
+net26,last,19 for the cut,19,kind 109,15.65,1.0,9.0,1
+net26,last,29 for the cut,29,kind 0,37.68333333333333,1.0,28.0,1
+net26,last,29 for the cut,29,kind 1,44.81666666666667,1.0,35.0,1
+net26,last,29 for the cut,29,kind 2,30.55,0.9833333333333333,19.0,1
+net26,last,29 for the cut,29,kind 3,41.25,0.5833333333333334,28.0,0
+net26,last,29 for the cut,29,kind 4,39.43333333333333,0.85,34.0,1
+net26,last,29 for the cut,29,kind 5,25.833333333333332,1.0,14.0,1
+net26,last,29 for the cut,29,kind 6,7.166666666666667,1.0,3.0,1
+net26,last,29 for the cut,29,kind 7,15.783333333333333,1.0,7.0,1
+net26,last,29 for the cut,29,kind 8,35.88333333333333,1.0,24.0,1
+net26,last,29 for the cut,29,kind 9,42.71666666666667,1.0,32.0,1
+net26,last,29 for the cut,29,kind 10,42.4,1.0,31.0,1
+net26,last,29 for the cut,29,kind 11,31.4,0.0,27.0,0
+net26,last,29 for the cut,29,kind 12,13.916666666666666,1.0,2.0,1
+net26,last,29 for the cut,29,kind 13,37.31666666666667,1.0,24.0,1
+net26,last,29 for the cut,29,kind 14,35.3,1.0,31.0,1
+net26,last,29 for the cut,29,kind 15,29.466666666666665,0.9666666666666667,25.0,1
+net26,last,29 for the cut,29,kind 16,14.75,0.6333333333333333,7.0,1
+net26,last,29 for the cut,29,kind 17,38.11666666666667,1.0,29.0,1
+net26,last,29 for the cut,29,kind 18,25.383333333333333,0.95,15.0,1
+net26,last,29 for the cut,29,kind 19,9.7,1.0,4.0,1
+net26,last,29 for the cut,29,kind 20,40.4,0.15,35.0,0
+net26,last,29 for the cut,29,kind 21,39.13333333333333,1.0,26.0,1
+net26,last,29 for the cut,29,kind 22,33.53333333333333,1.0,20.0,1
+net26,last,29 for the cut,29,kind 23,34.6,1.0,23.0,1
+net26,last,29 for the cut,29,kind 24,14.583333333333334,1.0,6.0,1
+net26,last,29 for the cut,29,kind 25,24.65,1.0,16.0,1
+net26,last,29 for the cut,29,kind 26,29.9,0.11666666666666667,20.0,0
+net26,last,29 for the cut,29,kind 27,40.63333333333333,0.95,27.0,1
+net26,last,29 for the cut,29,kind 28,25.633333333333333,1.0,12.0,1
+net26,last,29 for the cut,29,kind 29,35.88333333333333,1.0,27.0,1
+net26,last,29 for the cut,29,kind 30,40.86666666666667,0.9833333333333333,32.0,1
+net26,last,29 for the cut,29,kind 31,38.983333333333334,1.0,32.0,1
+net26,last,29 for the cut,29,kind 32,38.61666666666667,1.0,29.0,1
+net26,last,29 for the cut,29,kind 33,22.35,0.9333333333333333,15.0,1
+net26,last,29 for the cut,29,kind 34,37.266666666666666,1.0,32.0,1
+net26,last,29 for the cut,29,kind 35,38.7,1.0,25.0,1
+net26,last,29 for the cut,29,kind 36,35.1,1.0,28.0,1
+net26,last,29 for the cut,29,kind 37,33.36666666666667,0.05,28.0,0
+net26,last,29 for the cut,29,kind 38,27.683333333333334,1.0,21.0,1
+net26,last,29 for the cut,29,kind 39,39.38333333333333,1.0,34.0,1
+net26,last,29 for the cut,29,kind 40,34.85,0.9333333333333333,27.0,1
+net26,last,29 for the cut,29,kind 41,38.21666666666667,1.0,25.0,1
+net26,last,29 for the cut,29,kind 42,28.6,1.0,17.0,1
+net26,last,29 for the cut,29,kind 43,46.96666666666667,1.0,38.0,1
+net26,last,29 for the cut,29,kind 44,34.36666666666667,1.0,31.0,1
+net26,last,29 for the cut,29,kind 45,24.066666666666666,1.0,11.0,1
+net26,last,29 for the cut,29,kind 46,30.65,0.6333333333333333,20.0,0
+net26,last,29 for the cut,29,kind 47,4.35,1.0,1.0,1
+net26,last,29 for the cut,29,kind 48,13.283333333333333,1.0,4.0,1
+net26,last,29 for the cut,29,kind 49,20.0,1.0,14.0,1
+net26,last,29 for the cut,29,kind 50,39.88333333333333,1.0,28.0,1
+net26,last,29 for the cut,29,kind 51,44.666666666666664,0.8833333333333333,33.0,1
+net26,last,29 for the cut,29,kind 52,18.766666666666666,0.8,14.0,1
+net26,last,29 for the cut,29,kind 53,41.06666666666667,0.6833333333333333,28.0,1
+net26,last,29 for the cut,29,kind 54,35.083333333333336,1.0,21.0,1
+net26,last,29 for the cut,29,kind 55,40.6,1.0,34.0,1
+net26,last,29 for the cut,29,kind 56,25.966666666666665,1.0,16.0,1
+net26,last,29 for the cut,29,kind 57,30.333333333333332,0.0,25.0,0
+net26,last,29 for the cut,29,kind 58,28.316666666666666,0.6166666666666667,15.0,0
+net26,last,29 for the cut,29,kind 59,26.216666666666665,1.0,14.0,1
+net26,last,29 for the cut,29,kind 60,28.7,1.0,20.0,1
+net26,last,29 for the cut,29,kind 61,31.316666666666666,1.0,23.0,1
+net26,last,29 for the cut,29,kind 62,19.45,1.0,12.0,1
+net26,last,29 for the cut,29,kind 63,1.05,1.0,1.0,1
+net26,last,29 for the cut,29,kind 64,18.066666666666666,1.0,11.0,1
+net26,last,29 for the cut,29,kind 65,7.283333333333333,0.016666666666666666,7.0,0
+net26,last,29 for the cut,29,kind 66,35.083333333333336,1.0,27.0,1
+net26,last,29 for the cut,29,kind 67,39.516666666666666,1.0,27.0,1
+net26,last,29 for the cut,29,kind 68,37.9,1.0,29.0,1
+net26,last,29 for the cut,29,kind 69,22.016666666666666,1.0,11.0,1
+net26,last,29 for the cut,29,kind 70,36.233333333333334,1.0,28.0,1
+net26,last,29 for the cut,29,kind 71,42.46666666666667,1.0,34.0,1
+net26,last,29 for the cut,29,kind 72,37.31666666666667,1.0,29.0,1
+net26,last,29 for the cut,29,kind 73,45.38333333333333,0.7666666666666667,38.0,1
+net26,last,29 for the cut,29,kind 74,37.78333333333333,0.7666666666666667,30.0,1
+net26,last,29 for the cut,29,kind 75,20.516666666666666,1.0,6.0,1
+net26,last,29 for the cut,29,kind 76,7.566666666666666,1.0,1.0,1
+net26,last,29 for the cut,29,kind 77,39.233333333333334,1.0,25.0,1
+net26,last,29 for the cut,29,kind 78,40.55,1.0,32.0,1
+net26,last,29 for the cut,29,kind 79,44.516666666666666,0.7666666666666667,35.0,1
+net26,last,29 for the cut,29,kind 80,34.916666666666664,1.0,26.0,1
+net26,last,29 for the cut,29,kind 81,36.15,0.85,28.0,1
+net26,last,29 for the cut,29,kind 82,35.266666666666666,1.0,26.0,1
+net26,last,29 for the cut,29,kind 83,32.266666666666666,1.0,17.0,1
+net26,last,29 for the cut,29,kind 84,41.43333333333333,1.0,30.0,1
+net26,last,29 for the cut,29,kind 85,33.266666666666666,0.9666666666666667,17.0,1
+net26,last,29 for the cut,29,kind 86,18.633333333333333,1.0,11.0,1
+net26,last,29 for the cut,29,kind 87,34.666666666666664,1.0,20.0,1
+net26,last,29 for the cut,29,kind 88,40.68333333333333,1.0,31.0,1
+net26,last,29 for the cut,29,kind 89,10.783333333333333,1.0,2.0,1
+net26,last,29 for the cut,29,kind 90,1.5333333333333334,1.0,1.0,1
+net26,last,29 for the cut,29,kind 91,23.133333333333333,0.9833333333333333,12.0,1
+net26,last,29 for the cut,29,kind 92,6.383333333333334,1.0,1.0,1
+net26,last,29 for the cut,29,kind 93,1.0833333333333333,1.0,1.0,1
+net26,last,29 for the cut,29,kind 94,27.85,0.03333333333333333,22.0,0
+net26,last,29 for the cut,29,kind 95,9.633333333333333,1.0,5.0,1
+net26,last,29 for the cut,29,kind 96,37.93333333333333,1.0,30.0,1
+net26,last,29 for the cut,29,kind 97,30.15,0.7666666666666667,25.0,1
+net26,last,29 for the cut,29,kind 98,49.4,1.0,40.0,1
+net26,last,29 for the cut,29,kind 99,33.016666666666666,1.0,25.0,1
+net26,last,29 for the cut,29,kind 100,21.1,0.23333333333333334,11.0,0
+net26,last,29 for the cut,29,kind 101,35.03333333333333,1.0,25.0,1
+net26,last,29 for the cut,29,kind 102,16.483333333333334,1.0,6.0,1
+net26,last,29 for the cut,29,kind 103,29.2,1.0,19.0,1
+net26,last,29 for the cut,29,kind 104,12.716666666666667,1.0,6.0,1
+net26,last,29 for the cut,29,kind 105,21.65,1.0,17.0,1
+net26,last,29 for the cut,29,kind 106,41.983333333333334,1.0,29.0,1
+net26,last,29 for the cut,29,kind 107,2.7333333333333334,1.0,2.0,1
+net26,last,29 for the cut,29,kind 108,44.56666666666667,0.9833333333333333,40.0,1
+net26,last,29 for the cut,29,kind 109,12.833333333333334,1.0,9.0,1
+rca100,last,two halves,12,cart|httpError5xx,12.3,0.9333333333333333,15.0,1
+rca100,last,two halves,12,cart|redisUnavailable,16.133333333333333,1.0,17.0,1
+rca100,last,two halves,12,cn-hongkong.10.0.1.56|nodeCpuHigh,17.1,1.0,19.0,1
+rca100,last,two halves,12,fraud-detection|messageQueueBacklog,16.1,1.0,18.0,1
+rca100,last,two halves,12,frontend|trafficSurge,16.983333333333334,0.8,18.0,1
+rca100,last,two halves,12,inventory|codeDefect,14.716666666666667,1.0,17.0,1
+rca100,last,two halves,12,inventory|cpuFullLoad,17.333333333333332,1.0,18.0,1
+rca100,last,two halves,12,inventory|dbNetworkLatency,10.283333333333333,0.9833333333333333,10.0,1
+rca100,last,two halves,12,inventory|fullGC,11.85,1.0,10.0,1
+rca100,last,two halves,12,inventory|httpError5xx,7.066666666666666,1.0,7.0,1
+rca100,last,two halves,12,inventory|memoryPressure,14.416666666666666,0.9833333333333333,15.0,1
+rca100,last,two halves,12,inventory|nullPointerException,15.75,1.0,19.0,1
+rca100,last,two halves,12,inventory|rateLimiting,12.75,1.0,13.0,1
+rca100,last,two halves,12,inventory|slowSQL,6.033333333333333,1.0,2.0,1
+rca100,last,two halves,12,inventory|threadExhaustion,5.983333333333333,1.0,3.0,1
+rca100,last,two halves,12,inventory|trafficHotspot,16.633333333333333,1.0,17.0,1
+rca100,last,two halves,12,inventory|trafficSurge,14.283333333333333,1.0,21.0,1
+rca100,last,two halves,12,payment|httpError5xx,16.466666666666665,1.0,19.0,1
+rca100,last,two halves,12,quote|replicaScaleDown,10.833333333333334,0.8166666666666667,12.0,1
+rca100,last,two halves,12,recommendation|cacheBreakdown,1.2,0.2,1.0,0
+rca100,last,two halves,12,shipping|dnsResolutionFailure,6.15,0.38333333333333336,4.0,0
+rca100,last,two halves,12,shipping|networkPolicyIsolation,16.566666666666666,1.0,19.0,1
+rca100,last,two halves,12,shipping|podPendingUnschedulable,10.833333333333334,1.0,10.0,1
+rca100,last,two halves,12,shipping|replicaScaleDown,17.9,0.9333333333333333,18.0,1
+rca100,last,two halves,12,shipping|resourceLimitMisconfig,10.833333333333334,1.0,7.0,1
+rca100,last,size by rule,9,cart|httpError5xx,12.2,0.9166666666666666,15.0,1
+rca100,last,size by rule,9,cart|redisUnavailable,14.283333333333333,1.0,17.0,1
+rca100,last,size by rule,9,cn-hongkong.10.0.1.56|nodeCpuHigh,14.083333333333334,1.0,19.0,1
+rca100,last,size by rule,9,fraud-detection|messageQueueBacklog,14.5,1.0,18.0,1
+rca100,last,size by rule,9,frontend|trafficSurge,15.533333333333333,0.6833333333333333,18.0,1
+rca100,last,size by rule,9,inventory|codeDefect,12.466666666666667,0.9833333333333333,17.0,1
+rca100,last,size by rule,9,inventory|cpuFullLoad,16.233333333333334,1.0,18.0,1
+rca100,last,size by rule,9,inventory|dbNetworkLatency,9.433333333333334,1.0,10.0,1
+rca100,last,size by rule,9,inventory|fullGC,12.116666666666667,1.0,10.0,1
+rca100,last,size by rule,9,inventory|httpError5xx,6.366666666666666,1.0,7.0,1
+rca100,last,size by rule,9,inventory|memoryPressure,13.55,0.9833333333333333,15.0,1
+rca100,last,size by rule,9,inventory|nullPointerException,14.216666666666667,1.0,19.0,1
+rca100,last,size by rule,9,inventory|rateLimiting,10.35,1.0,13.0,1
+rca100,last,size by rule,9,inventory|slowSQL,5.033333333333333,1.0,2.0,1
+rca100,last,size by rule,9,inventory|threadExhaustion,4.85,1.0,3.0,1
+rca100,last,size by rule,9,inventory|trafficHotspot,15.483333333333333,0.9333333333333333,17.0,1
+rca100,last,size by rule,9,inventory|trafficSurge,12.266666666666667,1.0,21.0,1
+rca100,last,size by rule,9,payment|httpError5xx,15.25,0.9833333333333333,19.0,1
+rca100,last,size by rule,9,quote|replicaScaleDown,10.0,0.7166666666666667,12.0,1
+rca100,last,size by rule,9,recommendation|cacheBreakdown,1.2333333333333334,0.23333333333333334,1.0,0
+rca100,last,size by rule,9,shipping|dnsResolutionFailure,5.0,0.21666666666666667,4.0,0
+rca100,last,size by rule,9,shipping|networkPolicyIsolation,14.683333333333334,1.0,19.0,1
+rca100,last,size by rule,9,shipping|podPendingUnschedulable,9.7,1.0,10.0,1
+rca100,last,size by rule,9,shipping|replicaScaleDown,16.066666666666666,0.8666666666666667,18.0,1
+rca100,last,size by rule,9,shipping|resourceLimitMisconfig,9.816666666666666,1.0,7.0,1
+rca100,last,9 for the cut,9,cart|httpError5xx,12.2,0.9166666666666666,15.0,1
+rca100,last,9 for the cut,9,cart|redisUnavailable,14.283333333333333,1.0,17.0,1
+rca100,last,9 for the cut,9,cn-hongkong.10.0.1.56|nodeCpuHigh,14.083333333333334,1.0,19.0,1
+rca100,last,9 for the cut,9,fraud-detection|messageQueueBacklog,14.5,1.0,18.0,1
+rca100,last,9 for the cut,9,frontend|trafficSurge,15.533333333333333,0.6833333333333333,18.0,1
+rca100,last,9 for the cut,9,inventory|codeDefect,12.466666666666667,0.9833333333333333,17.0,1
+rca100,last,9 for the cut,9,inventory|cpuFullLoad,16.233333333333334,1.0,18.0,1
+rca100,last,9 for the cut,9,inventory|dbNetworkLatency,9.433333333333334,1.0,10.0,1
+rca100,last,9 for the cut,9,inventory|fullGC,12.116666666666667,1.0,10.0,1
+rca100,last,9 for the cut,9,inventory|httpError5xx,6.366666666666666,1.0,7.0,1
+rca100,last,9 for the cut,9,inventory|memoryPressure,13.55,0.9833333333333333,15.0,1
+rca100,last,9 for the cut,9,inventory|nullPointerException,14.216666666666667,1.0,19.0,1
+rca100,last,9 for the cut,9,inventory|rateLimiting,10.35,1.0,13.0,1
+rca100,last,9 for the cut,9,inventory|slowSQL,5.033333333333333,1.0,2.0,1
+rca100,last,9 for the cut,9,inventory|threadExhaustion,4.85,1.0,3.0,1
+rca100,last,9 for the cut,9,inventory|trafficHotspot,15.483333333333333,0.9333333333333333,17.0,1
+rca100,last,9 for the cut,9,inventory|trafficSurge,12.266666666666667,1.0,21.0,1
+rca100,last,9 for the cut,9,payment|httpError5xx,15.25,0.9833333333333333,19.0,1
+rca100,last,9 for the cut,9,quote|replicaScaleDown,10.0,0.7166666666666667,12.0,1
+rca100,last,9 for the cut,9,recommendation|cacheBreakdown,1.2333333333333334,0.23333333333333334,1.0,0
+rca100,last,9 for the cut,9,shipping|dnsResolutionFailure,5.0,0.21666666666666667,4.0,0
+rca100,last,9 for the cut,9,shipping|networkPolicyIsolation,14.683333333333334,1.0,19.0,1
+rca100,last,9 for the cut,9,shipping|podPendingUnschedulable,9.7,1.0,10.0,1
+rca100,last,9 for the cut,9,shipping|replicaScaleDown,16.066666666666666,0.8666666666666667,18.0,1
+rca100,last,9 for the cut,9,shipping|resourceLimitMisconfig,9.816666666666666,1.0,7.0,1
+rca100,last,19 for the cut,19,cart|httpError5xx,9.25,0.9666666666666667,15.0,1
+rca100,last,19 for the cut,19,cart|redisUnavailable,11.533333333333333,0.9833333333333333,17.0,1
+rca100,last,19 for the cut,19,cn-hongkong.10.0.1.56|nodeCpuHigh,14.133333333333333,1.0,19.0,1
+rca100,last,19 for the cut,19,fraud-detection|messageQueueBacklog,10.233333333333333,0.8833333333333333,18.0,1
+rca100,last,19 for the cut,19,frontend|trafficSurge,16.75,1.0,18.0,1
+rca100,last,19 for the cut,19,inventory|codeDefect,11.6,1.0,17.0,1
+rca100,last,19 for the cut,19,inventory|cpuFullLoad,16.766666666666666,1.0,18.0,1
+rca100,last,19 for the cut,19,inventory|dbNetworkLatency,8.066666666666666,0.9666666666666667,10.0,1
+rca100,last,19 for the cut,19,inventory|fullGC,6.383333333333334,1.0,10.0,1
+rca100,last,19 for the cut,19,inventory|httpError5xx,4.216666666666667,1.0,7.0,1
+rca100,last,19 for the cut,19,inventory|memoryPressure,13.7,1.0,15.0,1
+rca100,last,19 for the cut,19,inventory|nullPointerException,10.2,1.0,19.0,1
+rca100,last,19 for the cut,19,inventory|rateLimiting,7.583333333333333,1.0,13.0,1
+rca100,last,19 for the cut,19,inventory|slowSQL,3.466666666666667,1.0,2.0,1
+rca100,last,19 for the cut,19,inventory|threadExhaustion,4.216666666666667,1.0,3.0,1
+rca100,last,19 for the cut,19,inventory|trafficHotspot,16.1,0.9833333333333333,17.0,1
+rca100,last,19 for the cut,19,inventory|trafficSurge,8.083333333333334,1.0,21.0,1
+rca100,last,19 for the cut,19,payment|httpError5xx,13.216666666666667,0.9166666666666666,19.0,1
+rca100,last,19 for the cut,19,quote|replicaScaleDown,10.666666666666666,0.8166666666666667,12.0,1
+rca100,last,19 for the cut,19,recommendation|cacheBreakdown,1.3833333333333333,0.35,1.0,0
+rca100,last,19 for the cut,19,shipping|dnsResolutionFailure,5.183333333333334,0.21666666666666667,4.0,0
+rca100,last,19 for the cut,19,shipping|networkPolicyIsolation,11.216666666666667,1.0,19.0,1
+rca100,last,19 for the cut,19,shipping|podPendingUnschedulable,7.916666666666667,1.0,10.0,1
+rca100,last,19 for the cut,19,shipping|replicaScaleDown,10.45,0.35,18.0,1
+rca100,last,19 for the cut,19,shipping|resourceLimitMisconfig,5.716666666666667,1.0,7.0,1
+sock23,last,two halves,7,carts-db|pod-cpu-hog,13.0,1.0,2.0,1
+sock23,last,two halves,7,carts-db|pod-memory-hog,14.0,1.0,2.0,1
+sock23,last,two halves,7,carts|pod-memory-hog,14.0,1.0,1.0,1
+sock23,last,two halves,7,catalogue-db|pod-cpu-hog,12.0,1.0,4.0,1
+sock23,last,two halves,7,catalogue-db|pod-memory-hog,15.0,1.0,1.0,1
+sock23,last,two halves,7,catalogue|pod-cpu-hog,12.0,1.0,1.0,1
+sock23,last,two halves,7,catalogue|pod-memory-hog,15.0,1.0,1.0,1
+sock23,last,two halves,7,orders-db|pod-cpu-hog,13.0,1.0,2.0,1
+sock23,last,two halves,7,orders-db|pod-memory-hog,15.0,1.0,3.0,1
+sock23,last,two halves,7,orders|pod-cpu-hog,15.0,1.0,3.0,1
+sock23,last,two halves,7,orders|pod-memory-hog,15.0,1.0,1.0,1
+sock23,last,two halves,7,user-db|pod-cpu-hog,12.0,1.0,1.0,0
+sock23,last,two halves,7,user-db|pod-memory-hog,15.0,1.0,3.0,1
+sock23,last,two halves,7,user|pod-cpu-hog,12.0,1.0,1.0,1
+sock23,last,two halves,7,user|pod-memory-hog,15.0,1.0,1.0,1
+sock23,last,size by rule,9,carts-db|pod-cpu-hog,4.266666666666667,1.0,2.0,1
+sock23,last,size by rule,9,carts-db|pod-memory-hog,2.033333333333333,1.0,2.0,1
+sock23,last,size by rule,9,carts|pod-memory-hog,1.0,1.0,1.0,1
+sock23,last,size by rule,9,catalogue-db|pod-cpu-hog,5.35,0.9,4.0,1
+sock23,last,size by rule,9,catalogue-db|pod-memory-hog,2.183333333333333,1.0,1.0,1
+sock23,last,size by rule,9,catalogue|pod-cpu-hog,1.0666666666666667,1.0,1.0,1
+sock23,last,size by rule,9,catalogue|pod-memory-hog,1.4666666666666666,1.0,1.0,1
+sock23,last,size by rule,9,orders-db|pod-cpu-hog,4.55,0.9666666666666667,2.0,1
+sock23,last,size by rule,9,orders-db|pod-memory-hog,3.533333333333333,1.0,3.0,1
+sock23,last,size by rule,9,orders|pod-cpu-hog,3.55,0.9333333333333333,3.0,1
+sock23,last,size by rule,9,orders|pod-memory-hog,1.3333333333333333,1.0,1.0,1
+sock23,last,size by rule,9,user-db|pod-cpu-hog,5.966666666666667,0.5,1.0,0
+sock23,last,size by rule,9,user-db|pod-memory-hog,2.2333333333333334,0.2,3.0,1
+sock23,last,size by rule,9,user|pod-cpu-hog,1.7833333333333334,1.0,1.0,1
+sock23,last,size by rule,9,user|pod-memory-hog,1.0,1.0,1.0,1
+sock23,last,9 for the cut,9,carts-db|pod-cpu-hog,4.266666666666667,1.0,2.0,1
+sock23,last,9 for the cut,9,carts-db|pod-memory-hog,2.033333333333333,1.0,2.0,1
+sock23,last,9 for the cut,9,carts|pod-memory-hog,1.0,1.0,1.0,1
+sock23,last,9 for the cut,9,catalogue-db|pod-cpu-hog,5.35,0.9,4.0,1
+sock23,last,9 for the cut,9,catalogue-db|pod-memory-hog,2.183333333333333,1.0,1.0,1
+sock23,last,9 for the cut,9,catalogue|pod-cpu-hog,1.0666666666666667,1.0,1.0,1
+sock23,last,9 for the cut,9,catalogue|pod-memory-hog,1.4666666666666666,1.0,1.0,1
+sock23,last,9 for the cut,9,orders-db|pod-cpu-hog,4.55,0.9666666666666667,2.0,1
+sock23,last,9 for the cut,9,orders-db|pod-memory-hog,3.533333333333333,1.0,3.0,1
+sock23,last,9 for the cut,9,orders|pod-cpu-hog,3.55,0.9333333333333333,3.0,1
+sock23,last,9 for the cut,9,orders|pod-memory-hog,1.3333333333333333,1.0,1.0,1
+sock23,last,9 for the cut,9,user-db|pod-cpu-hog,5.966666666666667,0.5,1.0,0
+sock23,last,9 for the cut,9,user-db|pod-memory-hog,2.2333333333333334,0.2,3.0,1
+sock23,last,9 for the cut,9,user|pod-cpu-hog,1.7833333333333334,1.0,1.0,1
+sock23,last,9 for the cut,9,user|pod-memory-hog,1.0,1.0,1.0,1

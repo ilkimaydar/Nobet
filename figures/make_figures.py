@@ -327,8 +327,9 @@ def curve():
     for k in dict.fromkeys(k for k, _ in v):
         x = sorted(v[k, own])
         y = [v[k, own][m] / v[k, rule][m] for m in x]
-        mark = {"a25": "#5a5a5a", "net26": fs.INK}.get(k)
-        a.plot(x, y, color=mark or "#c2c2c2", lw=1.1 if mark else 0.8, ls=(0, (4, 1.5)) if k == "net26" else "-", marker=None if len(x) > 1 else "_", ms=5, zorder=3 if mark else 2)
+        last = role[k] == "last test"                                                                        # all three systems of the last test are dashed, the seen systems are gray
+        mark = "#5a5a5a" if k == "a25" else fs.INK if last else None
+        a.plot(x, y, color=mark or "#c2c2c2", lw=1.1 if mark else 0.8, ls=(0, (4, 1.5)) if last else "-", marker=None if len(x) > 1 else "_", ms=5, zorder=3 if mark else 2)
         for m, w in zip(x, y):
             if 20 in v[k, own] and m <= 20 and role[k] != "last test":                            # the mean is taken over the same opened systems at every number of kinds
                 G.setdefault(m, []).append(w)
@@ -393,12 +394,12 @@ def curve():
     d.minorticks_off()
     d.set_xlabel("Lines forecast")
     d.set_ylabel("Lines that came")
-    for q, (mk, col, w) in enumerate((("o", "#a9a9a9", "9 to 19 kinds"), ("o", OURS, "20 and more"), ("^", fs.INK, "same, last test"))):
+    for q, (mk, col, w) in enumerate((("o", "#a9a9a9", "9 to 19 kinds"), ("o", OURS, "20 and more"), ("^", fs.INK, "20 and more,\nlast test"))):
         d.plot([0.075], [0.935 - 0.105 * q], marker=mk, ms=4.4, color=col, mec="white", mew=0.5, transform=d.transAxes, zorder=7)
-        t(d, 0.13, 0.935 - 0.105 * q, w, transform=d.transAxes, bbox=dict(facecolor="white", edgecolor="none", pad=0.2, alpha=0.8))
+        t(d, 0.13, 0.935 - 0.105 * q - 0.041 * w.count("\n"), w, transform=d.transAxes, bbox=dict(facecolor="white", edgecolor="none", pad=0.2, alpha=0.8))
     fs.panel(d, "d", "Forecast")
     fs.save(fig, os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "curve"), data=out, status=STATUS, label="fig:curve",
-            alt="Four panels in a row. The first shows the lines of our list divided by those of the loudest-first rule against the number of closed kinds, one line per system and the mean of nine seen systems in blue. The next two show lines per page on AIOps 2026 and AIOps 2025 for our list, the start without learning and the loudest-first rule, with pale vertical lines at 19 and 29 closed kinds, where the lists become shorter in a step. The last compares forecast and actual lengths on logarithmic axes; with twenty and more closed kinds the points lie at or a little below the diagonal, with fewer kinds clearly below it.")
+            alt="Four panels in a row. The first shows the lines of our list divided by those of the loudest-first rule against the number of closed kinds, one line per system, dashed for the three systems of the last test, and the mean of nine seen systems in blue. The next two show lines per page on AIOps 2026 and AIOps 2025 for our list, the start without learning and the loudest-first rule, with pale vertical lines at 19 and 29 closed kinds, where the lists become shorter in a step. The last compares forecast and actual lengths on logarithmic axes; with twenty and more closed kinds the points lie at or a little below the diagonal, with fewer kinds clearly below it.")
     print("panels 4")
 
 

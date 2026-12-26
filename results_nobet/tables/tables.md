@@ -15,6 +15,7 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | Method | Last test: AIOps 2026 | Last test: RCA100 | Last test: Sock Shop | Last test: Ours / theirs | Last test: Of 3 | Second test, now seen: Ours / theirs | Second test, now seen: Of 5 | Development: Ours / theirs | Development: Of 12 |
 |---|---|---|---|---|---|---|---|---|---|
 | Our list | **20.8** | 13.2 | 1.8 | 1.00 | – | 1.00 | – | **1.00** | – |
+| A divided record | 29.5 | 11.4 | 2.8 | 0.81 [0.74, 0.89] | 2 | 0.97 [0.91, 1.03] | 3 | 0.89 [0.86, 0.93] | 9 |
 | Without the scores of the rankers | 26.1 | 13.6 | 1.8 | 0.92 [0.87, 0.96] | 2 | 0.82 [0.76, 0.88] | 4 | 0.91 [0.86, 0.96] | 6 |
 | Nothing learned | 37.2 | 10.6 | 7.3 | 0.55 [0.49, 0.64] | 2 | 0.70 [0.62, 0.77] | 5 | 0.64 [0.60, 0.69] | 11 |
 | Learned elsewhere | 52.5 | **10.2** | 3.7 | 0.63 [0.56, 0.70] | 2 | 0.86 [0.78, 0.94] | 4 | 0.64 [0.60, 0.70] | 9 |
@@ -165,6 +166,7 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | 6 | Lines divided by those of the fusion of the rankers | at most 0.90, upper end below 1 | 0.51 [0.45, 0.56] | yes |
 | 7 | Lines divided by those without the scores of the rankers | below 1 | 0.92 [0.87, 0.96] | yes |
 | 8 | Statement P with nine closed kinds | below 1, upper end below 1 | 0.90 [0.86, 0.95] | yes |
+| (8) | The same, with the interval over the random draws | upper end below 1 | 0.90 [0.70, 1.10] | no |
 | 9 | Lines that came divided by the forecast, twenty and more closed kinds, AIOps 2026 | mean 0.90 to 1.10; nine in ten draws 0.70 to 1.45 | 0.83; 0.59 to 1.12 | no |
 | 10 | Lines and part caught if the service has no closed incident, AIOps 2026 | at most 1.15 times, at least 0.85 | 1.01 times, 0.91 | yes |
 | 11 | Lines divided by those of alerting service first, AIOps 2026 | below 1 | 0.48 [0.43, 0.52] | yes |
@@ -349,29 +351,29 @@ Written by `export_nobet_tables.py` from the files in this folder.
 
 **other forms of our method: their lines divided by ours** (`table_parts.csv`)
 
-| Form | Second test | Development |
-|---|---|---|
-| List of the second test | 1.21 | 1.13 |
-| Nine, 19 or 29 kinds for the cut, the others to learn | 1.03 | 1.12 |
-| One half to learn, the other for the cut | 1.69 | 1.63 |
-| Without the facts on time | 1.02 | 1.03 |
-| Strengths alone | 1.06 | 1.19 |
-| Points in place of shares | 1.13 | 2.08 |
-| Pull ten times as strong | 1.00 | 1.13 |
-| Almost no pull | 0.98 | 1.21 |
-| Pull towards zero in place of the start | 0.95 | 1.10 |
+| Form | Last test | Second test | Development |
+|---|---|---|---|
+| List of the second test | – | 1.21 | 1.13 |
+| Nine, 19 or 29 kinds set the cut | 1.23 | 1.03 | 1.12 |
+| One half sets the cut | 2.27 | 1.69 | 1.63 |
+| Without the facts on time | – | 1.02 | 1.03 |
+| Strengths alone | – | 1.06 | 1.19 |
+| Points in place of shares | – | 1.13 | 2.08 |
+| Pull ten times as strong | – | 1.00 | 1.13 |
+| Almost no pull | – | 0.98 | 1.21 |
+| Pull towards zero in place of the start | – | 0.95 | 1.10 |
 
 **how many closed kinds to learn from and how many to keep for the cut: lines of a simple division, divided by ours** (`table_division.csv`)
 
-| Closed kinds | To learn | Systems | Lines / ours | Longer |
-|---|---|---|---|---|
-| 9 | 0 | 16 | 1.23 | 12 |
-| 12 | 3 | 14 | 1.01 | 7 |
-| 14 | 5 | 13 | 0.90 | 2 |
-| 18 | 9 | 11 | 0.81 | 0 |
-| 20 | 11 | 9 | 1.29 | 9 |
-| 25 | 16 | 5 | 1.08 | 3 |
-| 30 | 21 | 5 | 1.27 | 5 |
+| Closed kinds | Seen systems: Systems | Seen systems: Lines / ours | Seen systems: Longer | Last test: Systems | Last test: Lines / ours | Last test: Longer |
+|---|---|---|---|---|---|---|
+| 9 | 16 | 1.23 | 12 | 3 | 1.36 | 3 |
+| 12 | 14 | 1.01 | 7 | 3 | 1.12 | 1 |
+| 14 | 13 | 0.90 | 2 | 2 | 0.91 | 0 |
+| 18 | 11 | 0.81 | 0 | 2 | 0.90 | 0 |
+| 20 | 9 | 1.29 | 9 | 2 | 1.18 | 2 |
+| 25 | 5 | 1.08 | 3 | 1 | 0.97 | 0 |
+| 30 | 5 | 1.27 | 5 | 1 | 1.31 | 1 |
 
 **other learners on the same facts: their lines divided by ours** (`table_learners.csv`)
 

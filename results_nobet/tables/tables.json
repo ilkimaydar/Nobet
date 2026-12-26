@@ -1018,7 +1018,16 @@
    {
     "field": "form",
     "head": "Form",
-    "format": "text"
+    "format": "text",
+    "rename": {
+     "Nine, 19 or 29 kinds for the cut, the others to learn": "Nine, 19 or 29 kinds set the cut",
+     "One half to learn, the other for the cut": "One half sets the cut"
+    }
+   },
+   {
+    "field": "last",
+    "head": "Last test",
+    "format": ".2f"
    },
    {
     "field": "second",
@@ -1046,11 +1055,6 @@
     "format": "d"
    },
    {
-    "field": "to_learn",
-    "head": "To learn",
-    "format": "d"
-   },
-   {
     "field": "systems",
     "head": "Systems",
     "format": "d"
@@ -1064,6 +1068,39 @@
     "field": "longer",
     "head": "Longer",
     "format": "d"
+   },
+   {
+    "field": "last_systems",
+    "head": "Systems",
+    "format": "d"
+   },
+   {
+    "field": "last_ratio",
+    "head": "Lines / ours",
+    "format": ".2f"
+   },
+   {
+    "field": "last_longer",
+    "head": "Longer",
+    "format": "d"
+   }
+  ],
+  "groups": [
+   {
+    "head": "Seen systems",
+    "columns": [
+     "systems",
+     "ratio",
+     "longer"
+    ]
+   },
+   {
+    "head": "Last test",
+    "columns": [
+     "last_systems",
+     "last_ratio",
+     "last_longer"
+    ]
    }
   ],
   "title": "how many closed kinds to learn from and how many to keep for the cut: lines of a simple division, divided by ours"

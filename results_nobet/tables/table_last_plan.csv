@@ -8,6 +8,7 @@ secondary,5,Lines divided by those of weights learned elsewhere,"below 1, upper 
 secondary,6,Lines divided by those of the fusion of the rankers,"at most 0.90, upper end below 1","0.51 [0.45, 0.56]",yes
 secondary,7,Lines divided by those without the scores of the rankers,below 1,"0.92 [0.87, 0.96]",yes
 secondary,8,Statement P with nine closed kinds,"below 1, upper end below 1","0.90 [0.86, 0.95]",yes
+secondary,(8),"The same, with the interval over the random draws",upper end below 1,"0.90 [0.70, 1.10]",no
 secondary,9,"Lines that came divided by the forecast, twenty and more closed kinds, AIOps 2026",mean 0.90 to 1.10; nine in ten draws 0.70 to 1.45,0.83; 0.59 to 1.12,no
 secondary,10,"Lines and part caught if the service has no closed incident, AIOps 2026","at most 1.15 times, at least 0.85","1.01 times, 0.91",yes
 secondary,11,"Lines divided by those of alerting service first, AIOps 2026",below 1,"0.48 [0.43, 0.52]",yes
