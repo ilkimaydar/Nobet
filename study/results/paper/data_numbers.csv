@@ -64,3 +64,4 @@ data.sock23.pages,68,",d",pages,results/systems_final.csv,final
 data.sock23.kinds,15.0,.0f,kinds,results/systems_final.csv,final
 data.sock23.silent,0.0,.0f,percent,results/systems_final.csv,final
 data.sock23.services,13.823529411764707,.0f,services,results/systems_final.csv,final
+data.paged_main,0.41289198606271776,pct0,fraction,results/systems_final.csv,final

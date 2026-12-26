@@ -97,9 +97,9 @@
     "best": "max"
    },
    {
-    "field": "dev_shorter",
+    "field": "dev_of",
     "head": "Of 12",
-    "format": "d"
+    "format": "text"
    }
   ],
   "rules_after": {
@@ -127,7 +127,7 @@
     "head": "Development",
     "columns": [
      "o_dev",
-     "dev_shorter"
+     "dev_of"
     ]
    }
   ],
@@ -1160,5 +1160,120 @@
    "Vote of the most similar incidents": "Vote of similar incidents"
   },
   "title": "other learners on the same facts: their lines divided by ours"
+ },
+ {
+  "name": "table gaps",
+  "source": "table_gaps.csv",
+  "columns": [
+   {
+    "field": "system",
+    "head": "System"
+   },
+   {
+    "field": "service_lines",
+    "head": "Lines",
+    "format": ".1f"
+   },
+   {
+    "field": "service_lines_control",
+    "head": "Control",
+    "format": ".1f"
+   },
+   {
+    "field": "service_caught",
+    "head": "Caught",
+    "format": ".0f"
+   },
+   {
+    "field": "service_caught_control",
+    "head": "Control",
+    "format": ".0f"
+   },
+   {
+    "field": "type_lines",
+    "head": "Lines",
+    "format": ".1f"
+   },
+   {
+    "field": "type_lines_control",
+    "head": "Control",
+    "format": ".1f"
+   },
+   {
+    "field": "type_caught",
+    "head": "Caught",
+    "format": ".0f"
+   },
+   {
+    "field": "type_caught_control",
+    "head": "Control",
+    "format": ".0f"
+   },
+   {
+    "field": "wrong_ours",
+    "head": "Ours",
+    "format": ".1f"
+   },
+   {
+    "field": "right_ours",
+    "head": "Right",
+    "format": ".1f"
+   },
+   {
+    "field": "wrong_rule",
+    "head": "Rule",
+    "format": ".1f"
+   },
+   {
+    "field": "right_rule",
+    "head": "Right",
+    "format": ".1f"
+   },
+   {
+    "field": "wrong_caught",
+    "head": "Caught",
+    "format": ".0f"
+   },
+   {
+    "field": "right_caught",
+    "head": "Right",
+    "format": ".0f"
+   }
+  ],
+  "rules_after": {
+   "field": "part"
+  },
+  "groups": [
+   {
+    "head": "No incident of the service",
+    "columns": [
+     "service_lines",
+     "service_lines_control",
+     "service_caught",
+     "service_caught_control"
+    ]
+   },
+   {
+    "head": "No incident of the type of fault",
+    "columns": [
+     "type_lines",
+     "type_lines_control",
+     "type_caught",
+     "type_caught_control"
+    ]
+   },
+   {
+    "head": "One name in ten is wrong",
+    "columns": [
+     "wrong_ours",
+     "right_ours",
+     "wrong_rule",
+     "right_rule",
+     "wrong_caught",
+     "right_caught"
+    ]
+   }
+  ],
+  "title": "what a gap or wrong names in the record do, system by system: services per page and causes on our first list, in percent"
  }
 ]

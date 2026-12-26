@@ -23,10 +23,10 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | Loudest-first rule | 43.3 | 13.6 | 5.8 | 0.52 [0.44, 0.62] | 3 | 0.60 [0.52, 0.67] | 5 | 0.36 [0.33, 0.39] | 12 |
 | Best rule in hindsight | 41.1 | 12.7 | 3.6 | 0.64 [0.56, 0.72] | 2 | 0.69 [0.60, 0.77] | 4 | 0.44 [0.41, 0.47] | 11 |
 | Alerting service first | 43.4 | 13.7 | 6.3 | 0.51 [0.44, 0.59] | 3 | 0.60 [0.52, 0.67] | 5 | 0.33 [0.31, 0.35] | 12 |
-| BARO | 52.6 | 12.1 | 6.3 | 0.50 [0.43, 0.57] | 2 | 0.72 [0.64, 0.80] | 3 | 0.22 [0.21, 0.24] | 9 |
-| N-Sigma | 59.0 | 13.3 | 4.9 | 0.51 [0.44, 0.57] | 3 | 0.67 [0.59, 0.76] | 5 | 0.23 [0.21, 0.25] | 9 |
-| CIE | 53.7 | 13.9 | 5.1 | 0.50 [0.44, 0.57] | 3 | 0.69 [0.60, 0.77] | 5 | 0.24 [0.22, 0.27] | 9 |
-| Fusion of the three | 53.4 | 12.0 | 5.9 | 0.51 [0.45, 0.56] | 2 | 0.75 [0.65, 0.83] | 4 | 0.28 [0.26, 0.30] | 9 |
+| BARO | 52.6 | 12.1 | 6.3 | 0.50 [0.43, 0.57] | 2 | 0.72 [0.64, 0.80] | 3 | 0.22 [0.21, 0.24] | 9/9 |
+| N-Sigma | 59.0 | 13.3 | 4.9 | 0.51 [0.44, 0.57] | 3 | 0.67 [0.59, 0.76] | 5 | 0.23 [0.21, 0.25] | 9/9 |
+| CIE | 53.7 | 13.9 | 5.1 | 0.50 [0.44, 0.57] | 3 | 0.69 [0.60, 0.77] | 5 | 0.24 [0.22, 0.27] | 9/9 |
+| Fusion of the three | 53.4 | 12.0 | 5.9 | 0.51 [0.45, 0.56] | 2 | 0.75 [0.65, 0.83] | 4 | 0.28 [0.26, 0.30] | 9/9 |
 | Best ranker in hindsight | 47.6 | 12.0 | 4.9 | 0.56 [0.49, 0.63] | 2 | 0.85 [0.73, 0.94] | 3 | 0.41 [0.38, 0.44] | 12 |
 
 **the facts about a service that make its score: scale, first weight, and learned weights** (`table_facts.csv`)
@@ -388,3 +388,16 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | Random forest | 1.46 | 3 of 17 | 1.33 | 1 of 3 |
 | Vote of similar incidents | 1.75 | 3 of 17 | 2.15 | 0 of 3 |
 | Most frequent culprits first | 2.21 | 0 of 17 | 2.40 | 0 of 3 |
+
+**what a gap or wrong names in the record do, system by system: services per page and causes on our first list, in percent** (`table_gaps.csv`)
+
+| System | No incident of the service: Lines | No incident of the service: Control | No incident of the service: Caught | No incident of the service: Control | No incident of the type of fault: Lines | No incident of the type of fault: Control | No incident of the type of fault: Caught | No incident of the type of fault: Control | One name in ten is wrong: Ours | One name in ten is wrong: Right | One name in ten is wrong: Rule | One name in ten is wrong: Right | One name in ten is wrong: Caught | One name in ten is wrong: Right |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| AIOps 2026 | 22.2 | 22.0 | 91 | 91 | 23.8 | 22.0 | 92 | 90 | 42.9 | 20.8 | 47.7 | 43.3 | 94 | 90 |
+| RCA100 | 13.8 | 11.6 | 88 | 91 | 13.1 | 12.7 | 92 | 91 | 13.7 | 13.2 | 15.0 | 13.6 | 92 | 92 |
+| Sock Shop, 2023 | 1.9 | 2.0 | 87 | 96 | – | – | – | – | 7.8 | 1.8 | 9.4 | 5.8 | 100 | 93 |
+| AIOps 2025 | 9.7 | 9.4 | 85 | 91 | 9.3 | 9.3 | 88 | 91 | 12.5 | 9.2 | 13.1 | 11.8 | 95 | 90 |
+| Bank | 5.4 | 5.2 | 92 | 92 | 5.8 | 5.7 | 89 | 91 | 8.7 | 5.1 | 12.9 | 11.4 | 96 | 92 |
+| Telecom | 13.9 | 14.1 | 92 | 93 | 14.2 | 13.7 | 89 | 87 | 14.2 | 14.2 | 14.7 | 14.7 | 89 | 92 |
+| Market 1 | 6.2 | 6.1 | 92 | 92 | 5.9 | 5.9 | 92 | 92 | 9.2 | 6.1 | 14.5 | 15.5 | 96 | 92 |
+| Market 2 | 7.7 | 6.6 | 94 | 94 | 5.4 | 6.5 | 94 | 94 | 11.6 | 7.0 | 12.5 | 12.1 | 100 | 94 |

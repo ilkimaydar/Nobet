@@ -1,0 +1,21 @@
+system,key,kinds,link_kinds,pages,link_pages,both_ends,left_out
+"Online Boutique, RE1",re1_ob,24,0,86,0,0,0
+"Sock Shop, RE1",re1_ss,18,0,69,0,0,0
+"Train Ticket, RE1",re1_tt,21,0,87,0,0,0
+"Online Boutique, RE2",re2_ob,25,0,59,0,0,0
+"Sock Shop, RE2",re2_ss,22,0,46,0,0,0
+"Train Ticket, RE2",re2_tt,27,0,61,0,0,0
+"Online Boutique, RE3",re3_ob,10,0,26,0,0,0
+"Online Boutique, INESC",inesc_ob,33,0,256,0,0,0
+"Sock Shop, INESC",inesc_ss,24,0,88,0,0,0
+Hotel Reservation,ops_hs,15,0,122,0,0,12
+OpenTelemetry shop,ops_otel-demo,13,0,24,0,0,0
+"Train Ticket, OpenRCA 2.0",ops_ts,126,0,206,0,0,6
+AIOps 2025,a25,82,28,199,56,53,0
+Bank,bank,36,0,65,0,0,0
+Telecom,isp,36,4,104,4,2,0
+Market 1,market1,13,0,15,0,0,0
+Market 2,market2,17,0,20,0,0,0
+AIOps 2026,net26,110,0,231,0,0,0
+RCA100,rca100,25,0,49,0,0,0
+"Sock Shop, 2023",sock23,15,0,68,0,0,0

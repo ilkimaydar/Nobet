@@ -1,0 +1,183 @@
+equal  net26, service, lines: 22.1545 | 22.1545
+equal  net26, service, caught: 90.9091 | 90.9091
+equal  net26, service control, lines: 21.9848 | 21.9848
+equal  net26, service control, caught: 90.9091 | 90.9091
+equal  net26, type, lines: 23.7636 | 23.7636
+equal  net26, type, caught: 91.8182 | 91.8182
+equal  net26, type control, lines: 21.9758 | 21.9758
+equal  net26, type control, caught: 90.303 | 90.303
+equal  net26, wrong names, ours: 42.8909 | 42.8909
+equal  net26, right names, ours: 20.7545 | 20.7545
+equal  net26, wrong names, rule: 47.7136 | 47.7136
+equal  net26, right names, rule: 43.3091 | 43.3091
+equal  net26, wrong names, caught: 94.0909 | 94.0909
+equal  net26, right names, caught: 90.0 | 90.0
+equal  rca100, service, lines: 13.8 | 13.8
+equal  rca100, service, caught: 88.0 | 88.0
+equal  rca100, service control, lines: 11.6267 | 11.6267
+equal  rca100, service control, caught: 90.6667 | 90.6667
+equal  rca100, type, lines: 13.12 | 13.12
+equal  rca100, type, caught: 92.0 | 92.0
+equal  rca100, type control, lines: 12.6667 | 12.6667
+equal  rca100, type control, caught: 90.6667 | 90.6667
+equal  rca100, wrong names, ours: 13.68 | 13.68
+equal  rca100, right names, ours: 13.16 | 13.16
+equal  rca100, wrong names, rule: 14.96 | 14.96
+equal  rca100, right names, rule: 13.64 | 13.64
+equal  rca100, wrong names, caught: 92.0 | 92.0
+equal  rca100, right names, caught: 92.0 | 92.0
+equal  sock23, service, lines: 1.8667 | 1.8667
+equal  sock23, service, caught: 86.6667 | 86.6667
+equal  sock23, service control, lines: 2.0222 | 2.0222
+equal  sock23, service control, caught: 95.5556 | 95.5556
+equal  sock23, type, not run:  | 
+equal  sock23, type control, not run:  | 
+equal  sock23, wrong names, ours: 7.8333 | 7.8333
+equal  sock23, right names, ours: 1.8 | 1.8
+equal  sock23, wrong names, rule: 9.3667 | 9.3667
+equal  sock23, right names, rule: 5.8 | 5.8
+equal  sock23, wrong names, caught: 100.0 | 100.0
+equal  sock23, right names, caught: 93.3333 | 93.3333
+equal  a25, service, lines: 9.6829 | 9.6829
+equal  a25, service, caught: 85.3659 | 85.3659
+equal  a25, service control, lines: 9.3862 | 9.3862
+equal  a25, service control, caught: 91.4634 | 91.4634
+equal  a25, type, lines: 9.2561 | 9.2561
+equal  a25, type, caught: 87.8049 | 87.8049
+equal  a25, type control, lines: 9.2724 | 9.2724
+equal  a25, type control, caught: 91.4634 | 91.4634
+equal  a25, wrong names, ours: 12.4573 | 12.4573
+equal  a25, right names, ours: 9.2195 | 9.2195
+equal  a25, wrong names, rule: 13.1341 | 13.1341
+equal  a25, right names, rule: 11.7805 | 11.7805
+equal  a25, wrong names, caught: 95.122 | 95.122
+equal  a25, right names, caught: 90.2439 | 90.2439
+equal  bank, service, lines: 5.4167 | 5.4167
+equal  bank, service, caught: 91.6667 | 91.6667
+equal  bank, service control, lines: 5.1759 | 5.1759
+equal  bank, service control, caught: 91.6667 | 91.6667
+equal  bank, type, lines: 5.8056 | 5.8056
+equal  bank, type, caught: 88.8889 | 88.8889
+equal  bank, type control, lines: 5.7037 | 5.7037
+equal  bank, type control, caught: 90.7407 | 90.7407
+equal  bank, wrong names, ours: 8.6806 | 8.6806
+equal  bank, right names, ours: 5.1389 | 5.1389
+equal  bank, wrong names, rule: 12.9306 | 12.9306
+equal  bank, right names, rule: 11.4167 | 11.4167
+equal  bank, wrong names, caught: 95.8333 | 95.8333
+equal  bank, right names, caught: 91.6667 | 91.6667
+equal  isp, service, lines: 13.9444 | 13.9444
+equal  isp, service, caught: 91.6667 | 91.6667
+equal  isp, service control, lines: 14.0556 | 14.0556
+equal  isp, service control, caught: 92.5926 | 92.5926
+equal  isp, type, lines: 14.2222 | 14.2222
+equal  isp, type, caught: 88.8889 | 88.8889
+equal  isp, type control, lines: 13.6852 | 13.6852
+equal  isp, type control, caught: 87.037 | 87.037
+equal  isp, wrong names, ours: 14.1944 | 14.1944
+equal  isp, right names, ours: 14.1667 | 14.1667
+equal  isp, wrong names, rule: 14.6944 | 14.6944
+equal  isp, right names, rule: 14.7222 | 14.7222
+equal  isp, wrong names, caught: 88.8889 | 88.8889
+equal  isp, right names, caught: 91.6667 | 91.6667
+equal  market1, service, lines: 6.1538 | 6.1538
+equal  market1, service, caught: 92.3077 | 92.3077
+equal  market1, service control, lines: 6.0769 | 6.0769
+equal  market1, service control, caught: 92.3077 | 92.3077
+equal  market1, type, lines: 5.9231 | 5.9231
+equal  market1, type, caught: 92.3077 | 92.3077
+equal  market1, type control, lines: 5.9487 | 5.9487
+equal  market1, type control, caught: 92.3077 | 92.3077
+equal  market1, wrong names, ours: 9.1538 | 9.1538
+equal  market1, right names, ours: 6.0769 | 6.0769
+equal  market1, wrong names, rule: 14.5385 | 14.5385
+equal  market1, right names, rule: 15.4615 | 15.4615
+equal  market1, wrong names, caught: 96.1538 | 96.1538
+equal  market1, right names, caught: 92.3077 | 92.3077
+equal  market2, service, lines: 7.7059 | 7.7059
+equal  market2, service, caught: 94.1176 | 94.1176
+equal  market2, service control, lines: 6.6471 | 6.6471
+equal  market2, service control, caught: 94.1176 | 94.1176
+equal  market2, type, lines: 5.3529 | 5.3529
+equal  market2, type, caught: 94.1176 | 94.1176
+equal  market2, type control, lines: 6.5098 | 6.5098
+equal  market2, type control, caught: 94.1176 | 94.1176
+equal  market2, wrong names, ours: 11.5588 | 11.5588
+equal  market2, right names, ours: 7.0 | 7.0
+equal  market2, wrong names, rule: 12.5294 | 12.5294
+equal  market2, right names, rule: 12.0588 | 12.0588
+equal  market2, wrong names, caught: 100.0 | 100.0
+equal  market2, right names, caught: 94.1176 | 94.1176
+equal  wrong names, ours / rule, last: 0.8826 | 0.8825619685610563
+equal  wrong names, ours / rule, second: 0.8139 | 0.8139483169302282
+equal  rca100, pages from the ninth closed kind on: 39 | 39
+equal  rca100, pages with an alarm of the cause before the ninth kind was closed: 10 | 10
+       rca100: 11 pages of any kind before the ninth kind was closed; 15 pages without an alarm of the cause, 14 of them later
+equal  rca100, rule, share missed with silent causes: 0.2642 | 0.2641509433962264
+equal  rca100, kinds on a link: 0 | 0
+equal  rca100, draws with nine kinds in which ours are shorter, of 10: 7 | 7
+equal  rca100, nine kinds, interval over the draws, low (other random samples): 0.568 | 0.5700303677547154
+equal  rca100, nine kinds, interval over the draws, high (other random samples): 0.9843 | 0.9875359579795885
+equal  rca100, lines with nine kinds: 10.0125 | 10.0125
+equal  sock23, pages from the ninth closed kind on: 40 | 40
+equal  sock23, pages with an alarm of the cause before the ninth kind was closed: 28 | 28
+       sock23: 28 pages of any kind before the ninth kind was closed; 0 pages without an alarm of the cause, 0 of them later
+equal  sock23, kinds on a link: 0 | 0
+equal  sock23, draws with nine kinds in which ours are shorter, of 10: 8 | 8
+equal  sock23, nine kinds, interval over the draws, low (other random samples): 0.4202 | 0.42005420250663295
+equal  sock23, nine kinds, interval over the draws, high (other random samples): 0.9424 | 0.9473684330929477
+equal  net26, pages from the ninth closed kind on: 222 | 222
+equal  net26, pages with an alarm of the cause before the ninth kind was closed: 9 | 9
+       net26: 9 pages of any kind before the ninth kind was closed; 6 pages without an alarm of the cause, 6 of them later
+equal  net26, rule, share missed with silent causes: 0.0614 | 0.06140350877192982
+equal  net26, lines spared: 3133 | 3133
+equal  net26, kinds on a link: 0 | 0
+equal  last test, rule, share missed with silent causes: 0.0872 | 0.08722741433021806
+equal  last test, ours, the same: 0.1121 | 0.11214953271028037
+equal  last test, lines spared: 3568 | 3568
+equal  last test, more causes missed: 8 | 8
+       seen systems with a clock: pages 990, causes missed by ours 64, by the rule 58
+equal  seen systems, more causes missed: 6 | 6
+       incidents with several faults: {'ops hs': 12, 'ops ts': 6}
+equal  incidents with several faults: 18 | 18
+equal  re1_ob, kinds on a link, from the names: 0 | 0
+equal  re1_ob, pages with such a fault: 0 | 0
+equal  re1_ss, kinds on a link, from the names: 0 | 0
+equal  re1_ss, pages with such a fault: 0 | 0
+equal  re1_tt, kinds on a link, from the names: 0 | 0
+equal  re1_tt, pages with such a fault: 0 | 0
+equal  re2_ob, kinds on a link, from the names: 0 | 0
+equal  re2_ob, pages with such a fault: 0 | 0
+equal  re2_ss, kinds on a link, from the names: 0 | 0
+equal  re2_ss, pages with such a fault: 0 | 0
+equal  re2_tt, kinds on a link, from the names: 0 | 0
+equal  re2_tt, pages with such a fault: 0 | 0
+equal  re3_ob, kinds on a link, from the names: 0 | 0
+equal  re3_ob, pages with such a fault: 0 | 0
+equal  inesc_ob, kinds on a link, from the names: 0 | 0
+equal  inesc_ob, pages with such a fault: 0 | 0
+equal  inesc_ss, kinds on a link, from the names: 0 | 0
+equal  inesc_ss, pages with such a fault: 0 | 0
+equal  ops_hs, kinds on a link, from the names: 0 | 0
+equal  ops_hs, pages with such a fault: 0 | 0
+equal  ops_otel-demo, kinds on a link, from the names: 0 | 0
+equal  ops_otel-demo, pages with such a fault: 0 | 0
+equal  ops_ts, kinds on a link, from the names: 0 | 0
+equal  ops_ts, pages with such a fault: 0 | 0
+equal  a25, kinds on a link, from the names: 28 | 28
+equal  a25, pages with such a fault: 56 | 56
+equal  bank, kinds on a link, from the names: 0 | 0
+equal  bank, pages with such a fault: 0 | 0
+equal  isp, kinds on a link, from the names: 4 | 4
+equal  isp, pages with such a fault: 4 | 4
+equal  market1, kinds on a link, from the names: 0 | 0
+equal  market1, pages with such a fault: 0 | 0
+equal  market2, kinds on a link, from the names: 0 | 0
+equal  market2, pages with such a fault: 0 | 0
+equal  net26, kinds on a link, from the names: 0 | 0
+equal  net26, pages with such a fault: 0 | 0
+equal  rca100, kinds on a link, from the names: 0 | 0
+equal  rca100, pages with such a fault: 0 | 0
+equal  sock23, kinds on a link, from the names: 0 | 0
+equal  sock23, pages with such a fault: 0 | 0
+177 comparisons, 0 differ
