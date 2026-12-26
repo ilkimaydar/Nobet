@@ -1,4 +1,4 @@
-"""Table 7 of the article (agent test, plan F3): what the three extracts of a page hold, from the prompts themselves (truth.csv), and how often the model was right,
+"""The table of the test with a small language model (plan F3): what the three extracts of a page hold, from the prompts themselves (truth.csv), and how often the model was right,
 from the scored answers as soon as they exist (output of the design step's score.py, named study_final/agent/scored.csv). Writes results/table_agent.csv and results/agent_numbers.csv.
 python3 -B scripts/agent_table.py"""
 import csv, os

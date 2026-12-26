@@ -112,7 +112,8 @@ Three systems stayed closed until the method, its settings and fourteen expectat
 
 * **Learning from closed incidents is what helps; our learner is not the best one.** Over the three systems logistic regression on the same facts needs 0.98 times our services (95 percent interval 0.90 to 1.07), no clear difference. The mean of boosted trees and our weights needs 0.89 times (0.80 to 0.98), and on the seventeen opened systems 0.96 times.
 * **What an agent reads in the order of time.** Here the method makes two lists, one for kinds of incident that were never closed and one for the next incident of any kind, and the agent reads both. Together they have 49 percent of the services that the loudest-first rule needs over the three systems (95 percent interval 42 to 56) and 71 percent on AIOps 2026. They missed 16 of 301 causes, that rule 8. If the rule may miss more, 22 causes, it still has the longer lists.
-* **A small language model as the reader.** On 69 pages of systems that we had seen before it named the right service 41 times in a hundred when it saw our list, 9 times with everything near the page, and 17 times with the same number of services chosen by the size of their alarms. Without any model, the top line of our list alone names the right one 61 times in a hundred. Larger models were not tested.
+* **A small language model as the reader.** On 69 pages of systems that we had seen before it named the right service 41 times in a hundred when it saw our list, 9 times with everything near the page, and 17 times with the same number of services chosen by the size of their alarms. Without any model, the top line of our list alone names the right one 61 times in a hundred.
+* **Two larger models as the reader: no gain shown.** On the first pages of all 150 kinds of the last test phi-4, with 14 billion parameters, found the faulty part 21 times in a hundred from our list, 17 times from that of the loudest-first rule and 15 times from all alarms near the page. Ours minus the other list: 4.7 points, 95 percent interval -2.0 to 11.3. That excludes a loss of more than five points and proves no gain; what our list saves this reader is text, for it has 53 percent of the characters. Taken without any model, the first line of our order was right 42 times in a hundred. The larger Qwen3-30B-A3B finished 56 pages in its time, too few for a verdict. Plan, answers and a program that counts them again: [`study/results/agent_large/`](study/results/agent_large/README.md).
 
 Before the last test we wrote down fourteen expectations with their limits. Thirteen held; the forecast of the length of the lists did not (see below). All outcomes: [`study/results/last_test/verdicts.json`](study/results/last_test/verdicts.json). All tables: [`results_nobet/tables/tables.md`](results_nobet/tables/tables.md).
 
@@ -129,7 +130,7 @@ Before the last test we wrote down fourteen expectations with their limits. Thir
 
 ## Notebooks for Google Colab
 
-[`Nobet_Quickstart.ipynb`](Nobet_Quickstart.ipynb) plays the public example in half a minute. [`Nobet_Benchmarks.ipynb`](Nobet_Benchmarks.ipynb) repeats our measurements: it makes alarms and scores of one shop again from the public recordings, makes the lists of several systems again, two of them from the last test, and compares each main number with the stored one, one line each, PASS or FAIL. A processor is enough for both, and no sign-in to any service is needed.
+[`Nobet_Quickstart.ipynb`](Nobet_Quickstart.ipynb) plays the public example in half a minute. [`Nobet_Benchmarks.ipynb`](Nobet_Benchmarks.ipynb) repeats our measurements: it makes alarms and scores of one shop again from the public recordings, makes the lists of several systems again, two of them from the last test, counts the answers of the two larger language models again, and compares each main number with the stored one, one line each, PASS or FAIL. A processor is enough for both, and no sign-in to any service is needed.
 
 ## Repeating the experiments
 
@@ -141,8 +142,9 @@ Before the last test we wrote down fourteen expectations with their limits. Thir
 | lists of the opened systems from the stored alarms | the same | hours |
 | all runs but the last test | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 9.0 hours together, most of it for reading public recordings |
 | last test | two processors, one process | 207 minutes in four pieces |
+| two larger language models | one NVIDIA A100 with 80 GB of memory | 28 minutes |
 
-No graphics processor was used.
+Nothing but the two larger language models needs a graphics processor.
 
 ### 1. Set-up and verification
 
@@ -157,7 +159,7 @@ python verify_nobet_harness.py
 
 ### 2. The runs
 
-[`results_nobet/runs.md`](results_nobet/runs.md) is the table of the 34 runs with their commands and minutes, 9.0 hours together and 207 minutes for the last test. `python run_nobet_benchmarks.py --run NAME` starts one inside [`study/`](study), the complete archive of the experiments, if its program is contained.
+[`results_nobet/runs.md`](results_nobet/runs.md) is the table of the 35 runs with their commands and minutes, 9.0 hours together and 207 minutes for the last test. `python run_nobet_benchmarks.py --run NAME` starts one inside [`study/`](study), the complete archive of the experiments, if its program is contained.
 
 ### 3. Tables and figures from the stored results
 
@@ -170,7 +172,7 @@ python plot_nobet_figures.py        # results_nobet/figures/*.pdf and *.png
 
 * [`results_nobet/tables/`](results_nobet/tables): the numbers behind our tables and figures as CSV, `tables.json` (how each table is printed), `tables.md`.
 * [`results_nobet/figures/`](results_nobet/figures): our figures.
-* [`study/results/`](study/results): one result file per system with one row per page and method (not only means), and `printed_numbers.csv`, which names the file behind each number of the text. The files on AIOps 2026 hold numbers in place of the names of machines, faults and incidents, because its source prints no licence.
+* [`study/results/`](study/results): one result file per system with one row per page and method (not only means), and `printed_numbers.csv`, which names the file behind each number of the text. The files on AIOps 2026 hold numbers in place of the names of machines, faults and incidents, because its source prints no licence. For the same reason [`study/results/agent_large/`](study/results/agent_large) has the answers of the two larger language models on its 110 pages in short form (the number of the part that was named, the length of the answer, right or wrong): a full answer quotes the alarms. The answers on RCA100 and Sock Shop are complete.
 * [`study/data/`](study/data): alarms and ranker scores of the other systems, made from public recordings; [`study/data/alarm_files.csv`](study/data/alarm_files.csv) names source and licence of each file.
 
 ## Structure
@@ -201,7 +203,7 @@ Open an issue at https://github.com/ilkimaydar/Nobet/issues with the command, it
 
 ## Licence
 
-Programs: [MIT](LICENSE). Texts, plans, figures and results: [CC BY 4.0](LICENSE-TEXTS.md). The alarm files in [`study/data/`](study/data) and [`nobet/data/`](nobet/data) are made from the data of others and keep the licence of their source, which [`study/data/alarm_files.csv`](study/data/alarm_files.csv) names; those from AIOps 2025, OpenRCA and RCA100 may not be used commercially, and the one from RCA100 has to stay under the licence of its source. [`THIRD_PARTY.md`](THIRD_PARTY.md) has the list. Recordings are not contained; the programs fetch them from the addresses in [`study/DATA_SOURCES.md`](study/DATA_SOURCES.md) and stop if a file is missing or its checksum differs.
+Programs: [MIT](LICENSE). Texts, plans, figures and results: [CC BY 4.0](LICENSE-TEXTS.md). The alarm files in [`study/data/`](study/data) and [`nobet/data/`](nobet/data) are made from the data of others and keep the licence of their source, which [`study/data/alarm_files.csv`](study/data/alarm_files.csv) names; those from AIOps 2025, OpenRCA and RCA100 may not be used commercially, and the one from RCA100 has to stay under the licence of its source. The same holds for the pages and answers in [`study/results/agent_large/rca100/`](study/results/agent_large/rca100). [`THIRD_PARTY.md`](THIRD_PARTY.md) has the list. Recordings are not contained; the programs fetch them from the addresses in [`study/DATA_SOURCES.md`](study/DATA_SOURCES.md) and stop if a file is missing or its checksum differs.
 
 ## How it was made
 

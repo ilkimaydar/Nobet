@@ -410,6 +410,208 @@
   "title": "a small language model names the cause: right answers with three extracts of the same alarms"
  },
  {
+  "name": "table agent2",
+  "source": "table_agent2.csv",
+  "columns": [
+   {
+    "field": "extract",
+    "head": "Extract"
+   },
+   {
+    "field": "lines",
+    "head": "Lines",
+    "format": ".1f"
+   },
+   {
+    "field": "text",
+    "head": "Text",
+    "format": ".0f"
+   },
+   {
+    "field": "holds",
+    "head": "Holds cause",
+    "format": ".0f"
+   },
+   {
+    "field": "second",
+    "head": "Right",
+    "format": ".0f",
+    "interval": [
+     "second_low",
+     "second_high"
+    ]
+   },
+   {
+    "field": "second_first",
+    "head": "First line",
+    "format": ".0f"
+   },
+   {
+    "field": "second_absent",
+    "head": "Not shown",
+    "format": ".0f"
+   },
+   {
+    "field": "second_cut",
+    "head": "Ended",
+    "format": ".0f"
+   },
+   {
+    "field": "strong",
+    "head": "Right",
+    "format": ".0f",
+    "interval": [
+     "strong_low",
+     "strong_high"
+    ]
+   },
+   {
+    "field": "strong_first",
+    "head": "First line",
+    "format": ".0f"
+   },
+   {
+    "field": "strong_absent",
+    "head": "Not shown",
+    "format": ".0f"
+   },
+   {
+    "field": "strong_cut",
+    "head": "Ended",
+    "format": ".0f"
+   }
+  ],
+  "rules_after": [
+   5
+  ],
+  "groups": [
+   {
+    "head": "phi-4, 150 pages",
+    "columns": [
+     "second",
+     "second_first",
+     "second_absent",
+     "second_cut"
+    ]
+   },
+   {
+    "head": "Qwen3, 56 pages",
+    "columns": [
+     "strong",
+     "strong_first",
+     "strong_absent",
+     "strong_cut"
+    ]
+   }
+  ],
+  "title": "phi-4 and Qwen3-30B-A3B name the cause: five extracts of 150 pages of the last test; the two last rows need no model"
+ },
+ {
+  "name": "table agent2 tests",
+  "source": "table_agent2_tests.csv",
+  "columns": [
+   {
+    "field": "nr",
+    "head": "No."
+   },
+   {
+    "field": "statement",
+    "head": "Compared"
+   },
+   {
+    "field": "model",
+    "head": "Model"
+   },
+   {
+    "field": "limit",
+    "head": "Limit"
+   },
+   {
+    "field": "pages",
+    "head": "Pages",
+    "format": "d"
+   },
+   {
+    "field": "difference",
+    "head": "Difference",
+    "format": "+.1f",
+    "interval": [
+     "low",
+     "high"
+    ]
+   },
+   {
+    "field": "better",
+    "head": "Only ours",
+    "format": "d"
+   },
+   {
+    "field": "worse",
+    "head": "Only other",
+    "format": "d"
+   },
+   {
+    "field": "verdict",
+    "head": "Verdict"
+   }
+  ],
+  "title": "what we had fixed before the two larger models answered, and what came (difference in points; better, worse: pages on which only one of the two sides was right)"
+ },
+ {
+  "name": "table agent2 systems",
+  "source": "table_agent2_systems.csv",
+  "columns": [
+   {
+    "field": "model",
+    "head": "Model",
+    "merge": true
+   },
+   {
+    "field": "system",
+    "head": "System"
+   },
+   {
+    "field": "pages",
+    "head": "Pages",
+    "format": "d"
+   },
+   {
+    "field": "E",
+    "head": "Everything near the page",
+    "format": ".0f"
+   },
+   {
+    "field": "R",
+    "head": "The rule's list",
+    "format": ".0f"
+   },
+   {
+    "field": "L",
+    "head": "Our list",
+    "format": ".0f"
+   },
+   {
+    "field": "O",
+    "head": "Our order without the cut",
+    "format": ".0f"
+   },
+   {
+    "field": "F",
+    "head": "As many of the loudest",
+    "format": ".0f"
+   },
+   {
+    "field": "first",
+    "head": "First line of our order, no model",
+    "format": ".0f"
+   }
+  ],
+  "rules_after": {
+   "field": "model"
+  },
+  "title": "the two larger models system by system, right answers in percent (E: everything, R: list of the loudest-first rule, L: our list, O: our order without a cut, F: as many of the loudest)"
+ },
+ {
   "name": "table all systems",
   "source": "table_all_systems.csv",
   "columns": [

@@ -1,0 +1,8 @@
+nr,plan,statement,model,limit,pages,difference,low,high,better,worse,verdict
+1,H,Our list against the rule's list,Qwen3,above −5,56,5.3571,-3.5714,14.2857,5,2,no verdict
+2,S1,Our list against everything near the page,Qwen3,above −5,56,-1.7857,-8.9286,5.3571,2,3,no verdict
+3,S2,Our list against our order without the cut,Qwen3,above −10,56,-7.1429,-17.8571,3.5714,3,7,no verdict
+4,S3,Our list against as many of the loudest,Qwen3,"above 0, difference at least 10",56,10.7143,3.5714,17.8571,6,0,no verdict
+5,S4,"Our list, read by the model, against its first line alone",Qwen3,above −5,56,-8.9286,-23.2143,5.3571,6,11,no verdict
+6,S5,"As statement 1, smaller model",phi-4,above −5,150,4.6667,-2.0,11.3333,17,10,holds
+7,S6,"As statement 1, with neutral names",Qwen3,above −5,0,,,,,,not run

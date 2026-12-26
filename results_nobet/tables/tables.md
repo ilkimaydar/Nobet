@@ -193,6 +193,41 @@ Written by `export_nobet_tables.py` from the files in this folder.
 | Our list | 4.7 | 90 | 41 |
 | As many services, loudest first | 4.7 | 52 | 17 |
 
+**phi-4 and Qwen3-30B-A3B name the cause: five extracts of 150 pages of the last test; the two last rows need no model** (`table_agent2.csv`)
+
+| Extract | Lines | Text | Holds cause | phi-4, 150 pages: Right | phi-4, 150 pages: First line | phi-4, 150 pages: Not shown | phi-4, 150 pages: Ended | Qwen3, 56 pages: Right | Qwen3, 56 pages: First line | Qwen3, 56 pages: Not shown | Qwen3, 56 pages: Ended |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Everything near the page | 57.0 | 100 | 100 | 15 [10, 21] | 6 | 1 | 19 | 25 [16, 36] | 5 | 0 | 32 |
+| The rule's list | 34.6 | 65 | 91 | 17 [11, 23] | 11 | 11 | 11 | 18 [9, 29] | 15 | 15 | 28 |
+| Our list | 17.6 | 34 | 91 | 21 [15, 28] | 19 | 29 | 11 | 23 [14, 32] | 23 | 7 | 18 |
+| Our order without the cut | 57.0 | 100 | 100 | 20 [15, 26] | 19 | 0 | 14 | 30 [20, 41] | 23 | 0 | 21 |
+| As many of the loudest | 17.6 | 35 | 66 | 19 [13, 24] | 13 | 26 | 19 | 12 [5, 21] | 17 | 10 | 34 |
+| First line of our order alone | 1.0 | – | 42 | 42 [35, 50] | – | – | – | 32 [21, 45] | – | – | – |
+| Loudest line alone | 1.0 | – | 14 | 14 [9, 19] | – | – | – | 14 [5, 23] | – | – | – |
+
+**what we had fixed before the two larger models answered, and what came (difference in points; better, worse: pages on which only one of the two sides was right)** (`table_agent2_tests.csv`)
+
+| No. | Compared | Model | Limit | Pages | Difference | Only ours | Only other | Verdict |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Our list against the rule's list | Qwen3 | above −5 | 56 | +5.4 [-3.6, +14.3] | 5 | 2 | no verdict |
+| 2 | Our list against everything near the page | Qwen3 | above −5 | 56 | -1.8 [-8.9, +5.4] | 2 | 3 | no verdict |
+| 3 | Our list against our order without the cut | Qwen3 | above −10 | 56 | -7.1 [-17.9, +3.6] | 3 | 7 | no verdict |
+| 4 | Our list against as many of the loudest | Qwen3 | above 0, difference at least 10 | 56 | +10.7 [+3.6, +17.9] | 6 | 0 | no verdict |
+| 5 | Our list, read by the model, against its first line alone | Qwen3 | above −5 | 56 | -8.9 [-23.2, +5.4] | 6 | 11 | no verdict |
+| 6 | As statement 1, smaller model | phi-4 | above −5 | 150 | +4.7 [-2.0, +11.3] | 17 | 10 | holds |
+| 7 | As statement 1, with neutral names | Qwen3 | above −5 | 0 | – | – | – | not run |
+
+**the two larger models system by system, right answers in percent (E: everything, R: list of the loudest-first rule, L: our list, O: our order without a cut, F: as many of the loudest)** (`table_agent2_systems.csv`)
+
+| Model | System | Pages | Everything near the page | The rule's list | Our list | Our order without the cut | As many of the loudest | First line of our order, no model |
+|---|---|---|---|---|---|---|---|---|
+| phi-4 | AIOps 2026 | 110 | 10 | 10 | 15 | 12 | 11 | 36 |
+|  | RCA100 | 25 | 20 | 24 | 28 | 24 | 20 | 48 |
+|  | Sock Shop | 15 | 47 | 53 | 60 | 73 | 73 | 73 |
+| Qwen3 | AIOps 2026 | 42 | 14 | 12 | 12 | 19 | 7 | 24 |
+|  | RCA100 | 10 | 40 | 30 | 40 | 60 | 20 | 60 |
+|  | Sock Shop | 4 | 100 | 50 | 100 | 75 | 50 | 50 |
+
 **lines per page system by system, our list beside the other methods** (`table_all_systems.csv`)
 
 | System | Page | Our list | No rankers | Elsewhere | Nothing learned | Loudest | Best rule | Alerting | BARO | N-Sigma | CIE | Fusion | Best ranker |

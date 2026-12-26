@@ -14,12 +14,13 @@ The notebook `Nobet_Benchmarks.ipynb` at the top of the repository repeats the m
 | `src/study/` | the study: `data.py` reads alarm files and scores, `run_final.py` makes every number of the results, `read_final.py` and `report_final.py` make tables and the verdicts of the last plan, `learn_elsewhere.py` the weights from other systems (`elsewhere.json`), `split_rival.py` with `read_split.py` the plain way that divides the closed incidents into two parts |
 | `src/extraction/` | from public recordings to alarm files and scores: `rcaeval.py`; `openrca2_inesc.py`; `run.py` (AIOps 2025, OpenRCA, DejaVu); `second_test_scores.py` its scores; `fresh2.py` with `scores_too.py` (AIOps 2026, RCA100, Sock Shop 2023); `loaders.py` fetches and checks all files |
 | `src/agent/` | the test with a small language model: `make_prompts.py` the prompts, `ask.py` with `llm.py` the answers, `score.py` the scores |
+| `src/agent_large/` | the test with two larger language models on the pages of the last test: `pages.py` what each extract shows, `prompts.py` the words, `job/` the run on a graphics processor, `score.py` the verdicts, `forecast.py` and `forecast_readers.py` the chances that the plan gives |
 | `src/rivals/` | learned rivals (logistic regression, LambdaMART and others) on the same facts and examples; the folder holds the form of the package at that time |
 | `src/second_program/` | the method once more, written from the text alone by a separate session of the AI system, which had not seen the first program (`twin_g.py`, `kernel_g.cpp`), with every choice that the text had left open (`CHOICES.md`); `compare_stored.py` compares its lists with the stored ones, page by page |
 | `theory/` | a program that tests the statements behind the method on small worlds in exact fractions (`exact_worlds.py`) |
-| `src/tables/` | `recount.py` counts the main numbers again from the result files, with code of its own; `second_count.py` does so for the numbers of the later analyses and of the agent test, `second_count_late.py` for those that were added on 25 December; `fixed_misses.py` shows which methods miss as many causes as the protocol lets them, and that the others have equal values at the cut; `agent_table.py` makes the table of the agent test |
+| `src/tables/` | `recount.py` counts the main numbers again from the result files, with code of its own; `second_count.py` does so for the numbers of the later analyses and of the agent test, `second_count_late.py` for those that were added on 25 December; `fixed_misses.py` shows which methods miss as many causes as the protocol lets them, and that the others have equal values at the cut; `agent_table.py` makes the table of the agent test; `recount_agent_large.py` counts the test with two larger models again from its public rows |
 | `data/` | alarm files and scores of the systems that we had seen, made by the programs in `src/extraction/`; licences in `data/alarm_files.csv` |
-| `results/` | `systems/`: one result file per system; `paper/`: the numbers behind every table and figure, `printed_numbers.csv` lists every number of the text with its file; `agent/` prompts, answers and scores; `split_rival/` the rows of the divided record; `development/`: trials that shaped the method |
+| `results/` | `systems/`: one result file per system; `paper/`: the numbers behind every table and figure, `printed_numbers.csv` lists every number of the text with its file; `agent/` prompts, answers and scores; `agent_large/` the same for two larger models, with the answers on AIOps 2026 in short form; `split_rival/` the rows of the divided record; `development/`: trials that shaped the method |
 | `plans/` | hypotheses, limits and programs that were fixed before each test, with all amendments |
 | `tests/` | unit tests, and a test that repeats known results |
 
@@ -45,6 +46,9 @@ The notebook `Nobet_Benchmarks.ipynb` at the top of the repository repeats the m
 | `results/paper/table_last_plan.csv` | `src/study/report_final.py`, plan G |
 | `results/paper/case_prompt.csv` | `src/agent/make_prompts.py` |
 | `results/paper/table_agent.csv` | `src/agent/` |
+| `results/paper/table_agent2.csv` | `src/agent_large/score.py`; `src/tables/recount_agent_large.py` |
+| `results/paper/table_agent2_tests.csv` | the same |
+| `results/paper/table_agent2_systems.csv` | the same |
 | `results/paper/opened_ratio.csv` | `src/study/run_final.py --parts kind` |
 | `results/figures/allcurves.data.csv` | `src/study/run_final.py --parts curve` |
 | `results/paper/table_read.csv` | rows in `results/paper/rows_read.csv`; `src/tables/second_count.py` |
@@ -57,7 +61,7 @@ The notebook `Nobet_Benchmarks.ipynb` at the top of the repository repeats the m
 | `results/paper/table_learners.csv` | `src/rivals/rivals_g.py`; rows in `results/rivals/` |
 
 ## Runs, machine and time
-Machine of all runs but the last test: Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13. Minutes from the first to the last cell of a run. "Beside other jobs" means that other programs ran on the same machine, so these times are upper values.
+Machine of all runs but the last test and the one with two larger language models: Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13. Minutes from the first to the last cell of a run. "Beside other jobs" means that other programs ran on the same machine, so these times are upper values.
 
 | run | what | command | minutes | machine shared | result |
 |---|---|---|---|---|---|
@@ -95,6 +99,7 @@ Machine of all runs but the last test: Google Colab, high-memory runtime without
 | last test | last test, AIOps 2026: causes left out, wrong causes | `cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts left,noise --draws 10 --jobs 1` | 58 | one process on a machine with two processors (Intel Xeon, 2.1 GHz), beside other programs | results/systems |
 | last test | last test, AIOps 2026: growing records | `cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts curve --draws 10 --jobs 1` | 115 | one process on a machine with two processors (Intel Xeon, 2.1 GHz), beside other programs | results/systems |
 | last test | last test, RCA100 and Sock Shop 2023: all parts | `cd src/study; PYTHONPATH=.. python3 run_final.py ... --parts kind,time,curve,left,noise --draws 10 --jobs 1` | 5 | one process on a machine with two processors (Intel Xeon, 2.1 GHz), beside other programs | results/systems |
+| DC-50 | two larger language models read five extracts of the 150 first pages of the last test | `src/agent_large/job/agent_gpu.py in the folder that results/agent_large/README.md describes` | 28.0 | one NVIDIA A100 with 80 GB of memory, 12 virtual processors, alone on its machine | results/agent_large |
 
 Together about 9.0 hours, most of it for reading about 45 GB of public recordings. The last test, on three systems that were kept closed until the method was fixed, is in this archive: `results/last_test/verdicts.json` holds the outcome of every hypothesis, those that failed included. Making the list of one page, learning included, takes 0.03 processor seconds in the median and at most 2.1 (1,881 pages).
 
@@ -112,6 +117,7 @@ python3 src/study/read_final.py out out/csv                                  # t
 python3 src/tables/recount.py                                                # main numbers, PASS or FAIL
 python3 src/tables/second_count.py                                           # numbers of the later analyses, equal or DIFFER
 python3 src/tables/second_count_late.py                                      # those that were added last, equal or DIFFER
+python3 src/tables/recount_agent_large.py                                    # the test with two larger language models, PASS or FAIL
 python3 src/tables/fixed_misses.py                                           # with all other kinds closed: who misses fewer causes than allowed, and why
 python3 src/study/split_rival.py results/rivals/first17.npz results/systems out_split  # the divided record, about a minute; the growing records only of the systems whose stored file holds curves; then python3 src/study/read_split.py out_split
 python3 src/second_program/compare_stored.py "ops hs"                        # lists of the second program against the stored ones (needs g++)
@@ -134,7 +140,7 @@ PYTHONPATH=.. python3 report_final.py out                                    # v
 
 ## Limits
 - The systems of the first two tests shaped the method. Their numbers are optimistic; the manuscript says so.
-- The repository of AIOps 2026 prints no licence. We publish our results on it and none of its data: no alarm file, no scores, and numbers in place of the names of its machines, faults and incidents and of its clock times. `src/extraction/` makes the alarm files from the public address.
+- The repository of AIOps 2026 prints no licence. We publish our results on it and none of its data: no alarm file, no scores, and numbers in place of the names of its machines, faults and incidents and of its clock times. The answers of two language models quote its alarms, so for its 110 pages they are given in short form: which part was named, as a number, the length of the answer, right or wrong. `src/extraction/` makes the alarm files from the public address.
 - The programs of the first two tests are not repeated here; their plans and results are.
 
 ## Licence

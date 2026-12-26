@@ -14,6 +14,7 @@ data/pages_second_test.json	result	1eb1e80c5bf174dd69f72f258f3dfe39382ef311ac074
 plans/AMENDMENT_E1.md	plan	075cbef728f128e4b8437ed287457bef0a383ff013bf691f0adc11382bb9a7c5	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
 plans/AMENDMENT_E2.md	plan	13b8f566c0c732ee414317304743b4bf99182cb4481f668a440d6bd768bee11a	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
 plans/AMENDMENT_G1.md	plan	2bdb5d56fed9f862b4aacefafda0ff4c19953a6bef0b2ecfcb8a9bd0076662db	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
+plans/PLAN_AGENT_LARGE.md	plan	195e09b6decbfe53940ac1f8b5b62312f184cf64a327e25f169e3c537be38ba7	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
 plans/PLAN_D1_addendum.md	plan	8035487c8d58d5e9a79179c65bae0488c54ca94ec88d85acba77918653d55588	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
 plans/PLAN_D2_amendment.md	plan	988b3c04ae6f2c6992cbe6d15c863aed721199bab98b5a0f2996e296bbff6062	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
 plans/PLAN_D_sealed_systems.md	plan	1ad0345bc3001b5fb78092f67b0754cf680d18199e6f34067b64a02cbadbe6d4	names of the working steps and paths replaced; this SHA-256 is that of the plan as it was fixed
@@ -28,6 +29,11 @@ results/agent/prompts.jsonl.gz	result	7b32c196dfce4e059f42d71b6452f66162b7638bcc
 results/agent/result.json	result	f57c0c6fdfe15cd1f37fc857e16764f1854f21a96502170e3984c9c3492318ff	unchanged
 results/agent/scored.csv	result	339953cc762a95d4e003ab30d3f3c501c98994d68bd466ba24522dddfbfa8b61	unchanged
 results/agent/truth.csv	result	9fb0440c162668f1d00ce070dc2200293e3872422f6908a7f91939bd95515318	unchanged
+results/agent_large/rca100/result.json	result	0a590f0222272b05a6816ecb5023699ec9b350bf0a28372e9f953165c43c49bc	unchanged
+results/agent_large/sock_shop/result.json	result	0a590f0222272b05a6816ecb5023699ec9b350bf0a28372e9f953165c43c49bc	unchanged
+results/agent_large/table.csv	result	7be905c958a36f5cfda613337ea2ac156c52c1fd3319b5bd69e01019e1069299	unchanged
+results/agent_large/tests.csv	result	8a9ae02c06ac2459f15ad83bcbdeb977b7263faef871f543915886ee466e2eaf	unchanged
+results/agent_large/verdicts.json	result	f44b6a405b5d8a1df94ebe7f53172635343bfe56dc7fb748c1a81aad0391372b	unchanged
 results/development/ablation.csv	result	b3776a33162e1c11485e7c476e0d0e78c7a4dd440cc2c0e05f4a1f018acc15ab	unchanged
 results/development/choice_table.csv	result	92d3dedc23dd962202865250015c31f3248656e821d2585b18a7d71b20239acd	unchanged
 results/development/second_test_hypotheses.json	result	1fc0be5b9db82dc9dcf0705a0bed49328bcb4fc53194b29d02e33ea4db312876	unchanged
@@ -56,6 +62,7 @@ results/last_test/history_1200_s/rca100.npz	result	99de99f852a1c429a8382938547c2
 results/last_test/history_1200_s/sock23.npz	result	184e35bf0f6649bcc215471b6dbf6109c18602dad27eb3134105333f1a0816af	unchanged
 results/last_test/second_program.json	result	64af7f4f1a8da00ca8a5c4378d0c60ff476b4c22032be66a81805e945c901f2d	unchanged
 results/last_test/verdicts.json	result	d56d0ef43764b4f488704d7f1235013d77f8165afd5d5b19260ec6d255bde9e5	unchanged
+results/paper/agent2_numbers.csv	result	3534b3c264b0d4bfa0005fb12f0b84228d9dfa13c6623cdac5a15dcc895ba11a	unchanged
 results/paper/agent_numbers.csv	result	3876a62009c2d0984ed15d1ab65e4fb972a3bda3711d3e0fc3b12772209fc42c	unchanged
 results/paper/agent_order_numbers.csv	result	49ba24e60e4854218a5ca4e893e63513ebee79f6949bfda9c37016620480b4a3	unchanged
 results/paper/agent_orders.csv	result	f64f19b8df2afdc6114c4d1b85b7e15b107f8c7faa67c2210b24120bd2f8aa6a	unchanged
@@ -90,7 +97,7 @@ results/paper/learners_caught.csv	result	47da27c34fb365cb7275f24a93f7f720c0b3a2f
 results/paper/learners_opened.csv	result	3daf57789be75c6729331caad297eece9e719df660744fe268ec6c6dd1416bb0	unchanged
 results/paper/learning.json	result	815c8dd44cdefd4b769125fbf79881f38184e36041f2232eff3130eeefcc57fe	unchanged
 results/paper/literature.csv	result	647f1b011cb3bd744975db1bb6be897d8c46c2c200a1716a1261a41ef7121345	names and paths of our machine replaced, numbers unchanged
-results/paper/numbers_not_printed.json	result	58ee32c7a98695ead181e31308635b77194c64eb9ba8d8888cc11ba6f63e5670	unchanged
+results/paper/numbers_not_printed.json	result	fd021e1dfa97c26c7a6d66705cdb4812ca53701702b87595f6970eedabd09e51	unchanged
 results/paper/opened_ahead.csv	result	36945a55719d2b41c5724f05f1726dc19f63829c1236313c830d0f3d7980b65e	unchanged
 results/paper/opened_choice.csv	result	6b6d3e9d743c16836bb108019b7c1578ae3d6fed17c717b8010859b73a91ea9b	unchanged
 results/paper/opened_curve.csv	result	5bbb325160498a224ba7b7fba32d629d0f5d33eb94a6dc852f9d59948b455aac	unchanged
@@ -134,6 +141,9 @@ results/paper/split_systems.csv	result	28d2427874260c878da9d924bf5505f7f70dd3b86
 results/paper/system_facts.csv	result	4912cd64bfd8bdf316f4511e5b2a5c941b180ea52340d8998e1798151435a40e	unchanged
 results/paper/systems_final.csv	result	c7bc0595293077f714dd8dfc99b8bc10fe7b6ad4b97e2b5b4d487382f321dfde	unchanged
 results/paper/table_agent.csv	result	fa5211a2aed4a6dc0fbf09e029ac2ae75db45c2369fdb49a9e83c411ee4f66ab	unchanged
+results/paper/table_agent2.csv	result	84e32300fbf74368f21d0e39f426873e8d1f39dbceac27ff9522d93ae482176d	unchanged
+results/paper/table_agent2_systems.csv	result	25116c60c1424d49a806c98dcce35c05c952a45c3bbc34059687cadfdd8814de	unchanged
+results/paper/table_agent2_tests.csv	result	93bb3e052fdda1b5e1c16f9e9fd0903dbc152137fff7817c2736e8832be46592	unchanged
 results/paper/table_agent_orders.csv	result	cc662d419d5215b386d3619448805596419c5f3bcfa7c1fd729d52557cb7ccda	unchanged
 results/paper/table_all_fixed.csv	result	3413254d876e9998764f6348f3aa27da5f67197695f69cfbd94a853e96bd7b64	unchanged
 results/paper/table_all_systems.csv	result	e7f7211b30643077453ee5df8dd68c0e609df3f43f86510a9dde49e33f2af0f8	unchanged
@@ -207,6 +217,17 @@ results/systems/sock23.npz	result	2840eac4388b7048ec2c74907b278750456ff1ae31ff3e
 src/agent/llm.py	program	147ffdfed984274f19b256b6314dff95d5f1c8a819c201ce6765c6f20060d46d	unchanged
 src/agent/make_prompts.py	program	ee53043c761853b5e6257ec2441536e3d1180627d15879f7797ea527f568ffdf	changed: folders of this archive
 src/agent/score.py	program	01b6c484b18c8ba4b5ce4eb78963dc21e49fb7499ffbc80b8a3d1509238dbafe	unchanged
+src/agent_large/check_pages.py	program	bb4dbb162755da0351dc26e5458158459d5ef0ac1352ed4a1ffcdeb77bb1034d	changed: folders of this archive; folders of this archive; only the systems whose pages are in the file, comments cleaned
+src/agent_large/forecast.py	program	ea0b2d3c5006d14362d3ba12f87a1d18db8e611ca9781b2867da22b6f9a75a36	changed: the file of pages is named by a variable; folders of this archive
+src/agent_large/forecast_readers.py	program	aab6b4b324bdf593e981cceeaac0145d9f2c7434698bea438887c71416666778	changed: folders of this archive; the file of pages is named by a variable; folders of this archive
+src/agent_large/job/agent_gpu.py	program	120f9c4bb05e2aac6eab0ad77b1eadbb4c602cb93c59e298e1ef569f7e3f13f3	same program (syntax tree), comments cleaned
+src/agent_large/job/frozen.txt	text	4d396f22a74bc147228ae96f093927060ab28151ce7788a8b8ef0d521477321b	unchanged
+src/agent_large/job/plain.py	program	aa3e2b2d2f2a6361e4a383fa2a0ea3045ea2506cb4bbcd7a1756526e48b82750	same program (syntax tree), comments cleaned
+src/agent_large/job/serve.py	program	904663cb0ff845ebf3273ac499e55d1283f66eece17cc3016f2c0013d2c8cc34	unchanged
+src/agent_large/job/words.py	program	bd99880ad0a15b8536d9763bb8122c00036e018a797a39a2951a72da035b2995	unchanged
+src/agent_large/pages.py	program	8caeb2e49678df483da2afc37c0463200a449650f8f1aba851c0b4dfae39bbf9	changed: folders of this archive, comments cleaned
+src/agent_large/prompts.py	program	14268166675f29267185082f53090ff323c56c0bdfa6060f8093addfd8087076	unchanged
+src/agent_large/score.py	program	599f71c2d311886257b40ec095e479d64fd1c419e58142c0d6b99e97b741c5cd	changed: the file of pages is named by a variable, comments cleaned
 src/extraction/fresh2.py	program	4a0f8201b29985f45f3c0af9feac5cd712090c3b3721d3a6c5c186dca5531cb4	same program (syntax tree), comments cleaned
 src/extraction/loaders.py	program	b86bbbb111e650dc94297c0025c1db097726fac26fa3b59adad4a0cfeb879a5c	unchanged
 src/extraction/lookback/__init__.py	program	e06ee083ddd6ed8ff6fa90a42a2d980d1610d58b6f3324fa6c224aa024e7ca93	unchanged
@@ -263,7 +284,7 @@ src/study/seldom.py	program	1f66c31c3ba6043ed2bf40f40e1f3c14f719d1185719abf9d095
 src/study/split_rival.py	program	33290f965eeeb2cc17008250480ab2219689bf5bc144de947003ed18eb6e71cc	changed: folders of this archive, comments cleaned
 src/study/trim.py	program	4e55d453b0126e112df16e9c659496ec38df1e1bbdc50952f6352d369f9facad	unchanged
 src/study/trim_raw.py	program	95b4f2ccdb10cc1ae6f142aac1ed4ae9452bdb13fc42a153358ebe53ae8f8d61	unchanged
-src/tables/agent_table.py	program	311495aa38c77940c9c05d18c52c15f521093f8cbc44d035da6c5b44bb493078	changed: folders of this archive; folders of this archive; folders of this archive; folders of this archive, comments cleaned
+src/tables/agent_table.py	program	84c2aec51e2b9d8f5ae10ba2dcde2cb2a7ad705dcf9db6d37351a86d40498475	changed: folders of this archive; folders of this archive; folders of this archive; folders of this archive; the start of the program for the larger test; here src/tables/recount_agent_large.py counts it, comments cleaned
 src/tables/fixed_misses.py	program	72bc4ac651f17b198b74ff71e57147fcf186f0bd1206e8820d13ea8a47df36a6	unchanged
 src/tables/second_count.py	program	1b7b177dbf6d4106b43382ce295a415efb69c100bec50529cfd1f1fece9fab8e	changed: folders of this archive; folders of this archive; folders of this archive; folders of this archive; it prints its lines and writes no file
 src/tables/second_count_late.py	program	adf521743fbfbcca2b64ebf57a7d747c0b6ae036fc0dca6d0738743c66aec242	changed: name of the program, comments cleaned

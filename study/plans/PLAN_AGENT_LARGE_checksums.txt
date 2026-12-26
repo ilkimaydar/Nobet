@@ -1,0 +1,18 @@
+SHA-256 of the plan, the programs and the pages of the test with two larger language models, written down on 2026-12-25 between 16:23 and 17:01 UTC. The run began at 23:15 UTC; before that neither of the two models had read a page of the last test.
+They are those of the files as they ran. In this archive names of our working steps and folders are replaced; PROVENANCE.tsv holds the checksum of the file that ran beside every file and names what was changed.
+
+195e09b6decbfe53940ac1f8b5b62312f184cf64a327e25f169e3c537be38ba7  PLAN_AGENT_LARGE.md
+bb4dbb162755da0351dc26e5458158459d5ef0ac1352ed4a1ffcdeb77bb1034d  src/agent_large/check_pages.py
+ea0b2d3c5006d14362d3ba12f87a1d18db8e611ca9781b2867da22b6f9a75a36  src/agent_large/forecast.py
+aab6b4b324bdf593e981cceeaac0145d9f2c7434698bea438887c71416666778  src/agent_large/forecast_readers.py
+8caeb2e49678df483da2afc37c0463200a449650f8f1aba851c0b4dfae39bbf9  src/agent_large/pages.py
+14268166675f29267185082f53090ff323c56c0bdfa6060f8093addfd8087076  src/agent_large/prompts.py
+599f71c2d311886257b40ec095e479d64fd1c419e58142c0d6b99e97b741c5cd  src/agent_large/score.py
+120f9c4bb05e2aac6eab0ad77b1eadbb4c602cb93c59e298e1ef569f7e3f13f3  src/agent_large/job/agent_gpu.py
+aa3e2b2d2f2a6361e4a383fa2a0ea3045ea2506cb4bbcd7a1756526e48b82750  src/agent_large/job/plain.py
+904663cb0ff845ebf3273ac499e55d1283f66eece17cc3016f2c0013d2c8cc34  src/agent_large/job/serve.py
+bd99880ad0a15b8536d9763bb8122c00036e018a797a39a2951a72da035b2995  src/agent_large/job/words.py
+4d396f22a74bc147228ae96f093927060ab28151ce7788a8b8ef0d521477321b  src/agent_large/job/frozen.txt
+bad63aad8adee8649a8f561fbea8193b86db2fa5f57f0c1e48a3bc8e371756e4  the 150 pages (those of RCA100 and Sock Shop are in results/agent_large)
+a9ef9eee636987ed36ef52a0753b7168957a8d042978072f389ef7e310cfdeba  pages of the second test (one of the two pages of the check)
+c72d19d32dac5ed3756786e4837c27969cf1757aa90553812e0a36f3d7d3a468  pages of the development systems (the other page of the check)

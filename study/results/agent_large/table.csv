@@ -1,0 +1,8 @@
+extract,lines,holds,text,strong,strong_low,strong_high,second,second_low,second_high,strong_neutral,second_neutral
+Everything near the page,57.04,100.0,100.0,25.0,16.07,35.71,15.33,10.0,20.67,,
+Loudest-first rule's list,34.61,90.67,64.56,17.86,8.93,28.57,16.67,11.33,22.67,,16.67
+Our list,17.59,90.67,34.49,23.21,14.29,32.14,21.33,15.33,28.0,,21.33
+Our order without the cut,57.04,100.0,100.0,30.36,19.64,41.07,20.0,14.67,26.0,,
+"As many as on our list, loudest first",17.59,66.0,34.66,12.5,5.36,21.43,18.67,13.33,24.0,,
+"First line of our order, no model",1,42.0,,42.0,34.67,50.0,42.0,34.67,50.0,,
+"Loudest line, no model",1,14.0,,14.0,9.33,19.33,14.0,9.33,19.33,,

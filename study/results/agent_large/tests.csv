@@ -1,0 +1,8 @@
+number,statement,difference,low,high,limit,first_better,second_better,pages,verdict
+H,with our list at least as often right as with the rule's list,5.4,-3.6,14.3,-0.05,5,2,56,too few pages
+S1,with our list at least as often right as with everything,-1.8,-8.9,5.4,-0.05,2,3,56,too few pages
+S2,the cut costs at most ten points: our list against our order without the cut,-7.1,-17.9,3.6,-0.1,3,7,56,too few pages
+S3,the choice counts: our list at least ten points better than as many loudest,10.7,3.6,17.9,0.0,6,0,56,too few pages
+S4,the model with our list at least as often right as the first line of our order alone,-8.9,-23.2,5.4,-0.05,6,11,56,too few pages
+S5,the main statement for the second model,4.7,-2.0,11.3,-0.05,17,10,150,holds
+S6,the main statement with neutral names,,,,,,,,not read

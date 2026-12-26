@@ -211,6 +211,13 @@
    "what": "last test, RCA100 and Sock Shop 2023: all parts",
    "command": "cd src/study; f() { for x in $1; do echo ../../data/alarms/$x.bin; done | paste -sd,; }; s() { for x in $1; do sha256sum ../../data/alarms/$x.bin | cut -c1-64; done | paste -sd,; }; X='rca100 sock23'; PYTHONPATH=.. python3 run_final.py --files $(f \"$X\") --shas $(s \"$X\") --raw ../../data/scores/last_test.bin --parts kind,time,curve,left,noise --draws 10 --jobs $(nproc) --out ../../out/last_test",
    "minutes": 5.0
+  },
+  {
+   "name": "DC-50",
+   "what": "two larger language models read five extracts of the 150 first pages of the last test (on one NVIDIA A100 with 80 GB of memory)",
+   "command": "on such a machine, src/agent_large/job/agent_gpu.py in the folder that results/agent_large/README.md describes",
+   "minutes": "28.0",
+   "alone": false
   }
  ]
 }

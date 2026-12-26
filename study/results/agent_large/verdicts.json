@@ -1,0 +1,552 @@
+{
+ "models": {
+  "strong": "qwen3-30b-a3b",
+  "second": "phi-4"
+ },
+ "extracts": {
+  "E": {
+   "say": "Everything near the page",
+   "lines": 57.04,
+   "holds": 1.0,
+   "text": 1.0,
+   "strong a": {
+    "right": 0.25,
+    "interval": [
+     0.16071428571428573,
+     0.35714285714285715
+    ]
+   },
+   "second a": {
+    "right": 0.15333333333333332,
+    "interval": [
+     0.1,
+     0.20666666666666667
+    ]
+   }
+  },
+  "R": {
+   "say": "Loudest-first rule's list",
+   "lines": 34.61333333333334,
+   "holds": 0.9066666666666666,
+   "text": 0.6455573116449043,
+   "strong a": {
+    "right": 0.17857142857142858,
+    "interval": [
+     0.08928571428571429,
+     0.2857142857142857
+    ]
+   },
+   "second a": {
+    "right": 0.16666666666666666,
+    "interval": [
+     0.11333333333333333,
+     0.22666666666666666
+    ]
+   },
+   "second n": {
+    "right": 0.16666666666666666,
+    "interval": [
+     0.11333333333333333,
+     0.22666666666666666
+    ]
+   }
+  },
+  "L": {
+   "say": "Our list",
+   "lines": 17.593333333333334,
+   "holds": 0.9066666666666666,
+   "text": 0.34494093879665794,
+   "strong a": {
+    "right": 0.23214285714285715,
+    "interval": [
+     0.14285714285714285,
+     0.32142857142857145
+    ]
+   },
+   "second a": {
+    "right": 0.21333333333333335,
+    "interval": [
+     0.15333333333333332,
+     0.28
+    ]
+   },
+   "second n": {
+    "right": 0.21333333333333335,
+    "interval": [
+     0.15333333333333332,
+     0.28
+    ]
+   }
+  },
+  "O": {
+   "say": "Our order without the cut",
+   "lines": 57.04,
+   "holds": 1.0,
+   "text": 1.0,
+   "strong a": {
+    "right": 0.30357142857142855,
+    "interval": [
+     0.19642857142857142,
+     0.4107142857142857
+    ]
+   },
+   "second a": {
+    "right": 0.2,
+    "interval": [
+     0.14666666666666667,
+     0.26
+    ]
+   }
+  },
+  "F": {
+   "say": "As many as on our list, loudest first",
+   "lines": 17.593333333333334,
+   "holds": 0.66,
+   "text": 0.346583825691442,
+   "strong a": {
+    "right": 0.125,
+    "interval": [
+     0.05357142857142857,
+     0.21428571428571427
+    ]
+   },
+   "second a": {
+    "right": 0.18666666666666668,
+    "interval": [
+     0.13333333333333333,
+     0.24
+    ]
+   }
+  }
+ },
+ "tests": {
+  "H": {
+   "say": "with our list at least as often right as with the rule's list",
+   "difference": 0.05357142857142857,
+   "low": -0.03571428571428571,
+   "high": 0.14285714285714285,
+   "first_better": 5,
+   "second_better": 2,
+   "pages": 56,
+   "limit": -0.05,
+   "least": null,
+   "verdict": "too few pages",
+   "clearly_better": false,
+   "clearly_worse": false
+  },
+  "S1": {
+   "say": "with our list at least as often right as with everything",
+   "difference": -0.017857142857142856,
+   "low": -0.08928571428571429,
+   "high": 0.05357142857142857,
+   "first_better": 2,
+   "second_better": 3,
+   "pages": 56,
+   "limit": -0.05,
+   "least": null,
+   "verdict": "too few pages",
+   "clearly_better": false,
+   "clearly_worse": false
+  },
+  "S2": {
+   "say": "the cut costs at most ten points: our list against our order without the cut",
+   "difference": -0.07142857142857142,
+   "low": -0.17857142857142858,
+   "high": 0.03571428571428571,
+   "first_better": 3,
+   "second_better": 7,
+   "pages": 56,
+   "limit": -0.1,
+   "least": null,
+   "verdict": "too few pages",
+   "clearly_better": false,
+   "clearly_worse": false
+  },
+  "S3": {
+   "say": "the choice counts: our list at least ten points better than as many loudest",
+   "difference": 0.10714285714285714,
+   "low": 0.03571428571428571,
+   "high": 0.17857142857142858,
+   "first_better": 6,
+   "second_better": 0,
+   "pages": 56,
+   "limit": 0.0,
+   "least": 0.1,
+   "verdict": "too few pages",
+   "clearly_better": true,
+   "clearly_worse": false
+  },
+  "S4": {
+   "say": "the model with our list at least as often right as the first line of our order alone",
+   "difference": -0.08928571428571429,
+   "low": -0.23214285714285715,
+   "high": 0.05357142857142857,
+   "first_better": 6,
+   "second_better": 11,
+   "pages": 56,
+   "limit": -0.05,
+   "least": null,
+   "verdict": "too few pages",
+   "clearly_better": false,
+   "clearly_worse": false
+  },
+  "S5": {
+   "say": "the main statement for the second model",
+   "difference": 0.04666666666666667,
+   "low": -0.02,
+   "high": 0.11333333333333333,
+   "first_better": 17,
+   "second_better": 10,
+   "pages": 150,
+   "limit": -0.05,
+   "least": null,
+   "verdict": "holds",
+   "clearly_better": false,
+   "clearly_worse": false
+  },
+  "S6": {
+   "say": "the main statement with neutral names",
+   "verdict": "not read"
+  }
+ },
+ "model_free": {
+  "our order": {
+   "first": 0.42,
+   "interval": [
+    0.3466666666666667,
+    0.5
+   ]
+  },
+  "rule": {
+   "first": 0.14,
+   "interval": [
+    0.09333333333333334,
+    0.19333333333333333
+   ]
+  }
+ },
+ "systems": {
+  "net26": {
+   "strong a E": {
+    "pages": 42,
+    "right": 0.14285714285714285
+   },
+   "strong a R": {
+    "pages": 42,
+    "right": 0.11904761904761904
+   },
+   "strong a L": {
+    "pages": 42,
+    "right": 0.11904761904761904
+   },
+   "strong a O": {
+    "pages": 42,
+    "right": 0.19047619047619047
+   },
+   "strong a F": {
+    "pages": 42,
+    "right": 0.07142857142857142
+   },
+   "second a E": {
+    "pages": 110,
+    "right": 0.1
+   },
+   "second a R": {
+    "pages": 110,
+    "right": 0.1
+   },
+   "second a L": {
+    "pages": 110,
+    "right": 0.14545454545454545
+   },
+   "second a O": {
+    "pages": 110,
+    "right": 0.11818181818181818
+   },
+   "second a F": {
+    "pages": 110,
+    "right": 0.10909090909090909
+   },
+   "second n R": {
+    "pages": 110,
+    "right": 0.11818181818181818
+   },
+   "second n L": {
+    "pages": 110,
+    "right": 0.15454545454545454
+   }
+  },
+  "rca100": {
+   "strong a E": {
+    "pages": 10,
+    "right": 0.4
+   },
+   "strong a R": {
+    "pages": 10,
+    "right": 0.3
+   },
+   "strong a L": {
+    "pages": 10,
+    "right": 0.4
+   },
+   "strong a O": {
+    "pages": 10,
+    "right": 0.6
+   },
+   "strong a F": {
+    "pages": 10,
+    "right": 0.2
+   },
+   "second a E": {
+    "pages": 25,
+    "right": 0.2
+   },
+   "second a R": {
+    "pages": 25,
+    "right": 0.24
+   },
+   "second a L": {
+    "pages": 25,
+    "right": 0.28
+   },
+   "second a O": {
+    "pages": 25,
+    "right": 0.24
+   },
+   "second a F": {
+    "pages": 25,
+    "right": 0.2
+   },
+   "second n R": {
+    "pages": 25,
+    "right": 0.2
+   },
+   "second n L": {
+    "pages": 25,
+    "right": 0.32
+   }
+  },
+  "sock23": {
+   "strong a E": {
+    "pages": 4,
+    "right": 1.0
+   },
+   "strong a R": {
+    "pages": 4,
+    "right": 0.5
+   },
+   "strong a L": {
+    "pages": 4,
+    "right": 1.0
+   },
+   "strong a O": {
+    "pages": 4,
+    "right": 0.75
+   },
+   "strong a F": {
+    "pages": 4,
+    "right": 0.5
+   },
+   "second a E": {
+    "pages": 15,
+    "right": 0.4666666666666667
+   },
+   "second a R": {
+    "pages": 15,
+    "right": 0.5333333333333333
+   },
+   "second a L": {
+    "pages": 15,
+    "right": 0.6
+   },
+   "second a O": {
+    "pages": 15,
+    "right": 0.7333333333333333
+   },
+   "second a F": {
+    "pages": 15,
+    "right": 0.7333333333333333
+   },
+   "second n R": {
+    "pages": 15,
+    "right": 0.4666666666666667
+   },
+   "second n L": {
+    "pages": 15,
+    "right": 0.4666666666666667
+   }
+  }
+ },
+ "manner": {
+  "strong a": {
+   "E": {
+    "answers": 60,
+    "no_name": 0.0,
+    "cut": 0.31666666666666665,
+    "closed": 0.31666666666666665,
+    "not_shown": 0.0,
+    "first": 0.05,
+    "read": 2741.4,
+    "written": 3219.2833333333333
+   },
+   "R": {
+    "answers": 60,
+    "no_name": 0.0,
+    "cut": 0.2833333333333333,
+    "closed": 0.2833333333333333,
+    "not_shown": 0.15,
+    "first": 0.15,
+    "read": 1958.65,
+    "written": 3159.05
+   },
+   "L": {
+    "answers": 61,
+    "no_name": 0.0,
+    "cut": 0.18032786885245902,
+    "closed": 0.18032786885245902,
+    "not_shown": 0.06557377049180328,
+    "first": 0.22950819672131148,
+    "read": 1401.967213114754,
+    "written": 2806.2950819672133
+   },
+   "O": {
+    "answers": 61,
+    "no_name": 0.0,
+    "cut": 0.21311475409836064,
+    "closed": 0.21311475409836064,
+    "not_shown": 0.0,
+    "first": 0.22950819672131148,
+    "read": 2752.5737704918033,
+    "written": 2993.5081967213114
+   },
+   "F": {
+    "answers": 58,
+    "no_name": 0.0,
+    "cut": 0.3448275862068966,
+    "closed": 0.3448275862068966,
+    "not_shown": 0.10344827586206896,
+    "first": 0.1724137931034483,
+    "read": 1420.5862068965516,
+    "written": 3202.362068965517
+   }
+  },
+  "second a": {
+   "E": {
+    "answers": 150,
+    "no_name": 0.0,
+    "cut": 0.18666666666666668,
+    "closed": 0.18666666666666668,
+    "not_shown": 0.006666666666666667,
+    "first": 0.06,
+    "read": 2356.7466666666664,
+    "written": 325.3
+   },
+   "R": {
+    "answers": 150,
+    "no_name": 0.0,
+    "cut": 0.11333333333333333,
+    "closed": 0.11333333333333333,
+    "not_shown": 0.11333333333333333,
+    "first": 0.10666666666666667,
+    "read": 1725.12,
+    "written": 310.67333333333335
+   },
+   "L": {
+    "answers": 150,
+    "no_name": 0.0,
+    "cut": 0.11333333333333333,
+    "closed": 0.11333333333333333,
+    "not_shown": 0.2866666666666667,
+    "first": 0.19333333333333333,
+    "read": 1216.7733333333333,
+    "written": 302.7133333333333
+   },
+   "O": {
+    "answers": 150,
+    "no_name": 0.0,
+    "cut": 0.14,
+    "closed": 0.14,
+    "not_shown": 0.0,
+    "first": 0.18666666666666668,
+    "read": 2359.7466666666664,
+    "written": 316.32
+   },
+   "F": {
+    "answers": 150,
+    "no_name": 0.0,
+    "cut": 0.19333333333333333,
+    "closed": 0.19333333333333333,
+    "not_shown": 0.26,
+    "first": 0.12666666666666668,
+    "read": 1213.5866666666666,
+    "written": 317.85333333333335
+   }
+  },
+  "second n": {
+   "R": {
+    "answers": 150,
+    "no_name": 0.0,
+    "cut": 0.17333333333333334,
+    "closed": 0.17333333333333334,
+    "not_shown": 0.013333333333333334,
+    "first": 0.2733333333333333,
+    "read": 1435.1466666666668,
+    "written": 330.4066666666667
+   },
+   "L": {
+    "answers": 150,
+    "no_name": 0.0,
+    "cut": 0.07333333333333333,
+    "closed": 0.07333333333333333,
+    "not_shown": 0.06666666666666667,
+    "first": 0.34,
+    "read": 975.82,
+    "written": 298.91333333333336
+   }
+  }
+ },
+ "pages": {
+  "strong a": {
+   "complete": 56,
+   "of": 150,
+   "both_askings": false
+  },
+  "second a": {
+   "complete": 150,
+   "of": 150,
+   "both_askings": false
+  },
+  "second n": {
+   "complete": 150,
+   "of": 150,
+   "both_askings": false
+  }
+ },
+ "text of our list / rule's list": 0.5343304654357264,
+ "neither answer cut": {
+  "strong L-R": {
+   "pages": 34,
+   "difference": 0.058823529411764705,
+   "low": -0.08823529411764706,
+   "high": 0.20588235294117646
+  },
+  "strong L-E": {
+   "pages": 33,
+   "difference": 0.0,
+   "low": -0.09090909090909091,
+   "high": 0.09090909090909091
+  },
+  "second L-R": {
+   "pages": 117,
+   "difference": 0.02564102564102564,
+   "low": -0.05128205128205128,
+   "high": 0.10256410256410256
+  },
+  "second L-E": {
+   "pages": 108,
+   "difference": 0.06481481481481481,
+   "low": -0.018518518518518517,
+   "high": 0.14814814814814814
+  }
+ }
+}

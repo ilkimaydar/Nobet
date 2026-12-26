@@ -58,6 +58,8 @@ def main():
     check("unit tests of the experiments", r.returncode == 0, r.stdout.strip().split("\n")[-1])
     r = run("src/tables/recount.py", cwd=os.path.join(ROOT, "study"))
     check("printed numbers counted again with other code", r.returncode == 0, r.stdout.strip().split("\n")[-1])
+    large = run("src/tables/recount_agent_large.py", cwd=os.path.join(ROOT, "study"))
+    check("the test with two larger language models counted again from its public rows", large.returncode == 0 and ", 0 differ" in large.stdout, large.stdout.strip().split("\n")[-1] + large.stderr[-400:])
     late, cut = (run(f"src/tables/{f}.py", cwd=os.path.join(ROOT, "study")) for f in ("second_count_late", "fixed_misses"))
     check("the numbers added last counted a second way; who misses fewer causes than allowed has equal values at the cut", late.returncode == cut.returncode == 0 and ", 0 differ" in late.stdout and " pairs miss fewer, 0 of them" in cut.stdout,
           late.stdout.strip().split("\n")[-1] + "; " + cut.stdout.split(",")[0] + (late.stderr + cut.stderr)[-500:])
