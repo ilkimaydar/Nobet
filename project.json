@@ -49,7 +49,8 @@
   "arxiv": "",
   "doi_preprint": "",
   "doi_software": "",
-  "space": "https://huggingface.co/spaces/ilkimaydar/Nobet-demo"
+  "space": "https://huggingface.co/spaces/ilkimaydar/Nobet-demo",
+  "website": "https://ilkimaydar.github.io/Nobet/"
  },
  "tested": {
   "3.10": [
