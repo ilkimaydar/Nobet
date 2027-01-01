@@ -1,4 +1,4 @@
-"""loaders.py: readers for the public real datasets of the data-center journal paper (code DC).
+"""loaders.py: readers for the public real datasets of the data-center study (code DC).
 
 What is inside
   1. HTTP helpers: download with checksum, a read-only file over HTTP ranges, Hugging Face listing.

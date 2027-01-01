@@ -239,7 +239,7 @@ src/agent_large/pages.py	program	8caeb2e49678df483da2afc37c0463200a449650f8f1aba
 src/agent_large/prompts.py	program	14268166675f29267185082f53090ff323c56c0bdfa6060f8093addfd8087076	unchanged
 src/agent_large/score.py	program	599f71c2d311886257b40ec095e479d64fd1c419e58142c0d6b99e97b741c5cd	changed: the file of pages is named by a variable, comments cleaned
 src/extraction/fresh2.py	program	4a0f8201b29985f45f3c0af9feac5cd712090c3b3721d3a6c5c186dca5531cb4	same program (syntax tree), comments cleaned
-src/extraction/loaders.py	program	b86bbbb111e650dc94297c0025c1db097726fac26fa3b59adad4a0cfeb879a5c	unchanged
+src/extraction/loaders.py	program	b86bbbb111e650dc94297c0025c1db097726fac26fa3b59adad4a0cfeb879a5c	same program (syntax tree), comments cleaned
 src/extraction/lookback/__init__.py	program	e06ee083ddd6ed8ff6fa90a42a2d980d1610d58b6f3324fa6c224aa024e7ca93	unchanged
 src/extraction/lookback/cases.py	program	25cb2e96bda344c8a25a9142fbc5218dab30284a129665476aff9f084b2a66ca	unchanged
 src/extraction/lookback/events.py	program	2b77667d7be4791bdb2d0a8c6b16f2c1353c846496e474451c3862374a3c03af	unchanged
