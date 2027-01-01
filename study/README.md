@@ -2,7 +2,7 @@
 
 Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation. Contact: ilkim.aydar@udc.edu
 
-**What we asked.** One broken service makes many healthy ones raise alarms, and an agent on call cannot read them all. Which ones may it leave out? Every service becomes one line. From the few incidents that the operator has closed in the same system, the method learns which lines to read, so that at most a chosen share of new kinds of incidents is missed. A line has 18 facts of its alarms and nine scores of three published rankers (BARO, N-Sigma, CIE).
+**What we asked.** One broken service makes many healthy ones raise alarms, and an agent on call cannot read them all. Which ones may it leave out? Every service becomes one line. From the few incidents that the operator has closed in the same system, the method learns which lines to read, so that at most a chosen share of new kinds of incidents is missed, if the faulty service has raised an alarm and the kinds could as well have come in another order. A line has 18 facts of its alarms and nine scores of three published rankers (BARO, N-Sigma, CIE).
 
 ## Start here
 The notebook `Nobet_Benchmarks.ipynb` at the top of the repository repeats the main measurements and says PASS or FAIL for each number.
