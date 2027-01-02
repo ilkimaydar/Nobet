@@ -1,0 +1,5 @@
+variant,last_new,last_new_rate,last_both,last_both_rate,last_p,seen_new,seen_new_rate,seen_both,seen_both_rate,seen_p,full_last,full_five,full_dev,last_lines,last_lines_low,last_lines_high,seen_lines,seen_lines_low,seen_lines_high
+The article's list,10 of 123,8,16 of 301,5,0.797,31 of 305,10,64 of 990,6,0.490,14 of 150,16 of 184,31 of 358,1.00,1.00,1.00,1.00,1.00,1.00
+In-sample ranks,17 of 123,14,29 of 301,10,0.107,71 of 305,23,136 of 990,14,0.000,26 of 150,31 of 184,54 of 358,0.59,0.53,0.67,0.54,0.52,0.56
+Fixed weights (plug-in),9 of 123,7,16 of 301,5,0.877,31 of 305,10,59 of 990,6,0.490,13 of 150,17 of 184,28 of 358,0.93,0.87,0.99,0.99,0.96,1.01
+Leave-one-out cross-conformal,9 of 123,7,15 of 301,5,0.877,34 of 305,11,66 of 990,7,0.278,14 of 150,16 of 184,31 of 358,1.01,0.99,1.03,0.99,0.96,1.01

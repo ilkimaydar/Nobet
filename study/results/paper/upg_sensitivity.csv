@@ -1,0 +1,6 @@
+variant,last,last_low,last_high,last_shorter,five,five_low,five_high,five_shorter,dev,dev_low,dev_high,dev_shorter
+Pull 0.3,1.16,1.02,1.29,1 of 3,1.26,1.17,1.39,1 of 5,1.40,1.30,1.50,0 of 12
+Pull 1,0.98,0.94,1.02,2 of 3,1.07,1.03,1.11,2 of 5,1.09,1.05,1.14,4 of 12
+Pull 10,1.11,1.00,1.28,0 of 3,1.00,0.94,1.06,4 of 5,0.97,0.94,1.01,6 of 12
+Pull 30,1.32,1.15,1.50,1 of 3,1.12,1.04,1.22,1 of 5,1.06,1.01,1.12,3 of 12
+Start at zero,1.04,0.98,1.10,1 of 3,0.93,0.87,0.98,3 of 5,1.06,1.00,1.11,5 of 12

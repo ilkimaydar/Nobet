@@ -1,0 +1,6 @@
+alpha,last_ours_new,last_ours_both,last_new_pages,last_pages,last_loudest_new,last_loudest_both,seen_ours_new,seen_ours_both,seen_new_pages,seen_pages,seen_loudest_new,seen_loudest_both
+0.05,2.4,1.0,123,301,2.4,1.7,3.9,2.4,305,990,4.3,2.9
+0.1,8.1,5.3,123,301,4.1,2.7,10.2,6.5,305,990,8.5,5.9
+0.15,10.6,7.0,123,301,10.6,7.3,15.7,9.6,305,990,13.1,8.2
+0.2,14.6,9.0,123,301,13.8,9.6,21.6,14.4,305,990,16.4,10.2
+0.3,25.2,17.3,123,301,18.7,13.3,32.5,23.3,305,990,27.5,18.2

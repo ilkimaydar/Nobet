@@ -1,0 +1,4 @@
+variant,last,last_low,last_high,last_shorter,five,five_low,five_high,five_shorter,dev,dev_low,dev_high,dev_shorter
+In-sample ranks,0.51,0.42,0.61,3 of 3,0.55,0.51,0.59,5 of 5,0.61,0.56,0.65,12 of 12
+Fixed weights (plug-in),1.05,1.02,1.09,1 of 3,1.01,0.98,1.05,0 of 5,0.99,0.96,1.02,6 of 12
+Leave-one-out cross-conformal,1.02,1.00,1.05,1 of 3,0.99,0.94,1.02,2 of 5,0.98,0.94,1.01,6 of 12

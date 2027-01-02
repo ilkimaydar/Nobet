@@ -1,0 +1,4 @@
+rule,incidents,paged,paged_pct,pages,ratio,low,high,caught,caught_rule,time_pages,time_ratio,time_missed,time_missed_rule,new,new_missed,new_missed_rule,false_pages,false_an_hour,lines_ours_false,lines_rule_false
+Known beginning,720,369,51,348,0.5715,0.4863,0.6795,136 of 150,136 of 150,301,0.4929,16,8,123,10,5,,,,
+5 quiet minutes,720,310,43,299,0.4938,0.4096,0.5983,123 of 135,123 of 135,253,0.4615,15,8,108,8,5,153,1.46,13.57,16.63
+1 quiet minute,720,368,51,347,0.5417,0.459,0.6451,136 of 150,136 of 150,300,0.4872,17,8,123,11,5,301,1.97,14.05,14.77

@@ -1,0 +1,4 @@
+closed,last_low,last_high,last_systems,last_pages,last_ratio,last_missed,last_missed_rule,last_new,last_new_missed,last_lines,last_closed_kinds,seen_low,seen_high,seen_systems,seen_pages,seen_ratio,seen_missed,seen_missed_rule,seen_new,seen_new_missed,seen_lines,seen_closed_kinds
+20 minutes,0.4174,0.5574,3,301,0.4863,16,8,123,10,26.57,45.0,0.4338,0.521,10,990,0.4781,64,58,305,31,6.13,28.0
+4 hours,0.4056,0.548,3,291,0.4738,17,7,118,11,26.73,46.0,0.384,0.519,10,943,0.4625,68,57,288,34,6.12,29.0
+1 day,0.398,0.5663,3,259,0.4628,15,7,107,9,28.21,49.0,0.4292,0.5306,7,797,0.4756,51,52,243,31,6.42,29.0

@@ -1,0 +1,10 @@
+fault,pages,ours,rule,ours_read,rule_read
+fault type 1,13,5,3,48,67
+fault type 2,4,2,2,57,70
+fault type 3,7,2,1,31,71
+fault type 4,4,2,0,52,68
+fault type 5,11,1,0,48,69
+fault type 6,1,1,0,32,61
+fault type 7,9,0,1,58,67
+fault type 8,8,0,1,42,63
+The other 22 types,165,0,0,47,67

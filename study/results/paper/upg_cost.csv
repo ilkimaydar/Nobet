@@ -1,0 +1,4 @@
+system,pages,lines,examples_first,examples_second,first_median,first_max,second_median,second_max
+AIOps 2026,222,72,110,230,0.25,0.72,0.43,1.19
+RCA100,39,27,24,48,0.01,0.03,0.02,0.05
+Sock Shop,40,15,15,67,0.01,0.01,0.03,0.03

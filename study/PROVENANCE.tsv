@@ -307,3 +307,45 @@ src/tables/second_count_louder.py	program	13f2f75a4123d0ae7f4b3026b6d71f226e9d2b
 tests/test_reading.py	program	daa18632e15a4ceebc0a2d3156680b56907cab1aef94ecb9833d34afc1078cde	unchanged
 theory/THEORY.md	program	10cd08cdf9ee5a52a6ea1b984a6063d02b6787a97ba3c40800c6ca525bc8b292	words cleaned
 theory/exact_worlds.py	program	c8c4d7d067dd9fa3553f9bdb502f703c5f57fac705b1d9837175596f3b582818	same program (syntax tree), comments cleaned
+plans/PLAN_UPG.md	plan	-	cleaned copy of the plan written before the runs; no checksum is given, because the copy differs from the file
+plans/PLAN_REF2.md	plan	-	cleaned copy of the plan written before the runs; no checksum is given, because the copy differs from the file
+src/checks_upg/common.py	program	8beea40a4c46d17c226adaa0249d3fe2518eb74c827ba4d5e1c43440c3eefa90	changed: folders of this archive, output folder, the files of AIOps 2026 only if the user names them
+src/checks_upg/upg.py	program	3e5d988ee9a1d57e9b299687df420e7b8bf3009dfd1b3f3d2033f99f5115e56a	changed: folders of this archive, comments
+src/checks_upg/stored.py	program	65d77eb334491561897c7eb017e33601ef988775f4bd8079fc9c21c318dbc602	changed: folders of this archive; reads results/systems; whether a kind was new is taken from the stored array time_more, because the public copy numbers the times of AIOps 2026
+src/checks_upg/timing.py	program	24a294aae18001efab9a65e9bccc75d58513b8c8a84843729e5583f4a9ef79b0	changed: folders of this archive; without net26 the made-up pages repeat lines of rca100
+src/checks_upg/upg_tables.py	program	884c4ebd407958a07575e4a5d18d75248a5d97f26fa9159701add59cd22a0d11	changed: folders of this archive; leaves out the last test and the table by type of fault where the files of AIOps 2026 are missing
+src/checks_ref2/common.py	program	b4f51572135248504dd3176bb4e6e91ad996f3cbe62ffc95dfaf9de080e47cdc	changed: folders of this archive, output folder, the files of AIOps 2026 and the files with every alarm only where the user names them
+src/checks_ref2/r1.py	program	62995326b856e51bc73b35df29b2479bbf8ad3499b7c40f49f2e98dcfb6e4e5b	changed: folders of this archive; checks only the count of incidents where the public copy numbers them; runs the systems whose files are there
+src/checks_ref2/r7.py	program	9ee8946f57ea45a6c2f792bafb94e6416715c1d2f40eef6a421be0bf7f537949	changed: folders of this archive; leaves out a system whose files are missing
+src/checks_ref2/r8.py	program	365fb5158b69cadca2689d43ebe8efb4ade11af38c3816c10337b9ae34965887	changed: folders of this archive; checks against results/systems
+src/checks_ref2/r10.py	program	98b60f124c5980097184fc5e9d03219355b3cb21a4b2a4c2d73a58b9fa7f7886	changed: folders of this archive; runs the systems whose files are there
+src/checks_ref2/ref2_tables.py	program	a2403467fd58de96dee87292d1a4d61252eaa38468572535b2f1e81e1fc47ba2	changed: folders of this archive, comments
+src/tables/compare_checks.py	program	-	written for this archive
+results/checks_upg/miss_rates.csv	result	f9588f77f33b07cf4279e179833917509f698cf8c3ef275870b9a7f257dc3ff0	unchanged
+results/checks_upg/timing_pages.csv	result	a86953e1e8d4ccc6be86cc5c86739441a824a93be41d8128a25204d27e454809	unchanged
+results/checks_upg/timing_scale.csv	result	0db7270e7c3e005096bed9c543c8ec6620cd2b1749076bda758b1f9b344e886f	unchanged
+results/checks_upg/wait_counts.csv	result	83f5a12a7db6b8a9886676ed344911c138f576d60448732ff559786a897ad629	unchanged
+results/checks_ref2/r1_counts.csv	result	5e508880ddb5ea51973267d1252354334adc97147238bf76b4c1fe631ea7b8ef	unchanged
+results/checks_ref2/r1_false.csv	result	cf2337c3073373da88e37e77016610bc198aa1d397cd17bd2265a6885890af73	unchanged
+results/checks_ref2/r1_full.csv	result	59e5059c53cf6a38be1d64b6fe53e946c8d2108463d7b57a76f1abba112cdc45	unchanged
+results/checks_ref2/r1_time.csv	result	a3bb0ff23f54e96f1a46310920980964965231dcc7610fd112d97599879b5c9b	unchanged
+results/checks_ref2/r7_time.csv	result	4fe16535392cdb42ebe6c1a49cc3fa64ab887b7f4323fa1e2019d0434655b51e	unchanged
+results/checks_ref2/r8_union.csv	result	cd88a9c3ae40189d2b80c8b9807a7282dee20f89cac8a799cff2c303d28ecc9f	unchanged
+results/checks_ref2/r10_two.csv	result	ba4e81c9ebd756008deb0bddde59ecee1446b5bce4e28475c909fc888801fbc2	unchanged
+results/paper/ref2_delays.csv	result	00de4457d7cd0bf505093190f68e00311fc6cefc1be6c2dcb25fb2eca4ced2a5	unchanged
+results/paper/ref2_numbers.csv	result	83d5c49cc03980f502092d3b897c94df9980e7f9c2950c30de999e8e5c11b0a0	unchanged
+results/paper/ref2_pages.csv	result	dec802e56c910c31e3c7320e09b22a571386a59e9371c5c63407726608459891	unchanged
+results/paper/ref2_systems.csv	result	59f7d07e8e157476ff2198d8ec9a9c5c82889c3b8e5d90a22cec51c9d30e8466	unchanged
+results/paper/ref2_two.csv	result	a5e56a15c1fc79572c016aae58698079e6a6850b2778b268a0c5cf14ea7c011d	unchanged
+results/paper/ref2_union.csv	result	9f64f7ea24267304b2e7f7e78ee7c418bf160e1e1a054c36a5d3dc7452a48585	unchanged
+results/paper/upg_ablation.csv	result	18f70bba992ff0c86aefbf91a8e32fcb7ed9a9cd45fdb17de776fc9b6335c88f	unchanged
+results/paper/upg_constructions.csv	result	e0b6d296d5bf4d4fc090989328766c808ca65ce22e46ebaba9f26f22d5e8ef60	unchanged
+results/paper/upg_cost.csv	result	844b3887f66b3194e6748d1cb78271950fd77f762349aadb90066e6d5808c24b	unchanged
+results/paper/upg_faults.csv	result	3bb97ef9483a014f10db181c405cd1313b5701a1898d5f221fc98eb3bc74a277	types of fault of AIOps 2026 numbered
+results/paper/upg_miss_rates.csv	result	a1a43d8c3a097409da4adce943a8bbe940aba341054072f7d7eb41d488e241f1	unchanged
+results/paper/upg_numbers.csv	result	b0d978dfe730c405848e207f580de99f2d46567780e0ec8b122d5175f54973fe	unchanged
+results/paper/upg_scaling.csv	result	5ebe20bc81d55aaa4ee08fdfa54bd9c59f086211ff84e19ab2cb68ed72104abc	unchanged
+results/paper/upg_scores.csv	result	9c68e31438f6aac62f53f62d6892de3ea084cd3e86107511565be4e029d44dc1	unchanged
+results/paper/upg_sensitivity.csv	result	3d35b99a1695c6c02e64c2ea874b23e11d8345cfc0f2a29235e1f03c2d7e7ebe	unchanged
+results/paper/upg_time_misses.csv	result	1e1fcf41fc2846d1198d09423b5ed5c26e14541d2fe54a9c1fc459c8ed2c1ff1	unchanged
+results/paper/upg_wait.csv	result	df806021bee9ee579ade9980f6ab3108d081ada795e09240b551935f78b478e2	unchanged
