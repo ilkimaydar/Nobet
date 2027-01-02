@@ -1,6 +1,6 @@
 # Nobet
 
-**When an alarm goes off, dozens of services look abnormal at once. Nobet names the few that an on-call engineer or an AI agent has to inspect, and you choose how often the faulty one may be missed.**
+**When an alarm goes off, dozens of services look abnormal at once. Nobet names the few that an on-call engineer is asked to look at, and you choose how often the faulty one may be missed.**
 
 Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation.
 
@@ -13,7 +13,7 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Nobet-demo)
 <!-- end -->
 
-**Nobet** (from Turkish *nöbet*, duty on call) does the first step of root cause analysis for microservices. When one part of a system fails, many healthy ones raise alarms with it: in a network of 72 machines nearly every machine has an alarm near the page (the call that wakes the engineer or the agent). The loudest-first rule, which takes the largest deviation first, has to inspect 43 of them if it may miss at most one new kind of incident in ten, and Nobet, once the other 109 kinds of incidents are closed, 21.
+**Nobet** (from Turkish *nöbet*, duty on call) does the first step of root cause analysis for microservices. When one part of a system fails, many healthy ones raise alarms with it: in a network of 72 machines nearly every machine has an alarm near the page (the call that wakes the engineer). The loudest-first rule, which takes the largest deviation first, has to inspect 43 of them if it may miss at most one new kind of incident in ten, and Nobet, once the other 109 kinds of incidents are closed, 21.
 
 <p align="center"><img src="results_nobet/figures/page.png" width="520" alt="Hundreds of alarms in the ten minutes before a call, and below them the reading list: 4 of 65 services, with the faulty one, route, on top."></p>
 
@@ -111,6 +111,8 @@ Three systems stayed closed until the method, its settings and fourteen expectat
 
 \* on 60 of the 110 first pages, where Nobet needs 21.2.
 
+**How the pages of these tests were set.** Each page was placed with the beginning of the fault known, and an incident without such a page is outside every number here. Over all twenty systems 62 percent of the recorded incidents raised one; in the last test 51 percent did, on the network 41. A check planned after the last test did without that knowledge: an entry service had to raise a latency or error alarm (six robust standard deviations) after five minutes without any, and that alarm set the page. On the pages found in this way, our first lists, made from the alarms alone, had 49 percent of the services of the loudest-first rule (95 percent interval 41 to 60), and in the order of time both lists together missed 15 causes, the rule's 8. The same page rule also raised about 1.5 false pages per quiet hour, some 35 a day (0.2 to 3.3 an hour by system), and a list does not tell a false page from a real one. Counts: [`ref2_systems.csv`](study/results/paper/ref2_systems.csv).
+
 * **Learning from closed incidents is what helps; of five alternatives we tried, none was clearly better in every test.** Over the three systems logistic regression on the same facts needs 0.98 times our services (95 percent interval 0.90 to 1.07), no clear difference. The mean of boosted trees and our weights needs 0.89 times (0.80 to 0.98), and on the seventeen opened systems 0.96 times.
 * **What an agent reads in the order of time.** Here the method makes two lists, one for kinds of incident that were never closed and one for the next incident of any kind, and the agent reads both. Together they have 49 percent of the services that the loudest-first rule needs over the three systems (95 percent interval 42 to 56) and 71 percent on AIOps 2026. In services per page that is 34 against 48 on the network, 9.9 against 15.5 and 1.9 against 7.2 on the two shops. Our shorter lists missed 16 of 301 causes that had raised an alarm, the rule's 8; with the causes that raised none it is 11 percent against 9. Other miss rates: at 0.15 the rule missed 22 causes, and its lists were still longer than ours at 0.10. At 0.05 ours missed 3, but on 2 of the 3 systems they were longer than the rule's at 0.10. We counted this afterwards.
 * **A small language model as the reader.** On 69 pages of systems that we had seen before it named the right service 41 times in a hundred when it saw our list, 9 times with everything near the page, and 17 times with the same number of services chosen by the size of their alarms. Without any model, the top line of our list alone names the right one 61 times in a hundred.
@@ -130,7 +132,42 @@ Before the last test we wrote down fourteen expectations with their limits. Thir
 * **The faulty service raises no alarm.** The miss rate does not cover it, and it is an average over incidents, not a statement about one given list.
 * The systems of the first two tests shaped the method, so their numbers are optimistic.
 * All failures were injected on purpose, often into the same few services.
-* **Two faults at once.** With two faults laid over each other in recordings of systems seen before, the list of the second test held a given faulty one in 77 percent of cases, the loudest-first rule in 94.
+* **Two faults at once.** We laid the alarms of a second incident over the pages of the last test. Our first list, made without the scores of the rankers, then held the faulty service of the first incident in 78 percent of cases on average over the three systems (91 without the second fault; 63 on Sock Shop). The loudest-first rule held it in 97 percent (95 without).
+* **Stronger fixed rules narrow the lead.** On the last test our first lists still need fewer lines than two stronger fixed rules: 62 percent as many as when every page is cut at the same number of services, loudest first, and 64 percent as many as with the fixed rule that did best on each system, a pick that only hindsight allows.
+* **No agent with tools was tried.** The language models above were given an extract of a page and no tools.
+
+## Checks made after the last test
+
+These were planned before they ran ([`PLAN_UPG.md`](study/plans/PLAN_UPG.md), [`PLAN_REF2.md`](study/plans/PLAN_REF2.md)), use opened data and tune nothing. The three tests and their outcomes stay as they were. All programs lie under [`study/src/`](study/src); run them from `study/`.
+
+| program | what it computes | what it needs |
+|---|---|---|
+| `checks_upg/upg.py check main ablate sens wait time` | simpler ways to set the cut, other conformity scores, lists without one group of facts, other pull, start and waiting time | `data/`; about half an hour on one processor core for the 19 systems there |
+| `checks_upg/stored.py` | share of causes missed at five miss rates | `results/systems/` only |
+| `checks_upg/timing.py` | processor seconds for a page | `data/`; times differ by machine |
+| `checks_upg/upg_tables.py` | the tables `upg_*.csv` | what the three programs above wrote |
+| `checks_ref2/r7.py` | order of time with incidents closed after 20 minutes, 4 hours and 1 day | `data/` |
+| `checks_ref2/r8.py` | length of both lists together, all other kinds closed | `data/` |
+| `checks_ref2/r1.py` | pages found without the beginning of the fault, false pages | files with every alarm, **not in this repository** |
+| `checks_ref2/r10.py` | a second fault laid over the page | the same |
+| `checks_ref2/ref2_tables.py` | the tables `ref2_*.csv` | the stored per-page files in [`results/checks_ref2/`](study/results/checks_ref2); runs as it is |
+| `tables/compare_checks.py FOLDER` | sets what you have computed against the stored files | |
+
+```bash
+cd study
+python3 src/checks_ref2/ref2_tables.py
+python3 src/tables/compare_checks.py out/checks_ref2/tables
+python3 src/checks_upg/upg.py check main ablate sens wait time
+python3 src/checks_upg/stored.py
+python3 src/checks_upg/upg_tables.py
+python3 src/tables/compare_checks.py out/checks_upg/tables
+```
+
+**What cannot be run from public files.**
+
+* AIOps 2026 names no licence, so its alarm files and scores are not here, and neither are the files with one row per page of `upg.py`, which hold its names. Without them, `upg_tables.py` leaves the last test out of the tables on other forms of the list, groups of facts, pull and waiting time and does not make the table by type of fault (miss rates and processor times still come from stored files), and `r7.py` and `r8.py` run without the network. You can make the files from the public recordings (`src/extraction/scores_too.py`, then `src/study/trim.py` and `trim_raw.py`) and name their folder, with `net26*.bin` and `raw.bin`, in `NOBET_NET26`.
+* `r1.py` and `r10.py` read every alarm of a recording, and `data/` keeps only those around the page, for RCA100 and Sock Shop too. `src/extraction/scores_too.py` makes the full files from the public recordings; name their folder in `NOBET_ALL_ALARMS`.
+* In [`upg_faults.csv`](study/results/paper/upg_faults.csv) the types of fault of AIOps 2026 are numbered, not named.
 
 ## Notebooks for Google Colab
 
@@ -176,7 +213,7 @@ python plot_nobet_figures.py        # results_nobet/figures/*.pdf and *.png
 
 * [`results_nobet/tables/`](results_nobet/tables): the numbers behind our tables and figures as CSV, `tables.json` (how each table is printed), `tables.md`.
 * [`results_nobet/figures/`](results_nobet/figures): our figures.
-* [`study/results/`](study/results): one result file per system with one row per page and method (not only means), and `printed_numbers.csv`, which names the file behind each number of the text. The files on AIOps 2026 hold numbers in place of the names of machines, faults and incidents, because its source prints no licence. For the same reason [`study/results/agent_large/`](study/results/agent_large) has the answers of the two larger language models on its 110 pages in short form (the number of the part that was named, the length of the answer, right or wrong): a full answer quotes the alarms. The answers on RCA100 and Sock Shop are complete.
+* [`study/results/`](study/results): one result file per system with one row per page and method (not only means), `printed_numbers.csv`, which names the file behind each number of the text of the tests and their analyses, and `upg_numbers.csv` and `ref2_numbers.csv`, which do so for the checks made after the last test. The files on AIOps 2026 hold numbers in place of the names of machines, faults and incidents, because its source prints no licence. For the same reason [`study/results/agent_large/`](study/results/agent_large) has the answers of the two larger language models on its 110 pages in short form (the number of the part that was named, the length of the answer, right or wrong): a full answer quotes the alarms. The answers on RCA100 and Sock Shop are complete.
 * [`study/data/`](study/data): alarms and ranker scores of the other systems, made from public recordings; [`study/data/alarm_files.csv`](study/data/alarm_files.csv) names source and licence of each file.
 
 ## Structure
